@@ -50,7 +50,7 @@ export const HtmlPreview = ({
 	allowReloading = false,
 	iframeRef,
 	blockLinks = true,
-	cssOverrides,
+	dangerouslyOverrideCss,
 	theme,
 }: HtmlPreviewProps) => {
 	const mergedTheme = mergeDeep(defaultHtmlPreviewLoaderTheme, theme ?? {});
@@ -60,7 +60,7 @@ export const HtmlPreview = ({
 
 	return (
 		<div
-			css={[htmlPreviewLoaderStyles(mergedTheme), cssOverrides]}
+			css={[htmlPreviewLoaderStyles(mergedTheme), dangerouslyOverrideCss]}
 			style={{ minHeight }}
 		>
 			<div css={previewColumnStyle(mergedTheme)}>
@@ -113,7 +113,7 @@ export const HtmlPreview = ({
 					<Icon
 						css={loadingIconStyle(mergedTheme)}
 						symbol="progress_activity"
-						cssOverrides={spinAnimationStyle()}
+						dangerouslyOverrideCss={spinAnimationStyle()}
 					/>
 				</div>
 			)}
