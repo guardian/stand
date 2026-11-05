@@ -6,7 +6,7 @@ version = 2
 generated_at = "2026-12-02T09:59:40Z"
 cli_version = "dev"
 
-[[dependencies]]
+[[exports]]
   name = "stand"
   project = "ef220361-80dc-4645-a671-0d38f9293c6b"
   ref_type = "branch"
