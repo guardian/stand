@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { RadioGroupProps } from './types';
 
 export type RadioGroupTheme = Prettify<typeof component.radioGroup>;
@@ -40,7 +40,7 @@ export const radioStyles = (
 		display: flex;
 		align-items: center;
 		gap: ${theme.shared.radio.gap};
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 		color: ${theme.shared.radio.color};
 
 		&[data-disabled] {

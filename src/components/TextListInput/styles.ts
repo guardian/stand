@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type TextListInputTheme = Prettify<typeof component.textListInput>;
 export type PartialTextListInputTheme = Prettify<
@@ -16,7 +16,7 @@ export const labelStyles = (theme: TextListInputTheme): SerializedStyles => css`
 	align-items: center;
 	gap: ${theme.label.gap};
 	color: ${theme.label.color};
-	${convertTypographyToCssString(theme.label.typography)}
+	${convertTypographyToEmotionStringStyle(theme.label.typography)}
 `;
 
 export const columnStyles = (

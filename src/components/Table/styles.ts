@@ -3,7 +3,7 @@ import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import { type Breakpoint, from, until } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type TableTheme = Prettify<typeof component.table>;
 export type PartialTableTheme = Prettify<DeepPartial<TableTheme>>;
@@ -129,7 +129,7 @@ export const tableColumnHeaderStyles = (
 	min-height: ${theme.columnHeader.minHeight};
 	align-content: center;
 	padding: ${theme.cell.paddingBlock} ${theme.cell.paddingInline};
-	${convertTypographyToCssString(theme.columnHeader.typography)}
+	${convertTypographyToEmotionStringStyle(theme.columnHeader.typography)}
 
 	text-align: left;
 `;
@@ -177,7 +177,7 @@ export const tableCellStyles = (
 	box-sizing: border-box;
 	overflow-wrap: anywhere;
 	padding: ${theme.cell.paddingBlock} ${theme.cell.paddingInline};
-	${convertTypographyToCssString(theme.cell.typography)}
+	${convertTypographyToEmotionStringStyle(theme.cell.typography)}
 	${responsivePlacementStyles(gridColumn, gridRow)}
 `;
 
@@ -188,7 +188,7 @@ export const compactLabelStyles = (
 	display: inline;
 	margin-right: ${theme.compactLabel.gap};
 	color: ${theme.compactLabel.color};
-	${convertTypographyToCssString(theme.compactLabel.typography)}
+	${convertTypographyToEmotionStringStyle(theme.compactLabel.typography)}
 
 	${from[headerVisibleFrom]} {
 		display: none;

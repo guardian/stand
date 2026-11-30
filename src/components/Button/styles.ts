@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { ButtonProps } from './types';
 
 export type ButtonTheme = Prettify<typeof component.button>;
@@ -34,7 +34,7 @@ export const buttonStyles = (
 			${theme[variant][size].padding.right}
 			${theme[variant][size].padding.bottom}
 			${theme[variant][size].padding.left};
-		${convertTypographyToCssString(theme[variant][size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[variant][size].typography)}
 		border: ${theme[variant].shared.border};
 		border-radius: ${theme[variant].shared.borderRadius};
 

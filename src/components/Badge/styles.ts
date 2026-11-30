@@ -1,7 +1,7 @@
 import { css, type SerializedStyles } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { BadgeProps } from './types';
 
 export type BadgeTheme = Prettify<
@@ -31,7 +31,7 @@ export const badgeStyles = (
 		padding-right: ${padding.right};
 		padding-bottom: ${padding.bottom};
 		padding-left: ${padding.left};
-		${convertTypographyToCssString(typography)}
+		${convertTypographyToEmotionStringStyle(typography)}
 		color: ${colorVariant.color};
 		background-color: ${colorVariant.background};
 	`;

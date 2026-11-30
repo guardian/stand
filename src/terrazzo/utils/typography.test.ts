@@ -1,22 +1,23 @@
 import { semantic } from '../../terrazzo/build/stand';
 import {
-	convertTypographyToCssString,
-	convertTypographyToObject,
-} from './typography';
+	convertTypographyToEmotionObjectStyle,
+	convertTypographyToEmotionStringStyle,
+} from '../../utils';
 
 const replaceNewLines = (str: string) => str.replace(/[\n\r\t]/g, '');
 
 describe('Typography Tokens', () => {
-	describe('convertTypographyToCssString', () => {
+	describe('convertTypographyToEmotionStringStyle', () => {
 		it('should convert semantic typography to css string', () => {
 			const titleSmToken = semantic.typography.titleSm;
 			const headingXlToken = semantic.typography.headingXl;
 			const bodyCompactLgToken = semantic.typography.bodyCompactLg;
 
-			const titleSmStyles = convertTypographyToCssString(titleSmToken);
-			const headingXlStyles = convertTypographyToCssString(headingXlToken);
+			const titleSmStyles = convertTypographyToEmotionStringStyle(titleSmToken);
+			const headingXlStyles =
+				convertTypographyToEmotionStringStyle(headingXlToken);
 			const bodyCompactLgStyles =
-				convertTypographyToCssString(bodyCompactLgToken);
+				convertTypographyToEmotionStringStyle(bodyCompactLgToken);
 
 			expect(replaceNewLines(titleSmStyles.styles)).toBe(
 				'font-family: var(--semantic-typography-title-sm-font-font-family);font-size: var(--semantic-typography-title-sm-font-font-size);font-style: var(--semantic-typography-title-sm-font-font-style);font-weight: var(--semantic-typography-title-sm-font-font-weight);line-height: var(--semantic-typography-title-sm-font-line-height);letter-spacing: var(--semantic-typography-title-sm-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-title-sm-font-width);',
@@ -30,15 +31,17 @@ describe('Typography Tokens', () => {
 		});
 	});
 
-	describe('convertTypographyToObject', () => {
+	describe('convertTypographyToEmotionObjectStyle', () => {
 		it('should convert semantic typography to emotion object styles', () => {
 			const titleSmToken = semantic.typography.titleSm;
 			const headingXlToken = semantic.typography.headingXl;
 			const bodyCompactLgToken = semantic.typography.bodyCompactLg;
 
-			const titleSmStyles = convertTypographyToObject(titleSmToken);
-			const headingXlStyles = convertTypographyToObject(headingXlToken);
-			const bodyCompactLgStyles = convertTypographyToObject(bodyCompactLgToken);
+			const titleSmStyles = convertTypographyToEmotionObjectStyle(titleSmToken);
+			const headingXlStyles =
+				convertTypographyToEmotionObjectStyle(headingXlToken);
+			const bodyCompactLgStyles =
+				convertTypographyToEmotionObjectStyle(bodyCompactLgToken);
 
 			expect(titleSmStyles).toEqual({
 				fontFamily: 'var(--semantic-typography-title-sm-font-font-family)',

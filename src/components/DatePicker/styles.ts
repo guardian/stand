@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type DatePickerTheme = Prettify<
 	Omit<typeof component.datePicker, 'popover'> & {
@@ -104,7 +104,7 @@ export const calendarHeaderStyles = (
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
-		${convertTypographyToCssString(theme.calendar.header.shared.typography)}
+		${convertTypographyToEmotionStringStyle(theme.calendar.header.shared.typography)}
 
 		button {
 			background-color: ${theme.calendar.header.shared.button.backgroundColor};
@@ -160,7 +160,7 @@ export const calendarGridStyles = (
 	theme: DatePickerTheme,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme.calendar.grid.shared.typography)}
+		${convertTypographyToEmotionStringStyle(theme.calendar.grid.shared.typography)}
 
 		border-collapse: collapse;
 		border-spacing: ${theme.calendar.grid.shared.borderSpacing};
