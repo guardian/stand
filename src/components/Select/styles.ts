@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { ListBoxProps, SelectProps } from './types';
 
 type TerrazzoSelectTheme = typeof component.select;
@@ -62,7 +62,7 @@ export const listBoxStyles = (
 	{ size }: { size: ListBoxProps['size'] },
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 		background-color: ${theme.shared.listBox.backgroundColor};
 		border: ${theme.shared.listBox.border};
 		box-shadow: ${theme.shared.listBox.shadow};
@@ -86,7 +86,7 @@ export const buttonStyles = (
 		padding-left: ${theme.shared.button.paddingLeft};
 		padding-right: ${theme.shared.button.paddingRight};
 		margin-top: ${theme.shared.button.marginTop};
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 		color: ${theme.shared.button.color};
 
 		&[data-hovered] {

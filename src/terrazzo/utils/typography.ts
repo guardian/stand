@@ -13,7 +13,7 @@ type SemanticTypography = {
 	fontWidth: string;
 };
 
-export const convertTypographyToCssString = (
+export const convertTypographyToEmotionStringStyle = (
 	typography: SemanticTypography,
 ): SerializedStyles => {
 	return css`
@@ -27,7 +27,7 @@ export const convertTypographyToCssString = (
 	`;
 };
 
-export const convertTypographyToObject = (
+export const convertTypographyToEmotionObjectStyle = (
 	typography: SemanticTypography,
 ): CSSObject => {
 	return {

@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { TextInputProps } from './types';
 
 export type TextInputTheme = Prettify<typeof component.textInput>;
@@ -16,7 +16,7 @@ export const textInputStyles = (
 	{ size, isInvalid }: Required<Pick<TextInputProps, 'size' | 'isInvalid'>>,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 		background-color: ${theme.shared.backgroundColor};
 		border-radius: ${theme.shared.borderRadius};
 		border: ${theme.shared.border};

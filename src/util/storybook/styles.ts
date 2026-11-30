@@ -1,15 +1,15 @@
 import { css } from '@emotion/react';
 import { base, semantic } from '../..';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export const tableStyles = css`
 	width: 100%;
 	border-collapse: collapse;
-	${convertTypographyToCssString(semantic.typography.bodySm)}
+	${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)}
 
 	th {
 		text-align: left;
-		${convertTypographyToCssString(semantic.typography.headingSm)}
+		${convertTypographyToEmotionStringStyle(semantic.typography.headingSm)}
 		padding: ${base.spacing['12Rem']} ${base.spacing['8Rem']};
 		border-bottom: ${semantic.sizing.border.md} solid
 			${semantic.colors.border.strong};
