@@ -18,5 +18,3 @@ export type {
 	RadioGroupProps,
 } from './components/RadioGroup/types';
 export type { RadioGroupTheme } from './components/RadioGroup/styles';
-export { componentRadioGroup } from './styleD/build/typescript/component/radioGroup';
-export type { ComponentRadioGroup } from './styleD/build/typescript/component/radioGroup';

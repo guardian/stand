@@ -19,5 +19,3 @@ export type {
 	PaginationSummaryInfo,
 } from './components/Pagination/types';
 export type { PartialPaginationTheme as PaginationTheme } from './components/Pagination/styles';
-export { componentPagination } from './styleD/build/typescript/component/pagination';
-export type { ComponentPagination } from './styleD/build/typescript/component/pagination';

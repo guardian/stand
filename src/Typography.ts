@@ -19,5 +19,3 @@ export type {
 	TypographyVariant,
 } from './components/Typography/types';
 export type { PartialTypographyTheme as TypographyTheme } from './components/Typography/styles';
-export { componentTypography } from './styleD/build/typescript/component/typography';
-export type { ComponentTypography } from './styleD/build/typescript/component/typography';

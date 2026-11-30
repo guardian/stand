@@ -25,5 +25,3 @@ export type {
 	PartialSidebarTheme as SidebarTheme,
 	PartialMainTheme as MainTheme,
 } from './components/Layout/styles';
-export { componentLayout } from './styleD/build/typescript/component/layout';
-export type { ComponentLayout } from './styleD/build/typescript/component/layout';

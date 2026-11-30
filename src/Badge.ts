@@ -14,5 +14,3 @@
 export { Badge } from './components/Badge/Badge';
 export type { BadgeProps } from './components/Badge/types';
 export type { PartialBadgeTheme as BadgeTheme } from './components/Badge/styles';
-export { componentBadge } from './styleD/build/typescript/component/badge';
-export type { ComponentBadge } from './styleD/build/typescript/component/badge';

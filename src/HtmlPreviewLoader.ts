@@ -19,5 +19,3 @@ export type {
 	HtmlPreviewLoaderProps,
 	HtmlPreviewProps,
 } from './components/HtmlPreviewLoader/types';
-export { componentHtmlPreviewLoader } from './styleD/build/typescript/component/htmlPreviewLoader';
-export type { ComponentHtmlPreviewLoader } from './styleD/build/typescript/component/htmlPreviewLoader';
