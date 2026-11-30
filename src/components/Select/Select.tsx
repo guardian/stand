@@ -8,7 +8,6 @@ import {
 	Select as ReactAriaSelect,
 	SelectValue,
 } from 'react-aria-components';
-import componentTokens from '../../terrazzo/tokens/component/component.json';
 import { intersperse } from '../../util/intersperse';
 import { mergeDeep } from '../../util/mergeDeep';
 import { Checkbox } from '../Checkbox/Checkbox';
@@ -87,9 +86,8 @@ export function Select({
 	theme = {},
 	placement,
 	shouldFlip,
-	offset = componentTokens.component.select.shared.offset.$value,
-	containerPadding = componentTokens.component.select.shared.containerPadding
-		.$value,
+	offset = 8,
+	containerPadding = 0,
 	children,
 	...props
 }: SelectProps) {
