@@ -6,7 +6,6 @@ import {
 } from 'react-aria-components';
 import { AvatarButton } from '../../AvatarButton';
 import { AvatarLink } from '../../AvatarLink';
-import componentTokens from '../../terrazzo/tokens/component/component.json';
 import type { TopBarToolNameProps } from '../../TopBar';
 import { mergeDeep } from '../../util/mergeDeep';
 import { useResize } from '../../util/useResize';
@@ -106,10 +105,8 @@ export function TopBar({
 	dangerouslyOverrideCss,
 	className,
 	navAriaLabel = 'Top bar',
-	offset = componentTokens.component.topBar.collapsedNavMenu.popover.offset
-		.$value,
-	containerPadding = componentTokens.component.topBar.collapsedNavMenu.popover
-		.containerPadding.$value,
+	offset = 1,
+	containerPadding = 0,
 	...props
 }: TopBarProps) {
 	const [menuOpen, setMenuOpen] = React.useState(false);
