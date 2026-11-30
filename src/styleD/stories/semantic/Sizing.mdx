@@ -13,23 +13,23 @@ Semantic sizing tokens provide meaningful abstractions for common sizing needs i
 
 ```ts
 import { css } from '@emotion/react';
-import { semanticSizing } from '@guardian/stand'; // JS/TS usage
+import { semantic.sizing } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 const stringStyle = css`
-	height: ${semanticSizing.height.md}; /* JS/TS usage */
+	height: ${semantic.sizing.height.md}; /* JS/TS usage */
 	border-width: var(--semantic-sizing-border-md); /* CSS usage */
 `;
 
 const objectStyle = {
-	height: semanticSizing.height.md /* JS/TS usage */,
+	height: semantic.sizing.height.md /* JS/TS usage */,
 	borderWidth: 'var(--semantic-sizing-border-md)' /* CSS usage */,
 };
 
 // Icon sizing example
 const iconStyle = css`
-	width: ${semanticSizing.icon.lg};
-	height: ${semanticSizing.icon.lg};
+	width: ${semantic.sizing.icon.lg};
+	height: ${semantic.sizing.icon.lg};
 `;
 ```
 

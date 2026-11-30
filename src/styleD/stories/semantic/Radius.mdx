@@ -13,16 +13,16 @@ Semantic radius tokens provide consistent corner rounding across components, fro
 
 ```ts
 import { css } from '@emotion/react';
-import { semanticRadius } from '@guardian/stand'; // JS/TS usage
+import { semantic } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 const stringStyle = css`
-	border-radius: ${semanticRadius.cornerMd}; /* JS/TS usage */
+	border-radius: ${semantic.radius.cornerMd}; /* JS/TS usage */
 	border-radius: var(--semantic-radius-corner-md); /* CSS usage */
 `;
 
 const objectStyle = {
-	borderRadius: semanticRadius.cornerSm /* JS/TS usage */,
+	borderRadius: semantic.radius.cornerSm /* JS/TS usage */,
 };
 ```
 

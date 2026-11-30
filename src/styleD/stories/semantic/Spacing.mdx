@@ -13,16 +13,16 @@ Semantic spacing tokens provide a consistent scale for vertical rhythm and stack
 
 ```ts
 import { css } from '@emotion/react';
-import { semanticSpacing } from '@guardian/stand'; // JS/TS usage
+import { semantic.spacing } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 const stringStyle = css`
-	margin-bottom: ${semanticSpacing.stackMd}; /* JS/TS usage */
+	margin-bottom: ${semantic.spacing.stackMd}; /* JS/TS usage */
 	margin-bottom: var(--semantic-spacing-stack-md); /* CSS usage */
 `;
 
 const objectStyle = {
-	marginBottom: semanticSpacing.stackSm /* JS/TS usage */,
+	marginBottom: semantic.spacing.stackSm /* JS/TS usage */,
 };
 ```
 

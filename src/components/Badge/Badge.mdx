@@ -95,15 +95,15 @@ The `theme` prop allows you to override specific design tokens for the Badge com
 ```tsx
 import type { BadgeTheme } from '@guardian/stand/Badge';
 import { Badge } from '@guardian/stand/Badge';
-import { baseColors, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: BadgeTheme = {
 	color: {
 		green: {
 			weight: {
 				strong: {
-					background: baseColors.coolPurple[200],
-					color: baseColors.coolPurple[900],
+					background: base.colors.coolPurple[200],
+					color: base.colors.coolPurple[900],
 				},
 			},
 		},
@@ -111,8 +111,8 @@ const customTheme: BadgeTheme = {
 	size: {
 		md: {
 			padding: {
-				left: baseSpacing['8Px'],
-				right: baseSpacing['40Px'],
+				left: base.spacing['8Px'],
+				right: base.spacing['40Px'],
 			},
 		},
 	},

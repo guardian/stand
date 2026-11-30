@@ -146,21 +146,21 @@ We recommend using the default theme. When needed, use the `theme` prop.
 ```tsx
 import type { LinkButtonTheme } from '@guardian/stand/LinkButton';
 import { LinkButton } from '@guardian/stand/LinkButton';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<LinkButtonTheme> = {
 	primary: {
 		shared: {
-			backgroundColor: baseColors.coolPurple[200],
-			color: baseColors.coolPurple[900],
-			border: `2px solid ${baseColors.coolPurple[700]}`,
+			backgroundColor: base.colors.coolPurple[200],
+			color: base.colors.coolPurple[900],
+			border: `2px solid ${base.colors.coolPurple[700]}`,
 			hover: {
-				backgroundColor: baseColors.coolPurple[300],
-				border: `2px solid ${baseColors.coolPurple[700]}`,
+				backgroundColor: base.colors.coolPurple[300],
+				border: `2px solid ${base.colors.coolPurple[700]}`,
 			},
 			active: {
-				backgroundColor: baseColors.coolPurple[400],
-				border: `2px solid ${baseColors.coolPurple[700]}`,
+				backgroundColor: base.colors.coolPurple[400],
+				border: `2px solid ${base.colors.coolPurple[700]}`,
 			},
 		},
 	},
@@ -181,14 +181,14 @@ const Component = () => (
 
 ```tsx
 import { LinkButton } from '@guardian/stand/LinkButton';
-import { baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
 	width: 100%;
 	text-transform: full-width;
 	font-variant: small-caps;
-	padding-inline: ${baseSpacing['24Rem']};
+	padding-inline: ${base.spacing['24Rem']};
 `;
 
 const Component = () => (
