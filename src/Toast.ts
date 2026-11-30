@@ -25,5 +25,3 @@ export type {
 	ToastRegionProps,
 } from './components/Toast/types';
 export type { PartialToastTheme as ToastTheme } from './components/Toast/styles';
-export { componentToast } from './styleD/build/typescript/component/toast';
-export type { ComponentToast } from './styleD/build/typescript/component/toast';

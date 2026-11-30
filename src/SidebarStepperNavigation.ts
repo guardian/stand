@@ -20,5 +20,3 @@ export {
 	type StepNavStep,
 } from './components/SidebarStepperNavigation/types';
 export type { PartialSidebarStepperNavigationTheme as SidebarStepperNavigationTheme } from './components/SidebarStepperNavigation/styles';
-export { componentSidebarStepperNavigation } from './styleD/build/typescript/component/sidebarStepperNavigation';
-export type { ComponentSidebarStepperNavigation } from './styleD/build/typescript/component/sidebarStepperNavigation';

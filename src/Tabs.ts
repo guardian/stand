@@ -24,5 +24,3 @@ export type {
 	PartialTabsTheme as TabsTheme,
 	PartialTabTheme as TabTheme,
 } from './components/Tabs/styles';
-export { componentTabs } from './styleD/build/typescript/component/tabs';
-export type { ComponentTabs } from './styleD/build/typescript/component/tabs';

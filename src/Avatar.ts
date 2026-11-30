@@ -14,5 +14,3 @@
 export { Avatar } from './components/Avatar/Avatar';
 export type { AvatarProps } from './components/Avatar/types';
 export type { PartialAvatarTheme as AvatarTheme } from './components/Avatar/styles';
-export { componentAvatar } from './styleD/build/typescript/component/avatar';
-export type { ComponentAvatar } from './styleD/build/typescript/component/avatar';

@@ -21,5 +21,3 @@ export type {
 	ResponsiveGridValue,
 } from './components/Grid/types';
 export type { PartialGridTheme as GridTheme } from './components/Grid/styles';
-export { componentGrid } from './styleD/build/typescript/component/grid';
-export type { ComponentGrid } from './styleD/build/typescript/component/grid';

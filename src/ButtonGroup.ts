@@ -14,5 +14,3 @@
 export { ButtonGroup } from './components/ButtonGroup/ButtonGroup';
 export type { ButtonGroupProps } from './components/ButtonGroup/types';
 export type { PartialButtonGroupTheme as ButtonGroupTheme } from './components/ButtonGroup/styles';
-export { componentButtonGroup } from './styleD/build/typescript/component/buttonGroup';
-export type { ComponentButtonGroup } from './styleD/build/typescript/component/buttonGroup';

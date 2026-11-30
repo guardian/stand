@@ -16,5 +16,3 @@
 export { DatePicker } from './components/DatePicker/DatePicker';
 export type { DatePickerProps } from './components/DatePicker/types';
 export type { DatePickerTheme } from './components/DatePicker/styles';
-export { componentDatePicker } from './styleD/build/typescript/component/datePicker';
-export type { ComponentDatePicker } from './styleD/build/typescript/component/datePicker';
