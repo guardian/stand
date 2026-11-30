@@ -5,16 +5,11 @@ import TypographyStories, {
 	HeadingCompact,
 	Nested,
 } from './Typography.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -124,8 +119,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 Some basic examples are shown below for how to use the typography tokens in your own CSS or JS/TS styles.
 
-**`css`**
-
 You can import the Typography styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -133,9 +126,3 @@ You can import the Typography styles as CSS from the package, make sure that you
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTypography` variable and the `ComponentTypography` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

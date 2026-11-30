@@ -13,16 +13,11 @@ import TextAreaStories, {
 	SizeSmall,
 	RenderWithAsterisk,
 } from './TextArea.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -185,8 +180,6 @@ const Component = () => <TextArea dangerouslyOverrideCss={customStyles}>Hello</T
 
 If you're not using React/Emotion, you can create a custom TextArea component using the styles defined in the `TextAreaTheme` type.
 
-**`css`**
-
 You can import the TextArea styles as CSS from the package:
 
 <SandboxCss
@@ -194,9 +187,3 @@ You can import the TextArea styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTextArea` variable and the `ComponentTextArea` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

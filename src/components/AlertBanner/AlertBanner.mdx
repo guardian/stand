@@ -8,16 +8,11 @@ import AlertBannerStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './AlertBanner.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -183,18 +178,8 @@ const Component = () => (
 
 If you're not using React/Emotion, you can create a custom AlertBanner component using the styles defined in the `AlertBannerTheme` type.
 
-**`css`**
-
-You can import the AlertBanner styles as CSS from the package:
-
 <SandboxCss
 	componentName={componentName}
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentAlertBanner` variable and the `ComponentAlertBanner` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />
