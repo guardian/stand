@@ -11,7 +11,7 @@ import { withThemeFromJSXProvider } from '@storybook/addon-themes';
 import type { Preview } from '@storybook/react-vite';
 import '../src/terrazzo/build/stand.css';
 import { semantic } from '../src/terrazzo/build/stand';
-import { convertTypographyToCssString } from '../src/utils';
+import { convertTypographyToEmotionStringStyle } from '../src/utils';
 import '../src/util/reset.css';
 
 const Fonts = css`
@@ -62,7 +62,7 @@ const Fonts = css`
 const globalStyles = css`
     body {
 			color: #292929;
-			${convertTypographyToCssString(semantic.typography.bodySm)};
+			${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)};
     }
 `;
 

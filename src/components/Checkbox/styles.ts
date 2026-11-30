@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { CheckboxGroupProps, CheckboxProps } from './types';
 
 export type CheckboxTheme = Prettify<typeof component.checkbox>;
@@ -23,7 +23,7 @@ export const checkboxStyles = (
 		align-items: flex-start;
 		gap: ${theme.input.shared.gap};
 		cursor: pointer;
-		${convertTypographyToCssString(theme.input[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme.input[size].typography)}
 		color: ${theme.input.shared.color};
 
 		.checkbox-indicator {

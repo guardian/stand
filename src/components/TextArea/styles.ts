@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { TextAreaProps } from './types';
 
 export type TextAreaTheme = Prettify<typeof component.textArea>;
@@ -14,7 +14,7 @@ export const textAreaStyles = (
 	{ size, isInvalid }: Required<Pick<TextAreaProps, 'size' | 'isInvalid'>>,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 		background-color: ${theme.shared.backgroundColor};
 		border-radius: ${theme.shared.borderRadius};
 		border: ${theme.shared.border};

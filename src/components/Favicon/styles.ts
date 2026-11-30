@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type FaviconTheme = Prettify<(typeof component)['favicon']>;
 export type PartialFaviconTheme = Prettify<DeepPartial<FaviconTheme>>;
@@ -25,7 +25,7 @@ export const faviconTypographyStyles = (
 ): SerializedStyles => {
 	return css`
 		color: ${theme.color.text};
-		${convertTypographyToCssString(theme.typography)}
+		${convertTypographyToEmotionStringStyle(theme.typography)}
 	`;
 };
 

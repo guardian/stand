@@ -3,7 +3,7 @@ import { css } from '@emotion/react';
 import type { SwitchRenderProps } from 'react-aria-components';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { ToggleSwitchProps } from './types';
 
 export type ToggleSwitchTheme = Prettify<typeof component.toggleSwitch>;
@@ -30,7 +30,7 @@ export const toggleSwitchStyles = (
 	align-items: center;
 	gap: ${theme.shared.gap};
 	cursor: pointer;
-	${convertTypographyToCssString(theme[size].typography)}
+	${convertTypographyToEmotionStringStyle(theme[size].typography)}
 	color: ${theme.shared.color};
 
 	&[data-disabled] {
@@ -51,7 +51,7 @@ export const toggleSwitchLabelStyles = (
 export const toggleSwitchDescriptionStyles = (
 	theme: ToggleSwitchTheme,
 ): SerializedStyles => css`
-	${convertTypographyToCssString(theme.shared.description.typography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.description.typography)}
 	color: ${theme.shared.description.color};
 `;
 
