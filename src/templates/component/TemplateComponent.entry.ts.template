@@ -16,5 +16,3 @@
 export { TemplateComponent } from './components/TemplateComponent/TemplateComponent';
 export type { TemplateComponentProps } from './components/TemplateComponent/types';
 export type { PartialTemplateComponentTheme as TemplateComponentTheme } from './components/TemplateComponent/styles';
-export { componentTemplateComponent } from './styleD/build/typescript/component/templateComponent';
-export type { ComponentTemplateComponent } from './styleD/build/typescript/component/templateComponent';
