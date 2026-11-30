@@ -27,22 +27,3 @@ export const componentHtml = /* html */ `<div class="container">
 	<div class="stand-top-bar-item">Hello</div>
 </div>
 `;
-
-// TopBarItem - Custom component - JS example
-export const componentJs = /* javascript */ `
-import { componentTopBar } from "@guardian/stand";
-
-const style = \`
-	display: \${componentTopBar.Item.display};
-	align-items: \${componentTopBar.Item.alignItems};
-	height: \${componentTopBar.Item.height};
-	padding: \${componentTopBar.Item.sm.padding.top} \${componentTopBar.Item.sm.padding.right} \${componentTopBar.Item.sm.padding.bottom} \${componentTopBar.Item.sm.padding.left};
-	border-right: \${componentTopBar.Item.border};
-\`;
-
-document.getElementById("app").innerHTML = \`
-	<div class="container">
-		<div style="\${style}">Hello</div>
-	</div>
-\`;
-`;
