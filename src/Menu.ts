@@ -34,5 +34,3 @@ export type {
 	PartialMenuSeparatorTheme as MenuSeparatorTheme,
 	PartialMenuPopoverTheme as MenuPopoverTheme,
 } from './components/Menu/styles';
-export { componentMenu } from './styleD/build/typescript/component/menu';
-export type { ComponentMenu } from './styleD/build/typescript/component/menu';

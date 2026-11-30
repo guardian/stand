@@ -15,5 +15,3 @@
 export { Button } from './components/Button/Button';
 export type { ButtonProps } from './components/Button/types';
 export type { PartialButtonTheme as ButtonTheme } from './components/Button/styles';
-export { componentButton } from './styleD/build/typescript/component/button';
-export type { ComponentButton } from './styleD/build/typescript/component/button';
