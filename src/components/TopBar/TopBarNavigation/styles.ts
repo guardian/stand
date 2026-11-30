@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../../util/types';
-import { convertTypographyToCssString } from '../../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../../utils';
 import type { TopBarNavigationProps } from './types';
 
 export type TopBarNavigationTheme = Prettify<
@@ -131,10 +131,10 @@ export const topBarNavigationTypographyStyles = (
 ): SerializedStyles => {
 	return size == 'md'
 		? css`
-				${convertTypographyToCssString(theme.md.typography)}
+				${convertTypographyToEmotionStringStyle(theme.md.typography)}
 			`
 		: css`
-				${convertTypographyToCssString(theme.sm.typography)}
+				${convertTypographyToEmotionStringStyle(theme.sm.typography)}
 			`;
 };
 

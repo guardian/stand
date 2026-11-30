@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type ToastTheme = Prettify<typeof component.toast>;
 export type PartialToastTheme = Prettify<DeepPartial<ToastTheme>>;
@@ -55,7 +55,7 @@ export const toastContentStyles = (theme: ToastTheme): SerializedStyles => css`
 `;
 
 export const toastTitleStyles = (theme: ToastTheme): SerializedStyles => css`
-	${convertTypographyToCssString(theme.shared.content.titleTypography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.content.titleTypography)}
 `;
 
 export const toastDescriptionStyles = (
@@ -67,13 +67,13 @@ export const toastDescriptionStyles = (
 `;
 
 export const toastSubjectStyles = (theme: ToastTheme): SerializedStyles => css`
-	${convertTypographyToCssString(theme.shared.content.subjectTypography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.content.subjectTypography)}
 `;
 
 export const toastAdditionalInfoStyles = (
 	theme: ToastTheme,
 ): SerializedStyles => css`
-	${convertTypographyToCssString(theme.shared.content.additionalInfoTypography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.content.additionalInfoTypography)}
 `;
 
 export const toastIconStyles = (

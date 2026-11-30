@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { AlertBannerProps } from './types';
 
 export type AlertBannerTheme = Prettify<(typeof component)['alertBanner']>;
@@ -36,6 +36,6 @@ export const alertBannerContentStyles = (
 		align-items: center;
 		flex: 1;
 		color: ${theme.shared.content.color};
-		${convertTypographyToCssString(theme.shared.content.typography)}
+		${convertTypographyToEmotionStringStyle(theme.shared.content.typography)}
 	`;
 };

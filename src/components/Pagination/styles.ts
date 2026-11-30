@@ -2,7 +2,7 @@ import { css, type SerializedStyles } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import { type Breakpoint, until } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type PaginationTheme = Prettify<typeof component.pagination>;
 export type PartialPaginationTheme = Prettify<DeepPartial<PaginationTheme>>;
@@ -55,7 +55,7 @@ export const itemStyles = (
 		};
 		color: ${isCurrent ? item.current.color : item.color};
 		cursor: ${isCurrent ? 'default' : item.cursor};
-		${convertTypographyToCssString(typography)}
+		${convertTypographyToEmotionStringStyle(typography)}
 
 		&[data-hovered]:not([aria-current='page']) {
 			background-color: ${item.hover.backgroundColor};
@@ -107,7 +107,7 @@ export const summaryStyles = (
 	margin-left: ${theme.summary.marginLeft};
 	color: ${theme.summary.color};
 	white-space: nowrap;
-	${convertTypographyToCssString(theme.summary.typography)}
+	${convertTypographyToEmotionStringStyle(theme.summary.typography)}
 
 	${until[collapseBelow]} {
 		display: none;
@@ -124,7 +124,7 @@ export const compactStatusStyles = (
 	text-align: center;
 	white-space: nowrap;
 	color: ${theme.summary.color};
-	${convertTypographyToCssString(theme.summary.typography)}
+	${convertTypographyToEmotionStringStyle(theme.summary.typography)}
 
 	${until[collapseBelow]} {
 		display: block;

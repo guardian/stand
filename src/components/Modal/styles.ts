@@ -4,7 +4,7 @@ import { component } from '../../terrazzo/build/stand';
 import { semantic } from '../../terrazzo/build/stand';
 import { from } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export type ModalTheme = Prettify<
 	Pick<typeof component.modal, 'modal' | 'overlay'>
@@ -93,7 +93,7 @@ export const dialogContentStyles = (
 	return css`
 		grid-area: children;
 		margin-bottom: ${theme.marginBottom};
-		${convertTypographyToCssString(semantic.typography.bodyMd)}
+		${convertTypographyToEmotionStringStyle(semantic.typography.bodyMd)}
 	`;
 };
 
