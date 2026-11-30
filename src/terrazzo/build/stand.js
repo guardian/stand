@@ -4026,11 +4026,6 @@ export const component = {
 	},
 };
 export const semantic = {
-	breakpoints: {
-		lg: 'var(--semantic-breakpoints-lg)',
-		md: 'var(--semantic-breakpoints-md)',
-		sm: 'var(--semantic-breakpoints-sm)',
-	},
 	colors: {
 		bg: {
 			base: 'var(--semantic-colors-bg-base)',

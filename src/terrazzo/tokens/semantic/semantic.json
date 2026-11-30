@@ -1,28 +1,5 @@
 {
 	"semantic": {
-		"breakpoints": {
-			"lg": {
-				"$type": "dimension",
-				"$value": {
-					"unit": "px",
-					"value": 1056
-				}
-			},
-			"md": {
-				"$type": "dimension",
-				"$value": {
-					"unit": "px",
-					"value": 830
-				}
-			},
-			"sm": {
-				"$type": "dimension",
-				"$value": {
-					"unit": "px",
-					"value": 0
-				}
-			}
-		},
 		"colors": {
 			"bg": {
 				"base": {
