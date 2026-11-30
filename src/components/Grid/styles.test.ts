@@ -120,4 +120,34 @@ describe('Grid - itemStyles', () => {
 			`min-width:0;@media(min-width:0px){flex-grow:0;flex-basis:calc(((100%-(var(--component-grid-sm-columns)-1)*var(--component-grid-sm-gap))*clamp(0,6,var(--component-grid-sm-columns))/var(--component-grid-sm-columns))+(clamp(0,6,var(--component-grid-sm-columns))-1)*var(--component-grid-sm-gap));width:calc(((100%-(var(--component-grid-sm-columns)-1)*var(--component-grid-sm-gap))*clamp(0,6,var(--component-grid-sm-columns))/var(--component-grid-sm-columns))+(clamp(0,6,var(--component-grid-sm-columns))-1)*var(--component-grid-sm-gap));max-width:calc(((100%-(var(--component-grid-sm-columns)-1)*var(--component-grid-sm-gap))*clamp(0,6,var(--component-grid-sm-columns))/var(--component-grid-sm-columns))+(clamp(0,6,var(--component-grid-sm-columns))-1)*var(--component-grid-sm-gap));;;}@media(min-width:830px){flex-grow:0;flex-basis:calc(((100%-(var(--component-grid-md-columns)-1)*var(--component-grid-md-gap))*clamp(0,6,var(--component-grid-md-columns))/var(--component-grid-md-columns))+(clamp(0,6,var(--component-grid-md-columns))-1)*var(--component-grid-md-gap));width:calc(((100%-(var(--component-grid-md-columns)-1)*var(--component-grid-md-gap))*clamp(0,6,var(--component-grid-md-columns))/var(--component-grid-md-columns))+(clamp(0,6,var(--component-grid-md-columns))-1)*var(--component-grid-md-gap));max-width:calc(((100%-(var(--component-grid-md-columns)-1)*var(--component-grid-md-gap))*clamp(0,6,var(--component-grid-md-columns))/var(--component-grid-md-columns))+(clamp(0,6,var(--component-grid-md-columns))-1)*var(--component-grid-md-gap));;;}@media(min-width:1056px){flex-grow:0;flex-basis:calc(((100%-(var(--component-grid-lg-columns)-1)*var(--component-grid-lg-gap))*clamp(0,6,var(--component-grid-lg-columns))/var(--component-grid-lg-columns))+(clamp(0,6,var(--component-grid-lg-columns))-1)*var(--component-grid-lg-gap));width:calc(((100%-(var(--component-grid-lg-columns)-1)*var(--component-grid-lg-gap))*clamp(0,6,var(--component-grid-lg-columns))/var(--component-grid-lg-columns))+(clamp(0,6,var(--component-grid-lg-columns))-1)*var(--component-grid-lg-gap));max-width:calc(((100%-(var(--component-grid-lg-columns)-1)*var(--component-grid-lg-gap))*clamp(0,6,var(--component-grid-lg-columns))/var(--component-grid-lg-columns))+(clamp(0,6,var(--component-grid-lg-columns))-1)*var(--component-grid-lg-gap));;;}`,
 		);
 	});
+
+	it('absolute values set in the theme object are output as is in the grid calculations', () => {
+		const styles = itemStyles(
+			{
+				sm: {
+					columns: '12',
+					gap: '16px',
+					padding: '16px',
+				},
+				md: {
+					columns: '12',
+					gap: '16px',
+					padding: '24px',
+				},
+				lg: {
+					columns: '12',
+					gap: '16px',
+					padding: '24px',
+				},
+				shared: {
+					width: '100%',
+				},
+			},
+			{},
+		).styles.replaceAll(/\s/g, '');
+
+		expect(styles).toBe(
+			`min-width:0;@media(min-width:0px){flex-grow:0;flex-basis:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);max-width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);;;}@media(min-width:830px){flex-grow:0;flex-basis:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);max-width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);;;}@media(min-width:1056px){flex-grow:0;flex-basis:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);max-width:calc(((100%-(12-1)*16px)*clamp(0,12,12)/12)+(clamp(0,12,12)-1)*16px);;;}`,
+		);
+	});
 });
