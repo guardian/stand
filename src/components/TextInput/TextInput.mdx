@@ -175,14 +175,14 @@ The `theme` prop allows you to override specific design tokens for the TextInput
 ```tsx
 import type { TextInputTheme } from '@guardian/stand/TextInput';
 import { TextInput } from '@guardian/stand/TextInput';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<TextInputTheme> = {
 	shared: {
-		border: `0.0625rem solid ${baseColors.coolPurple[500]}`,
+		border: `0.0625rem solid ${base.colors.coolPurple[500]}`,
 		borderRadius: '0.5rem',
 		error: {
-			border: `0.0625rem solid ${baseColors.red[500]}`,
+			border: `0.0625rem solid ${base.colors.red[500]}`,
 		},
 	},
 };

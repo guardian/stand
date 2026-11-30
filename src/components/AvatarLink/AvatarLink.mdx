@@ -185,24 +185,24 @@ The `theme` prop allows you to override specific design tokens for the AvatarLin
 ```tsx
 import type { AvatarLinkTheme } from '@guardian/stand/AvatarLink';
 import { AvatarLink } from '@guardian/stand/AvatarLink';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: AvatarLinkTheme = {
 	shared: {
 		color: {
 			blue: {
-				background: baseColors.blue[100],
-				text: baseColors.neutral[900],
+				background: base.colors.blue[100],
+				text: base.colors.neutral[900],
 			},
 		},
 	},
 	md: {
-		size: baseSizing.size48Rem,
+		size: base.sizing.size48Rem,
 	},
 };
 
 const Component = () => (
-	<Avatar color="blue" initials="CT" size="md" theme={customTheme} />
+	<AvatarLink color="blue" initials="CT" size="md" theme={customTheme} />
 );
 ```
 
@@ -216,12 +216,12 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Avatar co
 
 ```tsx
 import { AvatarLink } from '@guardian/stand/AvatarLink';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	margin: ${baseSpacing['8Rem']};
+	border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
+	margin: ${base.spacing['8Rem']};
 `;
 
 const Component = () => (

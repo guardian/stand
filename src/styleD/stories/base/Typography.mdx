@@ -17,27 +17,27 @@ See the [semantic typography tokens](/docs/stand-tools-design-system-semantic-ty
 
 ```ts
 import { css } from '@emotion/react';
-import { baseTypography } from '@guardian/stand'; // JS/TS usage
+import { base } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 /* JS/TS usage */
 const stringStyleJS = css`
-	font-family: ${baseTypography.family.openSans};
-	font-size: ${baseTypography.size['14Rem']};
-	font-weight: ${baseTypography.weight.openSans.normal};
-	font-variation-settings: 'wdth' ${baseTypography.width.openSans};
-	style: ${baseTypography.style.normal};
-	line-height: ${baseTypography.lineHeight.normal};
-	letter-spacing: ${baseTypography.letterSpacing.defaultRem};
+	font-family: ${base.typography.family.openSans};
+	font-size: ${base.typography.size['14Rem']};
+	font-weight: ${base.typography.weight.openSans.normal};
+	font-variation-settings: 'wdth' ${base.typography.width.openSans};
+	style: ${base.typography.style.normal};
+	line-height: ${base.typography.lineHeight.normal};
+	letter-spacing: ${base.typography.letterSpacing.defaultRem};
 `;
 const objectStyleJS = {
-	fontFamily: baseTypography.family.openSans,
-	fontSize: baseTypography.size['14Rem'],
-	fontWeight: baseTypography.weight.openSans.normal,
-	fontVariationSettings: `'wdth' ${baseTypography.width.openSans}`,
-	fontStyle: baseTypography.style.normal,
-	lineHeight: baseTypography.lineHeight.normal,
-	letterSpacing: baseTypography.letterSpacing.defaultRem,
+	fontFamily: base.typography.family.openSans,
+	fontSize: base.typography.size['14Rem'],
+	fontWeight: base.typography.weight.openSans.normal,
+	fontVariationSettings: `'wdth' ${base.typography.width.openSans}`,
+	fontStyle: base.typography.style.normal,
+	lineHeight: base.typography.lineHeight.normal,
+	letterSpacing: base.typography.letterSpacing.defaultRem,
 };
 
 /* CSS usage */

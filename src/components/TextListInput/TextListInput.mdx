@@ -116,7 +116,7 @@ The `theme` prop allows you to override specific design tokens for the TextListI
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import { baseColors, semanticSpacing } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 import {
 	type PartialTextListInputTheme,
 	TextListInput,
@@ -124,10 +124,10 @@ import {
 
 const customTheme: PartialTextListInputTheme = {
 	label: {
-		color: baseColors.orange[200],
+		color: base.colors.orange[200],
 	},
 	row: {
-		gap: semanticSpacing.stackXxs,
+		gap: semantic.spacing.stackXxs,
 	},
 };
 
@@ -146,14 +146,14 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TextListI
 
 ```tsx
 import { css } from '@emotion/react';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { TextListInput } from '@guardian/stand/TextListInput';
 
 const customStyles = css`
 	input,
 	button {
-		color: ${baseColors.blue[200]};
-		border: ${baseSizing.size1Rem} solid ${baseColors.blue[600]};
+		color: ${base.colors.blue[200]};
+		border: ${base.sizing.size1Rem} solid ${base.colors.blue[600]};
 	}
 `;
 
