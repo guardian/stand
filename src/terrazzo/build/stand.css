@@ -4368,9 +4368,6 @@
 	--component-user-menu-toggle-button-selected-border-color: var(
 		--base-colors-blue-200
 	);
-	--semantic-breakpoints-lg: 1056px;
-	--semantic-breakpoints-md: 830px;
-	--semantic-breakpoints-sm: 0px;
 	--semantic-colors-bg-base: var(--base-colors-neutral-900);
 	--semantic-colors-bg-base-inverse: var(--base-colors-neutral-0);
 	--semantic-colors-bg-raised-level1: var(--base-colors-neutral-850);

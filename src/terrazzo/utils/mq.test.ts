@@ -1,5 +1,3 @@
-import { semantic } from '../../terrazzo/build/stand';
-import semanticTokens from '../tokens/semantic/semantic.json';
 import { between, from, until } from './mq';
 
 describe('mq', () => {
@@ -10,9 +8,8 @@ describe('mq', () => {
 			expect(from.lg).toBe('@media (min-width: 1056px)');
 		});
 
-		it('has an entry for every breakpoint in semanticBreakpoints', () => {
-			const breakpointKeys = Object.keys(semantic.breakpoints);
-			expect(Object.keys(from)).toEqual(breakpointKeys);
+		it('has an entry for each supported breakpoint', () => {
+			expect(Object.keys(from).sort()).toEqual(['lg', 'md', 'sm']);
 		});
 	});
 
@@ -23,19 +20,8 @@ describe('mq', () => {
 			expect(until.lg).toBe('@media (max-width: 1055.9px)');
 		});
 
-		it('has an entry for every breakpoint in semanticBreakpoints', () => {
-			const breakpointKeys = Object.keys(semantic.breakpoints);
-			expect(Object.keys(until)).toEqual(breakpointKeys);
-		});
-
-		it('uses the source token values for every breakpoint', () => {
-			for (const name of Object.keys(
-				semanticTokens.semantic.breakpoints,
-			) as Array<keyof typeof semanticTokens.semantic.breakpoints>) {
-				const value = semanticTokens.semantic.breakpoints[name].$value.value;
-				expect(from[name]).toBe(`@media (min-width: ${value}px)`);
-				expect(until[name]).toBe(`@media (max-width: ${value - 0.1}px)`);
-			}
+		it('has an entry for each supported breakpoint', () => {
+			expect(Object.keys(until).sort()).toEqual(['lg', 'md', 'sm']);
 		});
 	});
 
@@ -61,15 +47,14 @@ describe('mq', () => {
 			);
 		});
 
-		it('has an entry for every breakpoint in semanticBreakpoints', () => {
-			const breakpointKeys = Object.keys(semantic.breakpoints);
-			expect(Object.keys(between)).toEqual(breakpointKeys);
+		it('has an entry for each supported breakpoint', () => {
+			expect(Object.keys(between).sort()).toEqual(['lg', 'md', 'sm']);
 		});
 
-		it('does not include a self-referencing entry in and', () => {
-			expect(between.sm.and).not.toHaveProperty('sm');
-			expect(between.md.and).not.toHaveProperty('md');
-			expect(between.lg.and).not.toHaveProperty('lg');
+		it('contains each other breakpoint in and', () => {
+			expect(Object.keys(between.sm.and).sort()).toEqual(['lg', 'md']);
+			expect(Object.keys(between.md.and).sort()).toEqual(['lg', 'sm']);
+			expect(Object.keys(between.lg.and).sort()).toEqual(['md', 'sm']);
 		});
 
 		it('between.A.and.B min matches from.A', () => {
