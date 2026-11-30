@@ -4,16 +4,11 @@ import BadgeStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './Badge.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -150,8 +145,6 @@ You will however be responsible for any additional functionality on top of the s
 
 See "Custom Component" heading under the "Badge" component on [codesandbox.io](https://codesandbox.io/p/sandbox/guardian-stand-components-forked-j8cjhy)
 
-**`css`**
-
 You can import the Badge styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -159,9 +152,3 @@ You can import the Badge styles as CSS from the package, make sure that your bui
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentBadge` variable and the `ComponentBadge` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

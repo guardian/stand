@@ -14,16 +14,11 @@ import SelectStories, {
 	TextElision,
 	Controlled,
 } from './Select.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -252,8 +247,6 @@ const Component = () =>
 
 If you're not using React/Emotion, you can create a custom Select component using the styles defined in the `SelectTheme` type. You should use the default `option` styling, as styling these elements only has [limited browser availability](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Customizable_select).
 
-**`css`**
-
 You can import the Select styles as CSS from the package:
 
 <SandboxCss
@@ -261,9 +254,3 @@ You can import the Select styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentSelect` variable and the `ComponentSelect` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

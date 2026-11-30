@@ -10,16 +10,11 @@ import RadioGroupStories, {
 	DangerouslyOverrideCss,
 	RenderWithAsterisk,
 } from './RadioGroup.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -221,8 +216,6 @@ const Component = () =>
 
 If you're not using React/Emotion, you can create a custom RadioGroup component using the styles defined in the `RadioGroupTheme` type.
 
-**`css`**
-
 You can import the RadioGroup styles as CSS from the package:
 
 <SandboxCss
@@ -230,9 +223,3 @@ You can import the RadioGroup styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentRadioGroup` variable and the `ComponentRadioGroup` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

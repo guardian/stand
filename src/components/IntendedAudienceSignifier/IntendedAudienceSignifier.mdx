@@ -15,16 +15,11 @@ import IntendedAudienceSignifierStories, {
 	UKAndUSStory,
 	USAndUKStory,
 } from './IntendedAudienceSignifier.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 
@@ -194,8 +189,6 @@ const Component = () => (
 
 If you're not using React/Emotion, you can create a custom IntendedAudienceSignifier component using the styles defined in the `IntendedAudienceSignifierTheme` type.
 
-**`css`**
-
 You can import the IntendedAudienceSignifier styles as CSS from the package:
 
 <SandboxCss
@@ -203,9 +196,3 @@ You can import the IntendedAudienceSignifier styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentIntendedAudienceSignifier` variable and the `ComponentIntendedAudienceSignifier` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

@@ -15,16 +15,11 @@ import CheckboxGroupStories, {
 	DangerouslyOverrideCss,
 	RenderWithAsterisk,
 } from './CheckboxGroup.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './checkboxGroupSandbox.ts';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -231,8 +226,6 @@ const Component = () => (
 
 If you're not using React/Emotion, you can create a custom CheckboxGroup component using the styles defined in the `CheckboxTheme` type.
 
-**`css`**
-
 You can import the CheckboxGroup styles as CSS from the package:
 
 <SandboxCss
@@ -240,9 +233,3 @@ You can import the CheckboxGroup styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentCheckbox` variable and the `ComponentCheckbox` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />
