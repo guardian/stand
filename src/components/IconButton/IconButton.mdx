@@ -4,16 +4,11 @@ import IconButtonStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './IconButton.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -219,8 +214,6 @@ Icon-only buttons require proper labeling for screen readers:
 </button>
 ```
 
-**`css`**
-
 You can import the Button styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -228,9 +221,3 @@ You can import the Button styles as CSS from the package, make sure that your bu
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentButton` variable and the `ComponentButton` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

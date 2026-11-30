@@ -10,16 +10,11 @@ import UserFeedbackSummaryStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './UserFeedbackSummary.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -175,8 +170,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will however be responsible for any additional functionality on top of the styles.
 
-### CSS
-
 You can import the UserFeedbackSummary styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -184,9 +177,3 @@ You can import the UserFeedbackSummary styles as CSS from the package, make sure
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-### TypeScript / JavaScript
-
-Use the `componentUserFeedbackSummary` variable and the `ComponentUserFeedbackSummary` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

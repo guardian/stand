@@ -56,36 +56,3 @@ export const componentHtml = /* html */ `<div class="stand-html-preview-loader">
 		<div>Preview content</div>
 	</div>
 </div>`;
-
-// Custom component - JS example
-export const componentJs = /* javascript */ `import { componentHtmlPreviewLoader } from '@guardian/stand';
-
-const styles = \`
-	padding-top: \${componentHtmlPreviewLoader.paddingTop};
-	padding-right: \${componentHtmlPreviewLoader.paddingRight};
-	padding-bottom: \${componentHtmlPreviewLoader.paddingBottom};
-	padding-left: \${componentHtmlPreviewLoader.paddingLeft};
-	background: \${componentHtmlPreviewLoader.shared.color.background};
-	color: \${componentHtmlPreviewLoader.shared.color.text};
-\`;
-
-const frameStyles = \`
-	background: \${componentHtmlPreviewLoader.previewFrame.backgroundColor};
-	border-width: \${componentHtmlPreviewLoader.previewFrame.borderWidth};
-	border-style: \${componentHtmlPreviewLoader.previewFrame.borderStyle};
-	border-color: \${componentHtmlPreviewLoader.previewFrame.borderColor};
-	padding-top: \${componentHtmlPreviewLoader.previewFrame.paddingTop};
-	padding-right: \${componentHtmlPreviewLoader.previewFrame.paddingRight};
-	padding-bottom: \${componentHtmlPreviewLoader.previewFrame.paddingBottom};
-	padding-left: \${componentHtmlPreviewLoader.previewFrame.paddingLeft};
-\`;
-
-document.getElementById('app').innerHTML = \`
-	<div style="\${styles}">
-		<div>Preview</div>
-		<div style="\${frameStyles}">
-			<div>Preview content</div>
-		</div>
-	</div>
-\`;
-`;

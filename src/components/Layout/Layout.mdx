@@ -10,16 +10,11 @@ import LayoutStories, {
 	TopBarGridSidebarAboveGridSm,
 	SidebarStepperNavigationInLayout,
 } from './Layout.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -262,8 +257,6 @@ const Component = () => <Layout dangerouslyOverrideCss={customStyles}>{...}</Lay
 
 If you're not using React/Emotion, you can create a custom Layout component using the styles defined in the `LayoutTheme` type.
 
-**`css`**
-
 You can import the Layout styles as CSS from the package:
 
 <SandboxCss
@@ -271,9 +264,3 @@ You can import the Layout styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentLayout` variable and the `ComponentLayout` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

@@ -8,16 +8,11 @@ import InlineMessageStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './InlineMessage.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -186,8 +181,6 @@ const Component = () => (
 
 If you're not using React/Emotion, you can create a custom InlineMessage component using the styles defined in the `InlineMessageTheme` type.
 
-**`css`**
-
 You can import the InlineMessage styles as CSS from the package:
 
 <SandboxCss
@@ -195,9 +188,3 @@ You can import the InlineMessage styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentInlineMessage` variable and the `ComponentInlineMessage` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

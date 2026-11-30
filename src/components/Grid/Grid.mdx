@@ -10,16 +10,11 @@ import GridStories, {
 	ResponsiveOffset,
 	ResponsiveOffsetAndSize,
 } from './Grid.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
@@ -245,8 +240,6 @@ The calculations for the `size` and `offset` props are as follows:
 
 The examples below demonstrate how to implement the grid using the provided CSS, without React or Emotion.
 
-**`css`**
-
 You can import the Grid styles as CSS from the package:
 
 <SandboxCss
@@ -254,9 +247,3 @@ You can import the Grid styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentGrid` variable and the `ComponentGrid` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />
