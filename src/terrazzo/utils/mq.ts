@@ -1,6 +1,8 @@
-import semanticTokens from '../tokens/semantic/semantic.json';
-
-const breakpoints = semanticTokens.semantic.breakpoints;
+const breakpoints = {
+	lg: 1056,
+	md: 830,
+	sm: 0,
+} as const;
 
 export type Breakpoint = keyof typeof breakpoints;
 
@@ -31,10 +33,7 @@ const minMaxWidthQuery = (minPx: number, maxPx: number): string =>
  * `;
  */
 export const from = Object.fromEntries(
-	Object.entries(breakpoints).map(([name, min]) => [
-		name,
-		minWidthQuery(min.$value.value),
-	]),
+	Object.entries(breakpoints).map(([name, min]) => [name, minWidthQuery(min)]),
 ) as Record<Breakpoint, string>;
 
 /**
@@ -51,10 +50,7 @@ export const from = Object.fromEntries(
  * `;
  */
 export const until = Object.fromEntries(
-	Object.entries(breakpoints).map(([name, min]) => [
-		name,
-		maxWidthQuery(min.$value.value),
-	]),
+	Object.entries(breakpoints).map(([name, min]) => [name, maxWidthQuery(min)]),
 ) as Record<Breakpoint, string>;
 
 /**
@@ -76,10 +72,7 @@ export const between = Object.fromEntries(
 			and: Object.fromEntries(
 				Object.entries(breakpoints)
 					.filter(([toName]) => toName !== fromName)
-					.map(([toName, toMin]) => [
-						toName,
-						minMaxWidthQuery(fromMin.$value.value, toMin.$value.value),
-					]),
+					.map(([toName, toMin]) => [toName, minMaxWidthQuery(fromMin, toMin)]),
 			),
 		},
 	]),
