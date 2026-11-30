@@ -27,7 +27,10 @@ export default defineConfig({
 		excludeEntrypoints: [/\.css$/],
 	},
 	copy: [
-		{ from: join(srcDir, 'styleD/build/css/'), to: 'dist/styleD/build/' },
+		{
+			from: join(srcDir, 'terrazzo/build/stand.css'),
+			to: 'dist/terrazzo/build/',
+		},
 		{ from: join(srcDir, 'fonts/*'), to: 'dist/fonts/' },
 		{ from: join(srcDir, 'util/reset.css'), to: 'dist/util/css/' },
 	],
