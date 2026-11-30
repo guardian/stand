@@ -158,20 +158,20 @@ Choose the narrowest customization API that fits the change:
 <Canvas of={CustomTheme} />
 
 ```tsx
-import { semanticColors } from '@guardian/stand';
+import { semantic.colors } from '@guardian/stand';
 import { Table } from '@guardian/stand/Table';
 import type { TableTheme } from '@guardian/stand/Table';
 
 const customTheme: TableTheme = {
 	table: {
-		border: `1px solid ${semanticColors.border.information}`,
+		border: `1px solid ${semantic.colors.border.information}`,
 	},
 	header: {
-		backgroundColor: semanticColors.fill.informationWeak,
-		border: `1px solid ${semanticColors.border.information}`,
+		backgroundColor: semantic.colors.fill.informationWeak,
+		border: `1px solid ${semantic.colors.border.information}`,
 	},
 	row: {
-		hoverBackgroundColor: semanticColors.fill.selectedWeaker,
+		hoverBackgroundColor: semantic.colors.fill.selectedWeaker,
 	},
 };
 

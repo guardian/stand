@@ -122,14 +122,14 @@ The `theme` prop allows you to override specific design tokens for the TopBarNav
 ```tsx
 import type { TopBarNavigationTheme } from '@guardian/stand/TopBar';
 import { TopBarNavigation } from '@guardian/stand/TopBar';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<TopBarNavigationTheme> = {
 	selected: {
-		color: baseColors.blue[200],
+		color: base.colors.blue[200],
 	},
 	underline: {
-		backgroundColor: baseColors.coolPurple[700],
+		backgroundColor: base.colors.coolPurple[700],
 	},
 };
 
@@ -153,12 +153,12 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TopBarNav
 
 ```tsx
 import { TopBarNavigation } from '@guardian/stand/TopBar';
-import { semanticColors } from '@guardian/stand';
+import { semantic.colors } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css\`
-	background-color: ${semanticColors.surface['dark-1']};
-	color: ${semanticColors.text.strongerInverse};
+	background-color: ${semantic.colors.surface['dark-1']};
+	color: ${semantic.colors.text.strongerInverse};
 \`;
 
 const Component = () => (

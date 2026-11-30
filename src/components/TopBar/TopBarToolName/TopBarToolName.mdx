@@ -114,21 +114,21 @@ We recommend using the default theme. When needed, use the `theme` prop.
 ```tsx
 import type { TopBarToolNameTheme } from '@guardian/stand/TopBarToolName';
 import { TopBarToolName } from '@guardian/stand/TopBarToolName';
-import { baseSizing, semanticTypography } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 
 const customTheme: Partial<TopBarToolNameTheme> = {
-	typography: semanticTypography.articleBodyBoldItalicMd,
+	typography: semantic.typography.articleBodyBoldItalicMd,
 	subsection: {
-		typography: semanticTypography.metaCompactMd,
+		typography: semantic.typography.metaCompactMd,
 	},
 };
 
 const faviconCustomTheme = {
 	color: {
-		background: baseColors.coolPurple[700],
-		text: baseColors.orange[300],
+		background: base.colors.coolPurple[700],
+		text: base.colors.orange[300],
 	},
-	typography: semanticTypography.bodyItalicLg,
+	typography: semantic.typography.bodyItalicLg,
 };
 
 const Component = () => (
@@ -153,14 +153,14 @@ const Component = () => (
 
 ```tsx
 import { TopBarToolName } from '@guardian/stand/TopBarToolName';
-import { baseColors, baseRadius, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	background-color: ${baseColors.orange[700]};
-	color: ${baseColors.warmPurple[300]};
-	border-radius: ${baseRadius.corner4Px};
+	border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
+	background-color: ${base.colors.orange[700]};
+	color: ${base.colors.warmPurple[300]};
+	border-radius: ${base.radius.corner4Px};
 `;
 
 const Component = () => (

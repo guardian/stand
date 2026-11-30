@@ -136,13 +136,13 @@ The `theme` prop allows you to override specific design tokens for the Paginatio
 ```tsx
 import type { PaginationTheme } from '@guardian/stand/Pagination';
 import { Pagination } from '@guardian/stand/Pagination';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: PaginationTheme = {
 	item: {
 		current: {
-			backgroundColor: baseColors.coolPurple[400],
-			borderColor: baseColors.coolPurple[400],
+			backgroundColor: base.colors.coolPurple[400],
+			borderColor: base.colors.coolPurple[400],
 		},
 	},
 };
@@ -166,11 +166,11 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Paginatio
 
 ```tsx
 import { Pagination } from '@guardian/stand/Pagination';
-import { baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	gap: ${baseSpacing.spacing8Px};
+	gap: ${base.spacing.spacing8Px};
 `;
 
 const Component = () => (

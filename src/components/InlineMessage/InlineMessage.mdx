@@ -139,13 +139,13 @@ The `theme` prop allows you to override specific design tokens for the InlineMes
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import type { InlineMessageTheme } from '@guardian/stand/InlineMessage';
 import { InlineMessage } from '@guardian/stand/InlineMessage';
 
 const customTheme: Partial<InlineMessageTheme> = {
 	error: {
-		color: baseColors.orange[400],
+		color: base.colors.orange[400],
 	},
 };
 
@@ -166,11 +166,11 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the InlineMes
 
 ```tsx
 import { css } from '@emotion/react';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { InlineMessage } from '@guardian/stand/InlineMessage';
 
 const customStyles = css`
-	background-color: ${baseColors.green[50]};
+	background-color: ${base.colors.green[50]};
 	padding: 16px;
 	border-radius: 4px;
 `;

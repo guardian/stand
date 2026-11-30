@@ -118,7 +118,7 @@ For SVG icons, you can either use the Material Icons SVGs from [`@material-desig
 
 ```tsx
 import { Icon } from '@guardian/stand/Icon';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 /* types, if required */
 import type { IconProps, IconTheme } from '@guardian/stand/Icon';
@@ -127,7 +127,7 @@ import type { IconProps, IconTheme } from '@guardian/stand/Icon';
 <Icon size="md" symbol="home"></Icon>
 
 /* Material Symbols with custom color */
-<Icon size="md" fill={baseColors.red[500]} symbol="home"></Icon>
+<Icon size="md" fill={base.colors.red[500]} symbol="home"></Icon>
 
 /* Standalone meaningful icon (use alt prop) */
 <Icon alt="Warning: High priority" symbol="warning"></Icon>
@@ -145,7 +145,7 @@ const CustomIcon = () => (
 	</svg>
 );
 
-<Icon size="lg" fill={baseColors.blue[500]} alt="Shield protection">
+<Icon size="lg" fill={base.colors.blue[500]} alt="Shield protection">
 	<CustomIcon />
 </Icon>
 ```
@@ -205,7 +205,7 @@ We recommend using the default theme. When needed, use the `theme` prop.
 ```tsx
 import type { IconTheme } from '@guardian/stand/Icon';
 import { Icon } from '@guardian/stand/Icon';
-import { baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<IconTheme> = {
 	shared: {
@@ -213,7 +213,7 @@ const customTheme: Partial<IconTheme> = {
 		userSelect: 'all',
 	},
 	md: {
-		size: baseSizing.size48Rem,
+		size: base.sizing.size48Rem,
 	},
 };
 
@@ -232,19 +232,19 @@ const Component = () => (
 
 ```tsx
 import { Icon } from '@guardian/stand/Icon';
-import { baseColors, baseSpacing, semanticSizing } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	padding: ${baseSpacing['4Rem']};
-	background-color: ${baseColors.yellow[400]};
-	border-radius: ${semanticSizing.border.extraWide};
+	padding: ${base.spacing['4Rem']};
+	background-color: ${base.colors.yellow[400]};
+	border-radius: ${semantic.sizing.border.extraWide};
 `;
 
 const Component = () => (
 	<Icon
 		size="lg"
-		fill={baseColors.neutral[900]}
+		fill={base.colors.neutral[900]}
 		dangerouslyOverrideCss={customStyles}
 	>
 		home
