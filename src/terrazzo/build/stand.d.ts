@@ -3307,11 +3307,6 @@ export const component: {
 	};
 };
 export const semantic: {
-	breakpoints: {
-		lg: string;
-		md: string;
-		sm: string;
-	};
 	colors: {
 		bg: {
 			base: string;
