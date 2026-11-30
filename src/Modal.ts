@@ -23,5 +23,3 @@ export type {
 	ModalProps,
 } from './components/Modal/types';
 export type { PartialModalTheme as ModalTheme } from './components/Modal/styles';
-export { componentModal } from './styleD/build/typescript/component/modal';
-export type { ComponentModal } from './styleD/build/typescript/component/modal';

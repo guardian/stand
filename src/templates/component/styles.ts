@@ -1,17 +1,16 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import {
-	componentTemplateComponent,
-	type ComponentTemplateComponent,
-} from '../../styleD/build/typescript/component/templateComponent';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
 
-export type TemplateComponentTheme = Prettify<ComponentTemplateComponent>;
+export type TemplateComponentTheme = Prettify<
+	typeof component.templateComponent
+>;
 export type PartialTemplateComponentTheme = Prettify<
-	DeepPartial<ComponentTemplateComponent>
+	DeepPartial<TemplateComponentTheme>
 >;
 export const defaultTemplateComponentTheme: TemplateComponentTheme =
-	componentTemplateComponent;
+	component.templateComponent;
 
 export const templateComponentStyles = (
 	theme: TemplateComponentTheme,

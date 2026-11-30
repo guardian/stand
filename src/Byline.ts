@@ -21,5 +21,3 @@
 export { Byline } from './components/Byline/Byline';
 export type { BylineModel } from './components/Byline/lib';
 export type { PartialBylineTheme as BylineTheme } from './components/Byline/theme';
-export { componentByline } from './styleD/build/typescript/component/byline';
-export type { ComponentByline } from './styleD/build/typescript/component/byline';

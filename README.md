@@ -76,6 +76,16 @@ Compatible version ranges are listed under [`peerDependencies`](package.json) in
 
 You can still use design tokens and styles from the Tools Design System. Import [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) and/or JS design tokens directly from the package. Every component has a "Custom Component Build" section in its documentation showing how to do this.
 
+Import Terrazzo tokens from the package root:
+
+```ts
+import { base, component, semantic } from '@guardian/stand';
+
+const buttonTokens = component.button;
+```
+
+These token objects replace the individual `componentX`, `baseX` and `semanticX` exports and use CSS-variable references.
+
 **My project doesn't use JavaScript at all:**
 
 You can import CSS variables from the package, provided your build process supports importing CSS from `node_modules`. See the "Custom Component Build" section in each component's documentation. Not every component supports an interactive custom build, but the CSS variables are available if you only need the styles.
