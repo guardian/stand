@@ -200,15 +200,15 @@ The `theme` prop allows you to override specific design tokens for the Select co
 ```tsx
 import type { SelectTheme } from '@guardian/stand/Select';
 import { Option, Select } from '@guardian/stand/Select';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<SelectTheme> = {
 	label: {
-		color: baseColors.coolPurple[300],
+		color: base.colors.coolPurple[300],
 	},
 	button: {
-		color: baseColors.coolPurple[200],
-		backgroundColor: baseColors.coolPurple[800],
+		color: base.colors.coolPurple[200],
+		backgroundColor: base.colors.coolPurple[800],
 	},
 };
 
@@ -230,12 +230,12 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Select co
 ```tsx
 import { Select } from '@guardian/stand/Select';
 import { css } from '@emotion/react';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customStyles = css\`
 button {
-	color: ${baseColors.red[300]};
-	border: 3px solid ${baseColors.red[800]};
+	color: ${base.colors.red[300]};
+	border: 3px solid ${base.colors.red[800]};
 }
 
 \`;

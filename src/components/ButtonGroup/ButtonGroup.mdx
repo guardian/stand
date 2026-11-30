@@ -96,10 +96,10 @@ The `theme` prop allows you to override specific design tokens for the ButtonGro
 ```tsx
 import type { ButtonGroupTheme } from '@guardian/stand/ButtonGroup';
 import { ButtonGroup } from '@guardian/stand/ButtonGroup';
-import { semanticSpacing } from '@guardian/stand';
+import { semantic } from '@guardian/stand';
 
 const customTheme: ButtonGroupTheme = {
-	gap: semanticSpacing['stackXs'],
+	gap: semantic.spacing.stackXs,
 	justifyContent: 'flex-end',
 };
 
@@ -121,13 +121,13 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the ButtonGro
 
 ```tsx
 import { ButtonGroup } from '@guardian/stand/ButtonGroup';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	margin: ${baseSpacing['8Rem']};
-	padding: ${baseSpacing['8Rem']};
+	border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
+	margin: ${base.spacing['8Rem']};
+	padding: ${base.spacing['8Rem']};
 `;
 
 const Component = () => (

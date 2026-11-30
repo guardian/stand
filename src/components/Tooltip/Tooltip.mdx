@@ -89,16 +89,16 @@ The `theme` prop allows you to override specific design tokens for the Tooltip c
 ```tsx
 import type { TooltipTheme } from '@guardian/stand/Tooltip';
 import { Tooltip } from '@guardian/stand/Tooltip';
-import { baseColors, semanticRadius } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 
 const customTheme: TooltipTheme = {
 	color: {
 		shared: {
-			color: baseColors.orange[900],
-			backgroundColor: baseColors.orange[50],
+			color: base.colors.orange[900],
+			backgroundColor: base.colors.orange[50],
 		},
 		tooltip: {
-			borderRadius: semanticRadius.cornerMd,
+			borderRadius: semantic.radius.cornerMd,
 		},
 	},
 };

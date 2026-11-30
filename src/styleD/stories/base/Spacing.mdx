@@ -1,5 +1,5 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
-import SpacingStories, { BaseSpacing } from './Spacing.stories.tsx';
+import SpacingStories, { baseSpacing } from './Spacing.stories.tsx';
 
 <Meta of={SpacingStories} />
 
@@ -14,19 +14,19 @@ The `rem` tokens should be used in most cases to ensure scalability across diffe
 
 ```ts
 import { css } from '@emotion/react';
-import { baseSpacing } from '@guardian/stand'; // JS/TS usage
+import { base } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 /* JS/TS usage */
 const stringStyleJS = css`
-	padding: ${baseSpacing['16Rem']};
-	margin-bottom: ${baseSpacing['24Rem']};
-	gap: ${baseSpacing['8Rem']};
+	padding: ${base.spacing['16Rem']};
+	margin-bottom: ${base.spacing['24Rem']};
+	gap: ${base.spacing['8Rem']};
 `;
 const objectStyleJS = {
-	padding: baseSpacing['16Rem'],
-	marginBottom: baseSpacing['24Rem'],
-	gap: baseSpacing['8Rem'],
+	padding: base.spacing['16Rem'],
+	marginBottom: base.spacing['24Rem'],
+	gap: base.spacing['8Rem'],
 };
 
 /* CSS usage */
@@ -44,4 +44,4 @@ const objectStyleCSS = {
 
 ## Spacing tokens
 
-<Canvas layout="padded" of={BaseSpacing} />
+<Canvas layout="padded" of={base.spacing} />

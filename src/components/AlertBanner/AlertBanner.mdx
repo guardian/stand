@@ -132,17 +132,17 @@ The `theme` prop allows you to override specific design tokens for the AlertBann
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import type { AlertBannerTheme } from '@guardian/stand/AlertBanner';
 import { AlertBanner } from '@guardian/stand/AlertBanner';
 
 const customTheme: Partial<AlertBannerTheme> = {
 	error: {
-		backgroundColor: baseColors.red[100],
+		backgroundColor: base.colors.red[100],
 	},
 	shared: {
 		content: {
-			color: baseColors.red[700],
+			color: base.colors.red[700],
 		},
 	},
 };

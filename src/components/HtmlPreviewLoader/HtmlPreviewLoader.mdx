@@ -136,12 +136,12 @@ The `theme` prop allows you to override specific design tokens for the HtmlPrevi
 ```tsx
 import type { HtmlPreviewLoaderTheme } from '@guardian/stand/HtmlPreviewLoader';
 import { HtmlPreviewLoader } from '@guardian/stand/HtmlPreviewLoader';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: HtmlPreviewLoaderTheme = {
 	shared: {
 		color: {
-			background: baseColors.coolPurple[700],
+			background: base.colors.coolPurple[700],
 		},
 	},
 	paddingBottom: '20px',

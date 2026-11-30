@@ -1,5 +1,5 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
-import SizingStories, { BaseSizing } from './Sizing.stories.tsx';
+import SizingStories, { baseSizing } from './Sizing.stories.tsx';
 
 <Meta of={SizingStories} />
 
@@ -14,19 +14,19 @@ The `rem` tokens should be used in most cases to ensure scalability across diffe
 
 ```ts
 import { css } from '@emotion/react';
-import { baseSizing } from '@guardian/stand'; // JS/TS usage
+import { base } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 /* JS/TS usage */
 const stringStyleJS = css`
-	width: ${baseSizing.size48Rem};
-	height: ${baseSizing.size24Rem};
-	min-width: ${baseSizing.size24Rem};
+	width: ${base.sizing.size48Rem};
+	height: ${base.sizing.size24Rem};
+	min-width: ${base.sizing.size24Rem};
 `;
 const objectStyleJS = {
-	width: baseSizing.size48Rem,
-	height: baseSizing.size24Rem,
-	minWidth: baseSizing.size24Rem,
+	width: base.sizing.size48Rem,
+	height: base.sizing.size24Rem,
+	minWidth: base.sizing.size24Rem,
 };
 
 /* CSS usage */
@@ -44,4 +44,4 @@ const objectStyleCSS = {
 
 ## Sizing tokens
 
-<Canvas layout="padded" of={BaseSizing} />
+<Canvas layout="padded" of={base.sizing} />

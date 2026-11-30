@@ -95,13 +95,13 @@ The `theme` prop allows you to override specific design tokens for the TemplateC
 ```tsx
 import type { TemplateComponentTheme } from '@guardian/stand/TemplateComponent';
 import { TemplateComponent } from '@guardian/stand/TemplateComponent';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: TemplateComponentTheme = {
 	color: {
 		blue: {
-			background: baseColors.coolPurple[700],
-			text: baseColors.orange[300],
+			background: base.colors.coolPurple[700],
+			text: base.colors.orange[300],
 		},
 	},
 };
@@ -119,14 +119,14 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TemplateC
 
 ```tsx
 import { TemplateComponent } from '@guardian/stand/TemplateComponent';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	background-color: ${baseColors.orange[700]};
-	color: ${baseColors.warmPurple[300]};
-	border-radius: ${baseRadius.corner4Px};
+	border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
+	background-color: ${base.colors.orange[700]};
+	color: ${base.colors.warmPurple[300]};
+	border-radius: ${base.radius.corner4Px};
 `;
 
 const Component = () => (

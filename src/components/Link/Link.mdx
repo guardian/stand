@@ -120,7 +120,7 @@ The `theme` prop allows you to override specific design tokens for the Link comp
 ```tsx
 import type { LinkTheme } from '@guardian/stand/Link';
 import { Link } from '@guardian/stand/Link';
-import { semanticColors } from '@guardian/stand/tokens';
+import { semantic.colors } from '@guardian/stand/tokens';
 
 const customTheme: Partial<LinkTheme> = {
 	shared: {
@@ -136,7 +136,7 @@ const customTheme: Partial<LinkTheme> = {
 			color: 'gray',
 		},
 		focus: {
-			outline: `2px solid ${semanticColors.border.error};`,
+			outline: `2px solid ${semantic.colors.border.error};`,
 		},
 	},
 };

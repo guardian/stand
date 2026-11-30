@@ -120,12 +120,12 @@ The `theme` prop allows you to override specific design tokens for the UserFeedb
 ```tsx
 import type { UserFeedbackSummaryTheme } from '@guardian/stand/UserFeedbackSummary';
 import { UserFeedbackSummary } from '@guardian/stand/UserFeedbackSummary';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<UserFeedbackSummaryTheme> = {
 	information: {
-		color: baseColors.orange[400],
-		borderColor: baseColors.orange[500],
+		color: base.colors.orange[400],
+		borderColor: base.colors.orange[500],
 	},
 };
 
@@ -150,12 +150,12 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the UserFeedb
 
 ```tsx
 import { UserFeedbackSummary } from '@guardian/stand/UserFeedbackSummary';
-import { baseColor, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	padding: ${baseSpacing['6Rem']};
-	background-color: ${baseColors.red[900]};
+	padding: ${base.spacing['6Rem']};
+	background-color: ${base.colors.red[900]};
 `;
 
 const Component = () => (

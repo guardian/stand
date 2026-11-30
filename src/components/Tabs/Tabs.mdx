@@ -223,14 +223,14 @@ The `theme` prop allows you to override specific design tokens on `Tabs` and `Ta
 ```tsx
 import type { TabsTheme, TabTheme } from '@guardian/stand/Tabs';
 import { Tabs } from '@guardian/stand/Tabs';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const tabTheme: Partial<TabTheme> = {
 	shared: {
-		color: baseColors.coolPurple[700],
+		color: base.colors.coolPurple[700],
 		selected: {
 			border: {
-				background: baseColors.coolPurple[700],
+				background: base.colors.coolPurple[700],
 			},
 		},
 	},
