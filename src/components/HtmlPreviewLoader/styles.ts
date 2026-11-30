@@ -23,41 +23,32 @@ export const htmlPreviewLoaderStyles = (
 		padding-bottom: ${theme.paddingBottom};
 		padding-left: ${theme.paddingLeft};
 		padding-right: ${theme.paddingRight};
-		position: relative;
-	`;
-};
-
-export const headerStyles = (): SerializedStyles => {
-	return css`
-		display: flex;
-		align-items: center;
-		flex-wrap: wrap;
-		justify-content: space-between;
-	`;
-};
-
-export const previewFrameStyle = ({
-	previewFrame,
-}: HtmlPreviewLoaderTheme): SerializedStyles => {
-	return css`
-		border-color: ${previewFrame.borderColor};
-		border-style: ${previewFrame.borderStyle};
-		border-width: ${previewFrame.borderWidth};
-		background-color: ${previewFrame.backgroundColor};
-		padding-top: ${previewFrame.paddingTop};
-		padding-bottom: ${previewFrame.paddingBottom};
-		padding-left: ${previewFrame.paddingLeft};
-		padding-right: ${previewFrame.paddingRight};
-		width: 100%;
+		border-color: ${theme.borderColor};
+		border-style: ${theme.borderStyle};
+		border-width: ${theme.borderWidth};
 		display: flex;
 		justify-content: center;
 		position: relative;
 	`;
 };
 
+export const previewColumnStyle = ({
+	gap,
+}: HtmlPreviewLoaderTheme): SerializedStyles => {
+	return css`
+		display: flex;
+		flex-direction: column;
+		align-items: flex-end;
+		flex-shrink: 0;
+		gap: ${gap};
+	`;
+};
+
 export const iframeStyle = (isNotLoaded: boolean): SerializedStyles => {
 	return css`
 		border: none;
+		flex: 1;
+		align-self: stretch;
 		transition: 'filter 0.25s';
 		${
 			isNotLoaded
@@ -71,12 +62,13 @@ export const iframeStyle = (isNotLoaded: boolean): SerializedStyles => {
 };
 
 export const reloadButtonStyle = ({
-	previewFrame,
+	paddingBottom,
+	paddingRight,
 }: HtmlPreviewLoaderTheme): SerializedStyles => {
 	return css`
 		position: absolute;
-		bottom: ${previewFrame.paddingBottom};
-		right: ${previewFrame.paddingRight};
+		bottom: ${paddingBottom};
+		right: ${paddingRight};
 	`;
 };
 

@@ -1,10 +1,9 @@
-import type { CSSProperties, ReactNode } from 'react';
+import type { CSSProperties } from 'react';
 import type { DefaultProps } from '../../util/types';
 import type { HtmlPreviewLoaderTheme } from './styles';
 
 type CommonProps = {
 	minHeight?: number;
-	title: ReactNode;
 	widthOptions?: number[];
 	defaultWidth?: number;
 	frameBackground?: CSSProperties['background'];
