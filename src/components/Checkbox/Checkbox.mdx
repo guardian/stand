@@ -194,15 +194,15 @@ The `theme` prop allows you to override specific design tokens for the Checkbox 
 ```tsx
 import type { CheckboxTheme } from '@guardian/stand/Checkbox';
 import { Checkbox } from '@guardian/stand/Checkbox';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: CheckboxTheme = {
 	input: {
 		shared: {
 			indicator: {
 				selected: {
-					backgroundColor: baseColors.coolPurple[500],
-					border: `0.0625rem solid ${baseColors.coolPurple[700]}`,
+					backgroundColor: base.colors.coolPurple[500],
+					border: `0.0625rem solid ${base.colors.coolPurple[700]}`,
 				},
 			},
 		},
@@ -223,13 +223,13 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Checkbox 
 <Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { Checkbox } from '@guardian/stand/Checkbox';
 import { css } from '@emotion/react';
 
 const customStyles = css`
 	svg {
-		fill: ${baseColors.neutral[800]};
+		fill: ${base.colors.neutral[800]};
 	}
 `;
 
