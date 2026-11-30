@@ -5,7 +5,9 @@
 		"url": "https://github.com/guardian/stand"
 	},
 	"license": "Apache-2.0",
-	"sideEffects": false,
+	"sideEffects": [
+		"**/*.css"
+	],
 	"type": "module",
 	"exports": {
 		".": {
@@ -473,7 +475,7 @@
 		"./fonts/MaterialSymbolsRound.css": "./dist/fonts/MaterialSymbolsRound.css",
 		"./fonts/MaterialSymbolsSharp.css": "./dist/fonts/MaterialSymbolsSharp.css",
 		"./util/reset.css": "./dist/util/css/reset.css",
-		"./stand.css": "./dist/styleD/build/css/stand.css"
+		"./stand.css": "./dist/terrazzo/build/stand.css"
 	},
 	"main": "./dist/index.cjs",
 	"module": "./dist/index.js",
