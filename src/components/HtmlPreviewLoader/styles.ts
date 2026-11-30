@@ -27,7 +27,8 @@ export const htmlPreviewLoaderStyles = (
 		border-style: ${theme.borderStyle};
 		border-width: ${theme.borderWidth};
 		display: flex;
-		justify-content: center;
+		justify-content: flex-start;
+		overflow-x: auto;
 		position: relative;
 	`;
 };
@@ -39,7 +40,9 @@ export const previewColumnStyle = ({
 		display: flex;
 		flex-direction: column;
 		align-items: flex-end;
-		flex-shrink: 0;
+		flex: 1 0 auto;
+		width: 100%;
+		min-width: fit-content;
 		gap: ${gap};
 	`;
 };
@@ -48,8 +51,9 @@ export const iframeStyle = (isNotLoaded: boolean): SerializedStyles => {
 	return css`
 		border: none;
 		flex: 1;
-		align-self: stretch;
-		transition: 'filter 0.25s';
+		align-self: flex-start;
+		margin-inline: auto;
+		transition: filter 0.25s;
 		${
 			isNotLoaded
 				? `
@@ -104,7 +108,7 @@ export const centeredStyle = (): SerializedStyles => {
 export const alertBannerContentsStyle = (): SerializedStyles => {
 	return css`
 		display: flex;
-		gap: 10;
+		gap: 10px;
 		align-items: center;
 	`;
 };

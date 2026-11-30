@@ -31,6 +31,7 @@ export const HtmlPreview = ({
 	widthOptions = defaultWidthOptions,
 	defaultWidth = 650,
 	frameBackground = 'white',
+	title = 'preview',
 	allowReloading = false,
 	cssOverrides,
 	theme,
@@ -45,7 +46,7 @@ export const HtmlPreview = ({
 			css={[htmlPreviewLoaderStyles(mergedTheme), cssOverrides]}
 			style={{ minHeight }}
 		>
-			<div css={previewColumnStyle(mergedTheme)} style={{ width: frameWidth }}>
+			<div css={previewColumnStyle(mergedTheme)}>
 				{widthOptions.length > 0 && (
 					<SegmentedControl
 						aria-label="Preview width"
@@ -69,7 +70,7 @@ export const HtmlPreview = ({
 							background: frameBackground,
 						}}
 						css={iframeStyle(isLoading || !!errorMessage)}
-						title="preview"
+						title={title}
 						srcDoc={html}
 					/>
 				)}
