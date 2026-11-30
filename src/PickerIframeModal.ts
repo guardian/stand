@@ -15,5 +15,3 @@
 export { PickerIframeModal } from './components/PickerIframeModal/PickerIframeModal';
 export type { PickerIframeModalProps } from './components/PickerIframeModal/types';
 export type { PartialPickerIframeModalTheme as PickerIframeModalTheme } from './components/PickerIframeModal/styles';
-export { componentPickerIframeModal } from './styleD/build/typescript/component/pickerIframeModal';
-export type { ComponentPickerIframeModal } from './styleD/build/typescript/component/pickerIframeModal';

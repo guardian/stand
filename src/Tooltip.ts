@@ -15,5 +15,3 @@
 export { Tooltip } from './components/Tooltip/Tooltip';
 export type { TooltipProps } from './components/Tooltip/types';
 export type { PartialTooltipTheme as TooltipTheme } from './components/Tooltip/styles';
-export { componentTooltip } from './styleD/build/typescript/component/tooltip';
-export type { ComponentTooltip } from './styleD/build/typescript/component/tooltip';

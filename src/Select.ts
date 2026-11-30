@@ -15,5 +15,3 @@
 export { Option, Select } from './components/Select/Select';
 export type { OptionProps, SelectProps } from './components/Select/types';
 export type { PartialSelectTheme as SelectTheme } from './components/Select/styles';
-export { componentSelect } from './styleD/build/typescript/component/select';
-export type { ComponentSelect } from './styleD/build/typescript/component/select';

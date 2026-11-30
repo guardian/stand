@@ -19,5 +19,3 @@ export type {
 	CheckboxGroupProps,
 } from './components/Checkbox/types';
 export type { PartialCheckboxTheme as CheckboxTheme } from './components/Checkbox/styles';
-export { componentCheckbox } from './styleD/build/typescript/component/checkbox';
-export type { ComponentCheckbox } from './styleD/build/typescript/component/checkbox';

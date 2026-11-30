@@ -13,5 +13,3 @@
 export { ToggleSwitch } from './components/ToggleSwitch/ToggleSwitch';
 export type { ToggleSwitchProps } from './components/ToggleSwitch/types';
 export type { PartialToggleSwitchTheme as ToggleSwitchTheme } from './components/ToggleSwitch/styles';
-export { componentToggleSwitch } from './styleD/build/typescript/component/toggleSwitch';
-export type { ComponentToggleSwitch } from './styleD/build/typescript/component/toggleSwitch';

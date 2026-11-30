@@ -14,5 +14,3 @@
 export { Favicon } from './components/Favicon/Favicon';
 export type { FaviconProps } from './components/Favicon/types';
 export type { PartialFaviconTheme as FaviconTheme } from './components/Favicon/styles';
-export { componentFavicon } from './styleD/build/typescript/component/favicon';
-export type { ComponentFavicon } from './styleD/build/typescript/component/favicon';

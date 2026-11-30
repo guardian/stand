@@ -14,5 +14,3 @@
 export { Link } from './components/Link/Link';
 export type { LinkProps } from './components/Link/types';
 export type { PartialLinkTheme as LinkTheme } from './components/Link/styles';
-export { componentLink } from './styleD/build/typescript/component/link';
-export type { ComponentLink } from './styleD/build/typescript/component/link';

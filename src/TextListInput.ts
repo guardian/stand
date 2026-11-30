@@ -15,5 +15,3 @@
 export { TextListInput } from './components/TextListInput/TextListInput';
 export type { TextListInputProps } from './components/TextListInput/types';
 export type { PartialTextListInputTheme as TextListInputTheme } from './components/TextListInput/styles';
-export { componentTextListInput } from './styleD/build/typescript/component/textListInput';
-export type { ComponentTextListInput } from './styleD/build/typescript/component/textListInput';

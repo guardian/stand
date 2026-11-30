@@ -15,5 +15,3 @@
 export { TextArea } from './components/TextArea/TextArea';
 export type { TextAreaProps } from './components/TextArea/types';
 export type { TextAreaTheme } from './components/TextArea/styles';
-export { componentTextArea } from './styleD/build/typescript/component/textArea';
-export type { ComponentTextArea } from './styleD/build/typescript/component/textArea';
