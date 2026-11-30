@@ -3,13 +3,11 @@ import TopBarItemStories, { Default } from './TopBarItem.stories';
 import {
 	SandboxReact,
 	SandboxCss,
-	SandboxJs,
 } from '../../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../../util/storybook/MetaTable';
@@ -110,8 +108,6 @@ const Component = () => <TopBarItem dangerouslyOverrideCss={customStyles}>Hello<
 
 If you're not using React/Emotion, you can create a custom TopBarItem component using the styles defined in the `TopBarItemTheme` type.
 
-**`css`**
-
 You can import the TopBarItem styles as CSS from the package:
 
 <SandboxCss
@@ -119,9 +115,3 @@ You can import the TopBarItem styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTopBar` variable and the `ComponentTopBar` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />
