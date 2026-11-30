@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { TabProps } from './types';
 
 export type TabsTheme = Prettify<typeof component.tabs.tabs>;
@@ -59,7 +59,7 @@ export const tabStyles = (
 			`
 		}
 		color: ${theme.shared.color};
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 
 		&[data-disabled] {
 			cursor: not-allowed;

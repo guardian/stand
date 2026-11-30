@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { FormInputContainerDefaultProps } from './types';
 
 export type FormInputContainerTheme = Prettify<typeof component.form.input>;
@@ -40,7 +40,7 @@ export const formInputLabelStyles = (
 ): SerializedStyles => {
 	return css`
 		color: ${theme.shared.label.color};
-		${convertTypographyToCssString(theme[size].label.typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].label.typography)}
 
 		${
 			isDisabled &&
@@ -61,7 +61,7 @@ export const formInputDescriptionStyles = (
 ): SerializedStyles => {
 	return css`
 		color: ${theme.shared.description.color};
-		${convertTypographyToCssString(theme.shared.description.typography)}
+		${convertTypographyToEmotionStringStyle(theme.shared.description.typography)}
 		${
 			isDisabled &&
 			css`

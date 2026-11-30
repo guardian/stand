@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type {
 	MenuItemProps,
 	MenuPopoverProps,
@@ -37,7 +37,7 @@ export const menuSectionHeaderStyles = (
 	height: ${theme.header[size].height};
 	background: ${theme.header.shared.backgroundColor};
 	color: ${theme.header.shared.color};
-	${convertTypographyToCssString(theme.header[size].typography)}
+	${convertTypographyToEmotionStringStyle(theme.header[size].typography)}
 `;
 
 /* MenuItem */
@@ -104,14 +104,14 @@ export const menuItemLabelStyles = (
 ): SerializedStyles => css`
 	grid-area: label;
 	color: ${theme.shared.label.color};
-	${convertTypographyToCssString(theme.shared.label.typography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.label.typography)}
 `;
 export const menuItemDescriptionStyles = (
 	theme: MenuItemTheme,
 ): SerializedStyles => css`
 	grid-area: description;
 	color: ${theme.shared.description.color};
-	${convertTypographyToCssString(theme.shared.description.typography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.description.typography)}
 `;
 export const menuItemAsideStyles = (
 	theme: MenuItemTheme,
@@ -120,7 +120,7 @@ export const menuItemAsideStyles = (
 	justify-self: end;
 	align-self: start;
 	color: ${theme.shared.aside.color};
-	${convertTypographyToCssString(theme.shared.aside.typography)}
+	${convertTypographyToEmotionStringStyle(theme.shared.aside.typography)}
 `;
 
 /* MenuSeparator */

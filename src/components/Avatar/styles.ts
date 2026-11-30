@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
-import { convertTypographyToCssString } from '../../utils';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { AvatarProps } from './types';
 
 export type AvatarTheme = Prettify<(typeof component)['avatar']>;
@@ -33,7 +33,7 @@ export const avatarStyles = (
 		border: ${theme.shared.color[color].border};
 		user-select: none;
 		color: ${theme.shared.color[color].text};
-		${convertTypographyToCssString(theme[size].typography)}
+		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 
 		&[data-avatar-context='interactive']:hover {
 			background-color: ${theme.shared.color[color].hover.background};

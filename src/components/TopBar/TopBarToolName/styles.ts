@@ -2,7 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../../util/types';
-import { convertTypographyToCssString, until } from '../../../utils';
+import { convertTypographyToEmotionStringStyle, until } from '../../../utils';
 import type { TopBarToolNameProps } from './types';
 
 export type TopBarToolNameTheme = Prettify<
@@ -19,7 +19,7 @@ export const toolNameHoverLinkStyles = (
 	{ collapseBelow }: Required<Pick<TopBarToolNameProps, 'collapseBelow'>>,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme.hoverLink.typography)}
+		${convertTypographyToEmotionStringStyle(theme.hoverLink.typography)}
 		background-color: ${theme.hoverLink.backgroundColor};
 		color: ${theme.hoverLink.color};
 		align-items: center;
@@ -102,7 +102,7 @@ export const toolNameTypography = (
 	{ collapseBelow }: Required<Pick<TopBarToolNameProps, 'collapseBelow'>>,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme.typography)}
+		${convertTypographyToEmotionStringStyle(theme.typography)}
 		${until[collapseBelow]} {
 			display: none;
 		}
@@ -140,6 +140,6 @@ export const subsectionTypography = (
 	theme: TopBarToolNameTheme,
 ): SerializedStyles => {
 	return css`
-		${convertTypographyToCssString(theme.subsection.typography)}
+		${convertTypographyToEmotionStringStyle(theme.subsection.typography)}
 	`;
 };
