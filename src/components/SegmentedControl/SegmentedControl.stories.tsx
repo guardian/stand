@@ -60,10 +60,12 @@ export const CustomTheme = {
 	args: {
 		theme: {
 			item: {
-				selected: {
-					backgroundColor: semanticColors.fill.greenWeak,
-					borderColor: semanticColors.border.success,
-					color: semanticColors.text.green,
+				shared: {
+					selected: {
+						backgroundColor: semanticColors.fill.greenWeak,
+						borderColor: semanticColors.border.success,
+						color: semanticColors.text.green,
+					},
 				},
 			},
 		},

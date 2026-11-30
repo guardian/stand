@@ -6,6 +6,7 @@ import {
 } from '../../styleD/build/typescript/component/segmentedControl';
 import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
 import type { DeepPartial, Prettify } from '../../util/types';
+import type { SegmentedControlProps } from './types';
 
 export type SegmentedControlTheme = Prettify<ComponentSegmentedControl>;
 export type PartialSegmentedControlTheme = Prettify<
@@ -25,6 +26,7 @@ export const segmentedControlStyles = (
 
 export const segmentedControlItemStyles = (
 	theme: SegmentedControlTheme,
+	{ size }: Required<Pick<SegmentedControlProps, 'size'>>,
 ): SerializedStyles => css`
 	appearance: none;
 	box-sizing: border-box;
@@ -33,26 +35,28 @@ export const segmentedControlItemStyles = (
 	justify-content: center;
 	position: relative;
 	margin: 0;
-	height: ${theme.item.height};
-	padding: 0 calc(${theme.item.paddingInline} - ${theme.item.borderWidth});
-	border: ${theme.item.borderWidth} solid ${theme.item.borderColor};
+	height: ${theme.item[size].height};
+	padding: 0
+		calc(${theme.item[size].paddingInline} - ${theme.item.shared.borderWidth});
+	border: ${theme.item.shared.borderWidth} solid
+		${theme.item.shared.borderColor};
 	border-inline-color: transparent;
 	border-radius: 0;
 	background-color: ${theme.group.backgroundColor};
-	color: ${theme.item.color};
-	${convertTypographyToEmotionStringStyle(theme.item.typography)}
-	line-height: ${theme.item.lineHeight};
+	color: ${theme.item.shared.color};
+	${convertTypographyToEmotionStringStyle(theme.item[size].typography)}
+	line-height: ${theme.item.shared.lineHeight};
 	white-space: nowrap;
 	cursor: pointer;
 
 	&:first-child {
-		border-inline-start-color: ${theme.item.borderColor};
+		border-inline-start-color: ${theme.item.shared.borderColor};
 		border-start-start-radius: ${theme.group.borderRadius};
 		border-end-start-radius: ${theme.group.borderRadius};
 	}
 
 	&:last-child {
-		border-inline-end-color: ${theme.item.borderColor};
+		border-inline-end-color: ${theme.item.shared.borderColor};
 		border-start-end-radius: ${theme.group.borderRadius};
 		border-end-end-radius: ${theme.group.borderRadius};
 	}
@@ -60,9 +64,12 @@ export const segmentedControlItemStyles = (
 	&:not(:last-child)::after {
 		content: '';
 		position: absolute;
-		inset-block: calc(${theme.item.separatorInset} - ${theme.item.borderWidth});
+		inset-block: calc(
+			${theme.item[size].separatorInset} - ${theme.item.shared.borderWidth}
+		);
 		inset-inline-end: 0;
-		border-inline-end: ${theme.item.borderWidth} solid ${theme.item.borderColor};
+		border-inline-end: ${theme.item.shared.borderWidth} solid
+			${theme.item.shared.borderColor};
 		pointer-events: none;
 	}
 
@@ -72,33 +79,33 @@ export const segmentedControlItemStyles = (
 	}
 
 	&[data-hovered] {
-		background-color: ${theme.item.hover.backgroundColor};
+		background-color: ${theme.item.shared.hover.backgroundColor};
 	}
 
 	&[data-pressed] {
-		background-color: ${theme.item.pressed.backgroundColor};
+		background-color: ${theme.item.shared.pressed.backgroundColor};
 	}
 
 	&[data-selected] {
 		z-index: 1;
-		background-color: ${theme.item.selected.backgroundColor};
-		border-color: ${theme.item.selected.borderColor};
-		color: ${theme.item.selected.color};
+		background-color: ${theme.item.shared.selected.backgroundColor};
+		border-color: ${theme.item.shared.selected.borderColor};
+		color: ${theme.item.shared.selected.color};
 	}
 
 	&[data-selected][data-hovered] {
-		background-color: ${theme.item.selected.hover.backgroundColor};
+		background-color: ${theme.item.shared.selected.hover.backgroundColor};
 	}
 
 	&[data-selected][data-pressed] {
-		background-color: ${theme.item.selected.pressed.backgroundColor};
+		background-color: ${theme.item.shared.selected.pressed.backgroundColor};
 	}
 
 	&[data-focus-visible] {
 		z-index: 2;
-		outline: ${theme.item.focusVisible.outlineWidth} solid
-			${theme.item.focusVisible.outlineColor};
-		outline-offset: ${theme.item.focusVisible.outlineOffset};
+		outline: ${theme.item.shared.focusVisible.outlineWidth} solid
+			${theme.item.shared.focusVisible.outlineColor};
+		outline-offset: ${theme.item.shared.focusVisible.outlineOffset};
 	}
 
 	@media (forced-colors: active) {

@@ -18,7 +18,8 @@ A connected, horizontal set of options where exactly one is selected, built on [
 The API follows [React Spectrum's SegmentedControl](https://react-spectrum.adobe.com/SegmentedControl): selection is a single item `id`, and once an item is selected it cannot be cleared.
 
 Currently only Figma's Small / Condensed text variant is implemented: 32px-high segments with 12px Open Sans Compact labels.
-XSmall, default font width and icon variants are not yet supported.
+The tokens and `size` prop are size-aware (`item.shared` and `item.sm`), so an XSmall size can be added later without breaking changes.
+Default font width and icon variants are not yet supported.
 
 <MetaTable
 	designSystemTeamVerified={false}
@@ -75,6 +76,7 @@ Each `SegmentedControlItem` needs a unique string or number `id`.
 | -------------------------------- | ------------------------------------------ | ----------- | ------- | ----------------------------------------------------------- |
 | `aria-label` / `aria-labelledby` | `string`                                   | Conditional | N/A     | Provide one to name the group.                              |
 | `children`                       | `ReactNode`                                | Yes         | N/A     | `SegmentedControlItem` items, optionally inside a fragment. |
+| `size`                           | `'sm'`                                     | No          | `'sm'`  | Size variant, inherited by items. Only `sm` is available.   |
 | `selectedKey`                    | `Key`                                      | No          | N/A     | The `id` of the selected item (controlled).                 |
 | `defaultSelectedKey`             | `Key`                                      | No          | N/A     | The `id` of the initially selected item (uncontrolled).     |
 | `onSelectionChange`              | `(key: Key) => void`                       | No          | N/A     | Called with the `id` of the newly selected item.            |
@@ -126,10 +128,12 @@ import type { SegmentedControlTheme } from '@guardian/stand/SegmentedControl';
 
 const theme: SegmentedControlTheme = {
 	item: {
-		selected: {
-			backgroundColor: semanticColors.fill.greenWeak,
-			borderColor: semanticColors.border.success,
-			color: semanticColors.text.green,
+		shared: {
+			selected: {
+				backgroundColor: semanticColors.fill.greenWeak,
+				borderColor: semanticColors.border.success,
+				color: semanticColors.text.green,
+			},
 		},
 	},
 };

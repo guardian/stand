@@ -19,6 +19,11 @@ export interface SegmentedControlProps
 			| 'disallowEmptySelection'
 			| 'isDisabled'
 		> {
+	/**
+	 * Size variant of the SegmentedControl, inherited by its items.
+	 * @default 'sm'
+	 */
+	size?: keyof Omit<SegmentedControlTheme['item'], 'shared'>;
 	/** The id of the selected item (controlled). */
 	selectedKey?: Key;
 	/** The id of the initially selected item (uncontrolled). */

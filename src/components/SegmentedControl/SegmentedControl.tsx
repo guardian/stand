@@ -12,11 +12,15 @@ import {
 import type { SegmentedControlTheme } from './styles';
 import type { SegmentedControlItemProps, SegmentedControlProps } from './types';
 
-const ThemeContext = createContext(defaultSegmentedControlTheme);
+const SegmentedControlContext = createContext<{
+	theme: SegmentedControlTheme;
+	size: NonNullable<SegmentedControlProps['size']>;
+}>({ theme: defaultSegmentedControlTheme, size: 'sm' });
 
 export function SegmentedControl({
 	theme = {},
 	cssOverrides,
+	size = 'sm',
 	selectedKey,
 	defaultSelectedKey,
 	onSelectionChange,
@@ -28,7 +32,7 @@ export function SegmentedControl({
 	);
 
 	return (
-		<ThemeContext.Provider value={mergedTheme}>
+		<SegmentedControlContext.Provider value={{ theme: mergedTheme, size }}>
 			<RACToggleButtonGroup
 				{...props}
 				selectionMode="single"
@@ -46,7 +50,7 @@ export function SegmentedControl({
 				}}
 				css={[segmentedControlStyles(mergedTheme), cssOverrides]}
 			/>
-		</ThemeContext.Provider>
+		</SegmentedControlContext.Provider>
 	);
 }
 
@@ -55,12 +59,13 @@ export function SegmentedControlItem({
 	cssOverrides,
 	...props
 }: SegmentedControlItemProps) {
-	const mergedTheme = mergeDeep(useContext(ThemeContext), theme);
+	const { theme: groupTheme, size } = useContext(SegmentedControlContext);
+	const mergedTheme = mergeDeep(groupTheme, theme);
 
 	return (
 		<RACToggleButton
 			{...props}
-			css={[segmentedControlItemStyles(mergedTheme), cssOverrides]}
+			css={[segmentedControlItemStyles(mergedTheme, { size }), cssOverrides]}
 		/>
 	);
 }
