@@ -3,9 +3,6 @@
  */
 
 :root {
-	--component-html-preview-loader-border-color: #cccccc;
-	--component-html-preview-loader-border-style: solid;
-	--component-html-preview-loader-border-width: 0.0625rem;
 	--component-html-preview-loader-gap: 2rem;
 	--component-html-preview-loader-loading-icon-color: #8d8d8d;
 	--component-html-preview-loader-loading-icon-size: 3rem;

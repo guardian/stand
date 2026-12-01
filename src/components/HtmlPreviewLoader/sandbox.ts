@@ -29,9 +29,6 @@ export const componentCss = /* css */ `@import '@guardian/stand/component/htmlPr
 	padding-right: var(--component-html-preview-loader-padding-right);
 	padding-bottom: var(--component-html-preview-loader-padding-bottom);
 	padding-left: var(--component-html-preview-loader-padding-left);
-	border-width: var(--component-html-preview-loader-border-width);
-	border-style: var(--component-html-preview-loader-border-style);
-	border-color: var(--component-html-preview-loader-border-color);
 	display: flex;
 	justify-content: flex-start;
 	overflow-x: auto;
@@ -65,9 +62,6 @@ const styles = \`
 	padding-right: \${componentHtmlPreviewLoader.paddingRight};
 	padding-bottom: \${componentHtmlPreviewLoader.paddingBottom};
 	padding-left: \${componentHtmlPreviewLoader.paddingLeft};
-	border-width: \${componentHtmlPreviewLoader.borderWidth};
-	border-style: \${componentHtmlPreviewLoader.borderStyle};
-	border-color: \${componentHtmlPreviewLoader.borderColor};
 	display: flex;
 	justify-content: flex-start;
 	overflow-x: auto;

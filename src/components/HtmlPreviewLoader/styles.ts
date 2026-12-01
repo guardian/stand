@@ -23,9 +23,6 @@ export const htmlPreviewLoaderStyles = (
 		padding-bottom: ${theme.paddingBottom};
 		padding-left: ${theme.paddingLeft};
 		padding-right: ${theme.paddingRight};
-		border-color: ${theme.borderColor};
-		border-style: ${theme.borderStyle};
-		border-width: ${theme.borderWidth};
 		display: flex;
 		justify-content: flex-start;
 		overflow-x: auto;

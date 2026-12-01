@@ -1,18 +1,6 @@
 {
 	"component": {
 		"htmlPreviewLoader": {
-			"borderColor": {
-				"$type": "color",
-				"$value": "{semantic.colors.border.weak}"
-			},
-			"borderStyle": {
-				"$type": "strokeStyle",
-				"$value": "solid"
-			},
-			"borderWidth": {
-				"$type": "dimension",
-				"$value": "{semantic.sizing.border.default}"
-			},
 			"gap": {
 				"$type": "dimension",
 				"$value": "{base.spacing.32Rem}"

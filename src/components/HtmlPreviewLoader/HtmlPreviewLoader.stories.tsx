@@ -80,7 +80,6 @@ export const CustomTheme = {
 				},
 			},
 			paddingBottom: '20px',
-			borderColor: 'lime',
 		},
 	},
 } satisfies Story;

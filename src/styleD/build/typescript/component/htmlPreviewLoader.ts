@@ -3,9 +3,6 @@
  */
 
 export const componentHtmlPreviewLoader = {
-	borderColor: '#cccccc',
-	borderStyle: 'solid',
-	borderWidth: '0.0625rem',
 	gap: '2rem',
 	loadingIcon: {
 		color: '#8d8d8d',
