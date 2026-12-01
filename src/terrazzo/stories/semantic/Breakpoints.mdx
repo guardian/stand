@@ -1,0 +1,124 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import BreakpointsStories, {
+	Breakpoints,
+	From,
+	Until,
+	Between,
+} from './Breakpoints.stories.tsx';
+
+<Meta of={BreakpointsStories} />
+
+# Semantic - Breakpoints
+
+Breakpoints define the viewport width ranges used across the design system. Use the media query API for responsive styling.
+
+## Media query API
+
+The recommended way to write responsive styles is with the `from`, `until`, and `between` helpers exported from `@guardian/stand/utils`. They return plain media query strings that work with any CSS-in-JS library or as object-style keys.
+
+```ts
+import { from, until, between } from '@guardian/stand/utils';
+```
+
+---
+
+### `from`
+
+Applies styles at the given breakpoint **and above** (`min-width`).
+
+```ts
+import { css } from '@emotion/react';
+import { from } from '@guardian/stand/utils';
+
+const styles = css`
+	display: none;
+
+	${from.md} {
+		display: block;
+	}
+`;
+```
+
+You can also use object-style syntax (e.g. with Emotion's `css()` or a `style` prop):
+
+```ts
+const styles = css({
+	display: 'none',
+	[from.md]: {
+		display: 'block',
+	},
+});
+```
+
+**Live demo** - resize the viewport and watch the cards highlight as each breakpoint is reached:
+
+<Canvas layout="padded" of={From} />
+
+---
+
+### `until`
+
+Applies styles on viewports **below** the given breakpoint (exclusive `max-width`). The query ends just before the breakpoint starts, preventing overlap with `from`.
+
+```ts
+import { css } from '@emotion/react';
+import { until } from '@guardian/stand/utils';
+
+const styles = css`
+	display: block;
+	${until.md} {
+		display: none;
+	}
+`;
+```
+
+**Live demo**
+Each box is highlighted while the viewport is below its threshold:
+
+<Canvas layout="padded" of={Until} />
+
+---
+
+### `between...and...`
+
+Applies styles for viewports **within a range**, from breakpoint A up to (but not including) breakpoint B.
+
+```ts
+import { css } from '@emotion/react';
+import { between } from '@guardian/stand/utils';
+
+const styles = css`
+	display: flex;
+	${between.sm.and.lg} {
+		flex-direction: column;
+	}
+`;
+```
+
+**Live demo**
+One box highlights at a time as you move through each range:
+
+<Canvas layout="padded" of={Between} />
+
+---
+
+## Breakpoint values
+
+The fixed minimum widths are `sm: 0px`, `md: 830px`, and `lg: 1056px`. They are not exported as design tokens or CSS custom properties.
+
+---
+
+## When to use semantic breakpoints
+
+- **`from`**
+  - when a style should kick in at a given size and scale up from there (mobile-first).
+- **`until`**
+  - when something should only appear on smaller screens.
+- **`between`**
+  - for styles scoped to a specific viewport range, such as a tablet-only layout adjustment.
+
+---
+
+## Breakpoints
+
+<Canvas layout="padded" of={Breakpoints} />

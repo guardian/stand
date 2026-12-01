@@ -651,7 +651,6 @@
 	"scripts": {
 		"build": "tsdown",
 		"build-storybook": "storybook build",
-		"build-styled": "rimraf ./src/styleD/build && cd src/styleD && node build.js && pnpm run format:fix",
 		"build-terrazzo": "rimraf ./src/terrazzo/build && tsx ./src/terrazzo/build.ts && pnpm run format:fix",
 		"create-component": "npx ts-node ./scripts/create-component.ts",
 		"format:check": "prettier --check .",
@@ -696,7 +695,6 @@
 		"@types/react": "17.0.76",
 		"@types/react-dom": "17.0.25",
 		"@typescript/typescript6": "6.0.2",
-		"change-case": "5.4.4",
 		"eslint": "9.39.3",
 		"eslint-plugin-check-file": "3.3.2",
 		"eslint-plugin-storybook": "10.6.9",
@@ -720,7 +718,6 @@
 		"rimraf": "^6.1.4",
 		"sort-package-json": "4.1.0",
 		"storybook": "10.6.9",
-		"style-dictionary": "5.8.0",
 		"ts-jest": "29.4.15",
 		"tsdown": "0.23.8",
 		"tslib": "2.9.1",

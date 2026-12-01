@@ -40,3 +40,7 @@ This distinction applies to both local component tokens and shared design-system
 - Removing a token changes the theme API; document the migration and any deleted fields.
 - Consumers should use supported theme APIs for design customization; this decision does not recommend CSS overrides as a replacement for removed tokens.
 - Token guidance should distinguish hard-coded CSS implementation defaults from hard-coded design values; design values should continue to use appropriate tokens.
+
+## Addendum: December 2026
+
+Stand now uses Terrazzo instead of Style Dictionary to generate design tokens. This change does not affect the decision to keep structural and reset defaults in component styles.
