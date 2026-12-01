@@ -33,7 +33,8 @@ export const componentCss = /* css */ `@import '@guardian/stand/component/htmlPr
 	border-style: var(--component-html-preview-loader-border-style);
 	border-color: var(--component-html-preview-loader-border-color);
 	display: flex;
-	justify-content: center;
+	justify-content: flex-start;
+	overflow-x: auto;
 	background: var(--component-html-preview-loader-shared-color-background);
 	color: var(--component-html-preview-loader-shared-color-text);
 }
@@ -43,7 +44,9 @@ export const componentCss = /* css */ `@import '@guardian/stand/component/htmlPr
 	flex-direction: column;
 	align-items: flex-end;
 	gap: var(--component-html-preview-loader-gap);
-	width: 650px;
+	flex: 1 0 auto;
+	width: 100%;
+	min-width: fit-content;
 }
 `;
 
@@ -66,7 +69,8 @@ const styles = \`
 	border-style: \${componentHtmlPreviewLoader.borderStyle};
 	border-color: \${componentHtmlPreviewLoader.borderColor};
 	display: flex;
-	justify-content: center;
+	justify-content: flex-start;
+	overflow-x: auto;
 	background: \${componentHtmlPreviewLoader.shared.color.background};
 	color: \${componentHtmlPreviewLoader.shared.color.text};
 \`;
@@ -76,7 +80,9 @@ const columnStyles = \`
 	flex-direction: column;
 	align-items: flex-end;
 	gap: \${componentHtmlPreviewLoader.gap};
-	width: 650px;
+	flex: 1 0 auto;
+	width: 100%;
+	min-width: fit-content;
 \`;
 
 document.getElementById('app').innerHTML = \`
