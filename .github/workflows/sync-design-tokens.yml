@@ -46,7 +46,7 @@ jobs:
             "outputs": {
               "stand": {
                 "format": "dtcg",
-                "dir": "src/styleD/tokens"
+                "dir": "src/terrazzo/tokens"
               }
             },
             "source": {
@@ -61,9 +61,9 @@ jobs:
 
       - name: Clean Tokens Studio Tokens
         run: |
-          rm ./src/styleD/tokens/base/base.json
-          rm ./src/styleD/tokens/semantic/semantic.json
-          rm ./src/styleD/tokens/component/component.json
+          rm ./src/terrazzo/tokens/base/base.json
+          rm ./src/terrazzo/tokens/semantic/semantic.json
+          rm ./src/terrazzo/tokens/component/component.json
 
       - name: Pull tokens from Studio
         run: pnpm dlx @tokens-studio/studio-cli pull --ci
@@ -72,7 +72,7 @@ jobs:
         run: pnpm run format:fix
 
       - name: Build tokens
-        run: pnpm run build-styled
+        run: pnpm run build-terrazzo
 
       # Use the Guardian Changesets app credentials so generated PRs trigger pull_request workflows;
       # PRs created with GITHUB_TOKEN do not trigger workflows like CI or Chromatic.
@@ -87,8 +87,8 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: |
-          git add -- src/styleD
-          if ! git diff --cached --quiet -- src/styleD; then
+          git add -- src/terrazzo
+          if ! git diff --cached --quiet -- src/terrazzo; then
             git config user.name "github-actions[bot]"
             git config user.email "github-actions[bot]@users.noreply.github.com"
 

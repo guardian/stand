@@ -4,7 +4,7 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 # Design Tokens
 
-Design tokens are named values for reusable design decisions, such as colours, spacing, typography, and component-specific styles. Stand stores tokens as JSON in `src/styleD/tokens/` and uses [Style Dictionary](https://styledictionary.com/) to generate CSS custom properties and typed TypeScript values.
+Design tokens are named values for reusable design decisions, such as colours, spacing, typography, and component-specific styles. Stand stores tokens as JSON in `src/terrazzo/tokens/` and uses [Terrazzo](https://terrazzo.app/) to generate CSS custom properties and typed TypeScript values.
 
 ## Choosing tokens
 
@@ -63,38 +63,38 @@ For more complex components made up of subcomponents, see [Tabs](/docs/stand-too
 
 These shared Tools Design System token files are managed in [Tokens Studio](https://tokens.studio/):
 
-- `src/styleD/tokens/base/base.json`
-- `src/styleD/tokens/semantic/semantic.json`
-- `src/styleD/tokens/component/component.json`
+- `src/terrazzo/tokens/base/base.json`
+- `src/terrazzo/tokens/semantic/semantic.json`
+- `src/terrazzo/tokens/component/component.json`
 
-All other token JSON files in `src/styleD/tokens/` are maintained locally. Shareable non-Design System Components and unverified Tools Design System components keep their component tokens local. Once a Tools Design System component is verified, the design systems team moves its tokens into Tokens Studio and removes the local token file.
+All other token JSON files in `src/terrazzo/tokens/` are maintained locally. Shareable non-Design System Components and unverified Tools Design System components keep their component tokens local. Once a Tools Design System component is verified, the design systems team moves its tokens into Tokens Studio and removes the local token file.
 
-Changes to base or semantic tokens, and to the shared verified component tokens in `component.json`, must go through the design systems team. Contributors should not edit these Tokens Studio-managed files directly. To sync agreed changes, run the **Sync Design Tokens** workflow from the Actions tab. Choose the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Style Dictionary outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
+Changes to base or semantic tokens, and to the shared verified component tokens in `component.json`, must go through the design systems team. Contributors should not edit these Tokens Studio-managed files directly. To sync agreed changes, run the **Sync Design Tokens** workflow from the Actions tab. Choose the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Terrazzo outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root:
 
 ```sh
 studio tokens pull
-pnpm run build-styled
+pnpm run build-terrazzo
 ```
 
 Review the pulled token files and generated outputs before committing. Pulling tokens from Figma variables has been removed.
 
-For local component tokens, edit the relevant JSON file in `src/styleD/tokens/component/` and rebuild:
+For local component tokens, edit the relevant JSON file in `src/terrazzo/tokens/component/` and rebuild:
 
 ```sh
-pnpm run build-styled
+pnpm run build-terrazzo
 ```
 
 Commit local token changes and generated outputs together. See the [Contributing guidelines](/docs/contributing--docs) for details.
 
-## Style Dictionary outputs
+## Terrazzo outputs
 
-Style Dictionary reads the token JSON files in `src/styleD/tokens/` and writes generated files to `src/styleD/build/`:
+Terrazzo reads the token JSON files in `src/terrazzo/tokens/` and writes generated files to `src/terrazzo/build/`:
 
-- `src/styleD/build/css/` contains CSS custom properties, for use without JavaScript.
-- `src/styleD/build/typescript/` contains typed TypeScript exports for use in JavaScript or TypeScript.
+- `src/terrazzo/build/css/` contains CSS custom properties, for use without JavaScript.
+- `src/terrazzo/build/typescript/` contains typed TypeScript exports for use in JavaScript or TypeScript.
 
-Both source tokens and generated outputs are committed to the repository. The package build copies the generated outputs into `dist/styleD/build/` for publishing. After changing local tokens or pulling Tokens Studio updates, run `pnpm run build-styled` and review the generated files.
+Both source tokens and generated outputs are committed to the repository. The package build copies the generated outputs into `dist/terrazzo/build/` for publishing. After changing local tokens or pulling Tokens Studio updates, run `pnpm run build-terrazzo` and review the generated files.
 
 See the [Contributing guidelines](/docs/contributing--docs) for how to add local token files and expose component tokens from the package.
