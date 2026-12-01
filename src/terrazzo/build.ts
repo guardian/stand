@@ -39,6 +39,16 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 					},
 				],
 			}),
+			/**
+			 * A second instance of the CSS plugin is used to build CSS variables
+			 * solely for the CSS-in-JS plugin to consume. The build is skipped so a
+			 * separate CSS file is not generated. Switching between themes and modes
+			 * happens in the CSS so these tokens are excluded from the output.
+			 */
+			css({
+				skipBuild: true,
+				exclude: ['semantic.colors.**', 'theme.**'],
+			}),
 			cssInJs({
 				filename: 'stand.js',
 			}),
