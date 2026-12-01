@@ -720,7 +720,7 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "0.18.5",
-		"@changesets/cli": "3.0.3",
+		"@changesets/cli": "3.1.0",
 		"@codesandbox/sandpack-react": "2.20.0",
 		"@emotion/react": "11.11.4",
 		"@guardian/eslint-config": "16.0.0",
@@ -749,8 +749,8 @@
 		"husky": "9.1.7",
 		"jest": "30.5.2",
 		"jest-environment-jsdom": "30.5.2",
-		"knip": "^6.48.0",
-		"lint-staged": "17.6.2",
+		"knip": "^6.49.0",
+		"lint-staged": "17.6.3",
 		"prettier": "3.10.1",
 		"prosemirror-dropcursor": "1.8.2",
 		"prosemirror-history": "1.4.1",
@@ -830,7 +830,7 @@
 			"optional": true
 		}
 	},
-	"packageManager": "pnpm@12.23.0",
+	"packageManager": "pnpm@12.25.1",
 	"//exports": "Each component has its own entry point for optimal tree-shaking. Main entry point only includes design tokens and utilities. New components/foundations should follow the same pattern.",
 	"//typesVersions": "Provides backward compatibility for TypeScript moduleResolution: node - maps subpath imports to correct type definition files. When adding new components with their own entry points, ensure to add them here."
 }
