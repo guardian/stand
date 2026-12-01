@@ -3,24 +3,18 @@
  */
 
 export const componentHtmlPreviewLoader = {
+	borderColor: '#cccccc',
+	borderStyle: 'solid',
+	borderWidth: '0.0625rem',
+	gap: '2rem',
 	loadingIcon: {
 		color: '#8d8d8d',
 		size: '3rem',
 	},
-	paddingBottom: '0px',
-	paddingLeft: '0.5rem',
-	paddingRight: '0.5rem',
-	paddingTop: '0px',
-	previewFrame: {
-		backgroundColor: '#ededed',
-		borderColor: '#545454',
-		borderStyle: 'solid',
-		borderWidth: '0.0625rem',
-		paddingBottom: '0.5rem',
-		paddingLeft: '0.5rem',
-		paddingRight: '0.5rem',
-		paddingTop: '0.5rem',
-	},
+	paddingBottom: '1rem',
+	paddingLeft: '1rem',
+	paddingRight: '1rem',
+	paddingTop: '1.5rem',
 	shared: {
 		color: {
 			background: '#ffffff',
