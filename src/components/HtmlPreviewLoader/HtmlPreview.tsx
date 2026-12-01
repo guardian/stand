@@ -31,7 +31,6 @@ export const HtmlPreview = ({
 	widthOptions = defaultWidthOptions,
 	defaultWidth = 650,
 	frameBackground = 'white',
-	title = 'preview',
 	allowReloading = false,
 	cssOverrides,
 	theme,
@@ -70,7 +69,7 @@ export const HtmlPreview = ({
 							background: frameBackground,
 						}}
 						css={iframeStyle(isLoading || !!errorMessage)}
-						title={title}
+						title="preview"
 						srcDoc={html}
 					/>
 				)}

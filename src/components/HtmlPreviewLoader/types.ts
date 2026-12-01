@@ -7,8 +7,6 @@ type CommonProps = {
 	widthOptions?: number[];
 	defaultWidth?: number;
 	frameBackground?: CSSProperties['background'];
-	/** Accessible title for the preview iframe. */
-	title?: string;
 	allowReloading?: boolean;
 };
 
