@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-02T16:06:19Z"
+generated_at = "2026-12-02T16:58:07Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -11,29 +11,83 @@ dependencies = []
   name = "stand"
   inline = true
   source_ref_type = "branch"
-  source_ref_name = "main"
+  source_ref_name = "next"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:6aa88cf9a2d3fcb9875b9a3576f207d831cbdeb348e72d15bf06326a412f4c86"
-  updated_at = "2026-12-02T16:06:19Z"
+  output_hash = "sha256:0d59e57e358a03bdbf5212ffa228c22e8d31bdd5e3a2ba37f82f971b5a72bc2d"
+  updated_at = "2026-12-02T16:58:07Z"
 
   [[exports.files]]
     path = "base/base.json"
-    hash = "sha256:cc4995fe57ddb802ad9b59654eef8462a558a96c31ddd278be7d3d738d1ecd69"
-    size = 49540
+    hash = "sha256:a26133fb8b119eeae919bc644cf2acb428d966338fa6a36bea2516a35350e5e0"
+    size = 96245
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/blue.json"
+    hash = "sha256:a8807876eda7e20fc246f66b598f8d72813b339b902338c754aa2589f24cb6a7"
+    size = 2573
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/coolPurple.json"
+    hash = "sha256:38c0709f1c78bd9a9d377aaf52c87589870a1f27fdc6b6797650cf07ee1f051c"
+    size = 2699
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/cyan.json"
+    hash = "sha256:11c526a0c0fd0f9eead83466b9635921b4aa8c1ff8d94125545aea3a809a230d"
+    size = 2573
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/magenta.json"
+    hash = "sha256:913576624a777d248952444265c0ba1288bfb0de95babfd3b75e5a1727f0c440"
+    size = 2636
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/orange.json"
+    hash = "sha256:059c502b5be8427412856437df22077512100357006a230b827907b449c0ec80"
+    size = 2615
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/teal.json"
+    hash = "sha256:c3c77227d5b70030526ec5e8ba6387e680d62931c13858e323022a188eba4f67"
+    size = 2573
+    tokens = 0
+
+  [[exports.files]]
+    path = "color-theme/warmPurple.json"
+    hash = "sha256:e0a97bf744170078fc7093d61de0803210644d826c3b95c122c80d6f14fb6dab"
+    size = 2699
     tokens = 0
 
   [[exports.files]]
     path = "component/component.json"
-    hash = "sha256:4a8307603f305877989fe1a7eb8f90e9a3345bf26aa7c8d84d1ea8d562b03b59"
-    size = 185650
+    hash = "sha256:0bffd6fe9103e597bea5ff2a64bc4fb70f318d4a8bffc7f9270f6c078a2b6495"
+    size = 162444
+    tokens = 0
+
+  [[exports.files]]
+    path = "mode/dark.json"
+    hash = "sha256:5fde36b0d7bc9577c3d33fcf840d58ec5585fd759d40f497424b8e76f699efb8"
+    size = 19921
+    tokens = 0
+
+  [[exports.files]]
+    path = "mode/light.json"
+    hash = "sha256:fee8e72873a5349668f82cd1749defab298ce30a9cb6b769fe560574994a80ca"
+    size = 20085
     tokens = 0
 
   [[exports.files]]
     path = "semantic/semantic.json"
-    hash = "sha256:d18eaf411839c05050329cced42502b794ac76044f5ed9d171ec4c332f75bdc0"
-    size = 71894
+    hash = "sha256:776fc84d39be05d69a962907238584c7b64591a54baaf34babae222583b530e2"
+    size = 60827
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:82f3ca572bbdec82628d8fd4316eb41086e2d3d272ecaf4aa6765183c99a3d04"
+  lockfile_hash = "sha256:9a730fbe1ae8ff484d6f6d6d76f892349da0cea15baf8f77abafc830a7e425d0"
   algorithm = "sha256"
