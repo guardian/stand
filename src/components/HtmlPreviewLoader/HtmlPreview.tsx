@@ -32,6 +32,7 @@ export const HtmlPreview = ({
 	defaultWidth = 650,
 	frameBackground = 'white',
 	allowReloading = false,
+	iframeRef,
 	cssOverrides,
 	theme,
 }: HtmlPreviewProps) => {
@@ -62,7 +63,8 @@ export const HtmlPreview = ({
 
 				{html && (
 					<iframe
-						sandbox=""
+						ref={iframeRef}
+						sandbox="allow-same-origin"
 						style={{
 							minWidth: frameWidth,
 							maxWidth: frameWidth,
