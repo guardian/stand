@@ -1,20 +1,20 @@
-import { css } from '@emotion/react';
 import { useState } from 'react';
 import { mergeDeep } from '../../util/mergeDeep';
 import { AlertBanner } from '../AlertBanner/AlertBanner';
 import { Button } from '../Button/Button';
 import { Icon } from '../Icon/Icon';
-import { Radio, RadioGroup } from '../RadioGroup/RadioGroup';
-import { Typography } from '../Typography/Typography';
+import {
+	SegmentedControl,
+	SegmentedControlItem,
+} from '../SegmentedControl/SegmentedControl';
 import {
 	alertBannerContentsStyle,
 	centeredStyle,
 	defaultHtmlPreviewLoaderTheme,
-	headerStyles,
 	htmlPreviewLoaderStyles,
 	iframeStyle,
 	loadingIconStyle,
-	previewFrameStyle,
+	previewColumnStyle,
 	reloadButtonStyle,
 	spinAnimationStyle,
 } from './styles';
@@ -28,11 +28,11 @@ export const HtmlPreview = ({
 	errorMessage,
 	attemptLoad,
 	minHeight = 600,
-	title,
 	widthOptions = defaultWidthOptions,
-	defaultWidth = 425,
+	defaultWidth = 650,
 	frameBackground = 'white',
 	allowReloading = false,
+	iframeRef,
 	cssOverrides,
 	theme,
 }: HtmlPreviewProps) => {
@@ -42,52 +42,29 @@ export const HtmlPreview = ({
 		allowReloading && !errorMessage && !isLoading && !!attemptLoad;
 
 	return (
-		<div css={[htmlPreviewLoaderStyles(mergedTheme), cssOverrides]}>
-			<header css={headerStyles()}>
-				{typeof title === 'string' ? (
-					<Typography variant="titleMd">{title}</Typography>
-				) : (
-					title
-				)}
+		<div
+			css={[htmlPreviewLoaderStyles(mergedTheme), cssOverrides]}
+			style={{ minHeight }}
+		>
+			<div css={previewColumnStyle(mergedTheme)}>
 				{widthOptions.length > 0 && (
-					<RadioGroup
-						size="sm"
-						label="width"
-						orientation="horizontal"
-						formInputContainerTheme={{
-							shared: {
-								container: {
-									width: 'unset',
-									flexDirection: 'row',
-								},
-							},
-						}}
-						cssOverrides={css({
-							alignItems: 'center',
-						})}
-						value={String(frameWidth)}
-						onChange={(value) => setFrameWidth(Number(value))}
+					<SegmentedControl
+						aria-label="Preview width"
+						selectedKey={frameWidth}
+						onSelectionChange={(key) => setFrameWidth(Number(key))}
 					>
-						{widthOptions.map((width, index) => (
-							<Radio key={index} value={String(width)}>
-								{width}px
-							</Radio>
+						{widthOptions.map((width) => (
+							<SegmentedControlItem key={width} id={width}>
+								{width}
+							</SegmentedControlItem>
 						))}
-					</RadioGroup>
+					</SegmentedControl>
 				)}
-			</header>
 
-			<div
-				css={[
-					previewFrameStyle(mergedTheme),
-					{
-						minHeight: minHeight,
-					},
-				]}
-			>
 				{html && (
 					<iframe
-						sandbox=""
+						ref={iframeRef}
+						sandbox="allow-same-origin"
 						style={{
 							minWidth: frameWidth,
 							maxWidth: frameWidth,
@@ -98,20 +75,20 @@ export const HtmlPreview = ({
 						srcDoc={html}
 					/>
 				)}
-
-				{showReloadButton && (
-					<div css={reloadButtonStyle(mergedTheme)}>
-						<Button
-							icon="refresh"
-							size="md"
-							variant="primary"
-							onPress={attemptLoad}
-						>
-							reload
-						</Button>
-					</div>
-				)}
 			</div>
+
+			{showReloadButton && (
+				<div css={reloadButtonStyle(mergedTheme)}>
+					<Button
+						icon="refresh"
+						size="md"
+						variant="primary"
+						onPress={attemptLoad}
+					>
+						reload
+					</Button>
+				</div>
+			)}
 
 			{isLoading && (
 				<div css={centeredStyle()}>
