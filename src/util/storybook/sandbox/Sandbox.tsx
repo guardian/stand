@@ -55,24 +55,16 @@ type IndexHtmlProps = {
 	componentName: string;
 } & (
 	| {
-			isVanillaJs: true;
-			isReact?: never;
-			componentHtml?: never;
-	  }
-	| {
 			isReact: true;
-			isVanillaJs?: never;
 			componentHtml?: never;
 	  }
 	| {
 			componentHtml: string;
-			isVanillaJs?: never;
 			isReact?: never;
 	  }
 );
 
 const IndexHtml = ({
-	isVanillaJs,
 	isReact,
 	componentHtml,
 	componentName,
@@ -87,7 +79,6 @@ const IndexHtml = ({
 
 	<body>
 		${isReact ? `<div id="react"></div><script type="module" src="./react.tsx"></script>` : ''}
-		${isVanillaJs ? `<h2>Custom ${componentName} Component | Vanilla JS</h2><div id="app"></div><script type="module" src="./component.js"></script>` : ''}
 		${componentHtml ? `<h2>Custom ${componentName} Component | Vanilla CSS</h2>${componentHtml}` : ''}
 	</body>
 </html>

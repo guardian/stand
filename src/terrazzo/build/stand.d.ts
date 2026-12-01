@@ -1622,6 +1622,7 @@ export const component: {
 		};
 	};
 	htmlPreviewLoader: {
+		gap: string;
 		loadingIcon: {
 			color: string;
 			size: string;
@@ -1630,16 +1631,6 @@ export const component: {
 		paddingLeft: string;
 		paddingRight: string;
 		paddingTop: string;
-		previewFrame: {
-			backgroundColor: string;
-			borderColor: string;
-			borderStyle: string;
-			borderWidth: string;
-			paddingBottom: string;
-			paddingLeft: string;
-			paddingRight: string;
-			paddingTop: string;
-		};
 		shared: {
 			color: {
 				background: string;

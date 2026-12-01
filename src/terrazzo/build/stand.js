@@ -1943,6 +1943,7 @@ export const component = {
 		},
 	},
 	htmlPreviewLoader: {
+		gap: 'var(--component-html-preview-loader-gap)',
 		loadingIcon: {
 			color: 'var(--component-html-preview-loader-loading-icon-color)',
 			size: 'var(--component-html-preview-loader-loading-icon-size)',
@@ -1951,24 +1952,6 @@ export const component = {
 		paddingLeft: 'var(--component-html-preview-loader-padding-left)',
 		paddingRight: 'var(--component-html-preview-loader-padding-right)',
 		paddingTop: 'var(--component-html-preview-loader-padding-top)',
-		previewFrame: {
-			backgroundColor:
-				'var(--component-html-preview-loader-preview-frame-background-color)',
-			borderColor:
-				'var(--component-html-preview-loader-preview-frame-border-color)',
-			borderStyle:
-				'var(--component-html-preview-loader-preview-frame-border-style)',
-			borderWidth:
-				'var(--component-html-preview-loader-preview-frame-border-width)',
-			paddingBottom:
-				'var(--component-html-preview-loader-preview-frame-padding-bottom)',
-			paddingLeft:
-				'var(--component-html-preview-loader-preview-frame-padding-left)',
-			paddingRight:
-				'var(--component-html-preview-loader-preview-frame-padding-right)',
-			paddingTop:
-				'var(--component-html-preview-loader-preview-frame-padding-top)',
-		},
 		shared: {
 			color: {
 				background:

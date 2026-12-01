@@ -32,7 +32,7 @@ Stand is built with [React](https://reactjs.org/), [Emotion](https://emotion.sh/
 - [Usage](#usage)
 - [Contributing](#contributing)
 - [Tasks](#tasks)
-- [Design Tokens and Style Dictionary](#design-tokens-and-style-dictionary)
+- [Design Tokens and Terrazzo](#design-tokens-and-terrazzo)
 - [Compatibility](#compatibility)
 - [Documentation Site Map](#documentation-site-map)
 
@@ -194,10 +194,10 @@ The following steps are for **developing the Stand library itself**.
    pnpm build
    ```
 
-   To regenerate Style Dictionary design token outputs after changing any token files (see [Design Tokens and Style Dictionary](#design-tokens-and-style-dictionary)):
+   To regenerate Terrazzo design token outputs after changing any token files (see [Design Tokens and Terrazzo](#design-tokens-and-terrazzo)):
 
    ```bash
-   pnpm build-styled
+   pnpm build-terrazzo
    ```
 
 5. **Test:**
@@ -212,27 +212,27 @@ The following steps are for **developing the Stand library itself**.
    pnpm format:check         # formatting check (pnpm format:fix to auto-fix)
    ```
 
-## Design Tokens and Style Dictionary
+## Design Tokens and Terrazzo
 
 The [Design Tokens](https://www.w3.org/community/design-tokens/) specification provides standards upon which products and design tools can rely for sharing stylistic pieces of a design system at scale.
 
-The project uses [Style Dictionary](https://styledictionary.com/) to generate CSS and TypeScript token outputs from `src/styleD/tokens/`.
+The project uses [Terrazzo](https://terrazzo.app/) to generate CSS and TypeScript token outputs from `src/terrazzo/tokens/`.
 
-The shared Tools Design System tokens in `src/styleD/tokens/base/base.json`, `src/styleD/tokens/semantic/semantic.json`, and `src/styleD/tokens/component/component.json` are managed in [Tokens Studio](https://tokens.studio/). All other token JSON files are maintained locally in this project. Shareable components and unverified Tools Design System components keep their component tokens local; after a component is verified, the design systems team moves its tokens to [Tokens Studio](https://tokens.studio/) and removes the local token file.
+The shared Tools Design System tokens in `src/terrazzo/tokens/base/base.json`, `src/terrazzo/tokens/semantic/semantic.json`, and `src/terrazzo/tokens/component/component.json` are managed in [Tokens Studio](https://tokens.studio/). All other token JSON files are maintained locally in this project. Shareable components and unverified Tools Design System components keep their component tokens local; after a component is verified, the design systems team moves its tokens to [Tokens Studio](https://tokens.studio/) and removes the local token file.
 
-To change [Tokens Studio](https://tokens.studio/) managed tokens (verified Design System Components), liaise with the design systems team. To sync them, run the **Sync Design Tokens** workflow from the Actions tab. Select the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Style Dictionary outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
+To change [Tokens Studio](https://tokens.studio/) managed tokens (verified Design System Components), liaise with the design systems team. To sync them, run the **Sync Design Tokens** workflow from the Actions tab. Select the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Terrazzo outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
 
-For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root, then regenerate the Style Dictionary outputs:
+For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root, then regenerate the Terrazzo outputs:
 
 ```bash
 studio tokens pull
-pnpm build-styled
+pnpm build-terrazzo
 ```
 
-Review pulled source and generated output changes before committing. Do not edit the managed files directly or pull tokens from Figma variables. For locally maintained token JSON, make changes in the project and regenerate the outputs:
+Review pulled source and generated output changes before committing. Do not edit the managed files directly or pull tokens from Figma variables. For locally maintained token JSON, make changes in the project and regenerate the Terrazzo outputs:
 
 ```bash
-pnpm build-styled
+pnpm build-terrazzo
 ```
 
 See the [Design Tokens documentation](https://guardian.github.io/stand/?path=/docs/design-tokens--docs) for more details on token usage, ownership, and generated outputs.

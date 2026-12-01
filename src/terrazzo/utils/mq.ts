@@ -1,4 +1,4 @@
-const breakpoints = {
+export const breakpoints = {
 	lg: 1056,
 	md: 830,
 	sm: 0,
