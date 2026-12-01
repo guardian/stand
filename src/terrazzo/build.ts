@@ -1,8 +1,9 @@
-import type { PathLike } from 'node:fs';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { build, defineConfig, parse } from '@terrazzo/parser';
 import css from '@terrazzo/plugin-css';
 import cssInJs from '@terrazzo/plugin-css-in-js';
+import type { PathLike } from 'node:fs';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { modes, themes } from './themes';
 
 const config: ReturnType<typeof defineConfig> = defineConfig(
 	{
@@ -11,6 +12,32 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 		plugins: [
 			css({
 				filename: 'stand.css',
+				permutations: [
+					{
+						input: {},
+						include: ['base.**', 'semantic.**'],
+						exclude: ['semantic.colors.**'],
+						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+					},
+					...themes.map((theme) => ({
+						input: { theme },
+						include: ['theme.**'],
+						prepare: (contents: string) =>
+							`[data-stand-theme="${theme}"] {\n  ${contents}\n}`,
+					})),
+					...modes.map((mode) => ({
+						input: { mode },
+						include: ['semantic.colors.**'],
+						prepare: (contents: string) =>
+							`[data-stand-mode="${mode}"] {\n  ${contents}\n}`,
+					})),
+					{
+						input: {},
+						include: ['component.**'],
+						prepare: (contents: string) =>
+							`[data-stand-theme] {\n  ${contents}\n}`,
+					},
+				],
 			}),
 			cssInJs({
 				filename: 'stand.js',

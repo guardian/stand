@@ -118,168 +118,6 @@
 				}
 			}
 		},
-		"autocomplete": {
-			"icon": {
-				"color": {
-					"$type": "color",
-					"$value": "{base.colors.neutral.600}"
-				},
-				"paddingX": {
-					"$type": "dimension",
-					"$value": {
-						"unit": "px",
-						"value": 4
-					}
-				},
-				"size": {
-					"$type": "dimension",
-					"$value": {
-						"unit": "px",
-						"value": 20
-					}
-				}
-			},
-			"input": {
-				"backgroundColor": {
-					"$type": "color",
-					"$value": "{semantic.colors.fill.weak}"
-				},
-				"borderColor": {
-					"$type": "color",
-					"$value": "{semantic.colors.border.stronger}"
-				},
-				"borderRadius": {
-					"$type": "dimension",
-					"$value": "{base.radius.corner4Rem}"
-				},
-				"borderStyle": {
-					"$type": "strokeStyle",
-					"$value": "solid"
-				},
-				"borderWidth": {
-					"$type": "dimension",
-					"$value": "{semantic.sizing.border.default}"
-				},
-				"color": {
-					"$type": "color",
-					"$value": "{semantic.colors.text.strong}"
-				},
-				"disabled": {
-					"backgroundColor": {
-						"$type": "color",
-						"$value": "{semantic.colors.fill.weak}"
-					},
-					"border": {
-						"$type": "border",
-						"$value": {
-							"color": "{semantic.colors.border.disabled}",
-							"style": "solid",
-							"width": "{semantic.sizing.border.default}"
-						}
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.disabled}"
-					},
-					"cursor": {
-						"$type": "text",
-						"$value": "not-allowed"
-					}
-				},
-				"focused": {
-					"outline": {
-						"$type": "border",
-						"$value": {
-							"color": "{semantic.colors.border.focused}",
-							"style": "solid",
-							"width": "{semantic.sizing.border.md}"
-						}
-					},
-					"outlineOffset": {
-						"$type": "dimension",
-						"$value": "{base.spacing.2Rem}"
-					}
-				},
-				"hover": {
-					"backgroundColor": {
-						"$type": "color",
-						"$value": "{semantic.colors.fill.weakHover}"
-					}
-				},
-				"padding": {
-					"$type": "dimension",
-					"$value": "{base.spacing.12Rem}"
-				}
-			},
-			"listbox": {
-				"backgroundColor": {
-					"$type": "color",
-					"$value": "{semantic.colors.fill.weak}"
-				},
-				"borderColor": {
-					"$type": "color",
-					"$value": "{semantic.colors.border.stronger}"
-				},
-				"borderStyle": {
-					"$type": "strokeStyle",
-					"$value": "solid"
-				},
-				"borderWidth": {
-					"$type": "dimension",
-					"$value": "{semantic.sizing.border.default}"
-				},
-				"item": {
-					"backgroundFocusedColor": {
-						"$type": "color",
-						"$value": "{semantic.colors.fill.neutralWeak}"
-					},
-					"backgroundHoverColor": {
-						"$type": "color",
-						"$value": "{semantic.colors.fill.neutralWeak}"
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
-					},
-					"colorFocused": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
-					},
-					"colorHover": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
-					},
-					"paddingX": {
-						"$type": "dimension",
-						"$value": {
-							"unit": "px",
-							"value": 12
-						}
-					},
-					"paddingY": {
-						"$type": "dimension",
-						"$value": {
-							"unit": "px",
-							"value": 8
-						}
-					}
-				},
-				"paddingX": {
-					"$type": "dimension",
-					"$value": {
-						"unit": "px",
-						"value": 0
-					}
-				},
-				"paddingY": {
-					"$type": "dimension",
-					"$value": {
-						"unit": "px",
-						"value": 8
-					}
-				}
-			}
-		},
 		"avatar": {
 			"md": {
 				"size": {
@@ -331,7 +169,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.blue.600}"
+								"$value": "{semantic.colors.fill.blueWeakPressed}"
 							}
 						},
 						"background": {
@@ -352,7 +190,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.blue.700}"
+								"$value": "{semantic.colors.fill.blueWeakHover}"
 							}
 						},
 						"text": {
@@ -364,7 +202,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.coolPurple.600}"
+								"$value": "{semantic.colors.fill.coolPurpleWeakPressed}"
 							}
 						},
 						"background": {
@@ -378,7 +216,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.coolPurple.700}"
+								"$value": "{semantic.colors.fill.coolPurpleWeakHover}"
 							}
 						},
 						"text": {
@@ -390,7 +228,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.cyan.600}"
+								"$value": "{semantic.colors.fill.cyanWeakPressed}"
 							}
 						},
 						"background": {
@@ -404,7 +242,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.cyan.700}"
+								"$value": "{semantic.colors.fill.cyanWeakHover}"
 							}
 						},
 						"text": {
@@ -416,7 +254,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.green.600}"
+								"$value": "{semantic.colors.fill.greenWeakPressed}"
 							}
 						},
 						"background": {
@@ -430,7 +268,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.green.700}"
+								"$value": "{semantic.colors.fill.greenWeakHover}"
 							}
 						},
 						"text": {
@@ -442,7 +280,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.magenta.600}"
+								"$value": "{semantic.colors.fill.magentaWeakPressed}"
 							}
 						},
 						"background": {
@@ -456,7 +294,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.magenta.700}"
+								"$value": "{semantic.colors.fill.magentaWeakHover}"
 							}
 						},
 						"text": {
@@ -468,7 +306,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.orange.600}"
+								"$value": "{semantic.colors.fill.orangeWeakPressed}"
 							}
 						},
 						"background": {
@@ -482,7 +320,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.orange.700}"
+								"$value": "{semantic.colors.fill.orangeWeakHover}"
 							}
 						},
 						"text": {
@@ -494,12 +332,12 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.neutral.700}"
+								"$value": "{semantic.colors.fill.weakPressed}"
 							}
 						},
 						"background": {
-							"$type": "text",
-							"$value": "none"
+							"$type": "color",
+							"$value": "{base.dark.colors.transparent.00}"
 						},
 						"border": {
 							"$type": "border",
@@ -512,7 +350,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.neutral.800}"
+								"$value": "{semantic.colors.fill.weakHover}"
 							}
 						},
 						"text": {
@@ -524,7 +362,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.red.600}"
+								"$value": "{semantic.colors.fill.redWeakPressed}"
 							}
 						},
 						"background": {
@@ -538,7 +376,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.red.700}"
+								"$value": "{semantic.colors.fill.redWeakHover}"
 							}
 						},
 						"text": {
@@ -550,7 +388,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.teal.600}"
+								"$value": "{semantic.colors.fill.tealWeakPressed}"
 							}
 						},
 						"background": {
@@ -564,7 +402,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.teal.700}"
+								"$value": "{semantic.colors.fill.tealWeakHover}"
 							}
 						},
 						"text": {
@@ -576,7 +414,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.warmPurple.600}"
+								"$value": "{semantic.colors.fill.warmPurpleWeakPressed}"
 							}
 						},
 						"background": {
@@ -590,7 +428,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.warmPurple.700}"
+								"$value": "{semantic.colors.fill.warmPurpleWeakHover}"
 							}
 						},
 						"text": {
@@ -602,7 +440,7 @@
 						"active": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.yellow.600}"
+								"$value": "{semantic.colors.fill.yellowWeakPressed}"
 							}
 						},
 						"background": {
@@ -616,7 +454,7 @@
 						"hover": {
 							"background": {
 								"$type": "color",
-								"$value": "{base.colors.yellow.700}"
+								"$value": "{semantic.colors.fill.yellowWeakHover}"
 							}
 						},
 						"text": {
@@ -2160,6 +1998,13 @@
 						},
 						"unselected": {
 							"backgroundColor": {
+								"$extensions": {
+									"com.figma": {
+										"codeSyntax": {},
+										"hiddenFromPublishing": false,
+										"scopes": ["ALL_SCOPES"]
+									}
+								},
 								"$type": "color",
 								"$value": "{semantic.colors.fill.weak}"
 							}
@@ -2274,7 +2119,7 @@
 						"button": {
 							"backgroundColor": {
 								"$type": "color",
-								"$value": "{base.colors.transparent}"
+								"$value": "{semantic.colors.bg.none}"
 							},
 							"border": {
 								"$type": "text",
@@ -2425,7 +2270,7 @@
 					"button": {
 						"backgroundColor": {
 							"$type": "color",
-							"$value": "{base.colors.transparent}"
+							"$value": "{semantic.colors.bg.none}"
 						},
 						"border": {
 							"$extensions": {
@@ -2437,7 +2282,7 @@
 							},
 							"$type": "border",
 							"$value": {
-								"color": "{base.colors.transparent}",
+								"color": "{base.light.colors.transparent.00}",
 								"style": "solid",
 								"width": 0
 							}
@@ -2647,11 +2492,19 @@
 			"color": {
 				"background": {
 					"$type": "color",
-					"$value": "{base.colors.cyan.200}"
+					"$value": "{semantic.colors.fill.accentStrong}"
+				},
+				"backgroundInverse": {
+					"$type": "color",
+					"$value": "{semantic.colors.fill.accentStrongInverse}"
 				},
 				"text": {
 					"$type": "color",
 					"$value": "{semantic.colors.text.strongerInverse}"
+				},
+				"textInverse": {
+					"$type": "color",
+					"$value": "{semantic.colors.text.strong}"
 				}
 			},
 			"size": {
@@ -3404,6 +3257,13 @@
 						"$value": "{semantic.spacing.stackMd}"
 					},
 					"marginLeft": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
 						"$type": "text",
 						"$value": "auto"
 					},
@@ -3429,6 +3289,13 @@
 					"$value": "{semantic.radius.cornerMd}"
 				},
 				"boxShadow": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
 					"$type": "text",
 					"$value": "0 2px 6px 0 rgba(0, 0, 0, 0.30)"
 				},
@@ -3440,6 +3307,13 @@
 					}
 				},
 				"maxWidth": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
 					"$type": "text",
 					"$value": "min(484px, 90svw)"
 				},
@@ -3469,11 +3343,7 @@
 			"overlay": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": {
-						"alpha": 0.4,
-						"colorSpace": "srgb",
-						"components": [0, 0, 0]
-					}
+					"$value": "{semantic.colors.bg.overlayOpaque}"
 				},
 				"height": {
 					"$type": "dimension",
@@ -4113,7 +3983,7 @@
 					"pressed": {
 						"backgroundColor": {
 							"$type": "color",
-							"$value": "{base.colors.neutral.750}"
+							"$value": "{semantic.colors.bg.raisedLevel3}"
 						}
 					},
 					"width": {
@@ -4188,7 +4058,7 @@
 				"shared": {
 					"backgroundColor": {
 						"$type": "color",
-						"$value": "{base.colors.neutral.900}"
+						"$value": "{semantic.colors.bg.none}"
 					},
 					"border": {
 						"$type": "border",
@@ -4808,16 +4678,16 @@
 				"top": {
 					"$type": "dimension",
 					"$value": "{base.spacing.20Rem}"
+				},
+				"zIndex": {
+					"$type": "number",
+					"$value": 1000
 				}
 			},
 			"shared": {
 				"accentBorderWidth": {
 					"$type": "dimension",
 					"$value": "{semantic.sizing.border.md}"
-				},
-				"alignItems": {
-					"$type": "text",
-					"$value": "start"
 				},
 				"borderRadius": {
 					"$type": "dimension",
@@ -5246,7 +5116,7 @@
 					},
 					"background": {
 						"$type": "color",
-						"$value": "{base.colors.transparent}"
+						"$value": "{semantic.colors.bg.none}"
 					},
 					"border": {
 						"$extensions": {
@@ -5484,7 +5354,7 @@
 						},
 						"$type": "border",
 						"$value": {
-							"color": "{base.colors.transparent}",
+							"color": "{base.light.colors.transparent.00}",
 							"style": "solid",
 							"width": "{semantic.sizing.border.extraWide}"
 						}
@@ -5580,7 +5450,7 @@
 					"borderBottom": {
 						"$type": "border",
 						"$value": {
-							"color": "{base.colors.transparent}",
+							"color": "{base.light.colors.transparent.00}",
 							"style": "solid",
 							"width": "{semantic.sizing.border.extraWide}"
 						}
