@@ -10,15 +10,10 @@ const fetchHtml = async () => {
 
 export const Component = () => (
 	<>
-		<HtmlPreviewLoader fetchHtml={fetchHtml} title="Preview" />
+		<HtmlPreviewLoader fetchHtml={fetchHtml} />
+		<HtmlPreviewLoader fetchHtml={fetchHtml} allowReloading />
 		<HtmlPreviewLoader
 			fetchHtml={fetchHtml}
-			title="Preview with reload"
-			allowReloading
-		/>
-		<HtmlPreviewLoader
-			fetchHtml={fetchHtml}
-			title="Preview with custom widths"
 			widthOptions={[200, 400]}
 			defaultWidth={400}
 		/>
@@ -34,25 +29,27 @@ export const componentCss = /* css */ `@import '@guardian/stand/component/htmlPr
 	padding-right: var(--component-html-preview-loader-padding-right);
 	padding-bottom: var(--component-html-preview-loader-padding-bottom);
 	padding-left: var(--component-html-preview-loader-padding-left);
+	display: flex;
+	justify-content: flex-start;
+	overflow-x: auto;
 	background: var(--component-html-preview-loader-shared-color-background);
 	color: var(--component-html-preview-loader-shared-color-text);
 }
 
-.stand-html-preview-loader__frame {
-	background: var(--component-html-preview-loader-preview-frame-background-color);
-	border-width: var(--component-html-preview-loader-preview-frame-border-width);
-	border-style: var(--component-html-preview-loader-preview-frame-border-style);
-	border-color: var(--component-html-preview-loader-preview-frame-border-color);
-	padding-top: var(--component-html-preview-loader-preview-frame-padding-top);
-	padding-right: var(--component-html-preview-loader-preview-frame-padding-right);
-	padding-bottom: var(--component-html-preview-loader-preview-frame-padding-bottom);
-	padding-left: var(--component-html-preview-loader-preview-frame-padding-left);
+.stand-html-preview-loader__column {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: var(--component-html-preview-loader-gap);
+	flex: 1 0 auto;
+	width: 100%;
+	min-width: fit-content;
 }
 `;
 
 export const componentHtml = /* html */ `<div class="stand-html-preview-loader">
-	<div class="stand-html-preview-loader__title">Preview</div>
-	<div class="stand-html-preview-loader__frame">
+	<div class="stand-html-preview-loader__column">
+		<div>Width controls</div>
 		<div>Preview content</div>
 	</div>
 </div>`;
@@ -65,25 +62,27 @@ const styles = \`
 	padding-right: \${componentHtmlPreviewLoader.paddingRight};
 	padding-bottom: \${componentHtmlPreviewLoader.paddingBottom};
 	padding-left: \${componentHtmlPreviewLoader.paddingLeft};
+	display: flex;
+	justify-content: flex-start;
+	overflow-x: auto;
 	background: \${componentHtmlPreviewLoader.shared.color.background};
 	color: \${componentHtmlPreviewLoader.shared.color.text};
 \`;
 
-const frameStyles = \`
-	background: \${componentHtmlPreviewLoader.previewFrame.backgroundColor};
-	border-width: \${componentHtmlPreviewLoader.previewFrame.borderWidth};
-	border-style: \${componentHtmlPreviewLoader.previewFrame.borderStyle};
-	border-color: \${componentHtmlPreviewLoader.previewFrame.borderColor};
-	padding-top: \${componentHtmlPreviewLoader.previewFrame.paddingTop};
-	padding-right: \${componentHtmlPreviewLoader.previewFrame.paddingRight};
-	padding-bottom: \${componentHtmlPreviewLoader.previewFrame.paddingBottom};
-	padding-left: \${componentHtmlPreviewLoader.previewFrame.paddingLeft};
+const columnStyles = \`
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: \${componentHtmlPreviewLoader.gap};
+	flex: 1 0 auto;
+	width: 100%;
+	min-width: fit-content;
 \`;
 
 document.getElementById('app').innerHTML = \`
 	<div style="\${styles}">
-		<div>Preview</div>
-		<div style="\${frameStyles}">
+		<div style="\${columnStyles}">
+			<div>Width controls</div>
 			<div>Preview content</div>
 		</div>
 	</div>

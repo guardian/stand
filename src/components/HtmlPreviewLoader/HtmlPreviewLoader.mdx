@@ -5,7 +5,6 @@ import HtmlPreviewLoaderStories, {
 	WithReloadButton,
 	WithCustomWidthOptions,
 	WithoutWidthOptions,
-	CustomTitleMarkup,
 	Loading,
 	WithError,
 	CustomTheme,
@@ -30,13 +29,15 @@ import {
 
 <MetaTable collection="Shareable non-Design System Components" />
 
-The HtmlPreviewLoader component fetches HTML markup, renders it inside an iframe-based preview frame, and surfaces loading, error, and reload states while the preview is being prepared. It is useful for rendering email or document markup in a controlled preview surface.
+The HtmlPreviewLoader component fetches HTML markup, renders it inside an iframe-based preview panel with a segmented control for switching widths, and surfaces loading, error, and reload states while the preview is being prepared. It is useful for rendering email or document markup in a controlled preview surface.
 
 ## When to use
 
 - When you need to preview HTML content such as email templates or document markup in the UI.
 - When the preview content is loaded asynchronously and should show loading or error feedback.
 - When the preview should support width switching and an optional reload affordance.
+
+The component only renders the preview panel. Any heading, description or actions (such as an "Edit layout" button) above it are the responsibility of the consuming application.
 
 ## Peer dependencies
 
@@ -64,7 +65,6 @@ const fetchHtml = async () => {
 export const Component = () => (
 	<HtmlPreviewLoader
 		fetchHtml={fetchHtml}
-		title="Preview"
 		allowReloading
 		widthOptions={[200, 400]}
 		defaultWidth={400}
@@ -77,12 +77,12 @@ export const Component = () => (
 | Name              | Type                          | Required | Default                | Description                                                               |
 | ----------------- | ----------------------------- | -------- | ---------------------- | ------------------------------------------------------------------------- |
 | `fetchHtml`       | `{ (): Promise<string> }`     | Yes      | N/A                    | Function that resolves to the HTML string to render in the preview frame. |
-| `title`           | `ReactNode`                   | Yes      | N/A                    | Title content shown above the preview.                                    |
 | `minHeight`       | `number`                      | No       | `600`                  | Minimum height of the preview frame in pixels.                            |
-| `widthOptions`    | `number[]`                    | No       | `[320, 375, 425, 650]` | Available frame widths shown in the width selector.                       |
-| `defaultWidth`    | `number`                      | No       | `425`                  | Initial width used for the preview frame.                                 |
+| `widthOptions`    | `number[]`                    | No       | `[320, 375, 425, 650]` | Frame widths offered in the segmented control. Pass `[]` to hide it.      |
+| `defaultWidth`    | `number`                      | No       | `650`                  | Initial width used for the preview frame.                                 |
 | `frameBackground` | `CSSProperties['background']` | No       | `'white'`              | Background applied to the iframe.                                         |
 | `allowReloading`  | `boolean`                     | No       | `false`                | Shows a reload button when the preview can be refreshed.                  |
+| `iframeRef`       | `Ref<HTMLIFrameElement>`      | No       | `undefined`            | Ref to the preview iframe, e.g. to scroll its content.                    |
 | `theme`           | `HtmlPreviewLoaderTheme`      | No       | `undefined`            | Theme overrides for the HtmlPreviewLoader.                                |
 | `cssOverrides`    | `SerializedStyles`            | No       | `undefined`            | Custom CSS styles applied to the wrapper.                                 |
 | `className`       | `string`                      | No       | `undefined`            | Additional class name(s) for the HtmlPreviewLoader.                       |
@@ -104,10 +104,6 @@ export const Component = () => (
 ### Without width options
 
 <Canvas layout="padded" of={WithoutWidthOptions} />
-
-### Custom title markup
-
-<Canvas layout="padded" of={CustomTitleMarkup} />
 
 ### Loading state
 
@@ -145,15 +141,11 @@ const customTheme: HtmlPreviewLoaderTheme = {
 		},
 	},
 	paddingBottom: '20px',
-	previewFrame: {
-		backgroundColor: 'lime',
-	},
 };
 
 const Component = () => (
 	<HtmlPreviewLoader
 		fetchHtml={async () => '<div>Preview</div>'}
-		title="Preview"
 		theme={customTheme}
 	/>
 );
@@ -176,7 +168,6 @@ const customStyles = css`
 const Component = () => (
 	<HtmlPreviewLoader
 		fetchHtml={async () => '<div>Preview</div>'}
-		title="Preview"
 		cssOverrides={customStyles}
 	/>
 );
