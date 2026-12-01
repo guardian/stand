@@ -23,42 +23,37 @@ export const htmlPreviewLoaderStyles = (
 		padding-bottom: ${theme.paddingBottom};
 		padding-left: ${theme.paddingLeft};
 		padding-right: ${theme.paddingRight};
+		border-color: ${theme.borderColor};
+		border-style: ${theme.borderStyle};
+		border-width: ${theme.borderWidth};
+		display: flex;
+		justify-content: flex-start;
+		overflow-x: auto;
 		position: relative;
 	`;
 };
 
-export const headerStyles = (): SerializedStyles => {
-	return css`
-		display: flex;
-		align-items: center;
-		flex-wrap: wrap;
-		justify-content: space-between;
-	`;
-};
-
-export const previewFrameStyle = ({
-	previewFrame,
+export const previewColumnStyle = ({
+	gap,
 }: HtmlPreviewLoaderTheme): SerializedStyles => {
 	return css`
-		border-color: ${previewFrame.borderColor};
-		border-style: ${previewFrame.borderStyle};
-		border-width: ${previewFrame.borderWidth};
-		background-color: ${previewFrame.backgroundColor};
-		padding-top: ${previewFrame.paddingTop};
-		padding-bottom: ${previewFrame.paddingBottom};
-		padding-left: ${previewFrame.paddingLeft};
-		padding-right: ${previewFrame.paddingRight};
-		width: 100%;
 		display: flex;
-		justify-content: center;
-		position: relative;
+		flex-direction: column;
+		align-items: flex-end;
+		flex: 1 0 auto;
+		width: 100%;
+		min-width: fit-content;
+		gap: ${gap};
 	`;
 };
 
 export const iframeStyle = (isNotLoaded: boolean): SerializedStyles => {
 	return css`
 		border: none;
-		transition: 'filter 0.25s';
+		flex: 1;
+		align-self: flex-start;
+		margin-inline: auto;
+		transition: filter 0.25s;
 		${
 			isNotLoaded
 				? `
@@ -71,12 +66,13 @@ export const iframeStyle = (isNotLoaded: boolean): SerializedStyles => {
 };
 
 export const reloadButtonStyle = ({
-	previewFrame,
+	paddingBottom,
+	paddingRight,
 }: HtmlPreviewLoaderTheme): SerializedStyles => {
 	return css`
 		position: absolute;
-		bottom: ${previewFrame.paddingBottom};
-		right: ${previewFrame.paddingRight};
+		bottom: ${paddingBottom};
+		right: ${paddingRight};
 	`;
 };
 
@@ -112,7 +108,7 @@ export const centeredStyle = (): SerializedStyles => {
 export const alertBannerContentsStyle = (): SerializedStyles => {
 	return css`
 		display: flex;
-		gap: 10;
+		gap: 10px;
 		align-items: center;
 	`;
 };
