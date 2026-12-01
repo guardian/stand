@@ -68,7 +68,7 @@ export const CustomTheme = {
 					background: base.colors.coolPurple[700],
 					text: base.colors.orange[300],
 				},
-				// typography: semanticTypography.bodyItalicLg,
+				typography: semantic.typography.bodyItalicLg,
 			},
 		},
 		theme: {
