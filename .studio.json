@@ -10,7 +10,7 @@
 	"outputs": {
 		"stand": {
 			"format": "dtcg",
-			"dir": "src/terrazzo/tokens"
+			"dir": "src/terrazzo/tokens/studio"
 		}
 	},
 	"$schema": "https://tokens.studio/schema/cli/v2.json",
