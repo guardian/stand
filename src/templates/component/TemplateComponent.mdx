@@ -7,16 +7,11 @@ import TemplateComponentStories, {
 	CustomTheme,
 	DangerouslyOverrideCss,
 } from './TemplateComponent.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 
@@ -149,9 +144,3 @@ You can import the TemplateComponent styles as CSS from the package, make sure t
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTemplateComponent` variable and the `ComponentTemplateComponent` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

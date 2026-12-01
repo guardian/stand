@@ -289,38 +289,3 @@ export const SandboxCss = ({
 		/>
 	);
 };
-
-export const SandboxJs = ({
-	componentJs,
-	componentName,
-}: {
-	componentJs: string;
-	componentName: string;
-}) => {
-	return (
-		<Sandpack
-			files={{
-				'/tsconfig.json': {
-					code: TsConfig,
-					hidden: true,
-				},
-				'/package.json': {
-					code: PackageJson,
-					hidden: true,
-				},
-				'/index.html': {
-					code: IndexHtml({ isVanillaJs: true, componentName }),
-					hidden: true,
-				},
-				'/global.css': {
-					code: GlobalCss,
-					hidden: true,
-				},
-				'/component.js': {
-					code: componentJs,
-					active: true,
-				},
-			}}
-		/>
-	);
-};
