@@ -229,9 +229,6 @@ importers:
       '@storybook/addon-docs':
         specifier: 10.6.9
         version: 10.6.9(@types/react-dom@17.0.25)(@types/react@17.0.76)(storybook@10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2))
-      '@storybook/addon-themes':
-        specifier: 10.6.9
-        version: 10.6.9(storybook@10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2))
       '@storybook/react-vite':
         specifier: 10.6.9
         version: 10.6.9(@types/react-dom@17.0.25)(@types/react@17.0.76)(react-dom@17.0.2(react@17.0.2))(react@17.0.2)(storybook@10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2))(supports-color@8.1.1)(typescript@5.1.3)(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))
@@ -2549,11 +2546,6 @@ packages:
     peerDependenciesMeta:
       '@types/react':
         optional: true
-
-  '@storybook/addon-themes@10.6.9':
-    resolution: {integrity: sha512-U0WbLiPFHtPtVxS1vopaDRV8cy3vd/zIeyb46Wgxd8620xV+E8mnIxHkWP4rkl4dCs0qKibV8VaWcfII2dQsmw==}
-    peerDependencies:
-      storybook: ^10.6.9
 
   '@storybook/builder-vite@10.6.9':
     resolution: {integrity: sha512-Zu1VgF9PCfBKaR6b5MOQngDcISsaaD/wmuDTFLTPA2Nb1N4jfgk6d0DKaApWS6QQ7HchhxREyoc4eid61B9+lA==}
@@ -8751,11 +8743,6 @@ snapshots:
       '@types/react': 17.0.76
     transitivePeerDependencies:
       - '@types/react-dom'
-
-  '@storybook/addon-themes@10.6.9(storybook@10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2))':
-    dependencies:
-      storybook: 10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2)
-      ts-dedent: 2.3.0
 
   '@storybook/builder-vite@10.6.9(storybook@10.6.9(@types/react@17.0.76)(prettier@3.10.1)(react@17.0.2))(vite@8.4.0(@types/node@24.19.4)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
