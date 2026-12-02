@@ -4316,6 +4316,7 @@ export const component = {
 	userMenu: {
 		container: {
 			backgroundColor: 'var(--component-user-menu-container-background-color)',
+			color: 'var(--component-user-menu-container-color)',
 			paddingX: 'var(--component-user-menu-container-padding-x)',
 			paddingY: 'var(--component-user-menu-container-padding-y)',
 			width: 'var(--component-user-menu-container-width)',

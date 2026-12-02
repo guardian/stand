@@ -3566,6 +3566,7 @@ export const component: {
 	userMenu: {
 		container: {
 			backgroundColor: string;
+			color: string;
 			paddingX: string;
 			paddingY: string;
 			width: string;
