@@ -682,7 +682,6 @@
 		"@playwright/experimental-ct-react17": "1.62.1",
 		"@storybook/addon-a11y": "10.6.9",
 		"@storybook/addon-docs": "10.6.9",
-		"@storybook/addon-themes": "10.6.9",
 		"@storybook/react-vite": "10.6.9",
 		"@terrazzo/parser": "^2.10.0",
 		"@terrazzo/plugin-css": "^2.10.0",
