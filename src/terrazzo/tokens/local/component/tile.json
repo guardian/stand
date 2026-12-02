@@ -60,7 +60,7 @@
 				},
 				"descriptionColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.300}"
+					"$value": "{semantic.colors.text.weak}"
 				},
 				"disabled": {
 					"backgroundColor": {

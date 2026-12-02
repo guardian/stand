@@ -3,11 +3,11 @@
 		"byline": {
 			"backgroundColor": {
 				"$type": "color",
-				"$value": "{base.light.colors.neutral.900}"
+				"$value": "{semantic.colors.bg.base}"
 			},
 			"borderColor": {
 				"$type": "color",
-				"$value": "{base.light.colors.neutral.0}"
+				"$value": "{semantic.colors.border.strong}"
 			},
 			"borderStyle": {
 				"$type": "strokeStyle",
@@ -23,7 +23,7 @@
 			"chip": {
 				"borderColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.700}"
+					"$value": "{semantic.colors.border.weak}"
 				},
 				"borderRadius": {
 					"$type": "dimension",
@@ -63,11 +63,11 @@
 				},
 				"selectedBorderColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.blue.800}"
+					"$value": "{semantic.colors.border.selected}"
 				},
 				"taggedBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.700}"
+					"$value": "{semantic.colors.bg.raisedLevel3}"
 				},
 				"untaggedColor": {
 					"$type": "color",
@@ -81,11 +81,11 @@
 			"dropdown": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.900}"
+					"$value": "{semantic.colors.bg.base}"
 				},
 				"borderColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.650}"
+					"$value": "{semantic.colors.border.strong}"
 				},
 				"borderStyle": {
 					"$type": "strokeStyle",
@@ -101,7 +101,7 @@
 				"li": {
 					"borderBottomColor": {
 						"$type": "color",
-						"$value": "{base.light.colors.neutral.650}"
+						"$value": "{semantic.colors.text.strong}"
 					},
 					"borderBottomStyle": {
 						"$type": "strokeStyle",
@@ -120,11 +120,11 @@
 					},
 					"selectedBackgroundColor": {
 						"$type": "color",
-						"$value": "{base.light.colors.teal.500}"
+						"$value": "{semantic.colors.fill.accentStrongPressedInverse}"
 					},
 					"selectedColor": {
 						"$type": "color",
-						"$value": "{base.light.colors.neutral.900}"
+						"$value": "{semantic.colors.text.strongerInverse}"
 					}
 				},
 				"maxHeight": {
@@ -137,7 +137,7 @@
 			},
 			"invisiblesColor": {
 				"$type": "color",
-				"$value": "{base.light.colors.neutral.600}"
+				"$value": "{semantic.colors.fill.disabledInverseWeak}"
 			},
 			"lineHeight": {
 				"$type": "number",
@@ -145,11 +145,11 @@
 			},
 			"placeholderColor": {
 				"$type": "color",
-				"$value": "{base.light.colors.neutral.400}"
+				"$value": "{semantic.colors.text.weak}"
 			},
 			"readonlyBackgroundColor": {
 				"$type": "color",
-				"$value": "{base.light.colors.neutral.700}"
+				"$value": "{semantic.colors.bg.raisedLevel2}"
 			}
 		}
 	}

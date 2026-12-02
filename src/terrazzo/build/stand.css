@@ -3435,7 +3435,7 @@
 	--component-alert-banner-warning-icon-color: var(
 		--semantic-colors-text-warning
 	);
-	--component-autocomplete-icon-color: var(--base-light-colors-neutral-600);
+	--component-autocomplete-icon-color: var(--semantic-colors-icon-weak-inverse);
 	--component-autocomplete-icon-padding-x: 4px;
 	--component-autocomplete-icon-size: 20px;
 	--component-autocomplete-input-background-color: var(
@@ -4645,11 +4645,11 @@
 	--component-button-tertiary-xs-typography-letter-spacing: var(
 		--semantic-typography-interactive-xs-letter-spacing
 	);
-	--component-byline-background-color: var(--base-light-colors-neutral-900);
-	--component-byline-border-color: var(--base-light-colors-neutral-0);
+	--component-byline-background-color: var(--semantic-colors-bg-base);
+	--component-byline-border-color: var(--semantic-colors-border-strong);
 	--component-byline-border-style: solid;
 	--component-byline-border-width: 1px;
-	--component-byline-chip-border-color: var(--base-light-colors-neutral-700);
+	--component-byline-chip-border-color: var(--semantic-colors-border-weak);
 	--component-byline-chip-border-radius: 8px;
 	--component-byline-chip-border-style: solid;
 	--component-byline-chip-border-width: 1px;
@@ -4657,39 +4657,39 @@
 	--component-byline-chip-padding-x: 4px;
 	--component-byline-chip-padding-y: 2px;
 	--component-byline-chip-selected-border-color: var(
-		--base-light-colors-blue-800
+		--semantic-colors-border-selected
 	);
 	--component-byline-chip-tagged-background-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-bg-raised-level3
 	);
 	--component-byline-chip-untagged-color: var(--semantic-colors-text-strong);
 	--component-byline-color: var(--semantic-colors-text-strong);
-	--component-byline-dropdown-background-color: var(
-		--base-light-colors-neutral-900
-	);
+	--component-byline-dropdown-background-color: var(--semantic-colors-bg-base);
 	--component-byline-dropdown-border-color: var(
-		--base-light-colors-neutral-650
+		--semantic-colors-border-strong
 	);
 	--component-byline-dropdown-border-style: solid;
 	--component-byline-dropdown-border-width: 1px;
 	--component-byline-dropdown-li-border-bottom-color: var(
-		--base-light-colors-neutral-650
+		--semantic-colors-text-strong
 	);
 	--component-byline-dropdown-li-border-bottom-style: solid;
 	--component-byline-dropdown-li-border-bottom-width: 1px;
 	--component-byline-dropdown-li-color: var(--semantic-colors-text-strong);
 	--component-byline-dropdown-li-selected-background-color: var(
-		--base-light-colors-teal-500
+		--semantic-colors-fill-accent-strong-pressed-inverse
 	);
 	--component-byline-dropdown-li-selected-color: var(
-		--base-light-colors-neutral-900
+		--semantic-colors-text-stronger-inverse
 	);
 	--component-byline-dropdown-max-height: 320px;
-	--component-byline-invisibles-color: var(--base-light-colors-neutral-600);
+	--component-byline-invisibles-color: var(
+		--semantic-colors-fill-disabled-inverse-weak
+	);
 	--component-byline-line-height: 1.8;
-	--component-byline-placeholder-color: var(--base-light-colors-neutral-400);
+	--component-byline-placeholder-color: var(--semantic-colors-text-weak);
 	--component-byline-readonly-background-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-bg-raised-level2
 	);
 	--component-checkbox-group-md-gap: var(--base-spacing-20-rem);
 	/* spacing between the input itself and the following element (error) minus the flex gap (default 4px), e.g. if the spacing between label and input should be 12px, then margin-top should be 8px */
@@ -6660,7 +6660,7 @@
 	--component-tag-table-add-button-padding-x: 10px;
 	--component-tag-table-add-button-padding-y: 0px;
 	--component-tag-table-cell-border-between-cells-border-color: var(
-		--base-light-colors-neutral-900
+		--semantic-colors-border-strong-inverse
 	);
 	--component-tag-table-cell-border-between-cells-border-style: solid;
 	--component-tag-table-cell-border-between-cells-border-width: 1px;
@@ -6668,7 +6668,7 @@
 	--component-tag-table-cell-padding-x: 5px;
 	--component-tag-table-cell-padding-y: 3px;
 	--component-tag-table-header-background-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-bg-raised-level3
 	);
 	--component-tag-table-header-gap: 4px;
 	--component-tag-table-header-padding-bottom: 3px;
@@ -6678,21 +6678,21 @@
 	--component-tag-table-heading-font-size: var(--base-typography-size-14-px);
 	--component-tag-table-heading-font-weight: 700;
 	--component-tag-table-row-background-color: var(
-		--base-light-colors-neutral-800
+		--semantic-colors-bg-raised-level2
 	);
 	--component-tag-table-row-background-hover-color: var(
-		--base-light-colors-neutral-850
+		--semantic-colors-bg-raised-level1
 	);
 	--component-tag-table-row-border-bottom-border-color: var(
-		--base-light-colors-neutral-900
+		--semantic-colors-border-strong-inverse
 	);
 	--component-tag-table-row-border-bottom-border-style: solid;
 	--component-tag-table-row-border-bottom-border-width: 1px;
 	--component-tag-table-row-first-row-background-color: var(
-		--base-light-colors-green-700
+		--semantic-colors-fill-green-weak
 	);
 	--component-tag-table-row-first-row-background-hover-color: var(
-		--base-light-colors-green-600
+		--semantic-colors-fill-green-weak-hover
 	);
 	--component-tag-table-row-height: 28px;
 	--component-tag-table-sub-heading-font-size: var(
@@ -6700,7 +6700,7 @@
 	);
 	--component-tag-table-sub-heading-font-weight: 400;
 	--component-tag-table-type-badge-background-color: var(
-		--base-light-colors-neutral-900
+		--semantic-colors-fill-weak
 	);
 	--component-tag-table-type-badge-color: var(--semantic-colors-text-strong);
 	--component-tag-table-type-badge-font-size: 10px;
@@ -6959,9 +6959,7 @@
 	--component-tile-shared-border-style: solid;
 	--component-tile-shared-border-width: var(--semantic-sizing-border-default);
 	--component-tile-shared-color: var(--semantic-colors-text-strong);
-	--component-tile-shared-description-color: var(
-		--base-light-colors-neutral-300
-	);
+	--component-tile-shared-description-color: var(--semantic-colors-text-weak);
 	--component-tile-shared-disabled-background-color: var(
 		--semantic-colors-bg-base
 	);
@@ -7695,8 +7693,9 @@
 		--semantic-colors-text-orange
 	);
 	--component-user-menu-container-background-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-bg-raised-level3
 	);
+	--component-user-menu-container-color: var(--semantic-colors-text-strong);
 	--component-user-menu-container-padding-x: var(--base-spacing-4-rem);
 	--component-user-menu-container-padding-y: var(--base-spacing-4-rem);
 	--component-user-menu-container-width: 300px;
@@ -7715,16 +7714,16 @@
 	--component-user-menu-label-padding-top: 15px;
 	--component-user-menu-label-text-align: left;
 	--component-user-menu-toggle-button-base-background-color: var(
-		--base-light-colors-neutral-800
+		--semantic-colors-bg-raised-level1
 	);
 	--component-user-menu-toggle-button-base-border-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-border-weak
 	);
 	--component-user-menu-toggle-button-disabled-background-color: var(
-		--base-light-colors-neutral-700
+		--semantic-colors-fill-disabled
 	);
 	--component-user-menu-toggle-button-gap: var(--base-spacing-4-rem);
 	--component-user-menu-toggle-button-selected-border-color: var(
-		--base-light-colors-blue-200
+		--semantic-colors-border-focused
 	);
 }

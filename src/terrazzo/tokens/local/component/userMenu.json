@@ -2,9 +2,13 @@
 	"component": {
 		"userMenu": {
 			"container": {
+				"color": {
+					"$type": "color",
+					"$value": "{semantic.colors.text.strong}"
+				},
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.700}"
+					"$value": "{semantic.colors.bg.raisedLevel3}"
 				},
 				"paddingX": {
 					"$type": "dimension",
@@ -106,15 +110,15 @@
 			"toggleButton": {
 				"baseBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.800}"
+					"$value": "{semantic.colors.bg.raisedLevel1}"
 				},
 				"baseBorderColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.700}"
+					"$value": "{semantic.colors.border.weak}"
 				},
 				"disabledBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.700}"
+					"$value": "{semantic.colors.fill.disabled}"
 				},
 				"gap": {
 					"$type": "dimension",
@@ -122,7 +126,7 @@
 				},
 				"selectedBorderColor": {
 					"$type": "color",
-					"$value": "{base.light.colors.blue.200}"
+					"$value": "{semantic.colors.border.focused}"
 				}
 			}
 		}
