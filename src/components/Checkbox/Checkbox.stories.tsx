@@ -178,8 +178,8 @@ export const CustomTheme = {
 				shared: {
 					indicator: {
 						selected: {
-							backgroundColor: base.colors.coolPurple[500],
-							border: `0.0625rem solid ${base.colors.coolPurple[700]}`,
+							backgroundColor: base.light.colors.coolPurple[500],
+							border: `0.0625rem solid ${base.light.colors.coolPurple[700]}`,
 						},
 					},
 				},
@@ -195,7 +195,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Checkbox with CSS overrides',
 		dangerouslyOverrideCss: css`
 			svg {
-				fill: ${base.colors.neutral[800]};
+				fill: ${base.light.colors.neutral[800]};
 			}
 		`,
 	},

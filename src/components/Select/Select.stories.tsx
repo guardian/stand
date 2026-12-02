@@ -94,8 +94,8 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				button: {
-					color: base.colors.coolPurple[200],
-					backgroundColor: base.colors.coolPurple[800],
+					color: base.light.colors.coolPurple[200],
+					backgroundColor: base.light.colors.coolPurple[800],
 				},
 				option: {
 					paddingLeft: '3rem',
@@ -121,8 +121,8 @@ export const DangerouslyOverrideCss = {
 	args: {
 		dangerouslyOverrideCss: css`
 			button {
-				color: ${base.colors.red[300]};
-				border: 3px solid ${base.colors.red[800]};
+				color: ${base.light.colors.red[300]};
+				border: 3px solid ${base.light.colors.red[800]};
 			}
 		`,
 	},

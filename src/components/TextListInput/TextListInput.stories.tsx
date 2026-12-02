@@ -70,7 +70,7 @@ export const CustomTheme = {
 		initialData: ['Item 1', 'Item 2'],
 		theme: {
 			label: {
-				color: base.colors.orange[200],
+				color: base.light.colors.orange[200],
 			},
 			row: {
 				gap: semantic.spacing['stackXxs'],
@@ -89,8 +89,8 @@ export const DangerouslyOverrideCss = {
 		dangerouslyOverrideCss: css`
 			input,
 			button {
-				color: ${base.colors.blue[200]};
-				border: ${base.sizing.size1Rem} solid ${base.colors.blue[600]};
+				color: ${base.light.colors.blue[200]};
+				border: ${base.sizing.size1Rem} solid ${base.light.colors.blue[600]};
 			}
 		`,
 	},

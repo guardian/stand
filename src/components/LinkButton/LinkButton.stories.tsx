@@ -89,16 +89,16 @@ export const CustomTheme = {
 		theme: {
 			primary: {
 				shared: {
-					backgroundColor: base.colors.coolPurple[200],
-					color: base.colors.coolPurple[900],
-					border: `2px solid ${base.colors.coolPurple[700]}`,
+					backgroundColor: base.light.colors.coolPurple[200],
+					color: base.light.colors.coolPurple[900],
+					border: `2px solid ${base.light.colors.coolPurple[700]}`,
 					hover: {
-						backgroundColor: base.colors.coolPurple[300],
-						border: `2px solid ${base.colors.coolPurple[700]}`,
+						backgroundColor: base.light.colors.coolPurple[300],
+						border: `2px solid ${base.light.colors.coolPurple[700]}`,
 					},
 					active: {
-						backgroundColor: base.colors.coolPurple[400],
-						border: `2px solid ${base.colors.coolPurple[700]}`,
+						backgroundColor: base.light.colors.coolPurple[400],
+						border: `2px solid ${base.light.colors.coolPurple[700]}`,
 					},
 				},
 			},

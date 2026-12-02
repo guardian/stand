@@ -107,7 +107,7 @@ export const CustomTheme = {
 		theme: {
 			picker: {
 				shared: {
-					border: `0.0625rem solid ${base.colors.coolPurple[500]}`,
+					border: `0.0625rem solid ${base.light.colors.coolPurple[500]}`,
 					borderRadius: '0.5rem',
 				},
 			},
@@ -121,7 +121,7 @@ export const DangerouslyOverrideCss = {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
 		dangerouslyOverrideCss: css`
-			border: 0.125rem solid ${base.colors.red[500]};
+			border: 0.125rem solid ${base.light.colors.red[500]};
 			border-radius: 0.5rem;
 		`,
 	},

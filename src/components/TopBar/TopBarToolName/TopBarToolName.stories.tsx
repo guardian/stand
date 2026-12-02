@@ -65,8 +65,8 @@ export const CustomTheme = {
 			letter: 'S',
 			theme: {
 				color: {
-					background: base.colors.coolPurple[700],
-					text: base.colors.orange[300],
+					background: base.light.colors.coolPurple[700],
+					text: base.light.colors.orange[300],
 				},
 				typography: semantic.typography.bodyItalicLg,
 			},
@@ -88,9 +88,9 @@ export const DangerouslyOverrideCss = {
 			letter: 'S',
 		},
 		dangerouslyOverrideCss: css`
-			border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
-			background-color: ${base.colors.orange[700]};
-			color: ${base.colors.warmPurple[300]};
+			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+			background-color: ${base.light.colors.orange[700]};
+			color: ${base.light.colors.warmPurple[300]};
 			border-radius: ${base.radius.corner4Px};
 		`,
 	},

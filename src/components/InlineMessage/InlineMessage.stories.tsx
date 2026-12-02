@@ -70,7 +70,7 @@ export const CustomTheme = {
 		level: 'error',
 		theme: {
 			error: {
-				color: base.colors.orange[400],
+				color: base.light.colors.orange[400],
 			},
 		},
 	},
@@ -81,7 +81,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Message with CSS overrides',
 		level: 'success',
 		dangerouslyOverrideCss: css`
-			background-color: ${base.colors.green[50]};
+			background-color: ${base.light.colors.green[50]};
 			padding: 16px;
 			border-radius: 4px;
 		`,
