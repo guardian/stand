@@ -83,8 +83,8 @@ export const CustomTheme = {
 		children: 'Additional help text can be provided here',
 		theme: {
 			information: {
-				color: base.colors.orange[400],
-				borderColor: base.colors.orange[500],
+				color: base.light.colors.orange[400],
+				borderColor: base.light.colors.orange[500],
 			},
 		},
 	},
@@ -97,7 +97,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Additional help text can be provided here',
 		dangerouslyOverrideCss: css`
 			padding: ${base.spacing['6Rem']};
-			background-color: ${base.colors.red[900]};
+			background-color: ${base.light.colors.red[900]};
 		`,
 	},
 };

@@ -52,7 +52,7 @@ export const DangerouslyOverrideCss = {
 		href: 'https://www.theguardian.com',
 		dangerouslyOverrideCss: css`
 			text-decoration: none;
-			color: ${base.colors.orange[400]};
+			color: ${base.light.colors.orange[400]};
 		`,
 	},
 } satisfies Story;

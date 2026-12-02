@@ -102,7 +102,7 @@ export const WithDifferentBackgroundColor = {
 		size: 'md',
 		theme: {
 			shared: {
-				backgroundColor: base.colors.magenta[900],
+				backgroundColor: base.light.colors.magenta[900],
 			},
 		},
 	},
@@ -223,10 +223,10 @@ export const SelectableWithColor = {
 		description: 'Unavailable',
 		dangerouslyOverrideCss: css`
 			&[data-selected] {
-				background-color: ${base.colors.magenta[900]};
+				background-color: ${base.light.colors.magenta[900]};
 			}
 			&[data-hovered][data-selected] {
-				background-color: ${base.colors.magenta[700]};
+				background-color: ${base.light.colors.magenta[700]};
 			}
 		`,
 	},
@@ -310,10 +310,10 @@ export const MultiSelectTileSelectedWithColor = {
 		description: 'Selected with a custom background',
 		dangerouslyOverrideCss: css`
 			&[data-selected] {
-				background-color: ${base.colors.magenta[900]};
+				background-color: ${base.light.colors.magenta[900]};
 			}
 			&[data-hovered][data-selected] {
-				background-color: ${base.colors.magenta[700]};
+				background-color: ${base.light.colors.magenta[700]};
 			}
 		`,
 	},

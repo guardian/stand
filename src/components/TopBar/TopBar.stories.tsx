@@ -137,7 +137,7 @@ export const CustomTheme = {
 	render: () => (
 		<TopBar
 			theme={{
-				backgroundColor: base.colors.cyan[200],
+				backgroundColor: base.light.colors.cyan[200],
 				borderTop: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
 				borderRight: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
 				borderBottom: `${semantic.sizing.border.default} solid ${semantic.colors.border.weak}`,
@@ -146,11 +146,11 @@ export const CustomTheme = {
 				collapsedNavMenu: {
 					button: {
 						color: semantic.colors.text.strongerInverse,
-						active: { backgroundColor: base.colors.cyan[100] },
-						hovered: { backgroundColor: base.colors.cyan[100] },
+						active: { backgroundColor: base.light.colors.cyan[100] },
+						hovered: { backgroundColor: base.light.colors.cyan[100] },
 					},
 					popover: {
-						backgroundColor: base.colors.cyan[200],
+						backgroundColor: base.light.colors.cyan[200],
 					},
 				},
 				toolName: {
@@ -160,7 +160,7 @@ export const CustomTheme = {
 					shared: {
 						menuOpen: {
 							selected: {
-								backgroundColor: base.colors.cyan[100],
+								backgroundColor: base.light.colors.cyan[100],
 							},
 						},
 					},
@@ -180,8 +180,8 @@ export const CustomTheme = {
 					letter: 'D',
 					theme: {
 						color: {
-							background: base.colors.cyan[100],
-							text: base.colors.cyan[900],
+							background: base.light.colors.cyan[100],
+							text: base.light.colors.cyan[900],
 						},
 					},
 				}}
@@ -207,7 +207,7 @@ export const DangerouslyOverrideCss = {
 	render: () => (
 		<TopBar
 			dangerouslyOverrideCss={css`
-				border: 4px solid ${base.colors.cyan['300']};
+				border: 4px solid ${base.light.colors.cyan['300']};
 			`}
 		>
 			<TopBarToolName name="DangerouslyOverrideCss" favicon={{ letter: 'C' }} />

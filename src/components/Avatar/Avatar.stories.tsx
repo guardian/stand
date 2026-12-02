@@ -80,8 +80,8 @@ export const CustomTheme = {
 			shared: {
 				color: {
 					blue: {
-						background: base.colors.blue[100],
-						text: base.colors.neutral[900],
+						background: base.light.colors.blue[100],
+						text: base.light.colors.neutral[900],
 					},
 				},
 			},
@@ -99,7 +99,7 @@ export const DangerouslyOverrideCss = {
 		size: 'md',
 		color: 'red',
 		dangerouslyOverrideCss: css`
-			border: ${base.sizing.size2Rem} solid ${base.colors.red[500]};
+			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
 			margin: ${base.spacing['8Rem']};
 		`,
 	},
