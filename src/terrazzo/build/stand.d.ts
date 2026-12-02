@@ -1390,6 +1390,44 @@ export const component: {
 		gap: string;
 		width: string;
 	};
+	byline: {
+		backgroundColor: string;
+		borderColor: string;
+		borderStyle: string;
+		borderWidth: string;
+		chip: {
+			borderColor: string;
+			borderRadius: string;
+			borderStyle: string;
+			borderWidth: string;
+			color: string;
+			paddingX: string;
+			paddingY: string;
+			selectedBorderColor: string;
+			taggedBackgroundColor: string;
+			untaggedColor: string;
+		};
+		color: string;
+		dropdown: {
+			backgroundColor: string;
+			borderColor: string;
+			borderStyle: string;
+			borderWidth: string;
+			li: {
+				borderBottomColor: string;
+				borderBottomStyle: string;
+				borderBottomWidth: string;
+				color: string;
+				selectedBackgroundColor: string;
+				selectedColor: string;
+			};
+			maxHeight: string;
+		};
+		invisiblesColor: string;
+		lineHeight: string;
+		placeholderColor: string;
+		readonlyBackgroundColor: string;
+	};
 	checkbox: {
 		group: {
 			md: {
@@ -1461,6 +1499,9 @@ export const component: {
 					};
 					svg: {
 						fill: string;
+					};
+					unselected: {
+						backgroundColor: string;
 					};
 				};
 			};
@@ -1756,6 +1797,23 @@ export const component: {
 			padding: string;
 		};
 	};
+	htmlPreviewLoader: {
+		gap: string;
+		loadingIcon: {
+			color: string;
+			size: string;
+		};
+		paddingBottom: string;
+		paddingLeft: string;
+		paddingRight: string;
+		paddingTop: string;
+		shared: {
+			color: {
+				background: string;
+				text: string;
+			};
+		};
+	};
 	icon: {
 		lg: {
 			size: string;
@@ -1798,6 +1856,33 @@ export const component: {
 		success: {
 			color: string;
 		};
+	};
+	intendedAudienceSignifier: {
+		alignItems: string;
+		borderColor: string;
+		borderRadius: string;
+		borderStyle: string;
+		borderWidth: string;
+		boxSizing: string;
+		chevron: {
+			fill: string;
+			size: string;
+		};
+		color: string;
+		display: string;
+		flexDirection: string;
+		gap: string;
+		justifyContent: string;
+		paddingX: string;
+		paddingY: string;
+		svg: {
+			height: string;
+			width: string;
+		};
+		typography: {
+			lineHeight: string;
+		};
+		width: string;
 	};
 	layout: {
 		layout: {
@@ -2057,6 +2142,193 @@ export const component: {
 			width: string;
 		};
 	};
+	numberInput: {
+		md: {
+			buttonWidth: string;
+			dividerHeight: string;
+			height: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		shared: {
+			backgroundColor: string;
+			border: string;
+			borderRadius: string;
+			button: {
+				color: string;
+				hovered: {
+					backgroundColor: string;
+				};
+				pressed: {
+					backgroundColor: string;
+				};
+			};
+			color: string;
+			disabled: {
+				border: string;
+				color: string;
+				dividerColor: string;
+			};
+			divider: {
+				color: string;
+				width: string;
+			};
+			error: {
+				border: string;
+			};
+			focused: {
+				offset: string;
+				outline: string;
+			};
+			marginTop: string;
+			maxWidth: string;
+			paddingInline: string;
+			placeholderColor: string;
+		};
+		sm: {
+			buttonWidth: string;
+			dividerHeight: string;
+			height: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+	};
+	pagination: {
+		ellipsis: {
+			color: string;
+			minWidth: string;
+		};
+		item: {
+			active: {
+				backgroundColor: string;
+			};
+			backgroundColor: string;
+			borderColor: string;
+			borderRadius: string;
+			borderStyle: string;
+			borderWidth: string;
+			color: string;
+			current: {
+				backgroundColor: string;
+				borderColor: string;
+				color: string;
+				typography: {
+					font: {
+						fontFamily: string;
+						fontSize: string;
+						fontStyle: string;
+						fontWeight: string;
+						letterSpacing: string;
+						lineHeight: string;
+					};
+					fontWidth: string;
+					letterSpacing: string;
+				};
+			};
+			cursor: string;
+			disabled: {
+				backgroundColor: string;
+				borderColor: string;
+				color: string;
+				cursor: string;
+			};
+			focusVisible: {
+				outlineColor: string;
+				outlineOffset: string;
+				outlineWidth: string;
+			};
+			height: string;
+			hover: {
+				backgroundColor: string;
+				borderColor: string;
+			};
+			minWidth: string;
+			paddingX: string;
+			paddingY: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		shared: {
+			alignItems: string;
+			display: string;
+			gap: string;
+			margin: string;
+			padding: string;
+		};
+		summary: {
+			color: string;
+			marginLeft: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+	};
+	pickerIframeModal: {
+		headerContents: {
+			alignItems: string;
+			display: string;
+			justifyContent: string;
+		};
+		iframe: {
+			backgroundColor: string;
+			height: string;
+			margin: {
+				bottom: string;
+				left: string;
+				right: string;
+				top: string;
+			};
+			maxHeight: string;
+			width: string;
+		};
+		iframeContainer: {
+			padding: {
+				bottom: string;
+				left: string;
+				right: string;
+				top: string;
+			};
+		};
+	};
 	radioGroup: {
 		md: {
 			gap: string;
@@ -2197,6 +2469,59 @@ export const component: {
 				};
 				fontWidth: string;
 				letterSpacing: string;
+			};
+		};
+	};
+	segmentedControl: {
+		group: {
+			backgroundColor: string;
+			borderRadius: string;
+		};
+		item: {
+			shared: {
+				borderColor: string;
+				borderWidth: string;
+				color: string;
+				focusVisible: {
+					outlineColor: string;
+					outlineOffset: string;
+					outlineWidth: string;
+				};
+				hover: {
+					backgroundColor: string;
+				};
+				lineHeight: string;
+				pressed: {
+					backgroundColor: string;
+				};
+				selected: {
+					backgroundColor: string;
+					borderColor: string;
+					color: string;
+					hover: {
+						backgroundColor: string;
+					};
+					pressed: {
+						backgroundColor: string;
+					};
+				};
+			};
+			sm: {
+				height: string;
+				paddingInline: string;
+				separatorInset: string;
+				typography: {
+					font: {
+						fontFamily: string;
+						fontSize: string;
+						fontStyle: string;
+						fontWeight: string;
+						letterSpacing: string;
+						lineHeight: string;
+					};
+					fontWidth: string;
+					letterSpacing: string;
+				};
 			};
 		};
 	};
@@ -2347,6 +2672,75 @@ export const component: {
 			};
 		};
 	};
+	table: {
+		cell: {
+			paddingBlock: string;
+			paddingInline: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		columnHeader: {
+			minHeight: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		compactLabel: {
+			color: string;
+			gap: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		header: {
+			backgroundColor: string;
+			border: string;
+		};
+		row: {
+			backgroundColor: string;
+			border: string;
+			focusVisible: {
+				outline: string;
+				outlineOffset: string;
+			};
+			hoverBackgroundColor: string;
+		};
+		table: {
+			backgroundColor: string;
+			border: string;
+			borderRadius: string;
+			color: string;
+			width: string;
+		};
+	};
 	tabs: {
 		tab: {
 			md: {
@@ -2420,6 +2814,79 @@ export const component: {
 					};
 				};
 			};
+		};
+	};
+	tagPicker: {
+		offlineSection: {
+			gap: string;
+			justifyContent: string;
+		};
+		search: {
+			width: string;
+		};
+		select: {
+			flexBasis: string;
+		};
+		shared: {
+			gap: string;
+			width: string;
+		};
+	};
+	tagTable: {
+		addButton: {
+			backgroundColor: string;
+			backgroundHoverColor: string;
+			color: string;
+			fontSize: string;
+			fontWeight: string;
+			paddingX: string;
+			paddingY: string;
+		};
+		cell: {
+			borderBetweenCells: {
+				borderColor: string;
+				borderStyle: string;
+				borderWidth: string;
+			};
+			firstCellPaddingLeft: string;
+			paddingX: string;
+			paddingY: string;
+		};
+		header: {
+			backgroundColor: string;
+			gap: string;
+			paddingBottom: string;
+			paddingLeft: string;
+			paddingRight: string;
+			paddingTop: string;
+		};
+		heading: {
+			fontSize: string;
+			fontWeight: string;
+		};
+		row: {
+			backgroundColor: string;
+			backgroundHoverColor: string;
+			borderBottom: {
+				borderColor: string;
+				borderStyle: string;
+				borderWidth: string;
+			};
+			firstRowBackgroundColor: string;
+			firstRowBackgroundHoverColor: string;
+			height: string;
+		};
+		subHeading: {
+			fontSize: string;
+			fontWeight: string;
+		};
+		typeBadge: {
+			backgroundColor: string;
+			color: string;
+			fontSize: string;
+			fontWeight: string;
+			paddingX: string;
+			paddingY: string;
 		};
 	};
 	templateComponent: {
@@ -2564,6 +3031,103 @@ export const component: {
 		};
 		row: {
 			gap: string;
+		};
+	};
+	tile: {
+		md: {
+			gap: string;
+			minHeight: string;
+			paddingX: string;
+			paddingY: string;
+			width: string;
+		};
+		shared: {
+			arrowColor: string;
+			backgroundColor: string;
+			borderColor: string;
+			borderRadius: string;
+			borderStyle: string;
+			borderWidth: string;
+			color: string;
+			descriptionColor: string;
+			disabled: {
+				backgroundColor: string;
+				borderColor: string;
+				color: string;
+			};
+			focusVisible: {
+				outline: string;
+				outlineOffset: string;
+			};
+			gap: string;
+			hover: {
+				backgroundColor: string;
+				borderColor: string;
+			};
+			maxWidth: string;
+			pressed: {
+				backgroundColor: string;
+				borderColor: string;
+			};
+			selectableTile: {
+				shared: {
+					backgroundColor: string;
+					focusVisible: {
+						backgroundColor: string;
+					};
+					hover: {
+						backgroundColor: string;
+					};
+					pressed: {
+						backgroundColor: string;
+					};
+					selected: {
+						backgroundColor: string;
+						focusVisible: {
+							backgroundColor: string;
+						};
+						hover: {
+							backgroundColor: string;
+						};
+						pressed: {
+							backgroundColor: string;
+						};
+					};
+				};
+			};
+			tileArrow: {
+				shared: {
+					color: string;
+					disabled: {
+						color: string;
+					};
+					flexShrink: string;
+				};
+			};
+			tileIcon: {
+				shared: {
+					color: string;
+					disabled: {
+						color: string;
+					};
+					flexShrink: string;
+					marginRight: string;
+				};
+			};
+		};
+		sm: {
+			gap: string;
+			minHeight: string;
+			paddingX: string;
+			paddingY: string;
+			width: string;
+		};
+		xs: {
+			gap: string;
+			minHeight: string;
+			paddingX: string;
+			paddingY: string;
+			width: string;
 		};
 	};
 	toast: {
@@ -2999,13 +3563,41 @@ export const component: {
 			color: string;
 		};
 	};
+	userMenu: {
+		container: {
+			backgroundColor: string;
+			paddingX: string;
+			paddingY: string;
+			width: string;
+		};
+		heading: {
+			fontSize: string;
+			fontWeight: string;
+			paddingBottom: string;
+			paddingLeft: string;
+			paddingRight: string;
+			paddingTop: string;
+			textAlign: string;
+		};
+		label: {
+			fontSize: string;
+			fontWeight: string;
+			paddingBottom: string;
+			paddingLeft: string;
+			paddingRight: string;
+			paddingTop: string;
+			textAlign: string;
+		};
+		toggleButton: {
+			baseBackgroundColor: string;
+			baseBorderColor: string;
+			disabledBackgroundColor: string;
+			gap: string;
+			selectedBorderColor: string;
+		};
+	};
 };
 export const semantic: {
-	breakpoints: {
-		lg: string;
-		md: string;
-		sm: string;
-	};
 	colors: {
 		bg: {
 			accentStrong: string;

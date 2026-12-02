@@ -1601,6 +1601,50 @@ export const component = {
 		gap: 'var(--component-button-group-gap)',
 		width: 'var(--component-button-group-width)',
 	},
+	byline: {
+		backgroundColor: 'var(--component-byline-background-color)',
+		borderColor: 'var(--component-byline-border-color)',
+		borderStyle: 'var(--component-byline-border-style)',
+		borderWidth: 'var(--component-byline-border-width)',
+		chip: {
+			borderColor: 'var(--component-byline-chip-border-color)',
+			borderRadius: 'var(--component-byline-chip-border-radius)',
+			borderStyle: 'var(--component-byline-chip-border-style)',
+			borderWidth: 'var(--component-byline-chip-border-width)',
+			color: 'var(--component-byline-chip-color)',
+			paddingX: 'var(--component-byline-chip-padding-x)',
+			paddingY: 'var(--component-byline-chip-padding-y)',
+			selectedBorderColor: 'var(--component-byline-chip-selected-border-color)',
+			taggedBackgroundColor:
+				'var(--component-byline-chip-tagged-background-color)',
+			untaggedColor: 'var(--component-byline-chip-untagged-color)',
+		},
+		color: 'var(--component-byline-color)',
+		dropdown: {
+			backgroundColor: 'var(--component-byline-dropdown-background-color)',
+			borderColor: 'var(--component-byline-dropdown-border-color)',
+			borderStyle: 'var(--component-byline-dropdown-border-style)',
+			borderWidth: 'var(--component-byline-dropdown-border-width)',
+			li: {
+				borderBottomColor:
+					'var(--component-byline-dropdown-li-border-bottom-color)',
+				borderBottomStyle:
+					'var(--component-byline-dropdown-li-border-bottom-style)',
+				borderBottomWidth:
+					'var(--component-byline-dropdown-li-border-bottom-width)',
+				color: 'var(--component-byline-dropdown-li-color)',
+				selectedBackgroundColor:
+					'var(--component-byline-dropdown-li-selected-background-color)',
+				selectedColor: 'var(--component-byline-dropdown-li-selected-color)',
+			},
+			maxHeight: 'var(--component-byline-dropdown-max-height)',
+		},
+		invisiblesColor: 'var(--component-byline-invisibles-color)',
+		lineHeight: 'var(--component-byline-line-height)',
+		placeholderColor: 'var(--component-byline-placeholder-color)',
+		readonlyBackgroundColor:
+			'var(--component-byline-readonly-background-color)',
+	},
 	checkbox: {
 		group: {
 			md: {
@@ -1692,6 +1736,10 @@ export const component = {
 					},
 					svg: {
 						fill: 'var(--component-checkbox-input-shared-indicator-svg-fill)',
+					},
+					unselected: {
+						backgroundColor:
+							'var(--component-checkbox-input-shared-indicator-unselected-background-color)',
 					},
 				},
 			},
@@ -2071,6 +2119,24 @@ export const component = {
 			padding: 'var(--component-grid-sm-padding)',
 		},
 	},
+	htmlPreviewLoader: {
+		gap: 'var(--component-html-preview-loader-gap)',
+		loadingIcon: {
+			color: 'var(--component-html-preview-loader-loading-icon-color)',
+			size: 'var(--component-html-preview-loader-loading-icon-size)',
+		},
+		paddingBottom: 'var(--component-html-preview-loader-padding-bottom)',
+		paddingLeft: 'var(--component-html-preview-loader-padding-left)',
+		paddingRight: 'var(--component-html-preview-loader-padding-right)',
+		paddingTop: 'var(--component-html-preview-loader-padding-top)',
+		shared: {
+			color: {
+				background:
+					'var(--component-html-preview-loader-shared-color-background)',
+				text: 'var(--component-html-preview-loader-shared-color-text)',
+			},
+		},
+	},
 	icon: {
 		lg: {
 			size: 'var(--component-icon-lg-size)',
@@ -2121,6 +2187,36 @@ export const component = {
 		success: {
 			color: 'var(--component-inline-message-success-color)',
 		},
+	},
+	intendedAudienceSignifier: {
+		alignItems: 'var(--component-intended-audience-signifier-align-items)',
+		borderColor: 'var(--component-intended-audience-signifier-border-color)',
+		borderRadius: 'var(--component-intended-audience-signifier-border-radius)',
+		borderStyle: 'var(--component-intended-audience-signifier-border-style)',
+		borderWidth: 'var(--component-intended-audience-signifier-border-width)',
+		boxSizing: 'var(--component-intended-audience-signifier-box-sizing)',
+		chevron: {
+			fill: 'var(--component-intended-audience-signifier-chevron-fill)',
+			size: 'var(--component-intended-audience-signifier-chevron-size)',
+		},
+		color: 'var(--component-intended-audience-signifier-color)',
+		display: 'var(--component-intended-audience-signifier-display)',
+		flexDirection:
+			'var(--component-intended-audience-signifier-flex-direction)',
+		gap: 'var(--component-intended-audience-signifier-gap)',
+		justifyContent:
+			'var(--component-intended-audience-signifier-justify-content)',
+		paddingX: 'var(--component-intended-audience-signifier-padding-x)',
+		paddingY: 'var(--component-intended-audience-signifier-padding-y)',
+		svg: {
+			height: 'var(--component-intended-audience-signifier-svg-height)',
+			width: 'var(--component-intended-audience-signifier-svg-width)',
+		},
+		typography: {
+			lineHeight:
+				'var(--component-intended-audience-signifier-typography-line-height)',
+		},
+		width: 'var(--component-intended-audience-signifier-width)',
 	},
 	layout: {
 		layout: {
@@ -2432,6 +2528,245 @@ export const component = {
 			width: 'var(--component-modal-overlay-width)',
 		},
 	},
+	numberInput: {
+		md: {
+			buttonWidth: 'var(--component-number-input-md-button-width)',
+			dividerHeight: 'var(--component-number-input-md-divider-height)',
+			height: 'var(--component-number-input-md-height)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-number-input-md-typography-font-font-family)',
+					fontSize:
+						'var(--component-number-input-md-typography-font-font-size)',
+					fontStyle:
+						'var(--component-number-input-md-typography-font-font-style)',
+					fontWeight:
+						'var(--component-number-input-md-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-number-input-md-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-number-input-md-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-number-input-md-typography-font-width)',
+				letterSpacing:
+					'var(--component-number-input-md-typography-letter-spacing)',
+			},
+		},
+		shared: {
+			backgroundColor: 'var(--component-number-input-shared-background-color)',
+			border: 'var(--component-number-input-shared-border)',
+			borderRadius: 'var(--component-number-input-shared-border-radius)',
+			button: {
+				color: 'var(--component-number-input-shared-button-color)',
+				hovered: {
+					backgroundColor:
+						'var(--component-number-input-shared-button-hovered-background-color)',
+				},
+				pressed: {
+					backgroundColor:
+						'var(--component-number-input-shared-button-pressed-background-color)',
+				},
+			},
+			color: 'var(--component-number-input-shared-color)',
+			disabled: {
+				border: 'var(--component-number-input-shared-disabled-border)',
+				color: 'var(--component-number-input-shared-disabled-color)',
+				dividerColor:
+					'var(--component-number-input-shared-disabled-divider-color)',
+			},
+			divider: {
+				color: 'var(--component-number-input-shared-divider-color)',
+				width: 'var(--component-number-input-shared-divider-width)',
+			},
+			error: {
+				border: 'var(--component-number-input-shared-error-border)',
+			},
+			focused: {
+				offset: 'var(--component-number-input-shared-focused-offset)',
+				outline: 'var(--component-number-input-shared-focused-outline)',
+			},
+			marginTop: 'var(--component-number-input-shared-margin-top)',
+			maxWidth: 'var(--component-number-input-shared-max-width)',
+			paddingInline: 'var(--component-number-input-shared-padding-inline)',
+			placeholderColor:
+				'var(--component-number-input-shared-placeholder-color)',
+		},
+		sm: {
+			buttonWidth: 'var(--component-number-input-sm-button-width)',
+			dividerHeight: 'var(--component-number-input-sm-divider-height)',
+			height: 'var(--component-number-input-sm-height)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-number-input-sm-typography-font-font-family)',
+					fontSize:
+						'var(--component-number-input-sm-typography-font-font-size)',
+					fontStyle:
+						'var(--component-number-input-sm-typography-font-font-style)',
+					fontWeight:
+						'var(--component-number-input-sm-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-number-input-sm-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-number-input-sm-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-number-input-sm-typography-font-width)',
+				letterSpacing:
+					'var(--component-number-input-sm-typography-letter-spacing)',
+			},
+		},
+	},
+	pagination: {
+		ellipsis: {
+			color: 'var(--component-pagination-ellipsis-color)',
+			minWidth: 'var(--component-pagination-ellipsis-min-width)',
+		},
+		item: {
+			active: {
+				backgroundColor:
+					'var(--component-pagination-item-active-background-color)',
+			},
+			backgroundColor: 'var(--component-pagination-item-background-color)',
+			borderColor: 'var(--component-pagination-item-border-color)',
+			borderRadius: 'var(--component-pagination-item-border-radius)',
+			borderStyle: 'var(--component-pagination-item-border-style)',
+			borderWidth: 'var(--component-pagination-item-border-width)',
+			color: 'var(--component-pagination-item-color)',
+			current: {
+				backgroundColor:
+					'var(--component-pagination-item-current-background-color)',
+				borderColor: 'var(--component-pagination-item-current-border-color)',
+				color: 'var(--component-pagination-item-current-color)',
+				typography: {
+					font: {
+						fontFamily:
+							'var(--component-pagination-item-current-typography-font-font-family)',
+						fontSize:
+							'var(--component-pagination-item-current-typography-font-font-size)',
+						fontStyle:
+							'var(--component-pagination-item-current-typography-font-font-style)',
+						fontWeight:
+							'var(--component-pagination-item-current-typography-font-font-weight)',
+						letterSpacing:
+							'var(--component-pagination-item-current-typography-font-letter-spacing)',
+						lineHeight:
+							'var(--component-pagination-item-current-typography-font-line-height)',
+					},
+					fontWidth:
+						'var(--component-pagination-item-current-typography-font-width)',
+					letterSpacing:
+						'var(--component-pagination-item-current-typography-letter-spacing)',
+				},
+			},
+			cursor: 'var(--component-pagination-item-cursor)',
+			disabled: {
+				backgroundColor:
+					'var(--component-pagination-item-disabled-background-color)',
+				borderColor: 'var(--component-pagination-item-disabled-border-color)',
+				color: 'var(--component-pagination-item-disabled-color)',
+				cursor: 'var(--component-pagination-item-disabled-cursor)',
+			},
+			focusVisible: {
+				outlineColor:
+					'var(--component-pagination-item-focus-visible-outline-color)',
+				outlineOffset:
+					'var(--component-pagination-item-focus-visible-outline-offset)',
+				outlineWidth:
+					'var(--component-pagination-item-focus-visible-outline-width)',
+			},
+			height: 'var(--component-pagination-item-height)',
+			hover: {
+				backgroundColor:
+					'var(--component-pagination-item-hover-background-color)',
+				borderColor: 'var(--component-pagination-item-hover-border-color)',
+			},
+			minWidth: 'var(--component-pagination-item-min-width)',
+			paddingX: 'var(--component-pagination-item-padding-x)',
+			paddingY: 'var(--component-pagination-item-padding-y)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-pagination-item-typography-font-font-family)',
+					fontSize:
+						'var(--component-pagination-item-typography-font-font-size)',
+					fontStyle:
+						'var(--component-pagination-item-typography-font-font-style)',
+					fontWeight:
+						'var(--component-pagination-item-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-pagination-item-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-pagination-item-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-pagination-item-typography-font-width)',
+				letterSpacing:
+					'var(--component-pagination-item-typography-letter-spacing)',
+			},
+		},
+		shared: {
+			alignItems: 'var(--component-pagination-shared-align-items)',
+			display: 'var(--component-pagination-shared-display)',
+			gap: 'var(--component-pagination-shared-gap)',
+			margin: 'var(--component-pagination-shared-margin)',
+			padding: 'var(--component-pagination-shared-padding)',
+		},
+		summary: {
+			color: 'var(--component-pagination-summary-color)',
+			marginLeft: 'var(--component-pagination-summary-margin-left)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-pagination-summary-typography-font-font-family)',
+					fontSize:
+						'var(--component-pagination-summary-typography-font-font-size)',
+					fontStyle:
+						'var(--component-pagination-summary-typography-font-font-style)',
+					fontWeight:
+						'var(--component-pagination-summary-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-pagination-summary-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-pagination-summary-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-pagination-summary-typography-font-width)',
+				letterSpacing:
+					'var(--component-pagination-summary-typography-letter-spacing)',
+			},
+		},
+	},
+	pickerIframeModal: {
+		headerContents: {
+			alignItems:
+				'var(--component-picker-iframe-modal-header-contents-align-items)',
+			display: 'var(--component-picker-iframe-modal-header-contents-display)',
+			justifyContent:
+				'var(--component-picker-iframe-modal-header-contents-justify-content)',
+		},
+		iframe: {
+			backgroundColor:
+				'var(--component-picker-iframe-modal-iframe-background-color)',
+			height: 'var(--component-picker-iframe-modal-iframe-height)',
+			margin: {
+				bottom: 'var(--component-picker-iframe-modal-iframe-margin-bottom)',
+				left: 'var(--component-picker-iframe-modal-iframe-margin-left)',
+				right: 'var(--component-picker-iframe-modal-iframe-margin-right)',
+				top: 'var(--component-picker-iframe-modal-iframe-margin-top)',
+			},
+			maxHeight: 'var(--component-picker-iframe-modal-iframe-max-height)',
+			width: 'var(--component-picker-iframe-modal-iframe-width)',
+		},
+		iframeContainer: {
+			padding: {
+				bottom:
+					'var(--component-picker-iframe-modal-iframe-container-padding-bottom)',
+				left: 'var(--component-picker-iframe-modal-iframe-container-padding-left)',
+				right:
+					'var(--component-picker-iframe-modal-iframe-container-padding-right)',
+				top: 'var(--component-picker-iframe-modal-iframe-container-padding-top)',
+			},
+		},
+	},
 	radioGroup: {
 		md: {
 			gap: 'var(--component-radio-group-md-gap)',
@@ -2612,6 +2947,83 @@ export const component = {
 				fontWidth: 'var(--component-search-input-sm-typography-font-width)',
 				letterSpacing:
 					'var(--component-search-input-sm-typography-letter-spacing)',
+			},
+		},
+	},
+	segmentedControl: {
+		group: {
+			backgroundColor:
+				'var(--component-segmented-control-group-background-color)',
+			borderRadius: 'var(--component-segmented-control-group-border-radius)',
+		},
+		item: {
+			shared: {
+				borderColor:
+					'var(--component-segmented-control-item-shared-border-color)',
+				borderWidth:
+					'var(--component-segmented-control-item-shared-border-width)',
+				color: 'var(--component-segmented-control-item-shared-color)',
+				focusVisible: {
+					outlineColor:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-color)',
+					outlineOffset:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-offset)',
+					outlineWidth:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-width)',
+				},
+				hover: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-hover-background-color)',
+				},
+				lineHeight:
+					'var(--component-segmented-control-item-shared-line-height)',
+				pressed: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-pressed-background-color)',
+				},
+				selected: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-selected-background-color)',
+					borderColor:
+						'var(--component-segmented-control-item-shared-selected-border-color)',
+					color:
+						'var(--component-segmented-control-item-shared-selected-color)',
+					hover: {
+						backgroundColor:
+							'var(--component-segmented-control-item-shared-selected-hover-background-color)',
+					},
+					pressed: {
+						backgroundColor:
+							'var(--component-segmented-control-item-shared-selected-pressed-background-color)',
+					},
+				},
+			},
+			sm: {
+				height: 'var(--component-segmented-control-item-sm-height)',
+				paddingInline:
+					'var(--component-segmented-control-item-sm-padding-inline)',
+				separatorInset:
+					'var(--component-segmented-control-item-sm-separator-inset)',
+				typography: {
+					font: {
+						fontFamily:
+							'var(--component-segmented-control-item-sm-typography-font-font-family)',
+						fontSize:
+							'var(--component-segmented-control-item-sm-typography-font-font-size)',
+						fontStyle:
+							'var(--component-segmented-control-item-sm-typography-font-font-style)',
+						fontWeight:
+							'var(--component-segmented-control-item-sm-typography-font-font-weight)',
+						letterSpacing:
+							'var(--component-segmented-control-item-sm-typography-font-letter-spacing)',
+						lineHeight:
+							'var(--component-segmented-control-item-sm-typography-font-line-height)',
+					},
+					fontWidth:
+						'var(--component-segmented-control-item-sm-typography-font-width)',
+					letterSpacing:
+						'var(--component-segmented-control-item-sm-typography-letter-spacing)',
+				},
 			},
 		},
 	},
@@ -2799,6 +3211,91 @@ export const component = {
 			},
 		},
 	},
+	table: {
+		cell: {
+			paddingBlock: 'var(--component-table-cell-padding-block)',
+			paddingInline: 'var(--component-table-cell-padding-inline)',
+			typography: {
+				font: {
+					fontFamily: 'var(--component-table-cell-typography-font-font-family)',
+					fontSize: 'var(--component-table-cell-typography-font-font-size)',
+					fontStyle: 'var(--component-table-cell-typography-font-font-style)',
+					fontWeight: 'var(--component-table-cell-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-table-cell-typography-font-letter-spacing)',
+					lineHeight: 'var(--component-table-cell-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-table-cell-typography-font-width)',
+				letterSpacing: 'var(--component-table-cell-typography-letter-spacing)',
+			},
+		},
+		columnHeader: {
+			minHeight: 'var(--component-table-column-header-min-height)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-table-column-header-typography-font-font-family)',
+					fontSize:
+						'var(--component-table-column-header-typography-font-font-size)',
+					fontStyle:
+						'var(--component-table-column-header-typography-font-font-style)',
+					fontWeight:
+						'var(--component-table-column-header-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-table-column-header-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-table-column-header-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-table-column-header-typography-font-width)',
+				letterSpacing:
+					'var(--component-table-column-header-typography-letter-spacing)',
+			},
+		},
+		compactLabel: {
+			color: 'var(--component-table-compact-label-color)',
+			gap: 'var(--component-table-compact-label-gap)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-table-compact-label-typography-font-font-family)',
+					fontSize:
+						'var(--component-table-compact-label-typography-font-font-size)',
+					fontStyle:
+						'var(--component-table-compact-label-typography-font-font-style)',
+					fontWeight:
+						'var(--component-table-compact-label-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-table-compact-label-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-table-compact-label-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-table-compact-label-typography-font-width)',
+				letterSpacing:
+					'var(--component-table-compact-label-typography-letter-spacing)',
+			},
+		},
+		header: {
+			backgroundColor: 'var(--component-table-header-background-color)',
+			border: 'var(--component-table-header-border)',
+		},
+		row: {
+			backgroundColor: 'var(--component-table-row-background-color)',
+			border: 'var(--component-table-row-border)',
+			focusVisible: {
+				outline: 'var(--component-table-row-focus-visible-outline)',
+				outlineOffset:
+					'var(--component-table-row-focus-visible-outline-offset)',
+			},
+			hoverBackgroundColor: 'var(--component-table-row-hover-background-color)',
+		},
+		table: {
+			backgroundColor: 'var(--component-table-table-background-color)',
+			border: 'var(--component-table-table-border)',
+			borderRadius: 'var(--component-table-table-border-radius)',
+			color: 'var(--component-table-table-color)',
+			width: 'var(--component-table-table-width)',
+		},
+	},
 	tabs: {
 		tab: {
 			md: {
@@ -2889,6 +3386,91 @@ export const component = {
 					},
 				},
 			},
+		},
+	},
+	tagPicker: {
+		offlineSection: {
+			gap: 'var(--component-tag-picker-offline-section-gap)',
+			justifyContent:
+				'var(--component-tag-picker-offline-section-justify-content)',
+		},
+		search: {
+			width: 'var(--component-tag-picker-search-width)',
+		},
+		select: {
+			flexBasis: 'var(--component-tag-picker-select-flex-basis)',
+		},
+		shared: {
+			gap: 'var(--component-tag-picker-shared-gap)',
+			width: 'var(--component-tag-picker-shared-width)',
+		},
+	},
+	tagTable: {
+		addButton: {
+			backgroundColor: 'var(--component-tag-table-add-button-background-color)',
+			backgroundHoverColor:
+				'var(--component-tag-table-add-button-background-hover-color)',
+			color: 'var(--component-tag-table-add-button-color)',
+			fontSize: 'var(--component-tag-table-add-button-font-size)',
+			fontWeight: 'var(--component-tag-table-add-button-font-weight)',
+			paddingX: 'var(--component-tag-table-add-button-padding-x)',
+			paddingY: 'var(--component-tag-table-add-button-padding-y)',
+		},
+		cell: {
+			borderBetweenCells: {
+				borderColor:
+					'var(--component-tag-table-cell-border-between-cells-border-color)',
+				borderStyle:
+					'var(--component-tag-table-cell-border-between-cells-border-style)',
+				borderWidth:
+					'var(--component-tag-table-cell-border-between-cells-border-width)',
+			},
+			firstCellPaddingLeft:
+				'var(--component-tag-table-cell-first-cell-padding-left)',
+			paddingX: 'var(--component-tag-table-cell-padding-x)',
+			paddingY: 'var(--component-tag-table-cell-padding-y)',
+		},
+		header: {
+			backgroundColor: 'var(--component-tag-table-header-background-color)',
+			gap: 'var(--component-tag-table-header-gap)',
+			paddingBottom: 'var(--component-tag-table-header-padding-bottom)',
+			paddingLeft: 'var(--component-tag-table-header-padding-left)',
+			paddingRight: 'var(--component-tag-table-header-padding-right)',
+			paddingTop: 'var(--component-tag-table-header-padding-top)',
+		},
+		heading: {
+			fontSize: 'var(--component-tag-table-heading-font-size)',
+			fontWeight: 'var(--component-tag-table-heading-font-weight)',
+		},
+		row: {
+			backgroundColor: 'var(--component-tag-table-row-background-color)',
+			backgroundHoverColor:
+				'var(--component-tag-table-row-background-hover-color)',
+			borderBottom: {
+				borderColor:
+					'var(--component-tag-table-row-border-bottom-border-color)',
+				borderStyle:
+					'var(--component-tag-table-row-border-bottom-border-style)',
+				borderWidth:
+					'var(--component-tag-table-row-border-bottom-border-width)',
+			},
+			firstRowBackgroundColor:
+				'var(--component-tag-table-row-first-row-background-color)',
+			firstRowBackgroundHoverColor:
+				'var(--component-tag-table-row-first-row-background-hover-color)',
+			height: 'var(--component-tag-table-row-height)',
+		},
+		subHeading: {
+			fontSize: 'var(--component-tag-table-sub-heading-font-size)',
+			fontWeight: 'var(--component-tag-table-sub-heading-font-weight)',
+		},
+		typeBadge: {
+			backgroundColor: 'var(--component-tag-table-type-badge-background-color)',
+			color: 'var(--component-tag-table-type-badge-color)',
+			fontSize: 'var(--component-tag-table-type-badge-font-size)',
+			fontWeight: 'var(--component-tag-table-type-badge-font-weight)',
+			paddingX: 'var(--component-tag-table-type-badge-padding-x)',
+			paddingY: 'var(--component-tag-table-type-badge-padding-y)',
 		},
 	},
 	templateComponent: {
@@ -3065,6 +3647,119 @@ export const component = {
 		},
 		row: {
 			gap: 'var(--component-text-list-input-row-gap)',
+		},
+	},
+	tile: {
+		md: {
+			gap: 'var(--component-tile-md-gap)',
+			minHeight: 'var(--component-tile-md-min-height)',
+			paddingX: 'var(--component-tile-md-padding-x)',
+			paddingY: 'var(--component-tile-md-padding-y)',
+			width: 'var(--component-tile-md-width)',
+		},
+		shared: {
+			arrowColor: 'var(--component-tile-shared-arrow-color)',
+			backgroundColor: 'var(--component-tile-shared-background-color)',
+			borderColor: 'var(--component-tile-shared-border-color)',
+			borderRadius: 'var(--component-tile-shared-border-radius)',
+			borderStyle: 'var(--component-tile-shared-border-style)',
+			borderWidth: 'var(--component-tile-shared-border-width)',
+			color: 'var(--component-tile-shared-color)',
+			descriptionColor: 'var(--component-tile-shared-description-color)',
+			disabled: {
+				backgroundColor:
+					'var(--component-tile-shared-disabled-background-color)',
+				borderColor: 'var(--component-tile-shared-disabled-border-color)',
+				color: 'var(--component-tile-shared-disabled-color)',
+			},
+			focusVisible: {
+				outline: 'var(--component-tile-shared-focus-visible-outline)',
+				outlineOffset:
+					'var(--component-tile-shared-focus-visible-outline-offset)',
+			},
+			gap: 'var(--component-tile-shared-gap)',
+			hover: {
+				backgroundColor: 'var(--component-tile-shared-hover-background-color)',
+				borderColor: 'var(--component-tile-shared-hover-border-color)',
+			},
+			maxWidth: 'var(--component-tile-shared-max-width)',
+			pressed: {
+				backgroundColor:
+					'var(--component-tile-shared-pressed-background-color)',
+				borderColor: 'var(--component-tile-shared-pressed-border-color)',
+			},
+			selectableTile: {
+				shared: {
+					backgroundColor:
+						'var(--component-tile-shared-selectable-tile-shared-background-color)',
+					focusVisible: {
+						backgroundColor:
+							'var(--component-tile-shared-selectable-tile-shared-focus-visible-background-color)',
+					},
+					hover: {
+						backgroundColor:
+							'var(--component-tile-shared-selectable-tile-shared-hover-background-color)',
+					},
+					pressed: {
+						backgroundColor:
+							'var(--component-tile-shared-selectable-tile-shared-pressed-background-color)',
+					},
+					selected: {
+						backgroundColor:
+							'var(--component-tile-shared-selectable-tile-shared-selected-background-color)',
+						focusVisible: {
+							backgroundColor:
+								'var(--component-tile-shared-selectable-tile-shared-selected-focus-visible-background-color)',
+						},
+						hover: {
+							backgroundColor:
+								'var(--component-tile-shared-selectable-tile-shared-selected-hover-background-color)',
+						},
+						pressed: {
+							backgroundColor:
+								'var(--component-tile-shared-selectable-tile-shared-selected-pressed-background-color)',
+						},
+					},
+				},
+			},
+			tileArrow: {
+				shared: {
+					color: 'var(--component-tile-shared-tile-arrow-shared-color)',
+					disabled: {
+						color:
+							'var(--component-tile-shared-tile-arrow-shared-disabled-color)',
+					},
+					flexShrink:
+						'var(--component-tile-shared-tile-arrow-shared-flex-shrink)',
+				},
+			},
+			tileIcon: {
+				shared: {
+					color: 'var(--component-tile-shared-tile-icon-shared-color)',
+					disabled: {
+						color:
+							'var(--component-tile-shared-tile-icon-shared-disabled-color)',
+					},
+					flexShrink:
+						'var(--component-tile-shared-tile-icon-shared-flex-shrink)',
+					marginRight:
+						'var(--component-tile-shared-tile-icon-shared-margin-right)',
+				},
+			},
+		},
+		sm: {
+			gap: 'var(--component-tile-sm-gap)',
+			minHeight: 'var(--component-tile-sm-min-height)',
+			paddingX: 'var(--component-tile-sm-padding-x)',
+			paddingY: 'var(--component-tile-sm-padding-y)',
+			width: 'var(--component-tile-sm-width)',
+		},
+		xs: {
+			gap: 'var(--component-tile-xs-gap)',
+			minHeight: 'var(--component-tile-xs-min-height)',
+			paddingX: 'var(--component-tile-xs-padding-x)',
+			paddingY: 'var(--component-tile-xs-padding-y)',
+			width: 'var(--component-tile-xs-width)',
 		},
 	},
 	toast: {
@@ -3618,13 +4313,45 @@ export const component = {
 			color: 'var(--component-user-feedback-summary-warning-color)',
 		},
 	},
+	userMenu: {
+		container: {
+			backgroundColor: 'var(--component-user-menu-container-background-color)',
+			paddingX: 'var(--component-user-menu-container-padding-x)',
+			paddingY: 'var(--component-user-menu-container-padding-y)',
+			width: 'var(--component-user-menu-container-width)',
+		},
+		heading: {
+			fontSize: 'var(--component-user-menu-heading-font-size)',
+			fontWeight: 'var(--component-user-menu-heading-font-weight)',
+			paddingBottom: 'var(--component-user-menu-heading-padding-bottom)',
+			paddingLeft: 'var(--component-user-menu-heading-padding-left)',
+			paddingRight: 'var(--component-user-menu-heading-padding-right)',
+			paddingTop: 'var(--component-user-menu-heading-padding-top)',
+			textAlign: 'var(--component-user-menu-heading-text-align)',
+		},
+		label: {
+			fontSize: 'var(--component-user-menu-label-font-size)',
+			fontWeight: 'var(--component-user-menu-label-font-weight)',
+			paddingBottom: 'var(--component-user-menu-label-padding-bottom)',
+			paddingLeft: 'var(--component-user-menu-label-padding-left)',
+			paddingRight: 'var(--component-user-menu-label-padding-right)',
+			paddingTop: 'var(--component-user-menu-label-padding-top)',
+			textAlign: 'var(--component-user-menu-label-text-align)',
+		},
+		toggleButton: {
+			baseBackgroundColor:
+				'var(--component-user-menu-toggle-button-base-background-color)',
+			baseBorderColor:
+				'var(--component-user-menu-toggle-button-base-border-color)',
+			disabledBackgroundColor:
+				'var(--component-user-menu-toggle-button-disabled-background-color)',
+			gap: 'var(--component-user-menu-toggle-button-gap)',
+			selectedBorderColor:
+				'var(--component-user-menu-toggle-button-selected-border-color)',
+		},
+	},
 };
 export const semantic = {
-	breakpoints: {
-		lg: 'var(--semantic-breakpoints-lg)',
-		md: 'var(--semantic-breakpoints-md)',
-		sm: 'var(--semantic-breakpoints-sm)',
-	},
 	colors: {
 		bg: {
 			accentStrong: 'var(--semantic-colors-bg-accent-strong)',

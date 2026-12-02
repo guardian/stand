@@ -4,7 +4,7 @@
 			"container": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"paddingX": {
 					"$type": "dimension",
@@ -106,15 +106,15 @@
 			"toggleButton": {
 				"baseBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.800}"
+					"$value": "{base.light.colors.neutral.800}"
 				},
 				"baseBorderColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"disabledBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"gap": {
 					"$type": "dimension",
@@ -122,7 +122,7 @@
 				},
 				"selectedBorderColor": {
 					"$type": "color",
-					"$value": "{base.colors.blue.200}"
+					"$value": "{base.light.colors.blue.200}"
 				}
 			}
 		}

@@ -6,7 +6,9 @@ describe('colour palettes', () => {
 	it('renders base colour variables as swatches and omits transparent', () => {
 		const markup = renderToStaticMarkup(BasePalette.render());
 
-		expect(markup).toContain('background-color:var(--base-light-colors-blue-500)');
+		expect(markup).toContain(
+			'background-color:var(--base-light-colors-blue-500)',
+		);
 		expect(markup).toContain('<strong>500</strong>');
 		expect(markup).toContain('var(--base-light-colors-blue-500)');
 		expect(markup).not.toContain('var(--base-light-colors-transparent)');
