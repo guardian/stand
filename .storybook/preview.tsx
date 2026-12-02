@@ -79,12 +79,12 @@ const preview: Preview = {
 		}
 	},
 	decorators: [
-		// Wrap all stories with Stand provider and apply global styles
+		// Apply default colour theme and mode to all stories
 		(Story, context) => (
-			<div data-stand-theme="blue" data-stand-mode="light">
+			<span data-stand-theme="blue" data-stand-mode="light">
 				<Global styles={[Fonts, globalStyles]} />
 				<Story />
-			</div>
+			</span>
 		)
 	],
 };
