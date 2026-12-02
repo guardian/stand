@@ -12,7 +12,6 @@ import '../src/terrazzo/build/stand.css';
 import { semantic } from '../src/terrazzo/build/stand';
 import { convertTypographyToEmotionStringStyle } from '../src/utils';
 import '../src/util/reset.css';
-import { GlobalResetStyles } from '../src/utils';
 
 const Fonts = css`
     @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
@@ -83,7 +82,7 @@ const preview: Preview = {
 		// Wrap all stories with Stand provider and apply global styles
 		(Story, context) => (
 			<div data-stand-theme="blue" data-stand-mode="light">
-				<Global styles={[Fonts, globalStyles, GlobalResetStyles]} />
+				<Global styles={[Fonts, globalStyles]} />
 				<Story />
 			</div>
 		)
