@@ -13,9 +13,7 @@ const Palette = ({ colors }: { colors: Record<number, string> }) => (
 				<ColorItem
 					key={category}
 					title={category}
-					colors={
-						typeof shades === 'string' ? { [category]: shades } : shades
-					}
+					colors={typeof shades === 'string' ? { [category]: shades } : shades}
 				/>
 			);
 		})}
@@ -24,14 +22,16 @@ const Palette = ({ colors }: { colors: Record<number, string> }) => (
 
 export const BasePalette = {
 	render: () => (
-		<div css={css`
-			display: flex;
-			flex-direction: column;
-			gap: ${semantic.spacing.stackMd};
-			h3 {
-				${convertTypographyToEmotionStringStyle(semantic.typography.headingMd)};
-			}
-		`}>
+		<div
+			css={css`
+				display: flex;
+				flex-direction: column;
+				gap: ${semantic.spacing.stackMd};
+				h3 {
+					${convertTypographyToEmotionStringStyle(semantic.typography.headingMd)};
+				}
+			`}
+		>
 			<h3>Light palette</h3>
 			<Palette colors={base.light.colors} />
 			<h3>Dark palette</h3>

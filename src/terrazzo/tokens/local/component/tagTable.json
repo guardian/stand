@@ -44,7 +44,7 @@
 				"borderBetweenCells": {
 					"borderColor": {
 						"$type": "color",
-						"$value": "{base.colors.neutral.900}"
+						"$value": "{base.light.colors.neutral.900}"
 					},
 					"borderStyle": {
 						"$type": "strokeStyle",
@@ -83,7 +83,7 @@
 			"header": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"gap": {
 					"$type": "dimension",
@@ -134,16 +134,16 @@
 			"row": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.800}"
+					"$value": "{base.light.colors.neutral.800}"
 				},
 				"backgroundHoverColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.850}"
+					"$value": "{base.light.colors.neutral.850}"
 				},
 				"borderBottom": {
 					"borderColor": {
 						"$type": "color",
-						"$value": "{base.colors.neutral.900}"
+						"$value": "{base.light.colors.neutral.900}"
 					},
 					"borderStyle": {
 						"$type": "strokeStyle",
@@ -159,11 +159,11 @@
 				},
 				"firstRowBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.green.700}"
+					"$value": "{base.light.colors.green.700}"
 				},
 				"firstRowBackgroundHoverColor": {
 					"$type": "color",
-					"$value": "{base.colors.green.600}"
+					"$value": "{base.light.colors.green.600}"
 				},
 				"height": {
 					"$type": "dimension",
@@ -186,7 +186,7 @@
 			"typeBadge": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.900}"
+					"$value": "{base.light.colors.neutral.900}"
 				},
 				"color": {
 					"$type": "color",
