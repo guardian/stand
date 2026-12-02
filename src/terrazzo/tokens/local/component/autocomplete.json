@@ -4,7 +4,7 @@
 			"icon": {
 				"color": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.600}"
+					"$value": "{semantic.colors.icon.weakInverse}"
 				},
 				"paddingX": {
 					"$type": "dimension",

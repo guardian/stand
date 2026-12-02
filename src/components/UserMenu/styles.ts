@@ -10,6 +10,7 @@ export const userMenuStyles = (
 	const { container } = mergeDeep(component.userMenu, partialTheme);
 
 	return css`
+		color: ${container.color};
 		background-color: ${container.backgroundColor};
 		display: flex;
 		flex-direction: column;
