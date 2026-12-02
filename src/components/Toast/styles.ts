@@ -30,7 +30,7 @@ export const toastStyles = (
 	grid-template-columns: ${
 		hasLeadingVisual ? 'auto minmax(0, 1fr) auto' : 'minmax(0, 1fr) auto'
 	};
-	align-items: ${theme.shared.alignItems};
+	align-items: start;
 	gap: ${theme.shared.gap};
 	width: ${theme.shared.width};
 	max-width: ${theme.shared.maxWidth};
