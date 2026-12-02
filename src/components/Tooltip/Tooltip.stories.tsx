@@ -64,8 +64,8 @@ export const CustomTheme = {
 	args: {
 		theme: {
 			shared: {
-				color: base.colors.orange[900],
-				backgroundColor: base.colors.orange[50],
+				color: base.light.colors.orange[900],
+				backgroundColor: base.light.colors.orange[50],
 			},
 			tooltip: {
 				borderRadius: semantic.radius.cornerMd,

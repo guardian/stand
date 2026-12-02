@@ -185,40 +185,40 @@ export const CustomTheme = {
 		const theme: DeepPartial<typeof component.menu> = {
 			menu: {
 				shared: {
-					border: `${base.sizing.size8Px} solid ${base.colors.orange[900]}`,
-					backgroundColor: base.colors.orange[50],
+					border: `${base.sizing.size8Px} solid ${base.light.colors.orange[900]}`,
+					backgroundColor: base.light.colors.orange[50],
 				},
 			},
 			menuItem: {
 				shared: {
 					hover: {
-						backgroundColor: base.colors.orange[100],
+						backgroundColor: base.light.colors.orange[100],
 					},
 					label: {
-						color: base.colors.orange[900],
+						color: base.light.colors.orange[900],
 					},
 					aside: {
-						color: base.colors.orange[700],
+						color: base.light.colors.orange[700],
 					},
 					icon: {
-						color: base.colors.orange[900],
+						color: base.light.colors.orange[900],
 					},
 					description: {
-						color: base.colors.orange[700],
+						color: base.light.colors.orange[700],
 					},
 				},
 			},
 			menuSection: {
 				header: {
 					shared: {
-						backgroundColor: base.colors.orange[50],
-						color: base.colors.orange[900],
+						backgroundColor: base.light.colors.orange[50],
+						color: base.light.colors.orange[900],
 					},
 				},
 			},
 			menuSeparator: {
 				shared: {
-					backgroundColor: base.colors.orange[200],
+					backgroundColor: base.light.colors.orange[200],
 				},
 			},
 			menuPopover: {
@@ -296,7 +296,7 @@ export const DangerouslyOverrideCss = {
 		`;
 
 		const menuSeparatorStyles = css`
-			filter: drop-shadow(0 1px 0 ${base.colors.blue[500]});
+			filter: drop-shadow(0 1px 0 ${base.light.colors.blue[500]});
 		`;
 
 		return (

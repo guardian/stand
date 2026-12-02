@@ -130,11 +130,11 @@ export const CustomTheme = {
 				theme={{
 					shared: {
 						radio: {
-							color: base.colors.warmPurple[300],
+							color: base.light.colors.warmPurple[300],
 						},
 
 						indicator: {
-							border: `2px dashed ${base.colors.warmPurple[100]}`,
+							border: `2px dashed ${base.light.colors.warmPurple[100]}`,
 						},
 					},
 				}}
@@ -157,8 +157,8 @@ export const DangerouslyOverrideCss = {
 				description="Optional contextual help text"
 				size="sm"
 				dangerouslyOverrideCss={css`
-					border: 2px solid ${base.colors.coolPurple[700]};
-					background-color: ${base.colors.coolPurple[900]};
+					border: 2px solid ${base.light.colors.coolPurple[700]};
+					background-color: ${base.light.colors.coolPurple[900]};
 				`}
 			>
 				<Radio value="Test">Option 1</Radio>

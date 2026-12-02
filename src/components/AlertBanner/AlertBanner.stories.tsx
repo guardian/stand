@@ -181,11 +181,11 @@ export const CustomTheme = {
 		children: 'Unable to save changes.',
 		theme: {
 			error: {
-				backgroundColor: base.colors.red[100],
+				backgroundColor: base.light.colors.red[100],
 			},
 			shared: {
 				content: {
-					color: base.colors.red[700],
+					color: base.light.colors.red[700],
 				},
 			},
 		},

@@ -47,7 +47,7 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 			 */
 			css({
 				skipBuild: true,
-				exclude: ['semantic.colors.**', 'theme.**'],
+				exclude: ['theme.**'],
 			}),
 			cssInJs({
 				filename: 'stand.js',

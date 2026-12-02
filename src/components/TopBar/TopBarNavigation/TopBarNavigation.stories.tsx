@@ -139,8 +139,8 @@ export const CustomTheme = {
 		isSelected: true,
 		theme: {
 			selected: {
-				color: base.colors.blue[200],
-				borderBottom: `1px solid ${base.colors.coolPurple[700]}`,
+				color: base.light.colors.blue[200],
+				borderBottom: `1px solid ${base.light.colors.coolPurple[700]}`,
 			},
 		},
 	},

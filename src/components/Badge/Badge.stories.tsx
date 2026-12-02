@@ -115,8 +115,8 @@ const customThemeParams = {
 		green: {
 			weight: {
 				strong: {
-					background: base.colors.coolPurple[200],
-					color: base.colors.coolPurple[900],
+					background: base.light.colors.coolPurple[200],
+					color: base.light.colors.coolPurple[900],
 				},
 			},
 		},
