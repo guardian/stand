@@ -2157,6 +2157,12 @@
 								"$type": "text",
 								"$value": "none"
 							}
+						},
+						"unselected": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.fill.weak}"
+							}
 						}
 					}
 				},

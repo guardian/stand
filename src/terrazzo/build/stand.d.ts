@@ -1329,6 +1329,9 @@ export const component: {
 					svg: {
 						fill: string;
 					};
+					unselected: {
+						backgroundColor: string;
+					};
 				};
 			};
 			sm: {
@@ -1966,6 +1969,77 @@ export const component: {
 			width: string;
 		};
 	};
+	numberInput: {
+		md: {
+			buttonWidth: string;
+			dividerHeight: string;
+			height: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+		shared: {
+			backgroundColor: string;
+			border: string;
+			borderRadius: string;
+			button: {
+				color: string;
+				hovered: {
+					backgroundColor: string;
+				};
+				pressed: {
+					backgroundColor: string;
+				};
+			};
+			color: string;
+			disabled: {
+				border: string;
+				color: string;
+				dividerColor: string;
+			};
+			divider: {
+				color: string;
+				width: string;
+			};
+			error: {
+				border: string;
+			};
+			focused: {
+				offset: string;
+				outline: string;
+			};
+			marginTop: string;
+			maxWidth: string;
+			paddingInline: string;
+			placeholderColor: string;
+		};
+		sm: {
+			buttonWidth: string;
+			dividerHeight: string;
+			height: string;
+			typography: {
+				font: {
+					fontFamily: string;
+					fontSize: string;
+					fontStyle: string;
+					fontWeight: string;
+					letterSpacing: string;
+					lineHeight: string;
+				};
+				fontWidth: string;
+				letterSpacing: string;
+			};
+		};
+	};
 	pagination: {
 		ellipsis: {
 			color: string;
@@ -2222,6 +2296,59 @@ export const component: {
 				};
 				fontWidth: string;
 				letterSpacing: string;
+			};
+		};
+	};
+	segmentedControl: {
+		group: {
+			backgroundColor: string;
+			borderRadius: string;
+		};
+		item: {
+			shared: {
+				borderColor: string;
+				borderWidth: string;
+				color: string;
+				focusVisible: {
+					outlineColor: string;
+					outlineOffset: string;
+					outlineWidth: string;
+				};
+				hover: {
+					backgroundColor: string;
+				};
+				lineHeight: string;
+				pressed: {
+					backgroundColor: string;
+				};
+				selected: {
+					backgroundColor: string;
+					borderColor: string;
+					color: string;
+					hover: {
+						backgroundColor: string;
+					};
+					pressed: {
+						backgroundColor: string;
+					};
+				};
+			};
+			sm: {
+				height: string;
+				paddingInline: string;
+				separatorInset: string;
+				typography: {
+					font: {
+						fontFamily: string;
+						fontSize: string;
+						fontStyle: string;
+						fontWeight: string;
+						letterSpacing: string;
+						lineHeight: string;
+					};
+					fontWidth: string;
+					letterSpacing: string;
+				};
 			};
 		};
 	};
