@@ -1566,6 +1566,10 @@ export const component = {
 					svg: {
 						fill: 'var(--component-checkbox-input-shared-indicator-svg-fill)',
 					},
+					unselected: {
+						backgroundColor:
+							'var(--component-checkbox-input-shared-indicator-unselected-background-color)',
+					},
 				},
 			},
 			sm: {
@@ -2351,6 +2355,95 @@ export const component = {
 			width: 'var(--component-modal-overlay-width)',
 		},
 	},
+	numberInput: {
+		md: {
+			buttonWidth: 'var(--component-number-input-md-button-width)',
+			dividerHeight: 'var(--component-number-input-md-divider-height)',
+			height: 'var(--component-number-input-md-height)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-number-input-md-typography-font-font-family)',
+					fontSize:
+						'var(--component-number-input-md-typography-font-font-size)',
+					fontStyle:
+						'var(--component-number-input-md-typography-font-font-style)',
+					fontWeight:
+						'var(--component-number-input-md-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-number-input-md-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-number-input-md-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-number-input-md-typography-font-width)',
+				letterSpacing:
+					'var(--component-number-input-md-typography-letter-spacing)',
+			},
+		},
+		shared: {
+			backgroundColor: 'var(--component-number-input-shared-background-color)',
+			border: 'var(--component-number-input-shared-border)',
+			borderRadius: 'var(--component-number-input-shared-border-radius)',
+			button: {
+				color: 'var(--component-number-input-shared-button-color)',
+				hovered: {
+					backgroundColor:
+						'var(--component-number-input-shared-button-hovered-background-color)',
+				},
+				pressed: {
+					backgroundColor:
+						'var(--component-number-input-shared-button-pressed-background-color)',
+				},
+			},
+			color: 'var(--component-number-input-shared-color)',
+			disabled: {
+				border: 'var(--component-number-input-shared-disabled-border)',
+				color: 'var(--component-number-input-shared-disabled-color)',
+				dividerColor:
+					'var(--component-number-input-shared-disabled-divider-color)',
+			},
+			divider: {
+				color: 'var(--component-number-input-shared-divider-color)',
+				width: 'var(--component-number-input-shared-divider-width)',
+			},
+			error: {
+				border: 'var(--component-number-input-shared-error-border)',
+			},
+			focused: {
+				offset: 'var(--component-number-input-shared-focused-offset)',
+				outline: 'var(--component-number-input-shared-focused-outline)',
+			},
+			marginTop: 'var(--component-number-input-shared-margin-top)',
+			maxWidth: 'var(--component-number-input-shared-max-width)',
+			paddingInline: 'var(--component-number-input-shared-padding-inline)',
+			placeholderColor:
+				'var(--component-number-input-shared-placeholder-color)',
+		},
+		sm: {
+			buttonWidth: 'var(--component-number-input-sm-button-width)',
+			dividerHeight: 'var(--component-number-input-sm-divider-height)',
+			height: 'var(--component-number-input-sm-height)',
+			typography: {
+				font: {
+					fontFamily:
+						'var(--component-number-input-sm-typography-font-font-family)',
+					fontSize:
+						'var(--component-number-input-sm-typography-font-font-size)',
+					fontStyle:
+						'var(--component-number-input-sm-typography-font-font-style)',
+					fontWeight:
+						'var(--component-number-input-sm-typography-font-font-weight)',
+					letterSpacing:
+						'var(--component-number-input-sm-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--component-number-input-sm-typography-font-line-height)',
+				},
+				fontWidth: 'var(--component-number-input-sm-typography-font-width)',
+				letterSpacing:
+					'var(--component-number-input-sm-typography-letter-spacing)',
+			},
+		},
+	},
 	pagination: {
 		ellipsis: {
 			color: 'var(--component-pagination-ellipsis-color)',
@@ -2681,6 +2774,83 @@ export const component = {
 				fontWidth: 'var(--component-search-input-sm-typography-font-width)',
 				letterSpacing:
 					'var(--component-search-input-sm-typography-letter-spacing)',
+			},
+		},
+	},
+	segmentedControl: {
+		group: {
+			backgroundColor:
+				'var(--component-segmented-control-group-background-color)',
+			borderRadius: 'var(--component-segmented-control-group-border-radius)',
+		},
+		item: {
+			shared: {
+				borderColor:
+					'var(--component-segmented-control-item-shared-border-color)',
+				borderWidth:
+					'var(--component-segmented-control-item-shared-border-width)',
+				color: 'var(--component-segmented-control-item-shared-color)',
+				focusVisible: {
+					outlineColor:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-color)',
+					outlineOffset:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-offset)',
+					outlineWidth:
+						'var(--component-segmented-control-item-shared-focus-visible-outline-width)',
+				},
+				hover: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-hover-background-color)',
+				},
+				lineHeight:
+					'var(--component-segmented-control-item-shared-line-height)',
+				pressed: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-pressed-background-color)',
+				},
+				selected: {
+					backgroundColor:
+						'var(--component-segmented-control-item-shared-selected-background-color)',
+					borderColor:
+						'var(--component-segmented-control-item-shared-selected-border-color)',
+					color:
+						'var(--component-segmented-control-item-shared-selected-color)',
+					hover: {
+						backgroundColor:
+							'var(--component-segmented-control-item-shared-selected-hover-background-color)',
+					},
+					pressed: {
+						backgroundColor:
+							'var(--component-segmented-control-item-shared-selected-pressed-background-color)',
+					},
+				},
+			},
+			sm: {
+				height: 'var(--component-segmented-control-item-sm-height)',
+				paddingInline:
+					'var(--component-segmented-control-item-sm-padding-inline)',
+				separatorInset:
+					'var(--component-segmented-control-item-sm-separator-inset)',
+				typography: {
+					font: {
+						fontFamily:
+							'var(--component-segmented-control-item-sm-typography-font-font-family)',
+						fontSize:
+							'var(--component-segmented-control-item-sm-typography-font-font-size)',
+						fontStyle:
+							'var(--component-segmented-control-item-sm-typography-font-font-style)',
+						fontWeight:
+							'var(--component-segmented-control-item-sm-typography-font-font-weight)',
+						letterSpacing:
+							'var(--component-segmented-control-item-sm-typography-font-letter-spacing)',
+						lineHeight:
+							'var(--component-segmented-control-item-sm-typography-font-line-height)',
+					},
+					fontWidth:
+						'var(--component-segmented-control-item-sm-typography-font-width)',
+					letterSpacing:
+						'var(--component-segmented-control-item-sm-typography-letter-spacing)',
+				},
 			},
 		},
 	},

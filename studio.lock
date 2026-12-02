@@ -3,34 +3,9 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-02T09:59:40Z"
-cli_version = "dev"
-
-[[exports]]
-  name = "stand"
-  project = "ef220361-80dc-4645-a671-0d38f9293c6b"
-  ref_type = "branch"
-  ref_name = "mm-next-remove-layout-tokens"
-  content_hash = "sha256:060d093f29c12044aa0c0935677b3e8e71223d40bd65d69b3b2af1b00efa6e60"
-  updated_at = "2026-10-28T08:59:52Z"
-
-  [[dependencies.files]]
-    path = "base/base.json"
-    hash = "sha256:cc4995fe57ddb802ad9b59654eef8462a558a96c31ddd278be7d3d738d1ecd69"
-    size = 49540
-    tokens = 0
-
-  [[dependencies.files]]
-    path = "component/component.json"
-    hash = "sha256:e55ae6811494a25ddcf34c727d265b0be4c4680879913788452a841ace6f5ff9"
-    size = 165040
-    tokens = 0
-
-  [[dependencies.files]]
-    path = "semantic/semantic.json"
-    hash = "sha256:c632fb51a06b391f8424f32fc170345dbe093c885a4d3b5cd082670438a15117"
-    size = 72310
-    tokens = 0
+generated_at = "2026-12-02T16:06:19Z"
+cli_version = "0.3.2"
+dependencies = []
 
 [[exports]]
   name = "stand"
@@ -38,8 +13,8 @@ cli_version = "dev"
   source_ref_type = "branch"
   source_ref_name = "main"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:1b2ad37684718be98cfe6e90c301b6632deaed9fca0261aa0fe5ff7b79780f38"
-  updated_at = "2026-12-02T09:59:40Z"
+  output_hash = "sha256:6aa88cf9a2d3fcb9875b9a3576f207d831cbdeb348e72d15bf06326a412f4c86"
+  updated_at = "2026-12-02T16:06:19Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -55,10 +30,10 @@ cli_version = "dev"
 
   [[exports.files]]
     path = "semantic/semantic.json"
-    hash = "sha256:c632fb51a06b391f8424f32fc170345dbe093c885a4d3b5cd082670438a15117"
-    size = 72310
+    hash = "sha256:d18eaf411839c05050329cced42502b794ac76044f5ed9d171ec4c332f75bdc0"
+    size = 71894
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:2f6208283377c3f2b2844fd7f3de34019f1373aca4412f256582b53b58e0c61d"
+  lockfile_hash = "sha256:82f3ca572bbdec82628d8fd4316eb41086e2d3d272ecaf4aa6765183c99a3d04"
   algorithm = "sha256"
