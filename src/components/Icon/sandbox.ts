@@ -52,7 +52,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-icon-font-color {
-  color: var(--base-colors-warm-purple-400);
+  color: var(--base-light-colors-warm-purple-400);
 }
 
 .stand-icon-svg > svg {
@@ -61,7 +61,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-icon-svg-color > svg {
-  fill: var(--base-colors-warm-purple-400);
+  fill: var(--base-light-colors-warm-purple-400);
 }
 
 `;

@@ -122,7 +122,7 @@ import type { IconProps, IconTheme } from '@guardian/stand/Icon';
 <Icon size="md" symbol="home"></Icon>
 
 /* Material Symbols with custom color */
-<Icon size="md" fill={base.colors.red[500]} symbol="home"></Icon>
+<Icon size="md" fill={base.light.colors.red[500]} symbol="home"></Icon>
 
 /* Standalone meaningful icon (use alt prop) */
 <Icon alt="Warning: High priority" symbol="warning"></Icon>
@@ -140,7 +140,7 @@ const CustomIcon = () => (
 	</svg>
 );
 
-<Icon size="lg" fill={base.colors.blue[500]} alt="Shield protection">
+<Icon size="lg" fill={base.light.colors.blue[500]} alt="Shield protection">
 	<CustomIcon />
 </Icon>
 ```
@@ -232,14 +232,14 @@ import { css } from '@emotion/react';
 
 const customStyles = css`
 	padding: ${base.spacing['4Rem']};
-	background-color: ${base.colors.yellow[400]};
+	background-color: ${base.light.colors.yellow[400]};
 	border-radius: ${semantic.sizing.border.extraWide};
 `;
 
 const Component = () => (
 	<Icon
 		size="lg"
-		fill={base.colors.neutral[900]}
+		fill={base.light.colors.neutral[900]}
 		dangerouslyOverrideCss={customStyles}
 	>
 		home

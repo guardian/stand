@@ -159,11 +159,11 @@ const customTheme: Partial<RadioGroupTheme> = {
 	// override tokens here
 	shared: {
 		radio: {
-			color: base.colors.warmPurple[300],
+			color: base.light.colors.warmPurple[300],
 		},
 
 		indicator: {
-			border: `2px dashed ${base.colors.warmPurple[100]}`,
+			border: `2px dashed ${base.light.colors.warmPurple[100]}`,
 		},
 	},
 };
@@ -195,8 +195,8 @@ import { base } from '@guardian/stand';
 
 const customStyles = css\`
 	// custom styles here
-	border: 2px solid ${base.colors.coolPurple[700]};
-	background-color: ${base.colors.coolPurple[900]};
+	border: 2px solid ${base.light.colors.coolPurple[700]};
+	background-color: ${base.light.colors.coolPurple[900]};
 \`;
 
 const Component = () =>

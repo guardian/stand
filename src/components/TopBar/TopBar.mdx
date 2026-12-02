@@ -182,7 +182,7 @@ import {
 import { base, semantic } from '@guardian/stand';
 
 const customTheme: Partial<TopBarTheme> = {
-	backgroundColor: base.colors.cyan[200],
+	backgroundColor: base.light.colors.cyan[200],
 	ToolName: {
 		color: semantic.colors.text.strongerInverse,
 	},
@@ -205,8 +205,8 @@ const Component = () => (
 				letter: 'D',
 				theme: {
 					color: {
-						background: base.colors.cyan[100],
-						text: base.colors.cyan[900],
+						background: base.light.colors.cyan[100],
+						text: base.light.colors.cyan[900],
 					},
 				},
 			}}
@@ -241,7 +241,7 @@ import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css\`
-	border: 4px solid ${base.colors.cyan['300']};
+	border: 4px solid ${base.light.colors.cyan['300']};
 \`;
 
 const Component = () =>

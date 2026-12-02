@@ -7,7 +7,7 @@ import PaletteStories, { BasePalette } from './Colors.stories.tsx';
 
 This palette shows the base colour tokens and their CSS-variable references. The stylesheet defines the underlying colour values.
 
-In most cases, you should not need to use the base colors directly, and should instead use the semantic color tokens provided by the design system.
+Each base colour has a light and dark variant. In most cases, you should not need to use the base colors directly, and should instead use the semantic color tokens provided by the design system. Semantic colour tokens will also automatically map to appropriate light or dark colours depending on the current colour mode.
 
 ## Example usage
 
@@ -17,13 +17,13 @@ import { base } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 const stringStyle = css`
-	color: ${base.colors.neutral[900]}; /* JS/TS usage */
-	background-color: var(--base-colors-blue-500); /* CSS usage */
+	color: ${base.light.colors.neutral[900]}; /* JS/TS usage */
+	background-color: var(--base-light-colors-blue-500); /* CSS usage */
 `;
 
 const objectStyle = {
-	color: base.colors.neutral[900] /* JS/TS usage */,
-	backgroundColor: 'var(--base-colors-blue-500)' /* CSS usage */,
+	color: base.light.colors.neutral[900] /* JS/TS usage */,
+	backgroundColor: 'var(--base-light-colors-blue-500)' /* CSS usage */,
 };
 ```
 
