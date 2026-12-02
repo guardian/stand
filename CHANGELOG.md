@@ -1,5 +1,11 @@
 # @guardian/stand
 
+## 2.2.1
+
+### Patch Changes
+
+- 8db5e56: Checkbox: Fix missing background color in unselected state
+
 ## 2.2.0
 
 ### Minor Changes
