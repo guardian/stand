@@ -71,6 +71,10 @@ export const componentCss = /* css */ `
   height: var(--component-checkbox-input-md-indicator-size);
 }
 
+.stand-checkbox-indicator:not(:checked):not(:indeterminate) {
+  background-color: var(--component-checkbox-input-shared-indicator-unselected-background-color);
+}
+
 .stand-checkbox.sm > .stand-checkbox-indicator {
   width: var(--component-checkbox-input-sm-indicator-size);
   height: var(--component-checkbox-input-sm-indicator-size);
@@ -145,6 +149,10 @@ sheet.replaceSync(\`
   .js-stand-checkbox.md > .js-stand-checkbox-indicator {
 	width: \${componentCheckbox.input.md.indicator.size};
 	height: \${componentCheckbox.input.md.indicator.size};
+  }
+
+  .js-stand-checkbox-indicator:not(:checked):not(:indeterminate) {
+	background-color: \${componentCheckbox.input.shared.indicator.unselected.backgroundColor};
   }
 
   .js-stand-checkbox.sm > .js-stand-checkbox-indicator {

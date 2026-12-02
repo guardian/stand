@@ -32,6 +32,7 @@ export const checkboxStyles = (
 			height: ${theme.input[size].indicator.size};
 			border: ${theme.input.shared.indicator.border};
 			border-radius: ${theme.input.shared.indicator.borderRadius};
+			background-color: ${theme.input.shared.indicator.unselected.backgroundColor};
 			display: ${theme.input.shared.indicator.display};
 			align-items: ${theme.input.shared.indicator.alignItems};
 			justify-content: ${theme.input.shared.indicator.justifyContent};

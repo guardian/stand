@@ -1,0 +1,166 @@
+{
+	"component": {
+		"autocomplete": {
+			"icon": {
+				"color": {
+					"$type": "color",
+					"$value": "{base.colors.neutral.600}"
+				},
+				"paddingX": {
+					"$type": "dimension",
+					"$value": {
+						"unit": "px",
+						"value": 4
+					}
+				},
+				"size": {
+					"$type": "dimension",
+					"$value": {
+						"unit": "px",
+						"value": 20
+					}
+				}
+			},
+			"input": {
+				"backgroundColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.fill.weak}"
+				},
+				"borderColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.border.stronger}"
+				},
+				"borderRadius": {
+					"$type": "dimension",
+					"$value": "{base.radius.corner4Rem}"
+				},
+				"borderStyle": {
+					"$type": "strokeStyle",
+					"$value": "solid"
+				},
+				"borderWidth": {
+					"$type": "dimension",
+					"$value": "{semantic.sizing.border.default}"
+				},
+				"color": {
+					"$type": "color",
+					"$value": "{semantic.colors.text.strong}"
+				},
+				"disabled": {
+					"backgroundColor": {
+						"$type": "color",
+						"$value": "{semantic.colors.fill.weak}"
+					},
+					"border": {
+						"$type": "border",
+						"$value": {
+							"color": "{semantic.colors.border.disabled}",
+							"style": "solid",
+							"width": "{semantic.sizing.border.default}"
+						}
+					},
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.disabled}"
+					},
+					"cursor": {
+						"$type": "text",
+						"$value": "not-allowed"
+					}
+				},
+				"focused": {
+					"outline": {
+						"$type": "border",
+						"$value": {
+							"color": "{semantic.colors.border.focused}",
+							"style": "solid",
+							"width": "{semantic.sizing.border.md}"
+						}
+					},
+					"outlineOffset": {
+						"$type": "dimension",
+						"$value": "{base.spacing.2Rem}"
+					}
+				},
+				"hover": {
+					"backgroundColor": {
+						"$type": "color",
+						"$value": "{semantic.colors.fill.weakHover}"
+					}
+				},
+				"padding": {
+					"$type": "dimension",
+					"$value": "{base.spacing.12Rem}"
+				}
+			},
+			"listbox": {
+				"backgroundColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.fill.weak}"
+				},
+				"borderColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.border.stronger}"
+				},
+				"borderStyle": {
+					"$type": "strokeStyle",
+					"$value": "solid"
+				},
+				"borderWidth": {
+					"$type": "dimension",
+					"$value": "{semantic.sizing.border.default}"
+				},
+				"item": {
+					"backgroundFocusedColor": {
+						"$type": "color",
+						"$value": "{semantic.colors.fill.neutralWeak}"
+					},
+					"backgroundHoverColor": {
+						"$type": "color",
+						"$value": "{semantic.colors.fill.neutralWeak}"
+					},
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					},
+					"colorFocused": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					},
+					"colorHover": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					},
+					"paddingX": {
+						"$type": "dimension",
+						"$value": {
+							"unit": "px",
+							"value": 12
+						}
+					},
+					"paddingY": {
+						"$type": "dimension",
+						"$value": {
+							"unit": "px",
+							"value": 8
+						}
+					}
+				},
+				"paddingX": {
+					"$type": "dimension",
+					"$value": {
+						"unit": "px",
+						"value": 0
+					}
+				},
+				"paddingY": {
+					"$type": "dimension",
+					"$value": {
+						"unit": "px",
+						"value": 8
+					}
+				}
+			}
+		}
+	}
+}
