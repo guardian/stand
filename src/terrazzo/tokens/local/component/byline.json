@@ -3,11 +3,11 @@
 		"byline": {
 			"backgroundColor": {
 				"$type": "color",
-				"$value": "{base.colors.neutral.900}"
+				"$value": "{base.light.colors.neutral.900}"
 			},
 			"borderColor": {
 				"$type": "color",
-				"$value": "{base.colors.neutral.0}"
+				"$value": "{base.light.colors.neutral.0}"
 			},
 			"borderStyle": {
 				"$type": "strokeStyle",
@@ -23,7 +23,7 @@
 			"chip": {
 				"borderColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"borderRadius": {
 					"$type": "dimension",
@@ -63,11 +63,11 @@
 				},
 				"selectedBorderColor": {
 					"$type": "color",
-					"$value": "{base.colors.blue.800}"
+					"$value": "{base.light.colors.blue.800}"
 				},
 				"taggedBackgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.700}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"untaggedColor": {
 					"$type": "color",
@@ -81,11 +81,11 @@
 			"dropdown": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.900}"
+					"$value": "{base.light.colors.neutral.900}"
 				},
 				"borderColor": {
 					"$type": "color",
-					"$value": "{base.colors.neutral.650}"
+					"$value": "{base.light.colors.neutral.650}"
 				},
 				"borderStyle": {
 					"$type": "strokeStyle",
@@ -101,7 +101,7 @@
 				"li": {
 					"borderBottomColor": {
 						"$type": "color",
-						"$value": "{base.colors.neutral.650}"
+						"$value": "{base.light.colors.neutral.650}"
 					},
 					"borderBottomStyle": {
 						"$type": "strokeStyle",
@@ -120,11 +120,11 @@
 					},
 					"selectedBackgroundColor": {
 						"$type": "color",
-						"$value": "{base.colors.teal.500}"
+						"$value": "{base.light.colors.teal.500}"
 					},
 					"selectedColor": {
 						"$type": "color",
-						"$value": "{base.colors.neutral.900}"
+						"$value": "{base.light.colors.neutral.900}"
 					}
 				},
 				"maxHeight": {
@@ -137,7 +137,7 @@
 			},
 			"invisiblesColor": {
 				"$type": "color",
-				"$value": "{base.colors.neutral.600}"
+				"$value": "{base.light.colors.neutral.600}"
 			},
 			"lineHeight": {
 				"$type": "number",
@@ -145,11 +145,11 @@
 			},
 			"placeholderColor": {
 				"$type": "color",
-				"$value": "{base.colors.neutral.400}"
+				"$value": "{base.light.colors.neutral.400}"
 			},
 			"readonlyBackgroundColor": {
 				"$type": "color",
-				"$value": "{base.colors.neutral.700}"
+				"$value": "{base.light.colors.neutral.700}"
 			}
 		}
 	}
