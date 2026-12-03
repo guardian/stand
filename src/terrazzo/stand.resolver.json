@@ -52,6 +52,13 @@
 				"dark": [{ "$ref": "./tokens/studio/mode/dark.json" }]
 			},
 			"default": "light"
+		},
+		"typography": {
+			"contexts": {
+				"normal": [{ "$ref": "./tokens/studio/typography/normal.json" }],
+				"compact": [{ "$ref": "./tokens/studio/typography/compact.json" }]
+			},
+			"default": "normal"
 		}
 	},
 	"resolutionOrder": [
@@ -66,6 +73,9 @@
 		},
 		{
 			"$ref": "#/modifiers/mode"
+		},
+		{
+			"$ref": "#/modifiers/typography"
 		},
 		{
 			"$ref": "#/sets/component"

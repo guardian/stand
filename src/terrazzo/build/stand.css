@@ -419,6 +419,787 @@
 	--semantic-spacing-stack-xl: var(--base-spacing-40-rem);
 	--semantic-spacing-stack-xs: var(--base-spacing-8-rem);
 	--semantic-spacing-stack-xxs: var(--base-spacing-4-rem);
+}
+
+[data-stand-theme='blue'] {
+	--theme-dark-color-50: var(--base-dark-colors-blue-50);
+	--theme-dark-color-100: var(--base-dark-colors-blue-100);
+	--theme-dark-color-200: var(--base-dark-colors-blue-200);
+	--theme-dark-color-300: var(--base-dark-colors-blue-300);
+	--theme-dark-color-400: var(--base-dark-colors-blue-400);
+	--theme-dark-color-500: var(--base-dark-colors-blue-500);
+	--theme-dark-color-600: var(--base-dark-colors-blue-600);
+	--theme-dark-color-700: var(--base-dark-colors-blue-700);
+	--theme-dark-color-800: var(--base-dark-colors-blue-800);
+	--theme-dark-color-900: var(--base-dark-colors-blue-900);
+	--theme-light-color-50: var(--base-light-colors-blue-50);
+	--theme-light-color-100: var(--base-light-colors-blue-100);
+	--theme-light-color-200: var(--base-light-colors-blue-200);
+	--theme-light-color-300: var(--base-light-colors-blue-300);
+	--theme-light-color-400: var(--base-light-colors-blue-400);
+	--theme-light-color-500: var(--base-light-colors-blue-500);
+	--theme-light-color-600: var(--base-light-colors-blue-600);
+	--theme-light-color-700: var(--base-light-colors-blue-700);
+	--theme-light-color-800: var(--base-light-colors-blue-800);
+	--theme-light-color-900: var(--base-light-colors-blue-900);
+	--theme-light-color-950: var(--base-light-colors-blue-950);
+}
+
+[data-stand-theme='coolPurple'] {
+	--theme-dark-color-50: var(--base-dark-colors-cool-purple-50);
+	--theme-dark-color-100: var(--base-dark-colors-cool-purple-100);
+	--theme-dark-color-200: var(--base-dark-colors-cool-purple-200);
+	--theme-dark-color-300: var(--base-dark-colors-cool-purple-300);
+	--theme-dark-color-400: var(--base-dark-colors-cool-purple-400);
+	--theme-dark-color-500: var(--base-dark-colors-cool-purple-500);
+	--theme-dark-color-600: var(--base-dark-colors-cool-purple-600);
+	--theme-dark-color-700: var(--base-dark-colors-cool-purple-700);
+	--theme-dark-color-800: var(--base-dark-colors-cool-purple-800);
+	--theme-dark-color-900: var(--base-dark-colors-cool-purple-900);
+	--theme-light-color-50: var(--base-light-colors-cool-purple-50);
+	--theme-light-color-100: var(--base-light-colors-cool-purple-100);
+	--theme-light-color-200: var(--base-light-colors-cool-purple-200);
+	--theme-light-color-300: var(--base-light-colors-cool-purple-300);
+	--theme-light-color-400: var(--base-light-colors-cool-purple-400);
+	--theme-light-color-500: var(--base-light-colors-cool-purple-500);
+	--theme-light-color-600: var(--base-light-colors-cool-purple-600);
+	--theme-light-color-700: var(--base-light-colors-cool-purple-700);
+	--theme-light-color-800: var(--base-light-colors-cool-purple-800);
+	--theme-light-color-900: var(--base-light-colors-cool-purple-900);
+	--theme-light-color-950: var(--base-light-colors-cool-purple-950);
+}
+
+[data-stand-theme='cyan'] {
+	--theme-dark-color-50: var(--base-dark-colors-cyan-50);
+	--theme-dark-color-100: var(--base-dark-colors-cyan-100);
+	--theme-dark-color-200: var(--base-dark-colors-cyan-200);
+	--theme-dark-color-300: var(--base-dark-colors-cyan-300);
+	--theme-dark-color-400: var(--base-dark-colors-cyan-400);
+	--theme-dark-color-500: var(--base-dark-colors-cyan-500);
+	--theme-dark-color-600: var(--base-dark-colors-cyan-600);
+	--theme-dark-color-700: var(--base-dark-colors-cyan-700);
+	--theme-dark-color-800: var(--base-dark-colors-cyan-800);
+	--theme-dark-color-900: var(--base-dark-colors-cyan-900);
+	--theme-light-color-50: var(--base-light-colors-cyan-50);
+	--theme-light-color-100: var(--base-light-colors-cyan-100);
+	--theme-light-color-200: var(--base-light-colors-cyan-200);
+	--theme-light-color-300: var(--base-light-colors-cyan-300);
+	--theme-light-color-400: var(--base-light-colors-cyan-400);
+	--theme-light-color-500: var(--base-light-colors-cyan-500);
+	--theme-light-color-600: var(--base-light-colors-cyan-600);
+	--theme-light-color-700: var(--base-light-colors-cyan-700);
+	--theme-light-color-800: var(--base-light-colors-cyan-800);
+	--theme-light-color-900: var(--base-light-colors-cyan-900);
+	--theme-light-color-950: var(--base-light-colors-cyan-950);
+}
+
+[data-stand-theme='magenta'] {
+	--theme-dark-color-50: var(--base-dark-colors-magenta-50);
+	--theme-dark-color-100: var(--base-dark-colors-magenta-100);
+	--theme-dark-color-200: var(--base-dark-colors-magenta-200);
+	--theme-dark-color-300: var(--base-dark-colors-magenta-300);
+	--theme-dark-color-400: var(--base-dark-colors-magenta-400);
+	--theme-dark-color-500: var(--base-dark-colors-magenta-500);
+	--theme-dark-color-600: var(--base-dark-colors-magenta-600);
+	--theme-dark-color-700: var(--base-dark-colors-magenta-700);
+	--theme-dark-color-800: var(--base-dark-colors-magenta-800);
+	--theme-dark-color-900: var(--base-dark-colors-magenta-900);
+	--theme-light-color-50: var(--base-light-colors-magenta-50);
+	--theme-light-color-100: var(--base-light-colors-magenta-100);
+	--theme-light-color-200: var(--base-light-colors-magenta-200);
+	--theme-light-color-300: var(--base-light-colors-magenta-300);
+	--theme-light-color-400: var(--base-light-colors-magenta-400);
+	--theme-light-color-500: var(--base-light-colors-magenta-500);
+	--theme-light-color-600: var(--base-light-colors-magenta-600);
+	--theme-light-color-700: var(--base-light-colors-magenta-700);
+	--theme-light-color-800: var(--base-light-colors-magenta-800);
+	--theme-light-color-900: var(--base-light-colors-magenta-900);
+	--theme-light-color-950: var(--base-light-colors-magenta-950);
+}
+
+[data-stand-theme='orange'] {
+	--theme-dark-color-50: var(--base-dark-colors-orange-50);
+	--theme-dark-color-100: var(--base-dark-colors-orange-100);
+	--theme-dark-color-200: var(--base-dark-colors-orange-200);
+	--theme-dark-color-300: var(--base-dark-colors-orange-300);
+	--theme-dark-color-400: var(--base-dark-colors-orange-400);
+	--theme-dark-color-500: var(--base-dark-colors-orange-500);
+	--theme-dark-color-600: var(--base-dark-colors-orange-600);
+	--theme-dark-color-700: var(--base-dark-colors-orange-700);
+	--theme-dark-color-800: var(--base-dark-colors-orange-800);
+	--theme-dark-color-900: var(--base-dark-colors-orange-900);
+	--theme-light-color-50: var(--base-light-colors-orange-50);
+	--theme-light-color-100: var(--base-light-colors-orange-100);
+	--theme-light-color-200: var(--base-light-colors-orange-200);
+	--theme-light-color-300: var(--base-light-colors-orange-300);
+	--theme-light-color-400: var(--base-light-colors-orange-400);
+	--theme-light-color-500: var(--base-light-colors-orange-500);
+	--theme-light-color-600: var(--base-light-colors-orange-600);
+	--theme-light-color-700: var(--base-light-colors-orange-700);
+	--theme-light-color-800: var(--base-light-colors-orange-800);
+	--theme-light-color-900: var(--base-light-colors-orange-900);
+	--theme-light-color-950: var(--base-light-colors-orange-950);
+}
+
+[data-stand-theme='teal'] {
+	--theme-dark-color-50: var(--base-dark-colors-teal-50);
+	--theme-dark-color-100: var(--base-dark-colors-teal-100);
+	--theme-dark-color-200: var(--base-dark-colors-teal-200);
+	--theme-dark-color-300: var(--base-dark-colors-teal-300);
+	--theme-dark-color-400: var(--base-dark-colors-teal-400);
+	--theme-dark-color-500: var(--base-dark-colors-teal-500);
+	--theme-dark-color-600: var(--base-dark-colors-teal-600);
+	--theme-dark-color-700: var(--base-dark-colors-teal-700);
+	--theme-dark-color-800: var(--base-dark-colors-teal-800);
+	--theme-dark-color-900: var(--base-dark-colors-teal-900);
+	--theme-light-color-50: var(--base-light-colors-teal-50);
+	--theme-light-color-100: var(--base-light-colors-teal-100);
+	--theme-light-color-200: var(--base-light-colors-teal-200);
+	--theme-light-color-300: var(--base-light-colors-teal-300);
+	--theme-light-color-400: var(--base-light-colors-teal-400);
+	--theme-light-color-500: var(--base-light-colors-teal-500);
+	--theme-light-color-600: var(--base-light-colors-teal-600);
+	--theme-light-color-700: var(--base-light-colors-teal-700);
+	--theme-light-color-800: var(--base-light-colors-teal-800);
+	--theme-light-color-900: var(--base-light-colors-teal-900);
+	--theme-light-color-950: var(--base-light-colors-teal-950);
+}
+
+[data-stand-theme='warmPurple'] {
+	--theme-dark-color-50: var(--base-dark-colors-warm-purple-50);
+	--theme-dark-color-100: var(--base-dark-colors-warm-purple-100);
+	--theme-dark-color-200: var(--base-dark-colors-warm-purple-200);
+	--theme-dark-color-300: var(--base-dark-colors-warm-purple-300);
+	--theme-dark-color-400: var(--base-dark-colors-warm-purple-400);
+	--theme-dark-color-500: var(--base-dark-colors-warm-purple-500);
+	--theme-dark-color-600: var(--base-dark-colors-warm-purple-600);
+	--theme-dark-color-700: var(--base-dark-colors-warm-purple-700);
+	--theme-dark-color-800: var(--base-dark-colors-warm-purple-800);
+	--theme-dark-color-900: var(--base-dark-colors-warm-purple-900);
+	--theme-light-color-50: var(--base-light-colors-warm-purple-50);
+	--theme-light-color-100: var(--base-light-colors-warm-purple-100);
+	--theme-light-color-200: var(--base-light-colors-warm-purple-200);
+	--theme-light-color-300: var(--base-light-colors-warm-purple-300);
+	--theme-light-color-400: var(--base-light-colors-warm-purple-400);
+	--theme-light-color-500: var(--base-light-colors-warm-purple-500);
+	--theme-light-color-600: var(--base-light-colors-warm-purple-600);
+	--theme-light-color-700: var(--base-light-colors-warm-purple-700);
+	--theme-light-color-800: var(--base-light-colors-warm-purple-800);
+	--theme-light-color-900: var(--base-light-colors-warm-purple-900);
+	--theme-light-color-950: var(--base-light-colors-warm-purple-950);
+}
+
+:root {
+	--semantic-colors-bg-accent-strong: var(--theme-light-color-200);
+	--semantic-colors-bg-base: var(--base-light-colors-neutral-900);
+	--semantic-colors-bg-base-inverse: var(--base-light-colors-neutral-50);
+	--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
+	--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
+	--semantic-colors-bg-raised-level1: var(--base-light-colors-neutral-850);
+	--semantic-colors-bg-raised-level1-inverse: var(
+		--base-light-colors-neutral-100
+	);
+	--semantic-colors-bg-raised-level2: var(--base-light-colors-neutral-800);
+	--semantic-colors-bg-raised-level2-inverse: var(
+		--base-light-colors-neutral-200
+	);
+	--semantic-colors-bg-raised-level3: var(--base-light-colors-neutral-750);
+	--semantic-colors-bg-raised-level3-inverse: var(
+		--base-light-colors-neutral-300
+	);
+	--semantic-colors-border-accent: var(--theme-light-color-800);
+	--semantic-colors-border-disabled: var(--base-light-colors-neutral-300);
+	--semantic-colors-border-error: var(--base-light-colors-red-300);
+	--semantic-colors-border-focused: var(--base-light-colors-cyan-600);
+	--semantic-colors-border-information: var(--base-light-colors-blue-700);
+	--semantic-colors-border-none: var(--base-light-colors-transparent-00);
+	--semantic-colors-border-selected: var(--theme-light-color-500);
+	--semantic-colors-border-selected-inverse: var(--theme-light-color-600);
+	--semantic-colors-border-strong: var(--base-light-colors-neutral-400);
+	--semantic-colors-border-strong-inverse: var(--base-light-colors-neutral-900);
+	--semantic-colors-border-stronger: var(--base-light-colors-neutral-200);
+	--semantic-colors-border-success: var(--base-light-colors-green-300);
+	--semantic-colors-border-warning: var(--base-light-colors-yellow-200);
+	--semantic-colors-border-weak: var(--base-light-colors-neutral-700);
+	--semantic-colors-border-weaker: var(--base-light-colors-neutral-800);
+	--semantic-colors-fill-accent-prominent: var(--theme-light-color-400);
+	--semantic-colors-fill-accent-strong: var(--theme-light-color-200);
+	--semantic-colors-fill-accent-strong-hover: var(--theme-light-color-100);
+	--semantic-colors-fill-accent-strong-hover-inverse: var(
+		--theme-light-color-600
+	);
+	--semantic-colors-fill-accent-strong-inverse: var(--theme-light-color-700);
+	--semantic-colors-fill-accent-strong-pressed: var(--theme-light-color-50);
+	--semantic-colors-fill-accent-strong-pressed-inverse: var(
+		--theme-light-color-500
+	);
+	--semantic-colors-fill-blue-weak: var(--base-light-colors-blue-800);
+	--semantic-colors-fill-blue-weak-hover: var(--base-light-colors-blue-700);
+	--semantic-colors-fill-blue-weak-pressed: var(--base-light-colors-blue-600);
+	--semantic-colors-fill-cool-purple-weak: var(
+		--base-dark-colors-cool-purple-800
+	);
+	--semantic-colors-fill-cool-purple-weak-hover: var(
+		--base-light-colors-cool-purple-700
+	);
+	--semantic-colors-fill-cool-purple-weak-pressed: var(
+		--base-light-colors-cool-purple-600
+	);
+	--semantic-colors-fill-cyan-weak: var(--base-light-colors-cyan-800);
+	--semantic-colors-fill-cyan-weak-hover: var(--base-light-colors-cyan-700);
+	--semantic-colors-fill-cyan-weak-pressed: var(--base-light-colors-cyan-600);
+	--semantic-colors-fill-disabled: var(--base-light-colors-neutral-700);
+	--semantic-colors-fill-disabled-inverse: var(--base-light-colors-neutral-500);
+	--semantic-colors-fill-disabled-inverse-weak: var(
+		--base-light-colors-neutral-650
+	);
+	--semantic-colors-fill-disabled-weak: var(--base-light-colors-neutral-850);
+	--semantic-colors-fill-draft-strong: var(--base-light-colors-yellow-400);
+	--semantic-colors-fill-error-medium: var(--base-light-colors-red-700);
+	--semantic-colors-fill-error-strong: var(--base-light-colors-red-300);
+	--semantic-colors-fill-error-weak: var(--base-light-colors-red-800);
+	--semantic-colors-fill-error-weaker: var(--base-light-colors-red-900);
+	--semantic-colors-fill-green-weak: var(--base-light-colors-green-800);
+	--semantic-colors-fill-green-weak-hover: var(--base-light-colors-green-700);
+	--semantic-colors-fill-green-weak-pressed: var(--base-light-colors-green-600);
+	--semantic-colors-fill-information-weak: var(--base-light-colors-blue-900);
+	--semantic-colors-fill-link: var(--theme-light-color-200);
+	--semantic-colors-fill-link-hover: var(--theme-light-color-100);
+	--semantic-colors-fill-link-pressed: var(--theme-light-color-50);
+	--semantic-colors-fill-live-weak: var(--base-light-colors-green-700);
+	--semantic-colors-fill-magenta-weak: var(--base-light-colors-magenta-800);
+	--semantic-colors-fill-magenta-weak-hover: var(
+		--base-light-colors-magenta-700
+	);
+	--semantic-colors-fill-magenta-weak-pressed: var(
+		--base-light-colors-magenta-600
+	);
+	--semantic-colors-fill-neutral-medium: var(--base-light-colors-neutral-300);
+	--semantic-colors-fill-neutral-weak: var(--base-light-colors-neutral-800);
+	--semantic-colors-fill-none: var(--base-light-colors-transparent-00);
+	--semantic-colors-fill-orange-medium: var(--base-light-colors-orange-700);
+	--semantic-colors-fill-orange-weak: var(--base-light-colors-orange-800);
+	--semantic-colors-fill-orange-weak-hover: var(--base-light-colors-orange-700);
+	--semantic-colors-fill-orange-weak-pressed: var(
+		--base-light-colors-orange-600
+	);
+	--semantic-colors-fill-red-weak: var(--base-light-colors-red-800);
+	--semantic-colors-fill-red-weak-hover: var(--base-light-colors-red-700);
+	--semantic-colors-fill-red-weak-pressed: var(--base-light-colors-red-600);
+	--semantic-colors-fill-selected-hover-strong: var(--theme-light-color-200);
+	--semantic-colors-fill-selected-hover-weak: var(--theme-light-color-700);
+	--semantic-colors-fill-selected-hover-weaker: var(--theme-light-color-900);
+	--semantic-colors-fill-selected-pressed-strong: var(--theme-light-color-50);
+	--semantic-colors-fill-selected-pressed-weak: var(--theme-light-color-600);
+	--semantic-colors-fill-selected-pressed-weaker: var(--theme-light-color-800);
+	--semantic-colors-fill-selected-strong: var(--theme-light-color-400);
+	--semantic-colors-fill-selected-weak: var(--theme-light-color-800);
+	--semantic-colors-fill-selected-weaker: var(--theme-light-color-950);
+	--semantic-colors-fill-strong: var(--base-light-colors-neutral-200);
+	--semantic-colors-fill-strong-hover: var(--base-light-colors-neutral-100);
+	--semantic-colors-fill-strong-pressed: var(--base-light-colors-neutral-50);
+	--semantic-colors-fill-success-strong: var(--base-light-colors-green-200);
+	--semantic-colors-fill-success-weak: var(--base-light-colors-green-800);
+	--semantic-colors-fill-teal-weak: var(--base-light-colors-teal-800);
+	--semantic-colors-fill-teal-weak-hover: var(--base-light-colors-teal-700);
+	--semantic-colors-fill-teal-weak-pressed: var(--base-light-colors-teal-600);
+	--semantic-colors-fill-unselected-hover-strong: var(--theme-light-color-300);
+	--semantic-colors-fill-unselected-hover-weak: var(--theme-light-color-800);
+	--semantic-colors-fill-unselected-hover-weaker: var(--theme-light-color-950);
+	--semantic-colors-fill-unselected-pressed-strong: var(
+		--theme-light-color-200
+	);
+	--semantic-colors-fill-unselected-pressed-weak: var(--theme-light-color-700);
+	--semantic-colors-fill-unselected-pressed-weaker: var(
+		--theme-light-color-900
+	);
+	--semantic-colors-fill-unselected-strong: var(
+		--base-light-colors-neutral-900
+	);
+	--semantic-colors-fill-unselected-weak: var(--base-light-colors-neutral-900);
+	--semantic-colors-fill-unselected-weaker: var(
+		--base-light-colors-neutral-900
+	);
+	--semantic-colors-fill-warm-purple-weak: var(
+		--base-light-colors-warm-purple-800
+	);
+	--semantic-colors-fill-warm-purple-weak-hover: var(
+		--base-light-colors-warm-purple-700
+	);
+	--semantic-colors-fill-warm-purple-weak-pressed: var(
+		--base-light-colors-warm-purple-600
+	);
+	--semantic-colors-fill-warning-weak: var(--base-light-colors-yellow-800);
+	--semantic-colors-fill-weak: var(--base-light-colors-neutral-900);
+	--semantic-colors-fill-weak-hover: var(--base-light-colors-neutral-850);
+	--semantic-colors-fill-weak-pressed: var(--base-light-colors-neutral-800);
+	--semantic-colors-fill-white: var(--base-light-colors-neutral-900);
+	--semantic-colors-fill-yellow-weak: var(--base-light-colors-yellow-800);
+	--semantic-colors-fill-yellow-weak-hover: var(--base-light-colors-yellow-700);
+	--semantic-colors-fill-yellow-weak-pressed: var(
+		--base-light-colors-yellow-600
+	);
+	--semantic-colors-icon-accent: var(--theme-light-color-400);
+	--semantic-colors-icon-black: var(--base-light-colors-neutral-0);
+	--semantic-colors-icon-blue: var(--base-light-colors-blue-100);
+	--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-100);
+	--semantic-colors-icon-cyan: var(--base-light-colors-cyan-100);
+	--semantic-colors-icon-disabled: var(--base-light-colors-neutral-500);
+	--semantic-colors-icon-disabled-inverse: var(--base-light-colors-neutral-700);
+	--semantic-colors-icon-disabled-inverse-weak: var(
+		--base-light-colors-neutral-650
+	);
+	--semantic-colors-icon-error: var(--base-light-colors-red-200);
+	--semantic-colors-icon-green: var(--base-light-colors-green-100);
+	--semantic-colors-icon-information: var(--base-light-colors-cyan-100);
+	--semantic-colors-icon-link: var(--base-light-colors-cyan-200);
+	--semantic-colors-icon-magenta: var(--base-light-colors-magenta-100);
+	--semantic-colors-icon-orange: var(--base-light-colors-orange-100);
+	--semantic-colors-icon-red: var(--base-light-colors-red-100);
+	--semantic-colors-icon-strong: var(--base-light-colors-neutral-0);
+	--semantic-colors-icon-strong-inverse: var(--base-light-colors-neutral-700);
+	--semantic-colors-icon-stronger-inverse: var(--base-light-colors-neutral-900);
+	--semantic-colors-icon-success: var(--base-light-colors-green-200);
+	--semantic-colors-icon-success-inverse: var(--base-light-colors-green-800);
+	--semantic-colors-icon-teal: var(--base-light-colors-teal-100);
+	--semantic-colors-icon-warm-purple: var(--base-light-colors-warm-purple-100);
+	--semantic-colors-icon-warning: var(--base-light-colors-yellow-50);
+	--semantic-colors-icon-weak: var(--base-light-colors-neutral-200);
+	--semantic-colors-icon-weak-inverse: var(--base-light-colors-neutral-650);
+	--semantic-colors-icon-white: var(--base-light-colors-neutral-900);
+	--semantic-colors-icon-yellow: var(--base-light-colors-yellow-100);
+	--semantic-colors-text-black: var(--base-light-colors-neutral-0);
+	--semantic-colors-text-blue: var(--base-light-colors-blue-100);
+	--semantic-colors-text-cool-purple: var(--base-light-colors-cool-purple-100);
+	--semantic-colors-text-cyan: var(--base-light-colors-cyan-100);
+	--semantic-colors-text-disabled: var(--base-light-colors-neutral-500);
+	--semantic-colors-text-error: var(--base-light-colors-red-200);
+	--semantic-colors-text-green: var(--base-light-colors-green-100);
+	--semantic-colors-text-information: var(--base-light-colors-cyan-100);
+	--semantic-colors-text-link: var(--base-light-colors-cyan-200);
+	--semantic-colors-text-magenta: var(--base-light-colors-magenta-100);
+	--semantic-colors-text-orange: var(--base-light-colors-orange-100);
+	--semantic-colors-text-red: var(--base-light-colors-red-100);
+	--semantic-colors-text-strong: var(--base-light-colors-neutral-0);
+	--semantic-colors-text-strong-inverse: var(--base-light-colors-neutral-700);
+	--semantic-colors-text-stronger-inverse: var(--base-light-colors-neutral-900);
+	--semantic-colors-text-success: var(--base-light-colors-green-200);
+	--semantic-colors-text-success-inverse: var(--base-light-colors-green-800);
+	--semantic-colors-text-teal: var(--base-light-colors-teal-100);
+	--semantic-colors-text-warm-purple: var(--base-light-colors-warm-purple-100);
+	--semantic-colors-text-warning: var(--base-light-colors-yellow-50);
+	--semantic-colors-text-weak: var(--base-light-colors-neutral-200);
+	--semantic-colors-text-weak-inverse: var(--base-light-colors-neutral-650);
+	--semantic-colors-text-yellow: var(--base-light-colors-yellow-100);
+}
+
+:root[data-stand-mode='dark'] {
+	--semantic-colors-bg-accent-strong: var(--theme-dark-color-800);
+	--semantic-colors-bg-base: var(--base-dark-colors-neutral-50);
+	--semantic-colors-bg-base-inverse: var(--base-dark-colors-neutral-900);
+	--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
+	--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
+	--semantic-colors-bg-raised-level1: var(--base-dark-colors-neutral-100);
+	--semantic-colors-bg-raised-level1-inverse: var(
+		--base-dark-colors-neutral-850
+	);
+	--semantic-colors-bg-raised-level2: var(--base-dark-colors-neutral-200);
+	--semantic-colors-bg-raised-level2-inverse: var(
+		--base-dark-colors-neutral-800
+	);
+	--semantic-colors-bg-raised-level3: var(--base-dark-colors-neutral-300);
+	--semantic-colors-bg-raised-level3-inverse: var(
+		--base-dark-colors-neutral-750
+	);
+	--semantic-colors-border-accent: var(--theme-dark-color-800);
+	--semantic-colors-border-disabled: var(--base-dark-colors-neutral-100);
+	--semantic-colors-border-error: var(--base-dark-colors-red-700);
+	--semantic-colors-border-focused: var(--base-dark-colors-cyan-600);
+	--semantic-colors-border-information: var(--base-dark-colors-blue-700);
+	--semantic-colors-border-none: var(--base-dark-colors-transparent-00);
+	--semantic-colors-border-selected: var(--theme-dark-color-400);
+	--semantic-colors-border-selected-inverse: var(--theme-dark-color-400);
+	--semantic-colors-border-strong: var(--base-dark-colors-neutral-400);
+	--semantic-colors-border-strong-inverse: var(--base-dark-colors-neutral-50);
+	--semantic-colors-border-stronger: var(--base-dark-colors-neutral-500);
+	--semantic-colors-border-success: var(--base-dark-colors-green-700);
+	--semantic-colors-border-warning: var(--base-dark-colors-yellow-700);
+	--semantic-colors-border-weak: var(--base-dark-colors-neutral-300);
+	--semantic-colors-border-weaker: var(--base-dark-colors-neutral-200);
+	--semantic-colors-fill-accent-prominent: var(--theme-dark-color-400);
+	--semantic-colors-fill-accent-strong: var(--theme-dark-color-700);
+	--semantic-colors-fill-accent-strong-hover: var(--theme-dark-color-600);
+	--semantic-colors-fill-accent-strong-hover-inverse: var(
+		--theme-dark-color-100
+	);
+	--semantic-colors-fill-accent-strong-inverse: var(--theme-dark-color-200);
+	--semantic-colors-fill-accent-strong-pressed: var(--theme-dark-color-500);
+	--semantic-colors-fill-accent-strong-pressed-inverse: var(
+		--theme-dark-color-50
+	);
+	--semantic-colors-fill-blue-weak: var(--base-dark-colors-blue-200);
+	--semantic-colors-fill-blue-weak-hover: var(--base-dark-colors-blue-100);
+	--semantic-colors-fill-blue-weak-pressed: var(--base-dark-colors-blue-50);
+	--semantic-colors-fill-cool-purple-weak: var(
+		--base-dark-colors-cool-purple-200
+	);
+	--semantic-colors-fill-cool-purple-weak-hover: var(
+		--base-dark-colors-cool-purple-100
+	);
+	--semantic-colors-fill-cool-purple-weak-pressed: var(
+		--base-dark-colors-cool-purple-50
+	);
+	--semantic-colors-fill-cyan-weak: var(--base-dark-colors-cyan-200);
+	--semantic-colors-fill-cyan-weak-hover: var(--base-dark-colors-cyan-100);
+	--semantic-colors-fill-cyan-weak-pressed: var(--base-dark-colors-cyan-50);
+	--semantic-colors-fill-disabled: var(--base-dark-colors-neutral-100);
+	--semantic-colors-fill-disabled-inverse: var(--base-dark-colors-neutral-500);
+	--semantic-colors-fill-disabled-inverse-weak: var(
+		--base-dark-colors-neutral-100
+	);
+	--semantic-colors-fill-disabled-weak: var(--base-dark-colors-neutral-400);
+	--semantic-colors-fill-draft-strong: var(--base-dark-colors-yellow-400);
+	--semantic-colors-fill-error-medium: var(--base-dark-colors-red-400);
+	--semantic-colors-fill-error-strong: var(--base-dark-colors-red-700);
+	--semantic-colors-fill-error-weak: var(--base-dark-colors-red-200);
+	--semantic-colors-fill-error-weaker: var(--base-dark-colors-red-100);
+	--semantic-colors-fill-green-weak: var(--base-dark-colors-green-200);
+	--semantic-colors-fill-green-weak-hover: var(--base-dark-colors-green-100);
+	--semantic-colors-fill-green-weak-pressed: var(--base-dark-colors-green-50);
+	--semantic-colors-fill-information-weak: var(--base-dark-colors-blue-200);
+	--semantic-colors-fill-link: var(--theme-dark-color-800);
+	--semantic-colors-fill-link-hover: var(--theme-dark-color-700);
+	--semantic-colors-fill-link-pressed: var(--theme-dark-color-600);
+	--semantic-colors-fill-live-weak: var(--base-dark-colors-green-200);
+	--semantic-colors-fill-magenta-weak: var(--base-dark-colors-magenta-200);
+	--semantic-colors-fill-magenta-weak-hover: var(
+		--base-dark-colors-magenta-100
+	);
+	--semantic-colors-fill-magenta-weak-pressed: var(
+		--base-dark-colors-magenta-50
+	);
+	--semantic-colors-fill-neutral-medium: var(--base-dark-colors-neutral-300);
+	--semantic-colors-fill-neutral-weak: var(--base-dark-colors-neutral-200);
+	--semantic-colors-fill-none: var(--base-dark-colors-transparent-00);
+	--semantic-colors-fill-orange-medium: var(--base-dark-colors-orange-400);
+	--semantic-colors-fill-orange-weak: var(--base-dark-colors-orange-200);
+	--semantic-colors-fill-orange-weak-hover: var(--base-dark-colors-orange-100);
+	--semantic-colors-fill-orange-weak-pressed: var(--base-dark-colors-orange-50);
+	--semantic-colors-fill-red-weak: var(--base-dark-colors-red-200);
+	--semantic-colors-fill-red-weak-hover: var(--base-dark-colors-red-100);
+	--semantic-colors-fill-red-weak-pressed: var(--base-dark-colors-red-50);
+	--semantic-colors-fill-selected-hover-strong: var(--theme-dark-color-200);
+	--semantic-colors-fill-selected-hover-weak: var(--theme-dark-color-700);
+	--semantic-colors-fill-selected-hover-weaker: var(--theme-dark-color-100);
+	--semantic-colors-fill-selected-pressed-strong: var(--theme-dark-color-50);
+	--semantic-colors-fill-selected-pressed-weak: var(--theme-dark-color-600);
+	--semantic-colors-fill-selected-pressed-weaker: var(--theme-dark-color-200);
+	--semantic-colors-fill-selected-strong: var(--theme-dark-color-400);
+	--semantic-colors-fill-selected-weak: var(--theme-dark-color-200);
+	--semantic-colors-fill-selected-weaker: var(--theme-dark-color-50);
+	--semantic-colors-fill-strong: var(--base-dark-colors-neutral-600);
+	--semantic-colors-fill-strong-hover: var(--base-dark-colors-neutral-500);
+	--semantic-colors-fill-strong-pressed: var(--base-dark-colors-neutral-400);
+	--semantic-colors-fill-success-strong: var(--base-dark-colors-green-900);
+	--semantic-colors-fill-success-weak: var(--base-dark-colors-green-200);
+	--semantic-colors-fill-teal-weak: var(--base-dark-colors-teal-200);
+	--semantic-colors-fill-teal-weak-hover: var(--base-dark-colors-teal-100);
+	--semantic-colors-fill-teal-weak-pressed: var(--base-dark-colors-teal-50);
+	--semantic-colors-fill-unselected-hover-strong: var(--theme-dark-color-300);
+	--semantic-colors-fill-unselected-hover-weak: var(--theme-dark-color-800);
+	--semantic-colors-fill-unselected-hover-weaker: var(--theme-dark-color-50);
+	--semantic-colors-fill-unselected-pressed-strong: var(--theme-dark-color-200);
+	--semantic-colors-fill-unselected-pressed-weak: var(--theme-dark-color-700);
+	--semantic-colors-fill-unselected-pressed-weaker: var(--theme-dark-color-100);
+	--semantic-colors-fill-unselected-strong: var(--base-dark-colors-neutral-50);
+	--semantic-colors-fill-unselected-weak: var(--base-dark-colors-neutral-200);
+	--semantic-colors-fill-unselected-weaker: var(--base-dark-colors-neutral-50);
+	--semantic-colors-fill-warm-purple-weak: var(
+		--base-dark-colors-warm-purple-200
+	);
+	--semantic-colors-fill-warm-purple-weak-hover: var(
+		--base-dark-colors-warm-purple-100
+	);
+	--semantic-colors-fill-warm-purple-weak-pressed: var(
+		--base-dark-colors-warm-purple-50
+	);
+	--semantic-colors-fill-warning-weak: var(--base-dark-colors-yellow-100);
+	--semantic-colors-fill-weak: var(--base-dark-colors-neutral-50);
+	--semantic-colors-fill-weak-hover: var(--base-dark-colors-neutral-100);
+	--semantic-colors-fill-weak-pressed: var(--base-dark-colors-neutral-200);
+	--semantic-colors-fill-white: var(--base-dark-colors-neutral-900);
+	--semantic-colors-fill-yellow-weak: var(--base-dark-colors-yellow-200);
+	--semantic-colors-fill-yellow-weak-hover: var(--base-dark-colors-yellow-100);
+	--semantic-colors-fill-yellow-weak-pressed: var(--base-dark-colors-yellow-50);
+	--semantic-colors-icon-accent: var(--theme-dark-color-700);
+	--semantic-colors-icon-black: var(--base-dark-colors-neutral-50);
+	--semantic-colors-icon-blue: var(--base-dark-colors-blue-800);
+	--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-800);
+	--semantic-colors-icon-cyan: var(--base-dark-colors-cyan-800);
+	--semantic-colors-icon-disabled: var(--base-dark-colors-neutral-500);
+	--semantic-colors-icon-disabled-inverse: var(--base-dark-colors-neutral-100);
+	--semantic-colors-icon-disabled-inverse-weak: var(
+		--base-dark-colors-neutral-100
+	);
+	--semantic-colors-icon-error: var(--base-dark-colors-red-700);
+	--semantic-colors-icon-green: var(--base-dark-colors-green-800);
+	--semantic-colors-icon-information: var(--base-dark-colors-cyan-700);
+	--semantic-colors-icon-link: var(--base-dark-colors-cyan-200);
+	--semantic-colors-icon-magenta: var(--base-dark-colors-magenta-800);
+	--semantic-colors-icon-orange: var(--base-dark-colors-orange-800);
+	--semantic-colors-icon-red: var(--base-dark-colors-red-800);
+	--semantic-colors-icon-strong: var(--base-dark-colors-neutral-900);
+	--semantic-colors-icon-strong-inverse: var(--base-dark-colors-neutral-200);
+	--semantic-colors-icon-stronger-inverse: var(--base-dark-colors-neutral-50);
+	--semantic-colors-icon-success: var(--base-dark-colors-green-700);
+	--semantic-colors-icon-success-inverse: var(--base-dark-colors-green-200);
+	--semantic-colors-icon-teal: var(--base-dark-colors-teal-800);
+	--semantic-colors-icon-warm-purple: var(--base-dark-colors-warm-purple-800);
+	--semantic-colors-icon-warning: var(--base-dark-colors-yellow-700);
+	--semantic-colors-icon-weak: var(--base-dark-colors-neutral-700);
+	--semantic-colors-icon-weak-inverse: var(--base-dark-colors-neutral-300);
+	--semantic-colors-icon-white: var(--base-dark-colors-neutral-900);
+	--semantic-colors-icon-yellow: var(--base-dark-colors-yellow-800);
+	--semantic-colors-text-black: var(--base-dark-colors-neutral-0);
+	--semantic-colors-text-blue: var(--base-dark-colors-blue-800);
+	--semantic-colors-text-cool-purple: var(--base-dark-colors-cool-purple-800);
+	--semantic-colors-text-cyan: var(--base-dark-colors-cyan-800);
+	--semantic-colors-text-disabled: var(--base-dark-colors-neutral-500);
+	--semantic-colors-text-error: var(--base-dark-colors-red-700);
+	--semantic-colors-text-green: var(--base-dark-colors-green-800);
+	--semantic-colors-text-information: var(--base-dark-colors-cyan-700);
+	--semantic-colors-text-link: var(--base-dark-colors-cyan-200);
+	--semantic-colors-text-magenta: var(--base-dark-colors-magenta-800);
+	--semantic-colors-text-orange: var(--base-dark-colors-orange-800);
+	--semantic-colors-text-red: var(--base-dark-colors-red-800);
+	--semantic-colors-text-strong: var(--base-dark-colors-neutral-900);
+	--semantic-colors-text-strong-inverse: var(--base-dark-colors-neutral-200);
+	--semantic-colors-text-stronger-inverse: var(--base-dark-colors-neutral-50);
+	--semantic-colors-text-success: var(--base-dark-colors-green-700);
+	--semantic-colors-text-success-inverse: var(--base-dark-colors-green-200);
+	--semantic-colors-text-teal: var(--base-dark-colors-teal-800);
+	--semantic-colors-text-warm-purple: var(--base-dark-colors-warm-purple-800);
+	--semantic-colors-text-warning: var(--base-dark-colors-yellow-700);
+	--semantic-colors-text-weak: var(--base-dark-colors-neutral-700);
+	--semantic-colors-text-weak-inverse: var(--base-dark-colors-neutral-300);
+	--semantic-colors-text-yellow: var(--base-dark-colors-yellow-800);
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-stand-mode='light']) {
+		--semantic-colors-bg-accent-strong: var(--theme-dark-color-800);
+		--semantic-colors-bg-base: var(--base-dark-colors-neutral-50);
+		--semantic-colors-bg-base-inverse: var(--base-dark-colors-neutral-900);
+		--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
+		--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
+		--semantic-colors-bg-raised-level1: var(--base-dark-colors-neutral-100);
+		--semantic-colors-bg-raised-level1-inverse: var(
+			--base-dark-colors-neutral-850
+		);
+		--semantic-colors-bg-raised-level2: var(--base-dark-colors-neutral-200);
+		--semantic-colors-bg-raised-level2-inverse: var(
+			--base-dark-colors-neutral-800
+		);
+		--semantic-colors-bg-raised-level3: var(--base-dark-colors-neutral-300);
+		--semantic-colors-bg-raised-level3-inverse: var(
+			--base-dark-colors-neutral-750
+		);
+		--semantic-colors-border-accent: var(--theme-dark-color-800);
+		--semantic-colors-border-disabled: var(--base-dark-colors-neutral-100);
+		--semantic-colors-border-error: var(--base-dark-colors-red-700);
+		--semantic-colors-border-focused: var(--base-dark-colors-cyan-600);
+		--semantic-colors-border-information: var(--base-dark-colors-blue-700);
+		--semantic-colors-border-none: var(--base-dark-colors-transparent-00);
+		--semantic-colors-border-selected: var(--theme-dark-color-400);
+		--semantic-colors-border-selected-inverse: var(--theme-dark-color-400);
+		--semantic-colors-border-strong: var(--base-dark-colors-neutral-400);
+		--semantic-colors-border-strong-inverse: var(--base-dark-colors-neutral-50);
+		--semantic-colors-border-stronger: var(--base-dark-colors-neutral-500);
+		--semantic-colors-border-success: var(--base-dark-colors-green-700);
+		--semantic-colors-border-warning: var(--base-dark-colors-yellow-700);
+		--semantic-colors-border-weak: var(--base-dark-colors-neutral-300);
+		--semantic-colors-border-weaker: var(--base-dark-colors-neutral-200);
+		--semantic-colors-fill-accent-prominent: var(--theme-dark-color-400);
+		--semantic-colors-fill-accent-strong: var(--theme-dark-color-700);
+		--semantic-colors-fill-accent-strong-hover: var(--theme-dark-color-600);
+		--semantic-colors-fill-accent-strong-hover-inverse: var(
+			--theme-dark-color-100
+		);
+		--semantic-colors-fill-accent-strong-inverse: var(--theme-dark-color-200);
+		--semantic-colors-fill-accent-strong-pressed: var(--theme-dark-color-500);
+		--semantic-colors-fill-accent-strong-pressed-inverse: var(
+			--theme-dark-color-50
+		);
+		--semantic-colors-fill-blue-weak: var(--base-dark-colors-blue-200);
+		--semantic-colors-fill-blue-weak-hover: var(--base-dark-colors-blue-100);
+		--semantic-colors-fill-blue-weak-pressed: var(--base-dark-colors-blue-50);
+		--semantic-colors-fill-cool-purple-weak: var(
+			--base-dark-colors-cool-purple-200
+		);
+		--semantic-colors-fill-cool-purple-weak-hover: var(
+			--base-dark-colors-cool-purple-100
+		);
+		--semantic-colors-fill-cool-purple-weak-pressed: var(
+			--base-dark-colors-cool-purple-50
+		);
+		--semantic-colors-fill-cyan-weak: var(--base-dark-colors-cyan-200);
+		--semantic-colors-fill-cyan-weak-hover: var(--base-dark-colors-cyan-100);
+		--semantic-colors-fill-cyan-weak-pressed: var(--base-dark-colors-cyan-50);
+		--semantic-colors-fill-disabled: var(--base-dark-colors-neutral-100);
+		--semantic-colors-fill-disabled-inverse: var(
+			--base-dark-colors-neutral-500
+		);
+		--semantic-colors-fill-disabled-inverse-weak: var(
+			--base-dark-colors-neutral-100
+		);
+		--semantic-colors-fill-disabled-weak: var(--base-dark-colors-neutral-400);
+		--semantic-colors-fill-draft-strong: var(--base-dark-colors-yellow-400);
+		--semantic-colors-fill-error-medium: var(--base-dark-colors-red-400);
+		--semantic-colors-fill-error-strong: var(--base-dark-colors-red-700);
+		--semantic-colors-fill-error-weak: var(--base-dark-colors-red-200);
+		--semantic-colors-fill-error-weaker: var(--base-dark-colors-red-100);
+		--semantic-colors-fill-green-weak: var(--base-dark-colors-green-200);
+		--semantic-colors-fill-green-weak-hover: var(--base-dark-colors-green-100);
+		--semantic-colors-fill-green-weak-pressed: var(--base-dark-colors-green-50);
+		--semantic-colors-fill-information-weak: var(--base-dark-colors-blue-200);
+		--semantic-colors-fill-link: var(--theme-dark-color-800);
+		--semantic-colors-fill-link-hover: var(--theme-dark-color-700);
+		--semantic-colors-fill-link-pressed: var(--theme-dark-color-600);
+		--semantic-colors-fill-live-weak: var(--base-dark-colors-green-200);
+		--semantic-colors-fill-magenta-weak: var(--base-dark-colors-magenta-200);
+		--semantic-colors-fill-magenta-weak-hover: var(
+			--base-dark-colors-magenta-100
+		);
+		--semantic-colors-fill-magenta-weak-pressed: var(
+			--base-dark-colors-magenta-50
+		);
+		--semantic-colors-fill-neutral-medium: var(--base-dark-colors-neutral-300);
+		--semantic-colors-fill-neutral-weak: var(--base-dark-colors-neutral-200);
+		--semantic-colors-fill-none: var(--base-dark-colors-transparent-00);
+		--semantic-colors-fill-orange-medium: var(--base-dark-colors-orange-400);
+		--semantic-colors-fill-orange-weak: var(--base-dark-colors-orange-200);
+		--semantic-colors-fill-orange-weak-hover: var(
+			--base-dark-colors-orange-100
+		);
+		--semantic-colors-fill-orange-weak-pressed: var(
+			--base-dark-colors-orange-50
+		);
+		--semantic-colors-fill-red-weak: var(--base-dark-colors-red-200);
+		--semantic-colors-fill-red-weak-hover: var(--base-dark-colors-red-100);
+		--semantic-colors-fill-red-weak-pressed: var(--base-dark-colors-red-50);
+		--semantic-colors-fill-selected-hover-strong: var(--theme-dark-color-200);
+		--semantic-colors-fill-selected-hover-weak: var(--theme-dark-color-700);
+		--semantic-colors-fill-selected-hover-weaker: var(--theme-dark-color-100);
+		--semantic-colors-fill-selected-pressed-strong: var(--theme-dark-color-50);
+		--semantic-colors-fill-selected-pressed-weak: var(--theme-dark-color-600);
+		--semantic-colors-fill-selected-pressed-weaker: var(--theme-dark-color-200);
+		--semantic-colors-fill-selected-strong: var(--theme-dark-color-400);
+		--semantic-colors-fill-selected-weak: var(--theme-dark-color-200);
+		--semantic-colors-fill-selected-weaker: var(--theme-dark-color-50);
+		--semantic-colors-fill-strong: var(--base-dark-colors-neutral-600);
+		--semantic-colors-fill-strong-hover: var(--base-dark-colors-neutral-500);
+		--semantic-colors-fill-strong-pressed: var(--base-dark-colors-neutral-400);
+		--semantic-colors-fill-success-strong: var(--base-dark-colors-green-900);
+		--semantic-colors-fill-success-weak: var(--base-dark-colors-green-200);
+		--semantic-colors-fill-teal-weak: var(--base-dark-colors-teal-200);
+		--semantic-colors-fill-teal-weak-hover: var(--base-dark-colors-teal-100);
+		--semantic-colors-fill-teal-weak-pressed: var(--base-dark-colors-teal-50);
+		--semantic-colors-fill-unselected-hover-strong: var(--theme-dark-color-300);
+		--semantic-colors-fill-unselected-hover-weak: var(--theme-dark-color-800);
+		--semantic-colors-fill-unselected-hover-weaker: var(--theme-dark-color-50);
+		--semantic-colors-fill-unselected-pressed-strong: var(
+			--theme-dark-color-200
+		);
+		--semantic-colors-fill-unselected-pressed-weak: var(--theme-dark-color-700);
+		--semantic-colors-fill-unselected-pressed-weaker: var(
+			--theme-dark-color-100
+		);
+		--semantic-colors-fill-unselected-strong: var(
+			--base-dark-colors-neutral-50
+		);
+		--semantic-colors-fill-unselected-weak: var(--base-dark-colors-neutral-200);
+		--semantic-colors-fill-unselected-weaker: var(
+			--base-dark-colors-neutral-50
+		);
+		--semantic-colors-fill-warm-purple-weak: var(
+			--base-dark-colors-warm-purple-200
+		);
+		--semantic-colors-fill-warm-purple-weak-hover: var(
+			--base-dark-colors-warm-purple-100
+		);
+		--semantic-colors-fill-warm-purple-weak-pressed: var(
+			--base-dark-colors-warm-purple-50
+		);
+		--semantic-colors-fill-warning-weak: var(--base-dark-colors-yellow-100);
+		--semantic-colors-fill-weak: var(--base-dark-colors-neutral-50);
+		--semantic-colors-fill-weak-hover: var(--base-dark-colors-neutral-100);
+		--semantic-colors-fill-weak-pressed: var(--base-dark-colors-neutral-200);
+		--semantic-colors-fill-white: var(--base-dark-colors-neutral-900);
+		--semantic-colors-fill-yellow-weak: var(--base-dark-colors-yellow-200);
+		--semantic-colors-fill-yellow-weak-hover: var(
+			--base-dark-colors-yellow-100
+		);
+		--semantic-colors-fill-yellow-weak-pressed: var(
+			--base-dark-colors-yellow-50
+		);
+		--semantic-colors-icon-accent: var(--theme-dark-color-700);
+		--semantic-colors-icon-black: var(--base-dark-colors-neutral-50);
+		--semantic-colors-icon-blue: var(--base-dark-colors-blue-800);
+		--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-800);
+		--semantic-colors-icon-cyan: var(--base-dark-colors-cyan-800);
+		--semantic-colors-icon-disabled: var(--base-dark-colors-neutral-500);
+		--semantic-colors-icon-disabled-inverse: var(
+			--base-dark-colors-neutral-100
+		);
+		--semantic-colors-icon-disabled-inverse-weak: var(
+			--base-dark-colors-neutral-100
+		);
+		--semantic-colors-icon-error: var(--base-dark-colors-red-700);
+		--semantic-colors-icon-green: var(--base-dark-colors-green-800);
+		--semantic-colors-icon-information: var(--base-dark-colors-cyan-700);
+		--semantic-colors-icon-link: var(--base-dark-colors-cyan-200);
+		--semantic-colors-icon-magenta: var(--base-dark-colors-magenta-800);
+		--semantic-colors-icon-orange: var(--base-dark-colors-orange-800);
+		--semantic-colors-icon-red: var(--base-dark-colors-red-800);
+		--semantic-colors-icon-strong: var(--base-dark-colors-neutral-900);
+		--semantic-colors-icon-strong-inverse: var(--base-dark-colors-neutral-200);
+		--semantic-colors-icon-stronger-inverse: var(--base-dark-colors-neutral-50);
+		--semantic-colors-icon-success: var(--base-dark-colors-green-700);
+		--semantic-colors-icon-success-inverse: var(--base-dark-colors-green-200);
+		--semantic-colors-icon-teal: var(--base-dark-colors-teal-800);
+		--semantic-colors-icon-warm-purple: var(--base-dark-colors-warm-purple-800);
+		--semantic-colors-icon-warning: var(--base-dark-colors-yellow-700);
+		--semantic-colors-icon-weak: var(--base-dark-colors-neutral-700);
+		--semantic-colors-icon-weak-inverse: var(--base-dark-colors-neutral-300);
+		--semantic-colors-icon-white: var(--base-dark-colors-neutral-900);
+		--semantic-colors-icon-yellow: var(--base-dark-colors-yellow-800);
+		--semantic-colors-text-black: var(--base-dark-colors-neutral-0);
+		--semantic-colors-text-blue: var(--base-dark-colors-blue-800);
+		--semantic-colors-text-cool-purple: var(--base-dark-colors-cool-purple-800);
+		--semantic-colors-text-cyan: var(--base-dark-colors-cyan-800);
+		--semantic-colors-text-disabled: var(--base-dark-colors-neutral-500);
+		--semantic-colors-text-error: var(--base-dark-colors-red-700);
+		--semantic-colors-text-green: var(--base-dark-colors-green-800);
+		--semantic-colors-text-information: var(--base-dark-colors-cyan-700);
+		--semantic-colors-text-link: var(--base-dark-colors-cyan-200);
+		--semantic-colors-text-magenta: var(--base-dark-colors-magenta-800);
+		--semantic-colors-text-orange: var(--base-dark-colors-orange-800);
+		--semantic-colors-text-red: var(--base-dark-colors-red-800);
+		--semantic-colors-text-strong: var(--base-dark-colors-neutral-900);
+		--semantic-colors-text-strong-inverse: var(--base-dark-colors-neutral-200);
+		--semantic-colors-text-stronger-inverse: var(--base-dark-colors-neutral-50);
+		--semantic-colors-text-success: var(--base-dark-colors-green-700);
+		--semantic-colors-text-success-inverse: var(--base-dark-colors-green-200);
+		--semantic-colors-text-teal: var(--base-dark-colors-teal-800);
+		--semantic-colors-text-warm-purple: var(--base-dark-colors-warm-purple-800);
+		--semantic-colors-text-warning: var(--base-dark-colors-yellow-700);
+		--semantic-colors-text-weak: var(--base-dark-colors-neutral-700);
+		--semantic-colors-text-weak-inverse: var(--base-dark-colors-neutral-300);
+		--semantic-colors-text-yellow: var(--base-dark-colors-yellow-800);
+	}
+}
+
+[data-stand-typography='normal'] {
 	--semantic-typography-article-body-bold-italic-md-font: var(
 			--semantic-typography-article-body-bold-italic-md-font-font-style
 		)
@@ -2032,7 +2813,7 @@
 		--base-typography-weight-open-sans-bold
 	);
 	--semantic-typography-heading-lg-font-letter-spacing: var(
-		--base-typography-letter-spacing-denser-rem
+		--base-typography-letter-spacing-dense-rem
 	);
 	--semantic-typography-heading-lg-font-line-height: var(
 		--base-typography-line-height-tight
@@ -2041,7 +2822,7 @@
 		--base-typography-width-open-sans
 	);
 	--semantic-typography-heading-lg-letter-spacing: var(
-		--base-typography-letter-spacing-denser-rem
+		--base-typography-letter-spacing-dense-rem
 	);
 	--semantic-typography-heading-md-font: var(
 			--semantic-typography-heading-md-font-font-style
@@ -2064,7 +2845,7 @@
 		--base-typography-weight-open-sans-bold
 	);
 	--semantic-typography-heading-md-font-letter-spacing: var(
-		--base-typography-letter-spacing-denser-rem
+		--base-typography-letter-spacing-dense-rem
 	);
 	--semantic-typography-heading-md-font-line-height: var(
 		--base-typography-line-height-tight
@@ -2073,7 +2854,7 @@
 		--base-typography-width-open-sans
 	);
 	--semantic-typography-heading-md-letter-spacing: var(
-		--base-typography-letter-spacing-denser-rem
+		--base-typography-letter-spacing-dense-rem
 	);
 	--semantic-typography-heading-sm-font: var(
 			--semantic-typography-heading-sm-font-font-style
@@ -2096,7 +2877,7 @@
 		--base-typography-weight-open-sans-bold
 	);
 	--semantic-typography-heading-sm-font-letter-spacing: var(
-		--base-typography-letter-spacing-dense-rem
+		--base-typography-letter-spacing-default-rem
 	);
 	--semantic-typography-heading-sm-font-line-height: var(
 		--base-typography-line-height-tight
@@ -2105,7 +2886,7 @@
 		--base-typography-width-open-sans
 	);
 	--semantic-typography-heading-sm-letter-spacing: var(
-		--base-typography-letter-spacing-dense-rem
+		--base-typography-letter-spacing-default-rem
 	);
 	--semantic-typography-heading-xl-font: var(
 			--semantic-typography-heading-xl-font-font-style
@@ -2192,7 +2973,7 @@
 		--base-typography-weight-open-sans-bold
 	);
 	--semantic-typography-heading2-xl-font-letter-spacing: var(
-		--base-typography-letter-spacing-densest-rem
+		--base-typography-letter-spacing-denser-rem
 	);
 	--semantic-typography-heading2-xl-font-line-height: var(
 		--base-typography-line-height-tight
@@ -2201,7 +2982,7 @@
 		--base-typography-width-open-sans
 	);
 	--semantic-typography-heading2-xl-letter-spacing: var(
-		--base-typography-letter-spacing-densest-rem
+		--base-typography-letter-spacing-denser-rem
 	);
 	--semantic-typography-help-text-form-compact-md-font: var(
 			--semantic-typography-help-text-form-compact-md-font-font-style
@@ -2805,782 +3586,2391 @@
 	);
 }
 
-[data-stand-theme='blue'] {
-	--theme-dark-color-50: var(--base-dark-colors-blue-50);
-	--theme-dark-color-100: var(--base-dark-colors-blue-100);
-	--theme-dark-color-200: var(--base-dark-colors-blue-200);
-	--theme-dark-color-300: var(--base-dark-colors-blue-300);
-	--theme-dark-color-400: var(--base-dark-colors-blue-400);
-	--theme-dark-color-500: var(--base-dark-colors-blue-500);
-	--theme-dark-color-600: var(--base-dark-colors-blue-600);
-	--theme-dark-color-700: var(--base-dark-colors-blue-700);
-	--theme-dark-color-800: var(--base-dark-colors-blue-800);
-	--theme-dark-color-900: var(--base-dark-colors-blue-900);
-	--theme-light-color-50: var(--base-light-colors-blue-50);
-	--theme-light-color-100: var(--base-light-colors-blue-100);
-	--theme-light-color-200: var(--base-light-colors-blue-200);
-	--theme-light-color-300: var(--base-light-colors-blue-300);
-	--theme-light-color-400: var(--base-light-colors-blue-400);
-	--theme-light-color-500: var(--base-light-colors-blue-500);
-	--theme-light-color-600: var(--base-light-colors-blue-600);
-	--theme-light-color-700: var(--base-light-colors-blue-700);
-	--theme-light-color-800: var(--base-light-colors-blue-800);
-	--theme-light-color-900: var(--base-light-colors-blue-900);
-	--theme-light-color-950: var(--base-light-colors-blue-950);
-}
-
-[data-stand-theme='coolPurple'] {
-	--theme-dark-color-50: var(--base-dark-colors-cool-purple-50);
-	--theme-dark-color-100: var(--base-dark-colors-cool-purple-100);
-	--theme-dark-color-200: var(--base-dark-colors-cool-purple-200);
-	--theme-dark-color-300: var(--base-dark-colors-cool-purple-300);
-	--theme-dark-color-400: var(--base-dark-colors-cool-purple-400);
-	--theme-dark-color-500: var(--base-dark-colors-cool-purple-500);
-	--theme-dark-color-600: var(--base-dark-colors-cool-purple-600);
-	--theme-dark-color-700: var(--base-dark-colors-cool-purple-700);
-	--theme-dark-color-800: var(--base-dark-colors-cool-purple-800);
-	--theme-dark-color-900: var(--base-dark-colors-cool-purple-900);
-	--theme-light-color-50: var(--base-light-colors-cool-purple-50);
-	--theme-light-color-100: var(--base-light-colors-cool-purple-100);
-	--theme-light-color-200: var(--base-light-colors-cool-purple-200);
-	--theme-light-color-300: var(--base-light-colors-cool-purple-300);
-	--theme-light-color-400: var(--base-light-colors-cool-purple-400);
-	--theme-light-color-500: var(--base-light-colors-cool-purple-500);
-	--theme-light-color-600: var(--base-light-colors-cool-purple-600);
-	--theme-light-color-700: var(--base-light-colors-cool-purple-700);
-	--theme-light-color-800: var(--base-light-colors-cool-purple-800);
-	--theme-light-color-900: var(--base-light-colors-cool-purple-900);
-	--theme-light-color-950: var(--base-light-colors-cool-purple-950);
-}
-
-[data-stand-theme='cyan'] {
-	--theme-dark-color-50: var(--base-dark-colors-cyan-50);
-	--theme-dark-color-100: var(--base-dark-colors-cyan-100);
-	--theme-dark-color-200: var(--base-dark-colors-cyan-200);
-	--theme-dark-color-300: var(--base-dark-colors-cyan-300);
-	--theme-dark-color-400: var(--base-dark-colors-cyan-400);
-	--theme-dark-color-500: var(--base-dark-colors-cyan-500);
-	--theme-dark-color-600: var(--base-dark-colors-cyan-600);
-	--theme-dark-color-700: var(--base-dark-colors-cyan-700);
-	--theme-dark-color-800: var(--base-dark-colors-cyan-800);
-	--theme-dark-color-900: var(--base-dark-colors-cyan-900);
-	--theme-light-color-50: var(--base-light-colors-cyan-50);
-	--theme-light-color-100: var(--base-light-colors-cyan-100);
-	--theme-light-color-200: var(--base-light-colors-cyan-200);
-	--theme-light-color-300: var(--base-light-colors-cyan-300);
-	--theme-light-color-400: var(--base-light-colors-cyan-400);
-	--theme-light-color-500: var(--base-light-colors-cyan-500);
-	--theme-light-color-600: var(--base-light-colors-cyan-600);
-	--theme-light-color-700: var(--base-light-colors-cyan-700);
-	--theme-light-color-800: var(--base-light-colors-cyan-800);
-	--theme-light-color-900: var(--base-light-colors-cyan-900);
-	--theme-light-color-950: var(--base-light-colors-cyan-950);
-}
-
-[data-stand-theme='magenta'] {
-	--theme-dark-color-50: var(--base-dark-colors-magenta-50);
-	--theme-dark-color-100: var(--base-dark-colors-magenta-100);
-	--theme-dark-color-200: var(--base-dark-colors-magenta-200);
-	--theme-dark-color-300: var(--base-dark-colors-magenta-300);
-	--theme-dark-color-400: var(--base-dark-colors-magenta-400);
-	--theme-dark-color-500: var(--base-dark-colors-magenta-500);
-	--theme-dark-color-600: var(--base-dark-colors-magenta-600);
-	--theme-dark-color-700: var(--base-dark-colors-magenta-700);
-	--theme-dark-color-800: var(--base-dark-colors-magenta-800);
-	--theme-dark-color-900: var(--base-dark-colors-magenta-900);
-	--theme-light-color-50: var(--base-light-colors-magenta-50);
-	--theme-light-color-100: var(--base-light-colors-magenta-100);
-	--theme-light-color-200: var(--base-light-colors-magenta-200);
-	--theme-light-color-300: var(--base-light-colors-magenta-300);
-	--theme-light-color-400: var(--base-light-colors-magenta-400);
-	--theme-light-color-500: var(--base-light-colors-magenta-500);
-	--theme-light-color-600: var(--base-light-colors-magenta-600);
-	--theme-light-color-700: var(--base-light-colors-magenta-700);
-	--theme-light-color-800: var(--base-light-colors-magenta-800);
-	--theme-light-color-900: var(--base-light-colors-magenta-900);
-	--theme-light-color-950: var(--base-light-colors-magenta-950);
-}
-
-[data-stand-theme='orange'] {
-	--theme-dark-color-50: var(--base-dark-colors-orange-50);
-	--theme-dark-color-100: var(--base-dark-colors-orange-100);
-	--theme-dark-color-200: var(--base-dark-colors-orange-200);
-	--theme-dark-color-300: var(--base-dark-colors-orange-300);
-	--theme-dark-color-400: var(--base-dark-colors-orange-400);
-	--theme-dark-color-500: var(--base-dark-colors-orange-500);
-	--theme-dark-color-600: var(--base-dark-colors-orange-600);
-	--theme-dark-color-700: var(--base-dark-colors-orange-700);
-	--theme-dark-color-800: var(--base-dark-colors-orange-800);
-	--theme-dark-color-900: var(--base-dark-colors-orange-900);
-	--theme-light-color-50: var(--base-light-colors-orange-50);
-	--theme-light-color-100: var(--base-light-colors-orange-100);
-	--theme-light-color-200: var(--base-light-colors-orange-200);
-	--theme-light-color-300: var(--base-light-colors-orange-300);
-	--theme-light-color-400: var(--base-light-colors-orange-400);
-	--theme-light-color-500: var(--base-light-colors-orange-500);
-	--theme-light-color-600: var(--base-light-colors-orange-600);
-	--theme-light-color-700: var(--base-light-colors-orange-700);
-	--theme-light-color-800: var(--base-light-colors-orange-800);
-	--theme-light-color-900: var(--base-light-colors-orange-900);
-	--theme-light-color-950: var(--base-light-colors-orange-950);
-}
-
-[data-stand-theme='teal'] {
-	--theme-dark-color-50: var(--base-dark-colors-teal-50);
-	--theme-dark-color-100: var(--base-dark-colors-teal-100);
-	--theme-dark-color-200: var(--base-dark-colors-teal-200);
-	--theme-dark-color-300: var(--base-dark-colors-teal-300);
-	--theme-dark-color-400: var(--base-dark-colors-teal-400);
-	--theme-dark-color-500: var(--base-dark-colors-teal-500);
-	--theme-dark-color-600: var(--base-dark-colors-teal-600);
-	--theme-dark-color-700: var(--base-dark-colors-teal-700);
-	--theme-dark-color-800: var(--base-dark-colors-teal-800);
-	--theme-dark-color-900: var(--base-dark-colors-teal-900);
-	--theme-light-color-50: var(--base-light-colors-teal-50);
-	--theme-light-color-100: var(--base-light-colors-teal-100);
-	--theme-light-color-200: var(--base-light-colors-teal-200);
-	--theme-light-color-300: var(--base-light-colors-teal-300);
-	--theme-light-color-400: var(--base-light-colors-teal-400);
-	--theme-light-color-500: var(--base-light-colors-teal-500);
-	--theme-light-color-600: var(--base-light-colors-teal-600);
-	--theme-light-color-700: var(--base-light-colors-teal-700);
-	--theme-light-color-800: var(--base-light-colors-teal-800);
-	--theme-light-color-900: var(--base-light-colors-teal-900);
-	--theme-light-color-950: var(--base-light-colors-teal-950);
-}
-
-[data-stand-theme='warmPurple'] {
-	--theme-dark-color-50: var(--base-dark-colors-warm-purple-50);
-	--theme-dark-color-100: var(--base-dark-colors-warm-purple-100);
-	--theme-dark-color-200: var(--base-dark-colors-warm-purple-200);
-	--theme-dark-color-300: var(--base-dark-colors-warm-purple-300);
-	--theme-dark-color-400: var(--base-dark-colors-warm-purple-400);
-	--theme-dark-color-500: var(--base-dark-colors-warm-purple-500);
-	--theme-dark-color-600: var(--base-dark-colors-warm-purple-600);
-	--theme-dark-color-700: var(--base-dark-colors-warm-purple-700);
-	--theme-dark-color-800: var(--base-dark-colors-warm-purple-800);
-	--theme-dark-color-900: var(--base-dark-colors-warm-purple-900);
-	--theme-light-color-50: var(--base-light-colors-warm-purple-50);
-	--theme-light-color-100: var(--base-light-colors-warm-purple-100);
-	--theme-light-color-200: var(--base-light-colors-warm-purple-200);
-	--theme-light-color-300: var(--base-light-colors-warm-purple-300);
-	--theme-light-color-400: var(--base-light-colors-warm-purple-400);
-	--theme-light-color-500: var(--base-light-colors-warm-purple-500);
-	--theme-light-color-600: var(--base-light-colors-warm-purple-600);
-	--theme-light-color-700: var(--base-light-colors-warm-purple-700);
-	--theme-light-color-800: var(--base-light-colors-warm-purple-800);
-	--theme-light-color-900: var(--base-light-colors-warm-purple-900);
-	--theme-light-color-950: var(--base-light-colors-warm-purple-950);
-}
-
-:root {
-	--semantic-colors-bg-accent-strong: var(--theme-light-color-200);
-	--semantic-colors-bg-base: var(--base-light-colors-neutral-900);
-	--semantic-colors-bg-base-inverse: var(--base-light-colors-neutral-50);
-	--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
-	--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
-	--semantic-colors-bg-raised-level1: var(--base-light-colors-neutral-850);
-	--semantic-colors-bg-raised-level1-inverse: var(
-		--base-light-colors-neutral-100
+[data-stand-typography='compact'] {
+	--semantic-typography-article-body-bold-italic-md-font: var(
+			--semantic-typography-article-body-bold-italic-md-font-font-style
+		)
+		var(--semantic-typography-article-body-bold-italic-md-font-font-weight)
+		var(--semantic-typography-article-body-bold-italic-md-font-font-size)/var(
+			--semantic-typography-article-body-bold-italic-md-font-line-height
+		)
+		var(--semantic-typography-article-body-bold-italic-md-font-font-family);
+	--semantic-typography-article-body-bold-italic-md-font-font-family: var(
+		--base-typography-family-guardian-text-egyptian
 	);
-	--semantic-colors-bg-raised-level2: var(--base-light-colors-neutral-800);
-	--semantic-colors-bg-raised-level2-inverse: var(
-		--base-light-colors-neutral-200
+	--semantic-typography-article-body-bold-italic-md-font-font-size: var(
+		--base-typography-size-16-rem
 	);
-	--semantic-colors-bg-raised-level3: var(--base-light-colors-neutral-750);
-	--semantic-colors-bg-raised-level3-inverse: var(
-		--base-light-colors-neutral-300
+	--semantic-typography-article-body-bold-italic-md-font-font-style: var(
+		--base-typography-style-italic
 	);
-	--semantic-colors-border-accent: var(--theme-light-color-800);
-	--semantic-colors-border-disabled: var(--base-light-colors-neutral-300);
-	--semantic-colors-border-error: var(--base-light-colors-red-300);
-	--semantic-colors-border-focused: var(--base-light-colors-cyan-600);
-	--semantic-colors-border-information: var(--base-light-colors-blue-700);
-	--semantic-colors-border-none: var(--base-light-colors-transparent-00);
-	--semantic-colors-border-selected: var(--theme-light-color-500);
-	--semantic-colors-border-selected-inverse: var(--theme-light-color-600);
-	--semantic-colors-border-strong: var(--base-light-colors-neutral-400);
-	--semantic-colors-border-strong-inverse: var(--base-light-colors-neutral-900);
-	--semantic-colors-border-stronger: var(--base-light-colors-neutral-200);
-	--semantic-colors-border-success: var(--base-light-colors-green-300);
-	--semantic-colors-border-warning: var(--base-light-colors-yellow-200);
-	--semantic-colors-border-weak: var(--base-light-colors-neutral-700);
-	--semantic-colors-border-weaker: var(--base-light-colors-neutral-800);
-	--semantic-colors-fill-accent-prominent: var(--theme-light-color-400);
-	--semantic-colors-fill-accent-strong: var(--theme-light-color-200);
-	--semantic-colors-fill-accent-strong-hover: var(--theme-light-color-100);
-	--semantic-colors-fill-accent-strong-hover-inverse: var(
-		--theme-light-color-600
+	--semantic-typography-article-body-bold-italic-md-font-font-weight: var(
+		--base-typography-weight-guardian-text-egyptian-bold
 	);
-	--semantic-colors-fill-accent-strong-inverse: var(--theme-light-color-700);
-	--semantic-colors-fill-accent-strong-pressed: var(--theme-light-color-50);
-	--semantic-colors-fill-accent-strong-pressed-inverse: var(
-		--theme-light-color-500
+	--semantic-typography-article-body-bold-italic-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-blue-weak: var(--base-light-colors-blue-800);
-	--semantic-colors-fill-blue-weak-hover: var(--base-light-colors-blue-700);
-	--semantic-colors-fill-blue-weak-pressed: var(--base-light-colors-blue-600);
-	--semantic-colors-fill-cool-purple-weak: var(
-		--base-dark-colors-cool-purple-800
+	--semantic-typography-article-body-bold-italic-md-font-line-height: var(
+		--base-typography-line-height-loose
 	);
-	--semantic-colors-fill-cool-purple-weak-hover: var(
-		--base-light-colors-cool-purple-700
+	--semantic-typography-article-body-bold-italic-md-font-width: 100;
+	--semantic-typography-article-body-bold-italic-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-cool-purple-weak-pressed: var(
-		--base-light-colors-cool-purple-600
+	--semantic-typography-article-body-bold-md-font: var(
+			--semantic-typography-article-body-bold-md-font-font-style
+		)
+		var(--semantic-typography-article-body-bold-md-font-font-weight)
+		var(--semantic-typography-article-body-bold-md-font-font-size)/var(
+			--semantic-typography-article-body-bold-md-font-line-height
+		)
+		var(--semantic-typography-article-body-bold-md-font-font-family);
+	--semantic-typography-article-body-bold-md-font-font-family: var(
+		--base-typography-family-guardian-text-egyptian
 	);
-	--semantic-colors-fill-cyan-weak: var(--base-light-colors-cyan-800);
-	--semantic-colors-fill-cyan-weak-hover: var(--base-light-colors-cyan-700);
-	--semantic-colors-fill-cyan-weak-pressed: var(--base-light-colors-cyan-600);
-	--semantic-colors-fill-disabled: var(--base-light-colors-neutral-700);
-	--semantic-colors-fill-disabled-inverse: var(--base-light-colors-neutral-500);
-	--semantic-colors-fill-disabled-inverse-weak: var(
-		--base-light-colors-neutral-650
+	--semantic-typography-article-body-bold-md-font-font-size: var(
+		--base-typography-size-16-rem
 	);
-	--semantic-colors-fill-disabled-weak: var(--base-light-colors-neutral-850);
-	--semantic-colors-fill-draft-strong: var(--base-light-colors-yellow-400);
-	--semantic-colors-fill-error-medium: var(--base-light-colors-red-700);
-	--semantic-colors-fill-error-strong: var(--base-light-colors-red-300);
-	--semantic-colors-fill-error-weak: var(--base-light-colors-red-800);
-	--semantic-colors-fill-error-weaker: var(--base-light-colors-red-900);
-	--semantic-colors-fill-green-weak: var(--base-light-colors-green-800);
-	--semantic-colors-fill-green-weak-hover: var(--base-light-colors-green-700);
-	--semantic-colors-fill-green-weak-pressed: var(--base-light-colors-green-600);
-	--semantic-colors-fill-information-weak: var(--base-light-colors-blue-900);
-	--semantic-colors-fill-link: var(--theme-light-color-200);
-	--semantic-colors-fill-link-hover: var(--theme-light-color-100);
-	--semantic-colors-fill-link-pressed: var(--theme-light-color-50);
-	--semantic-colors-fill-live-weak: var(--base-light-colors-green-700);
-	--semantic-colors-fill-magenta-weak: var(--base-light-colors-magenta-800);
-	--semantic-colors-fill-magenta-weak-hover: var(
-		--base-light-colors-magenta-700
+	--semantic-typography-article-body-bold-md-font-font-style: var(
+		--base-typography-style-normal
 	);
-	--semantic-colors-fill-magenta-weak-pressed: var(
-		--base-light-colors-magenta-600
+	--semantic-typography-article-body-bold-md-font-font-weight: var(
+		--base-typography-weight-guardian-text-egyptian-bold
 	);
-	--semantic-colors-fill-neutral-medium: var(--base-light-colors-neutral-300);
-	--semantic-colors-fill-neutral-weak: var(--base-light-colors-neutral-800);
-	--semantic-colors-fill-none: var(--base-light-colors-transparent-00);
-	--semantic-colors-fill-orange-medium: var(--base-light-colors-orange-700);
-	--semantic-colors-fill-orange-weak: var(--base-light-colors-orange-800);
-	--semantic-colors-fill-orange-weak-hover: var(--base-light-colors-orange-700);
-	--semantic-colors-fill-orange-weak-pressed: var(
-		--base-light-colors-orange-600
+	--semantic-typography-article-body-bold-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-red-weak: var(--base-light-colors-red-800);
-	--semantic-colors-fill-red-weak-hover: var(--base-light-colors-red-700);
-	--semantic-colors-fill-red-weak-pressed: var(--base-light-colors-red-600);
-	--semantic-colors-fill-selected-hover-strong: var(--theme-light-color-200);
-	--semantic-colors-fill-selected-hover-weak: var(--theme-light-color-700);
-	--semantic-colors-fill-selected-hover-weaker: var(--theme-light-color-900);
-	--semantic-colors-fill-selected-pressed-strong: var(--theme-light-color-50);
-	--semantic-colors-fill-selected-pressed-weak: var(--theme-light-color-600);
-	--semantic-colors-fill-selected-pressed-weaker: var(--theme-light-color-800);
-	--semantic-colors-fill-selected-strong: var(--theme-light-color-400);
-	--semantic-colors-fill-selected-weak: var(--theme-light-color-800);
-	--semantic-colors-fill-selected-weaker: var(--theme-light-color-950);
-	--semantic-colors-fill-strong: var(--base-light-colors-neutral-200);
-	--semantic-colors-fill-strong-hover: var(--base-light-colors-neutral-100);
-	--semantic-colors-fill-strong-pressed: var(--base-light-colors-neutral-50);
-	--semantic-colors-fill-success-strong: var(--base-light-colors-green-200);
-	--semantic-colors-fill-success-weak: var(--base-light-colors-green-800);
-	--semantic-colors-fill-teal-weak: var(--base-light-colors-teal-800);
-	--semantic-colors-fill-teal-weak-hover: var(--base-light-colors-teal-700);
-	--semantic-colors-fill-teal-weak-pressed: var(--base-light-colors-teal-600);
-	--semantic-colors-fill-unselected-hover-strong: var(--theme-light-color-300);
-	--semantic-colors-fill-unselected-hover-weak: var(--theme-light-color-800);
-	--semantic-colors-fill-unselected-hover-weaker: var(--theme-light-color-950);
-	--semantic-colors-fill-unselected-pressed-strong: var(
-		--theme-light-color-200
+	--semantic-typography-article-body-bold-md-font-line-height: var(
+		--base-typography-line-height-loose
 	);
-	--semantic-colors-fill-unselected-pressed-weak: var(--theme-light-color-700);
-	--semantic-colors-fill-unselected-pressed-weaker: var(
-		--theme-light-color-900
+	--semantic-typography-article-body-bold-md-font-width: 100;
+	--semantic-typography-article-body-bold-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-unselected-strong: var(
-		--base-light-colors-neutral-900
+	--semantic-typography-article-body-italic-md-font: var(
+			--semantic-typography-article-body-italic-md-font-font-style
+		)
+		var(--semantic-typography-article-body-italic-md-font-font-weight)
+		var(--semantic-typography-article-body-italic-md-font-font-size)/var(
+			--semantic-typography-article-body-italic-md-font-line-height
+		)
+		var(--semantic-typography-article-body-italic-md-font-font-family);
+	--semantic-typography-article-body-italic-md-font-font-family: var(
+		--base-typography-family-guardian-text-egyptian
 	);
-	--semantic-colors-fill-unselected-weak: var(--base-light-colors-neutral-900);
-	--semantic-colors-fill-unselected-weaker: var(
-		--base-light-colors-neutral-900
+	--semantic-typography-article-body-italic-md-font-font-size: var(
+		--base-typography-size-16-rem
 	);
-	--semantic-colors-fill-warm-purple-weak: var(
-		--base-light-colors-warm-purple-800
+	--semantic-typography-article-body-italic-md-font-font-style: var(
+		--base-typography-style-italic
 	);
-	--semantic-colors-fill-warm-purple-weak-hover: var(
-		--base-light-colors-warm-purple-700
+	--semantic-typography-article-body-italic-md-font-font-weight: var(
+		--base-typography-weight-guardian-text-egyptian-normal
 	);
-	--semantic-colors-fill-warm-purple-weak-pressed: var(
-		--base-light-colors-warm-purple-600
+	--semantic-typography-article-body-italic-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-warning-weak: var(--base-light-colors-yellow-800);
-	--semantic-colors-fill-weak: var(--base-light-colors-neutral-900);
-	--semantic-colors-fill-weak-hover: var(--base-light-colors-neutral-850);
-	--semantic-colors-fill-weak-pressed: var(--base-light-colors-neutral-800);
-	--semantic-colors-fill-white: var(--base-light-colors-neutral-900);
-	--semantic-colors-fill-yellow-weak: var(--base-light-colors-yellow-800);
-	--semantic-colors-fill-yellow-weak-hover: var(--base-light-colors-yellow-700);
-	--semantic-colors-fill-yellow-weak-pressed: var(
-		--base-light-colors-yellow-600
+	--semantic-typography-article-body-italic-md-font-line-height: var(
+		--base-typography-line-height-loose
 	);
-	--semantic-colors-icon-accent: var(--theme-light-color-400);
-	--semantic-colors-icon-black: var(--base-light-colors-neutral-0);
-	--semantic-colors-icon-blue: var(--base-light-colors-blue-100);
-	--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-100);
-	--semantic-colors-icon-cyan: var(--base-light-colors-cyan-100);
-	--semantic-colors-icon-disabled: var(--base-light-colors-neutral-500);
-	--semantic-colors-icon-disabled-inverse: var(--base-light-colors-neutral-700);
-	--semantic-colors-icon-disabled-inverse-weak: var(
-		--base-light-colors-neutral-650
+	--semantic-typography-article-body-italic-md-font-width: 100;
+	--semantic-typography-article-body-italic-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-icon-error: var(--base-light-colors-red-200);
-	--semantic-colors-icon-green: var(--base-light-colors-green-100);
-	--semantic-colors-icon-information: var(--base-light-colors-cyan-100);
-	--semantic-colors-icon-link: var(--base-light-colors-cyan-200);
-	--semantic-colors-icon-magenta: var(--base-light-colors-magenta-100);
-	--semantic-colors-icon-orange: var(--base-light-colors-orange-100);
-	--semantic-colors-icon-red: var(--base-light-colors-red-100);
-	--semantic-colors-icon-strong: var(--base-light-colors-neutral-0);
-	--semantic-colors-icon-strong-inverse: var(--base-light-colors-neutral-700);
-	--semantic-colors-icon-stronger-inverse: var(--base-light-colors-neutral-900);
-	--semantic-colors-icon-success: var(--base-light-colors-green-200);
-	--semantic-colors-icon-success-inverse: var(--base-light-colors-green-800);
-	--semantic-colors-icon-teal: var(--base-light-colors-teal-100);
-	--semantic-colors-icon-warm-purple: var(--base-light-colors-warm-purple-100);
-	--semantic-colors-icon-warning: var(--base-light-colors-yellow-50);
-	--semantic-colors-icon-weak: var(--base-light-colors-neutral-200);
-	--semantic-colors-icon-weak-inverse: var(--base-light-colors-neutral-650);
-	--semantic-colors-icon-white: var(--base-light-colors-neutral-900);
-	--semantic-colors-icon-yellow: var(--base-light-colors-yellow-100);
-	--semantic-colors-text-black: var(--base-light-colors-neutral-0);
-	--semantic-colors-text-blue: var(--base-light-colors-blue-100);
-	--semantic-colors-text-cool-purple: var(--base-light-colors-cool-purple-100);
-	--semantic-colors-text-cyan: var(--base-light-colors-cyan-100);
-	--semantic-colors-text-disabled: var(--base-light-colors-neutral-500);
-	--semantic-colors-text-error: var(--base-light-colors-red-200);
-	--semantic-colors-text-green: var(--base-light-colors-green-100);
-	--semantic-colors-text-information: var(--base-light-colors-cyan-100);
-	--semantic-colors-text-link: var(--base-light-colors-cyan-200);
-	--semantic-colors-text-magenta: var(--base-light-colors-magenta-100);
-	--semantic-colors-text-orange: var(--base-light-colors-orange-100);
-	--semantic-colors-text-red: var(--base-light-colors-red-100);
-	--semantic-colors-text-strong: var(--base-light-colors-neutral-0);
-	--semantic-colors-text-strong-inverse: var(--base-light-colors-neutral-700);
-	--semantic-colors-text-stronger-inverse: var(--base-light-colors-neutral-900);
-	--semantic-colors-text-success: var(--base-light-colors-green-200);
-	--semantic-colors-text-success-inverse: var(--base-light-colors-green-800);
-	--semantic-colors-text-teal: var(--base-light-colors-teal-100);
-	--semantic-colors-text-warm-purple: var(--base-light-colors-warm-purple-100);
-	--semantic-colors-text-warning: var(--base-light-colors-yellow-50);
-	--semantic-colors-text-weak: var(--base-light-colors-neutral-200);
-	--semantic-colors-text-weak-inverse: var(--base-light-colors-neutral-650);
-	--semantic-colors-text-yellow: var(--base-light-colors-yellow-100);
-}
-
-:root[data-stand-mode='dark'] {
-	--semantic-colors-bg-accent-strong: var(--theme-dark-color-800);
-	--semantic-colors-bg-base: var(--base-dark-colors-neutral-50);
-	--semantic-colors-bg-base-inverse: var(--base-dark-colors-neutral-900);
-	--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
-	--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
-	--semantic-colors-bg-raised-level1: var(--base-dark-colors-neutral-100);
-	--semantic-colors-bg-raised-level1-inverse: var(
-		--base-dark-colors-neutral-850
+	--semantic-typography-article-body-md-font: var(
+			--semantic-typography-article-body-md-font-font-style
+		)
+		var(--semantic-typography-article-body-md-font-font-weight)
+		var(--semantic-typography-article-body-md-font-font-size)/var(
+			--semantic-typography-article-body-md-font-line-height
+		)
+		var(--semantic-typography-article-body-md-font-font-family);
+	--semantic-typography-article-body-md-font-font-family: var(
+		--base-typography-family-guardian-text-egyptian
 	);
-	--semantic-colors-bg-raised-level2: var(--base-dark-colors-neutral-200);
-	--semantic-colors-bg-raised-level2-inverse: var(
-		--base-dark-colors-neutral-800
+	--semantic-typography-article-body-md-font-font-size: var(
+		--base-typography-size-16-rem
 	);
-	--semantic-colors-bg-raised-level3: var(--base-dark-colors-neutral-300);
-	--semantic-colors-bg-raised-level3-inverse: var(
-		--base-dark-colors-neutral-750
+	--semantic-typography-article-body-md-font-font-style: var(
+		--base-typography-style-normal
 	);
-	--semantic-colors-border-accent: var(--theme-dark-color-800);
-	--semantic-colors-border-disabled: var(--base-dark-colors-neutral-100);
-	--semantic-colors-border-error: var(--base-dark-colors-red-700);
-	--semantic-colors-border-focused: var(--base-dark-colors-cyan-600);
-	--semantic-colors-border-information: var(--base-dark-colors-blue-700);
-	--semantic-colors-border-none: var(--base-dark-colors-transparent-00);
-	--semantic-colors-border-selected: var(--theme-dark-color-400);
-	--semantic-colors-border-selected-inverse: var(--theme-dark-color-400);
-	--semantic-colors-border-strong: var(--base-dark-colors-neutral-400);
-	--semantic-colors-border-strong-inverse: var(--base-dark-colors-neutral-50);
-	--semantic-colors-border-stronger: var(--base-dark-colors-neutral-500);
-	--semantic-colors-border-success: var(--base-dark-colors-green-700);
-	--semantic-colors-border-warning: var(--base-dark-colors-yellow-700);
-	--semantic-colors-border-weak: var(--base-dark-colors-neutral-300);
-	--semantic-colors-border-weaker: var(--base-dark-colors-neutral-200);
-	--semantic-colors-fill-accent-prominent: var(--theme-dark-color-400);
-	--semantic-colors-fill-accent-strong: var(--theme-dark-color-700);
-	--semantic-colors-fill-accent-strong-hover: var(--theme-dark-color-600);
-	--semantic-colors-fill-accent-strong-hover-inverse: var(
-		--theme-dark-color-100
+	--semantic-typography-article-body-md-font-font-weight: var(
+		--base-typography-weight-guardian-text-egyptian-normal
 	);
-	--semantic-colors-fill-accent-strong-inverse: var(--theme-dark-color-200);
-	--semantic-colors-fill-accent-strong-pressed: var(--theme-dark-color-500);
-	--semantic-colors-fill-accent-strong-pressed-inverse: var(
-		--theme-dark-color-50
+	--semantic-typography-article-body-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-blue-weak: var(--base-dark-colors-blue-200);
-	--semantic-colors-fill-blue-weak-hover: var(--base-dark-colors-blue-100);
-	--semantic-colors-fill-blue-weak-pressed: var(--base-dark-colors-blue-50);
-	--semantic-colors-fill-cool-purple-weak: var(
-		--base-dark-colors-cool-purple-200
+	--semantic-typography-article-body-md-font-line-height: var(
+		--base-typography-line-height-loose
 	);
-	--semantic-colors-fill-cool-purple-weak-hover: var(
-		--base-dark-colors-cool-purple-100
+	--semantic-typography-article-body-md-font-width: 100;
+	--semantic-typography-article-body-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-cool-purple-weak-pressed: var(
-		--base-dark-colors-cool-purple-50
+	--semantic-typography-body-bold-lg-font: var(
+			--semantic-typography-body-bold-lg-font-font-style
+		)
+		var(--semantic-typography-body-bold-lg-font-font-weight)
+		var(--semantic-typography-body-bold-lg-font-font-size)/var(
+			--semantic-typography-body-bold-lg-font-line-height
+		)
+		var(--semantic-typography-body-bold-lg-font-font-family);
+	--semantic-typography-body-bold-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
 	);
-	--semantic-colors-fill-cyan-weak: var(--base-dark-colors-cyan-200);
-	--semantic-colors-fill-cyan-weak-hover: var(--base-dark-colors-cyan-100);
-	--semantic-colors-fill-cyan-weak-pressed: var(--base-dark-colors-cyan-50);
-	--semantic-colors-fill-disabled: var(--base-dark-colors-neutral-100);
-	--semantic-colors-fill-disabled-inverse: var(--base-dark-colors-neutral-500);
-	--semantic-colors-fill-disabled-inverse-weak: var(
-		--base-dark-colors-neutral-100
+	--semantic-typography-body-bold-lg-font-font-size: var(
+		--base-typography-size-18-rem
 	);
-	--semantic-colors-fill-disabled-weak: var(--base-dark-colors-neutral-400);
-	--semantic-colors-fill-draft-strong: var(--base-dark-colors-yellow-400);
-	--semantic-colors-fill-error-medium: var(--base-dark-colors-red-400);
-	--semantic-colors-fill-error-strong: var(--base-dark-colors-red-700);
-	--semantic-colors-fill-error-weak: var(--base-dark-colors-red-200);
-	--semantic-colors-fill-error-weaker: var(--base-dark-colors-red-100);
-	--semantic-colors-fill-green-weak: var(--base-dark-colors-green-200);
-	--semantic-colors-fill-green-weak-hover: var(--base-dark-colors-green-100);
-	--semantic-colors-fill-green-weak-pressed: var(--base-dark-colors-green-50);
-	--semantic-colors-fill-information-weak: var(--base-dark-colors-blue-200);
-	--semantic-colors-fill-link: var(--theme-dark-color-800);
-	--semantic-colors-fill-link-hover: var(--theme-dark-color-700);
-	--semantic-colors-fill-link-pressed: var(--theme-dark-color-600);
-	--semantic-colors-fill-live-weak: var(--base-dark-colors-green-200);
-	--semantic-colors-fill-magenta-weak: var(--base-dark-colors-magenta-200);
-	--semantic-colors-fill-magenta-weak-hover: var(
-		--base-dark-colors-magenta-100
+	--semantic-typography-body-bold-lg-font-font-style: var(
+		--base-typography-style-normal
 	);
-	--semantic-colors-fill-magenta-weak-pressed: var(
-		--base-dark-colors-magenta-50
+	--semantic-typography-body-bold-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
 	);
-	--semantic-colors-fill-neutral-medium: var(--base-dark-colors-neutral-300);
-	--semantic-colors-fill-neutral-weak: var(--base-dark-colors-neutral-200);
-	--semantic-colors-fill-none: var(--base-dark-colors-transparent-00);
-	--semantic-colors-fill-orange-medium: var(--base-dark-colors-orange-400);
-	--semantic-colors-fill-orange-weak: var(--base-dark-colors-orange-200);
-	--semantic-colors-fill-orange-weak-hover: var(--base-dark-colors-orange-100);
-	--semantic-colors-fill-orange-weak-pressed: var(--base-dark-colors-orange-50);
-	--semantic-colors-fill-red-weak: var(--base-dark-colors-red-200);
-	--semantic-colors-fill-red-weak-hover: var(--base-dark-colors-red-100);
-	--semantic-colors-fill-red-weak-pressed: var(--base-dark-colors-red-50);
-	--semantic-colors-fill-selected-hover-strong: var(--theme-dark-color-200);
-	--semantic-colors-fill-selected-hover-weak: var(--theme-dark-color-700);
-	--semantic-colors-fill-selected-hover-weaker: var(--theme-dark-color-100);
-	--semantic-colors-fill-selected-pressed-strong: var(--theme-dark-color-50);
-	--semantic-colors-fill-selected-pressed-weak: var(--theme-dark-color-600);
-	--semantic-colors-fill-selected-pressed-weaker: var(--theme-dark-color-200);
-	--semantic-colors-fill-selected-strong: var(--theme-dark-color-400);
-	--semantic-colors-fill-selected-weak: var(--theme-dark-color-200);
-	--semantic-colors-fill-selected-weaker: var(--theme-dark-color-50);
-	--semantic-colors-fill-strong: var(--base-dark-colors-neutral-600);
-	--semantic-colors-fill-strong-hover: var(--base-dark-colors-neutral-500);
-	--semantic-colors-fill-strong-pressed: var(--base-dark-colors-neutral-400);
-	--semantic-colors-fill-success-strong: var(--base-dark-colors-green-900);
-	--semantic-colors-fill-success-weak: var(--base-dark-colors-green-200);
-	--semantic-colors-fill-teal-weak: var(--base-dark-colors-teal-200);
-	--semantic-colors-fill-teal-weak-hover: var(--base-dark-colors-teal-100);
-	--semantic-colors-fill-teal-weak-pressed: var(--base-dark-colors-teal-50);
-	--semantic-colors-fill-unselected-hover-strong: var(--theme-dark-color-300);
-	--semantic-colors-fill-unselected-hover-weak: var(--theme-dark-color-800);
-	--semantic-colors-fill-unselected-hover-weaker: var(--theme-dark-color-50);
-	--semantic-colors-fill-unselected-pressed-strong: var(--theme-dark-color-200);
-	--semantic-colors-fill-unselected-pressed-weak: var(--theme-dark-color-700);
-	--semantic-colors-fill-unselected-pressed-weaker: var(--theme-dark-color-100);
-	--semantic-colors-fill-unselected-strong: var(--base-dark-colors-neutral-50);
-	--semantic-colors-fill-unselected-weak: var(--base-dark-colors-neutral-200);
-	--semantic-colors-fill-unselected-weaker: var(--base-dark-colors-neutral-50);
-	--semantic-colors-fill-warm-purple-weak: var(
-		--base-dark-colors-warm-purple-200
+	--semantic-typography-body-bold-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-fill-warm-purple-weak-hover: var(
-		--base-dark-colors-warm-purple-100
+	--semantic-typography-body-bold-lg-font-line-height: var(
+		--base-typography-line-height-normal
 	);
-	--semantic-colors-fill-warm-purple-weak-pressed: var(
-		--base-dark-colors-warm-purple-50
+	--semantic-typography-body-bold-lg-font-width: var(
+		--base-typography-width-open-sans-compact
 	);
-	--semantic-colors-fill-warning-weak: var(--base-dark-colors-yellow-100);
-	--semantic-colors-fill-weak: var(--base-dark-colors-neutral-50);
-	--semantic-colors-fill-weak-hover: var(--base-dark-colors-neutral-100);
-	--semantic-colors-fill-weak-pressed: var(--base-dark-colors-neutral-200);
-	--semantic-colors-fill-white: var(--base-dark-colors-neutral-900);
-	--semantic-colors-fill-yellow-weak: var(--base-dark-colors-yellow-200);
-	--semantic-colors-fill-yellow-weak-hover: var(--base-dark-colors-yellow-100);
-	--semantic-colors-fill-yellow-weak-pressed: var(--base-dark-colors-yellow-50);
-	--semantic-colors-icon-accent: var(--theme-dark-color-700);
-	--semantic-colors-icon-black: var(--base-dark-colors-neutral-50);
-	--semantic-colors-icon-blue: var(--base-dark-colors-blue-800);
-	--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-800);
-	--semantic-colors-icon-cyan: var(--base-dark-colors-cyan-800);
-	--semantic-colors-icon-disabled: var(--base-dark-colors-neutral-500);
-	--semantic-colors-icon-disabled-inverse: var(--base-dark-colors-neutral-100);
-	--semantic-colors-icon-disabled-inverse-weak: var(
-		--base-dark-colors-neutral-100
+	--semantic-typography-body-bold-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
 	);
-	--semantic-colors-icon-error: var(--base-dark-colors-red-700);
-	--semantic-colors-icon-green: var(--base-dark-colors-green-800);
-	--semantic-colors-icon-information: var(--base-dark-colors-cyan-700);
-	--semantic-colors-icon-link: var(--base-dark-colors-cyan-200);
-	--semantic-colors-icon-magenta: var(--base-dark-colors-magenta-800);
-	--semantic-colors-icon-orange: var(--base-dark-colors-orange-800);
-	--semantic-colors-icon-red: var(--base-dark-colors-red-800);
-	--semantic-colors-icon-strong: var(--base-dark-colors-neutral-900);
-	--semantic-colors-icon-strong-inverse: var(--base-dark-colors-neutral-200);
-	--semantic-colors-icon-stronger-inverse: var(--base-dark-colors-neutral-50);
-	--semantic-colors-icon-success: var(--base-dark-colors-green-700);
-	--semantic-colors-icon-success-inverse: var(--base-dark-colors-green-200);
-	--semantic-colors-icon-teal: var(--base-dark-colors-teal-800);
-	--semantic-colors-icon-warm-purple: var(--base-dark-colors-warm-purple-800);
-	--semantic-colors-icon-warning: var(--base-dark-colors-yellow-700);
-	--semantic-colors-icon-weak: var(--base-dark-colors-neutral-700);
-	--semantic-colors-icon-weak-inverse: var(--base-dark-colors-neutral-300);
-	--semantic-colors-icon-white: var(--base-dark-colors-neutral-900);
-	--semantic-colors-icon-yellow: var(--base-dark-colors-yellow-800);
-	--semantic-colors-text-black: var(--base-dark-colors-neutral-0);
-	--semantic-colors-text-blue: var(--base-dark-colors-blue-800);
-	--semantic-colors-text-cool-purple: var(--base-dark-colors-cool-purple-800);
-	--semantic-colors-text-cyan: var(--base-dark-colors-cyan-800);
-	--semantic-colors-text-disabled: var(--base-dark-colors-neutral-500);
-	--semantic-colors-text-error: var(--base-dark-colors-red-700);
-	--semantic-colors-text-green: var(--base-dark-colors-green-800);
-	--semantic-colors-text-information: var(--base-dark-colors-cyan-700);
-	--semantic-colors-text-link: var(--base-dark-colors-cyan-200);
-	--semantic-colors-text-magenta: var(--base-dark-colors-magenta-800);
-	--semantic-colors-text-orange: var(--base-dark-colors-orange-800);
-	--semantic-colors-text-red: var(--base-dark-colors-red-800);
-	--semantic-colors-text-strong: var(--base-dark-colors-neutral-900);
-	--semantic-colors-text-strong-inverse: var(--base-dark-colors-neutral-200);
-	--semantic-colors-text-stronger-inverse: var(--base-dark-colors-neutral-50);
-	--semantic-colors-text-success: var(--base-dark-colors-green-700);
-	--semantic-colors-text-success-inverse: var(--base-dark-colors-green-200);
-	--semantic-colors-text-teal: var(--base-dark-colors-teal-800);
-	--semantic-colors-text-warm-purple: var(--base-dark-colors-warm-purple-800);
-	--semantic-colors-text-warning: var(--base-dark-colors-yellow-700);
-	--semantic-colors-text-weak: var(--base-dark-colors-neutral-700);
-	--semantic-colors-text-weak-inverse: var(--base-dark-colors-neutral-300);
-	--semantic-colors-text-yellow: var(--base-dark-colors-yellow-800);
-}
-
-@media (prefers-color-scheme: dark) {
-	:root:not([data-stand-mode='light']) {
-		--semantic-colors-bg-accent-strong: var(--theme-dark-color-800);
-		--semantic-colors-bg-base: var(--base-dark-colors-neutral-50);
-		--semantic-colors-bg-base-inverse: var(--base-dark-colors-neutral-900);
-		--semantic-colors-bg-none: var(--base-dark-colors-transparent-00);
-		--semantic-colors-bg-overlay-opaque: var(--base-dark-colors-transparent-66);
-		--semantic-colors-bg-raised-level1: var(--base-dark-colors-neutral-100);
-		--semantic-colors-bg-raised-level1-inverse: var(
-			--base-dark-colors-neutral-850
-		);
-		--semantic-colors-bg-raised-level2: var(--base-dark-colors-neutral-200);
-		--semantic-colors-bg-raised-level2-inverse: var(
-			--base-dark-colors-neutral-800
-		);
-		--semantic-colors-bg-raised-level3: var(--base-dark-colors-neutral-300);
-		--semantic-colors-bg-raised-level3-inverse: var(
-			--base-dark-colors-neutral-750
-		);
-		--semantic-colors-border-accent: var(--theme-dark-color-800);
-		--semantic-colors-border-disabled: var(--base-dark-colors-neutral-100);
-		--semantic-colors-border-error: var(--base-dark-colors-red-700);
-		--semantic-colors-border-focused: var(--base-dark-colors-cyan-600);
-		--semantic-colors-border-information: var(--base-dark-colors-blue-700);
-		--semantic-colors-border-none: var(--base-dark-colors-transparent-00);
-		--semantic-colors-border-selected: var(--theme-dark-color-400);
-		--semantic-colors-border-selected-inverse: var(--theme-dark-color-400);
-		--semantic-colors-border-strong: var(--base-dark-colors-neutral-400);
-		--semantic-colors-border-strong-inverse: var(--base-dark-colors-neutral-50);
-		--semantic-colors-border-stronger: var(--base-dark-colors-neutral-500);
-		--semantic-colors-border-success: var(--base-dark-colors-green-700);
-		--semantic-colors-border-warning: var(--base-dark-colors-yellow-700);
-		--semantic-colors-border-weak: var(--base-dark-colors-neutral-300);
-		--semantic-colors-border-weaker: var(--base-dark-colors-neutral-200);
-		--semantic-colors-fill-accent-prominent: var(--theme-dark-color-400);
-		--semantic-colors-fill-accent-strong: var(--theme-dark-color-700);
-		--semantic-colors-fill-accent-strong-hover: var(--theme-dark-color-600);
-		--semantic-colors-fill-accent-strong-hover-inverse: var(
-			--theme-dark-color-100
-		);
-		--semantic-colors-fill-accent-strong-inverse: var(--theme-dark-color-200);
-		--semantic-colors-fill-accent-strong-pressed: var(--theme-dark-color-500);
-		--semantic-colors-fill-accent-strong-pressed-inverse: var(
-			--theme-dark-color-50
-		);
-		--semantic-colors-fill-blue-weak: var(--base-dark-colors-blue-200);
-		--semantic-colors-fill-blue-weak-hover: var(--base-dark-colors-blue-100);
-		--semantic-colors-fill-blue-weak-pressed: var(--base-dark-colors-blue-50);
-		--semantic-colors-fill-cool-purple-weak: var(
-			--base-dark-colors-cool-purple-200
-		);
-		--semantic-colors-fill-cool-purple-weak-hover: var(
-			--base-dark-colors-cool-purple-100
-		);
-		--semantic-colors-fill-cool-purple-weak-pressed: var(
-			--base-dark-colors-cool-purple-50
-		);
-		--semantic-colors-fill-cyan-weak: var(--base-dark-colors-cyan-200);
-		--semantic-colors-fill-cyan-weak-hover: var(--base-dark-colors-cyan-100);
-		--semantic-colors-fill-cyan-weak-pressed: var(--base-dark-colors-cyan-50);
-		--semantic-colors-fill-disabled: var(--base-dark-colors-neutral-100);
-		--semantic-colors-fill-disabled-inverse: var(
-			--base-dark-colors-neutral-500
-		);
-		--semantic-colors-fill-disabled-inverse-weak: var(
-			--base-dark-colors-neutral-100
-		);
-		--semantic-colors-fill-disabled-weak: var(--base-dark-colors-neutral-400);
-		--semantic-colors-fill-draft-strong: var(--base-dark-colors-yellow-400);
-		--semantic-colors-fill-error-medium: var(--base-dark-colors-red-400);
-		--semantic-colors-fill-error-strong: var(--base-dark-colors-red-700);
-		--semantic-colors-fill-error-weak: var(--base-dark-colors-red-200);
-		--semantic-colors-fill-error-weaker: var(--base-dark-colors-red-100);
-		--semantic-colors-fill-green-weak: var(--base-dark-colors-green-200);
-		--semantic-colors-fill-green-weak-hover: var(--base-dark-colors-green-100);
-		--semantic-colors-fill-green-weak-pressed: var(--base-dark-colors-green-50);
-		--semantic-colors-fill-information-weak: var(--base-dark-colors-blue-200);
-		--semantic-colors-fill-link: var(--theme-dark-color-800);
-		--semantic-colors-fill-link-hover: var(--theme-dark-color-700);
-		--semantic-colors-fill-link-pressed: var(--theme-dark-color-600);
-		--semantic-colors-fill-live-weak: var(--base-dark-colors-green-200);
-		--semantic-colors-fill-magenta-weak: var(--base-dark-colors-magenta-200);
-		--semantic-colors-fill-magenta-weak-hover: var(
-			--base-dark-colors-magenta-100
-		);
-		--semantic-colors-fill-magenta-weak-pressed: var(
-			--base-dark-colors-magenta-50
-		);
-		--semantic-colors-fill-neutral-medium: var(--base-dark-colors-neutral-300);
-		--semantic-colors-fill-neutral-weak: var(--base-dark-colors-neutral-200);
-		--semantic-colors-fill-none: var(--base-dark-colors-transparent-00);
-		--semantic-colors-fill-orange-medium: var(--base-dark-colors-orange-400);
-		--semantic-colors-fill-orange-weak: var(--base-dark-colors-orange-200);
-		--semantic-colors-fill-orange-weak-hover: var(
-			--base-dark-colors-orange-100
-		);
-		--semantic-colors-fill-orange-weak-pressed: var(
-			--base-dark-colors-orange-50
-		);
-		--semantic-colors-fill-red-weak: var(--base-dark-colors-red-200);
-		--semantic-colors-fill-red-weak-hover: var(--base-dark-colors-red-100);
-		--semantic-colors-fill-red-weak-pressed: var(--base-dark-colors-red-50);
-		--semantic-colors-fill-selected-hover-strong: var(--theme-dark-color-200);
-		--semantic-colors-fill-selected-hover-weak: var(--theme-dark-color-700);
-		--semantic-colors-fill-selected-hover-weaker: var(--theme-dark-color-100);
-		--semantic-colors-fill-selected-pressed-strong: var(--theme-dark-color-50);
-		--semantic-colors-fill-selected-pressed-weak: var(--theme-dark-color-600);
-		--semantic-colors-fill-selected-pressed-weaker: var(--theme-dark-color-200);
-		--semantic-colors-fill-selected-strong: var(--theme-dark-color-400);
-		--semantic-colors-fill-selected-weak: var(--theme-dark-color-200);
-		--semantic-colors-fill-selected-weaker: var(--theme-dark-color-50);
-		--semantic-colors-fill-strong: var(--base-dark-colors-neutral-600);
-		--semantic-colors-fill-strong-hover: var(--base-dark-colors-neutral-500);
-		--semantic-colors-fill-strong-pressed: var(--base-dark-colors-neutral-400);
-		--semantic-colors-fill-success-strong: var(--base-dark-colors-green-900);
-		--semantic-colors-fill-success-weak: var(--base-dark-colors-green-200);
-		--semantic-colors-fill-teal-weak: var(--base-dark-colors-teal-200);
-		--semantic-colors-fill-teal-weak-hover: var(--base-dark-colors-teal-100);
-		--semantic-colors-fill-teal-weak-pressed: var(--base-dark-colors-teal-50);
-		--semantic-colors-fill-unselected-hover-strong: var(--theme-dark-color-300);
-		--semantic-colors-fill-unselected-hover-weak: var(--theme-dark-color-800);
-		--semantic-colors-fill-unselected-hover-weaker: var(--theme-dark-color-50);
-		--semantic-colors-fill-unselected-pressed-strong: var(
-			--theme-dark-color-200
-		);
-		--semantic-colors-fill-unselected-pressed-weak: var(--theme-dark-color-700);
-		--semantic-colors-fill-unselected-pressed-weaker: var(
-			--theme-dark-color-100
-		);
-		--semantic-colors-fill-unselected-strong: var(
-			--base-dark-colors-neutral-50
-		);
-		--semantic-colors-fill-unselected-weak: var(--base-dark-colors-neutral-200);
-		--semantic-colors-fill-unselected-weaker: var(
-			--base-dark-colors-neutral-50
-		);
-		--semantic-colors-fill-warm-purple-weak: var(
-			--base-dark-colors-warm-purple-200
-		);
-		--semantic-colors-fill-warm-purple-weak-hover: var(
-			--base-dark-colors-warm-purple-100
-		);
-		--semantic-colors-fill-warm-purple-weak-pressed: var(
-			--base-dark-colors-warm-purple-50
-		);
-		--semantic-colors-fill-warning-weak: var(--base-dark-colors-yellow-100);
-		--semantic-colors-fill-weak: var(--base-dark-colors-neutral-50);
-		--semantic-colors-fill-weak-hover: var(--base-dark-colors-neutral-100);
-		--semantic-colors-fill-weak-pressed: var(--base-dark-colors-neutral-200);
-		--semantic-colors-fill-white: var(--base-dark-colors-neutral-900);
-		--semantic-colors-fill-yellow-weak: var(--base-dark-colors-yellow-200);
-		--semantic-colors-fill-yellow-weak-hover: var(
-			--base-dark-colors-yellow-100
-		);
-		--semantic-colors-fill-yellow-weak-pressed: var(
-			--base-dark-colors-yellow-50
-		);
-		--semantic-colors-icon-accent: var(--theme-dark-color-700);
-		--semantic-colors-icon-black: var(--base-dark-colors-neutral-50);
-		--semantic-colors-icon-blue: var(--base-dark-colors-blue-800);
-		--semantic-colors-icon-cool-purple: var(--base-dark-colors-cool-purple-800);
-		--semantic-colors-icon-cyan: var(--base-dark-colors-cyan-800);
-		--semantic-colors-icon-disabled: var(--base-dark-colors-neutral-500);
-		--semantic-colors-icon-disabled-inverse: var(
-			--base-dark-colors-neutral-100
-		);
-		--semantic-colors-icon-disabled-inverse-weak: var(
-			--base-dark-colors-neutral-100
-		);
-		--semantic-colors-icon-error: var(--base-dark-colors-red-700);
-		--semantic-colors-icon-green: var(--base-dark-colors-green-800);
-		--semantic-colors-icon-information: var(--base-dark-colors-cyan-700);
-		--semantic-colors-icon-link: var(--base-dark-colors-cyan-200);
-		--semantic-colors-icon-magenta: var(--base-dark-colors-magenta-800);
-		--semantic-colors-icon-orange: var(--base-dark-colors-orange-800);
-		--semantic-colors-icon-red: var(--base-dark-colors-red-800);
-		--semantic-colors-icon-strong: var(--base-dark-colors-neutral-900);
-		--semantic-colors-icon-strong-inverse: var(--base-dark-colors-neutral-200);
-		--semantic-colors-icon-stronger-inverse: var(--base-dark-colors-neutral-50);
-		--semantic-colors-icon-success: var(--base-dark-colors-green-700);
-		--semantic-colors-icon-success-inverse: var(--base-dark-colors-green-200);
-		--semantic-colors-icon-teal: var(--base-dark-colors-teal-800);
-		--semantic-colors-icon-warm-purple: var(--base-dark-colors-warm-purple-800);
-		--semantic-colors-icon-warning: var(--base-dark-colors-yellow-700);
-		--semantic-colors-icon-weak: var(--base-dark-colors-neutral-700);
-		--semantic-colors-icon-weak-inverse: var(--base-dark-colors-neutral-300);
-		--semantic-colors-icon-white: var(--base-dark-colors-neutral-900);
-		--semantic-colors-icon-yellow: var(--base-dark-colors-yellow-800);
-		--semantic-colors-text-black: var(--base-dark-colors-neutral-0);
-		--semantic-colors-text-blue: var(--base-dark-colors-blue-800);
-		--semantic-colors-text-cool-purple: var(--base-dark-colors-cool-purple-800);
-		--semantic-colors-text-cyan: var(--base-dark-colors-cyan-800);
-		--semantic-colors-text-disabled: var(--base-dark-colors-neutral-500);
-		--semantic-colors-text-error: var(--base-dark-colors-red-700);
-		--semantic-colors-text-green: var(--base-dark-colors-green-800);
-		--semantic-colors-text-information: var(--base-dark-colors-cyan-700);
-		--semantic-colors-text-link: var(--base-dark-colors-cyan-200);
-		--semantic-colors-text-magenta: var(--base-dark-colors-magenta-800);
-		--semantic-colors-text-orange: var(--base-dark-colors-orange-800);
-		--semantic-colors-text-red: var(--base-dark-colors-red-800);
-		--semantic-colors-text-strong: var(--base-dark-colors-neutral-900);
-		--semantic-colors-text-strong-inverse: var(--base-dark-colors-neutral-200);
-		--semantic-colors-text-stronger-inverse: var(--base-dark-colors-neutral-50);
-		--semantic-colors-text-success: var(--base-dark-colors-green-700);
-		--semantic-colors-text-success-inverse: var(--base-dark-colors-green-200);
-		--semantic-colors-text-teal: var(--base-dark-colors-teal-800);
-		--semantic-colors-text-warm-purple: var(--base-dark-colors-warm-purple-800);
-		--semantic-colors-text-warning: var(--base-dark-colors-yellow-700);
-		--semantic-colors-text-weak: var(--base-dark-colors-neutral-700);
-		--semantic-colors-text-weak-inverse: var(--base-dark-colors-neutral-300);
-		--semantic-colors-text-yellow: var(--base-dark-colors-yellow-800);
-	}
+	--semantic-typography-body-bold-md-font: var(
+			--semantic-typography-body-bold-md-font-font-style
+		)
+		var(--semantic-typography-body-bold-md-font-font-weight)
+		var(--semantic-typography-body-bold-md-font-font-size)/var(
+			--semantic-typography-body-bold-md-font-line-height
+		)
+		var(--semantic-typography-body-bold-md-font-font-family);
+	--semantic-typography-body-bold-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-bold-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-bold-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-bold-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-bold-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-bold-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-bold-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-sm-font: var(
+			--semantic-typography-body-bold-sm-font-font-style
+		)
+		var(--semantic-typography-body-bold-sm-font-font-weight)
+		var(--semantic-typography-body-bold-sm-font-font-size)/var(
+			--semantic-typography-body-bold-sm-font-line-height
+		)
+		var(--semantic-typography-body-bold-sm-font-font-family);
+	--semantic-typography-body-bold-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-bold-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-bold-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-bold-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-bold-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-bold-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-bold-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-xl-font: var(
+			--semantic-typography-body-bold-xl-font-font-style
+		)
+		var(--semantic-typography-body-bold-xl-font-font-weight)
+		var(--semantic-typography-body-bold-xl-font-font-size)/var(
+			--semantic-typography-body-bold-xl-font-line-height
+		)
+		var(--semantic-typography-body-bold-xl-font-font-family);
+	--semantic-typography-body-bold-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-bold-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-bold-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-bold-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-bold-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-bold-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-bold-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-xs-font: var(
+			--semantic-typography-body-bold-xs-font-font-style
+		)
+		var(--semantic-typography-body-bold-xs-font-font-weight)
+		var(--semantic-typography-body-bold-xs-font-font-size)/var(
+			--semantic-typography-body-bold-xs-font-line-height
+		)
+		var(--semantic-typography-body-bold-xs-font-font-family);
+	--semantic-typography-body-bold-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-bold-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-bold-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-bold-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-bold-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-bold-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-bold-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-bold-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-lg-font: var(
+			--semantic-typography-body-compact-bold-lg-font-font-style
+		)
+		var(--semantic-typography-body-compact-bold-lg-font-font-weight)
+		var(--semantic-typography-body-compact-bold-lg-font-font-size)/var(
+			--semantic-typography-body-compact-bold-lg-font-line-height
+		)
+		var(--semantic-typography-body-compact-bold-lg-font-font-family);
+	--semantic-typography-body-compact-bold-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-compact-bold-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-bold-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-bold-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-bold-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-md-font: var(
+			--semantic-typography-body-compact-bold-md-font-font-style
+		)
+		var(--semantic-typography-body-compact-bold-md-font-font-weight)
+		var(--semantic-typography-body-compact-bold-md-font-font-size)/var(
+			--semantic-typography-body-compact-bold-md-font-line-height
+		)
+		var(--semantic-typography-body-compact-bold-md-font-font-family);
+	--semantic-typography-body-compact-bold-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-compact-bold-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-bold-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-bold-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-bold-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-sm-font: var(
+			--semantic-typography-body-compact-bold-sm-font-font-style
+		)
+		var(--semantic-typography-body-compact-bold-sm-font-font-weight)
+		var(--semantic-typography-body-compact-bold-sm-font-font-size)/var(
+			--semantic-typography-body-compact-bold-sm-font-line-height
+		)
+		var(--semantic-typography-body-compact-bold-sm-font-font-family);
+	--semantic-typography-body-compact-bold-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-compact-bold-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-bold-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-bold-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-bold-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-xl-font: var(
+			--semantic-typography-body-compact-bold-xl-font-font-style
+		)
+		var(--semantic-typography-body-compact-bold-xl-font-font-weight)
+		var(--semantic-typography-body-compact-bold-xl-font-font-size)/var(
+			--semantic-typography-body-compact-bold-xl-font-line-height
+		)
+		var(--semantic-typography-body-compact-bold-xl-font-font-family);
+	--semantic-typography-body-compact-bold-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-compact-bold-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-bold-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-bold-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-bold-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-xs-font: var(
+			--semantic-typography-body-compact-bold-xs-font-font-style
+		)
+		var(--semantic-typography-body-compact-bold-xs-font-font-weight)
+		var(--semantic-typography-body-compact-bold-xs-font-font-size)/var(
+			--semantic-typography-body-compact-bold-xs-font-line-height
+		)
+		var(--semantic-typography-body-compact-bold-xs-font-font-family);
+	--semantic-typography-body-compact-bold-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-compact-bold-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-bold-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-bold-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-bold-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-bold-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-bold-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font: var(
+			--semantic-typography-body-compact-italic-bold-lg-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-bold-lg-font-font-weight)
+		var(--semantic-typography-body-compact-italic-bold-lg-font-font-size)/var(
+			--semantic-typography-body-compact-italic-bold-lg-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-bold-lg-font-font-family);
+	--semantic-typography-body-compact-italic-bold-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-bold-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-md-font: var(
+			--semantic-typography-body-compact-italic-bold-md-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-bold-md-font-font-weight)
+		var(--semantic-typography-body-compact-italic-bold-md-font-font-size)/var(
+			--semantic-typography-body-compact-italic-bold-md-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-bold-md-font-font-family);
+	--semantic-typography-body-compact-italic-bold-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-bold-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font: var(
+			--semantic-typography-body-compact-italic-bold-sm-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-bold-sm-font-font-weight)
+		var(--semantic-typography-body-compact-italic-bold-sm-font-font-size)/var(
+			--semantic-typography-body-compact-italic-bold-sm-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-bold-sm-font-font-family);
+	--semantic-typography-body-compact-italic-bold-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-bold-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font: var(
+			--semantic-typography-body-compact-italic-bold-xl-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-bold-xl-font-font-weight)
+		var(--semantic-typography-body-compact-italic-bold-xl-font-font-size)/var(
+			--semantic-typography-body-compact-italic-bold-xl-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-bold-xl-font-font-family);
+	--semantic-typography-body-compact-italic-bold-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-bold-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font: var(
+			--semantic-typography-body-compact-italic-bold-xs-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-bold-xs-font-font-weight)
+		var(--semantic-typography-body-compact-italic-bold-xs-font-font-size)/var(
+			--semantic-typography-body-compact-italic-bold-xs-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-bold-xs-font-font-family);
+	--semantic-typography-body-compact-italic-bold-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-bold-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-bold-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-lg-font: var(
+			--semantic-typography-body-compact-italic-lg-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-lg-font-font-weight)
+		var(--semantic-typography-body-compact-italic-lg-font-font-size)/var(
+			--semantic-typography-body-compact-italic-lg-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-lg-font-font-family);
+	--semantic-typography-body-compact-italic-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-compact-italic-lg-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-italic-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-md-font: var(
+			--semantic-typography-body-compact-italic-md-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-md-font-font-weight)
+		var(--semantic-typography-body-compact-italic-md-font-font-size)/var(
+			--semantic-typography-body-compact-italic-md-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-md-font-font-family);
+	--semantic-typography-body-compact-italic-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-compact-italic-md-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-italic-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-sm-font: var(
+			--semantic-typography-body-compact-italic-sm-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-sm-font-font-weight)
+		var(--semantic-typography-body-compact-italic-sm-font-font-size)/var(
+			--semantic-typography-body-compact-italic-sm-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-sm-font-font-family);
+	--semantic-typography-body-compact-italic-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-compact-italic-sm-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-italic-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-xl-font: var(
+			--semantic-typography-body-compact-italic-xl-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-xl-font-font-weight)
+		var(--semantic-typography-body-compact-italic-xl-font-font-size)/var(
+			--semantic-typography-body-compact-italic-xl-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-xl-font-font-family);
+	--semantic-typography-body-compact-italic-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-compact-italic-xl-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-italic-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-xs-font: var(
+			--semantic-typography-body-compact-italic-xs-font-font-style
+		)
+		var(--semantic-typography-body-compact-italic-xs-font-font-weight)
+		var(--semantic-typography-body-compact-italic-xs-font-font-size)/var(
+			--semantic-typography-body-compact-italic-xs-font-line-height
+		)
+		var(--semantic-typography-body-compact-italic-xs-font-font-family);
+	--semantic-typography-body-compact-italic-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-compact-italic-xs-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-compact-italic-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-italic-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-italic-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-italic-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-italic-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-lg-font: var(
+			--semantic-typography-body-compact-lg-font-font-style
+		)
+		var(--semantic-typography-body-compact-lg-font-font-weight)
+		var(--semantic-typography-body-compact-lg-font-font-size)/var(
+			--semantic-typography-body-compact-lg-font-line-height
+		)
+		var(--semantic-typography-body-compact-lg-font-font-family);
+	--semantic-typography-body-compact-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-compact-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-md-font: var(
+			--semantic-typography-body-compact-md-font-font-style
+		)
+		var(--semantic-typography-body-compact-md-font-font-weight)
+		var(--semantic-typography-body-compact-md-font-font-size)/var(
+			--semantic-typography-body-compact-md-font-line-height
+		)
+		var(--semantic-typography-body-compact-md-font-font-family);
+	--semantic-typography-body-compact-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-compact-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-sm-font: var(
+			--semantic-typography-body-compact-sm-font-font-style
+		)
+		var(--semantic-typography-body-compact-sm-font-font-weight)
+		var(--semantic-typography-body-compact-sm-font-font-size)/var(
+			--semantic-typography-body-compact-sm-font-line-height
+		)
+		var(--semantic-typography-body-compact-sm-font-font-family);
+	--semantic-typography-body-compact-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-compact-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-xl-font: var(
+			--semantic-typography-body-compact-xl-font-font-style
+		)
+		var(--semantic-typography-body-compact-xl-font-font-weight)
+		var(--semantic-typography-body-compact-xl-font-font-size)/var(
+			--semantic-typography-body-compact-xl-font-line-height
+		)
+		var(--semantic-typography-body-compact-xl-font-font-family);
+	--semantic-typography-body-compact-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-compact-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-xs-font: var(
+			--semantic-typography-body-compact-xs-font-font-style
+		)
+		var(--semantic-typography-body-compact-xs-font-font-weight)
+		var(--semantic-typography-body-compact-xs-font-font-size)/var(
+			--semantic-typography-body-compact-xs-font-line-height
+		)
+		var(--semantic-typography-body-compact-xs-font-font-family);
+	--semantic-typography-body-compact-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-compact-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-compact-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-compact-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-compact-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-compact-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-compact-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-compact-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-lg-font: var(
+			--semantic-typography-body-italic-bold-lg-font-font-style
+		)
+		var(--semantic-typography-body-italic-bold-lg-font-font-weight)
+		var(--semantic-typography-body-italic-bold-lg-font-font-size)/var(
+			--semantic-typography-body-italic-bold-lg-font-line-height
+		)
+		var(--semantic-typography-body-italic-bold-lg-font-font-family);
+	--semantic-typography-body-italic-bold-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-italic-bold-lg-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-bold-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-italic-bold-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-bold-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-md-font: var(
+			--semantic-typography-body-italic-bold-md-font-font-style
+		)
+		var(--semantic-typography-body-italic-bold-md-font-font-weight)
+		var(--semantic-typography-body-italic-bold-md-font-font-size)/var(
+			--semantic-typography-body-italic-bold-md-font-line-height
+		)
+		var(--semantic-typography-body-italic-bold-md-font-font-family);
+	--semantic-typography-body-italic-bold-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-italic-bold-md-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-bold-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-italic-bold-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-bold-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-sm-font: var(
+			--semantic-typography-body-italic-bold-sm-font-font-style
+		)
+		var(--semantic-typography-body-italic-bold-sm-font-font-weight)
+		var(--semantic-typography-body-italic-bold-sm-font-font-size)/var(
+			--semantic-typography-body-italic-bold-sm-font-line-height
+		)
+		var(--semantic-typography-body-italic-bold-sm-font-font-family);
+	--semantic-typography-body-italic-bold-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-italic-bold-sm-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-bold-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-italic-bold-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-bold-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-xl-font: var(
+			--semantic-typography-body-italic-bold-xl-font-font-style
+		)
+		var(--semantic-typography-body-italic-bold-xl-font-font-weight)
+		var(--semantic-typography-body-italic-bold-xl-font-font-size)/var(
+			--semantic-typography-body-italic-bold-xl-font-line-height
+		)
+		var(--semantic-typography-body-italic-bold-xl-font-font-family);
+	--semantic-typography-body-italic-bold-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-italic-bold-xl-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-bold-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-italic-bold-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-bold-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-xs-font: var(
+			--semantic-typography-body-italic-bold-xs-font-font-style
+		)
+		var(--semantic-typography-body-italic-bold-xs-font-font-weight)
+		var(--semantic-typography-body-italic-bold-xs-font-font-size)/var(
+			--semantic-typography-body-italic-bold-xs-font-line-height
+		)
+		var(--semantic-typography-body-italic-bold-xs-font-font-family);
+	--semantic-typography-body-italic-bold-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-italic-bold-xs-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-bold-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-body-italic-bold-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-bold-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-bold-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-bold-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-lg-font: var(
+			--semantic-typography-body-italic-lg-font-font-style
+		)
+		var(--semantic-typography-body-italic-lg-font-font-weight)
+		var(--semantic-typography-body-italic-lg-font-font-size)/var(
+			--semantic-typography-body-italic-lg-font-line-height
+		)
+		var(--semantic-typography-body-italic-lg-font-font-family);
+	--semantic-typography-body-italic-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-italic-lg-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-italic-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-md-font: var(
+			--semantic-typography-body-italic-md-font-font-style
+		)
+		var(--semantic-typography-body-italic-md-font-font-weight)
+		var(--semantic-typography-body-italic-md-font-font-size)/var(
+			--semantic-typography-body-italic-md-font-line-height
+		)
+		var(--semantic-typography-body-italic-md-font-font-family);
+	--semantic-typography-body-italic-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-italic-md-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-italic-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-sm-font: var(
+			--semantic-typography-body-italic-sm-font-font-style
+		)
+		var(--semantic-typography-body-italic-sm-font-font-weight)
+		var(--semantic-typography-body-italic-sm-font-font-size)/var(
+			--semantic-typography-body-italic-sm-font-line-height
+		)
+		var(--semantic-typography-body-italic-sm-font-font-family);
+	--semantic-typography-body-italic-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-italic-sm-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-italic-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-xl-font: var(
+			--semantic-typography-body-italic-xl-font-font-style
+		)
+		var(--semantic-typography-body-italic-xl-font-font-weight)
+		var(--semantic-typography-body-italic-xl-font-font-size)/var(
+			--semantic-typography-body-italic-xl-font-line-height
+		)
+		var(--semantic-typography-body-italic-xl-font-font-family);
+	--semantic-typography-body-italic-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-italic-xl-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-italic-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-xs-font: var(
+			--semantic-typography-body-italic-xs-font-font-style
+		)
+		var(--semantic-typography-body-italic-xs-font-font-weight)
+		var(--semantic-typography-body-italic-xs-font-font-size)/var(
+			--semantic-typography-body-italic-xs-font-line-height
+		)
+		var(--semantic-typography-body-italic-xs-font-font-family);
+	--semantic-typography-body-italic-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-italic-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-italic-xs-font-font-style: var(
+		--base-typography-style-italic
+	);
+	--semantic-typography-body-italic-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-italic-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-italic-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-italic-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-italic-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-lg-font: var(
+			--semantic-typography-body-lg-font-font-style
+		)
+		var(--semantic-typography-body-lg-font-font-weight)
+		var(--semantic-typography-body-lg-font-font-size)/var(
+			--semantic-typography-body-lg-font-line-height
+		)
+		var(--semantic-typography-body-lg-font-font-family);
+	--semantic-typography-body-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-body-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-lg-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-md-font: var(
+			--semantic-typography-body-md-font-font-style
+		)
+		var(--semantic-typography-body-md-font-font-weight)
+		var(--semantic-typography-body-md-font-font-size)/var(
+			--semantic-typography-body-md-font-line-height
+		)
+		var(--semantic-typography-body-md-font-font-family);
+	--semantic-typography-body-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-body-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-sm-font: var(
+			--semantic-typography-body-sm-font-font-style
+		)
+		var(--semantic-typography-body-sm-font-font-weight)
+		var(--semantic-typography-body-sm-font-font-size)/var(
+			--semantic-typography-body-sm-font-line-height
+		)
+		var(--semantic-typography-body-sm-font-font-family);
+	--semantic-typography-body-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-body-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-sm-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-xl-font: var(
+			--semantic-typography-body-xl-font-font-style
+		)
+		var(--semantic-typography-body-xl-font-font-weight)
+		var(--semantic-typography-body-xl-font-font-size)/var(
+			--semantic-typography-body-xl-font-line-height
+		)
+		var(--semantic-typography-body-xl-font-font-family);
+	--semantic-typography-body-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-body-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-xl-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-xs-font: var(
+			--semantic-typography-body-xs-font-font-style
+		)
+		var(--semantic-typography-body-xs-font-font-weight)
+		var(--semantic-typography-body-xs-font-font-size)/var(
+			--semantic-typography-body-xs-font-line-height
+		)
+		var(--semantic-typography-body-xs-font-font-family);
+	--semantic-typography-body-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-body-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-body-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-body-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-body-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-body-xs-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-body-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-body-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-compact-lg-font: var(
+			--semantic-typography-heading-compact-lg-font-font-style
+		)
+		var(--semantic-typography-heading-compact-lg-font-font-weight)
+		var(--semantic-typography-heading-compact-lg-font-font-size)/var(
+			--semantic-typography-heading-compact-lg-font-line-height
+		)
+		var(--semantic-typography-heading-compact-lg-font-font-family);
+	--semantic-typography-heading-compact-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-heading-compact-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-compact-lg-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact-lg-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-compact-md-font: var(
+			--semantic-typography-heading-compact-md-font-font-style
+		)
+		var(--semantic-typography-heading-compact-md-font-font-weight)
+		var(--semantic-typography-heading-compact-md-font-font-size)/var(
+			--semantic-typography-heading-compact-md-font-line-height
+		)
+		var(--semantic-typography-heading-compact-md-font-font-family);
+	--semantic-typography-heading-compact-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-heading-compact-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-compact-md-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact-md-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-compact-sm-font: var(
+			--semantic-typography-heading-compact-sm-font-font-style
+		)
+		var(--semantic-typography-heading-compact-sm-font-font-weight)
+		var(--semantic-typography-heading-compact-sm-font-font-size)/var(
+			--semantic-typography-heading-compact-sm-font-line-height
+		)
+		var(--semantic-typography-heading-compact-sm-font-font-family);
+	--semantic-typography-heading-compact-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-heading-compact-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-compact-sm-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-compact-xl-font: var(
+			--semantic-typography-heading-compact-xl-font-font-style
+		)
+		var(--semantic-typography-heading-compact-xl-font-font-weight)
+		var(--semantic-typography-heading-compact-xl-font-font-size)/var(
+			--semantic-typography-heading-compact-xl-font-line-height
+		)
+		var(--semantic-typography-heading-compact-xl-font-font-family);
+	--semantic-typography-heading-compact-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-heading-compact-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-compact-xl-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact-xl-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-compact-xs-font: var(
+			--semantic-typography-heading-compact-xs-font-font-style
+		)
+		var(--semantic-typography-heading-compact-xs-font-font-weight)
+		var(--semantic-typography-heading-compact-xs-font-font-size)/var(
+			--semantic-typography-heading-compact-xs-font-line-height
+		)
+		var(--semantic-typography-heading-compact-xs-font-font-family);
+	--semantic-typography-heading-compact-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-heading-compact-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-compact-xs-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-compact2-xl-font: var(
+			--semantic-typography-heading-compact2-xl-font-font-style
+		)
+		var(--semantic-typography-heading-compact2-xl-font-font-weight)
+		var(--semantic-typography-heading-compact2-xl-font-font-size)/var(
+			--semantic-typography-heading-compact2-xl-font-line-height
+		)
+		var(--semantic-typography-heading-compact2-xl-font-font-family);
+	--semantic-typography-heading-compact2-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-compact2-xl-font-font-size: var(
+		--base-typography-size-24-rem
+	);
+	--semantic-typography-heading-compact2-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-compact2-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-compact2-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-compact2-xl-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-compact2-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-compact2-xl-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-lg-font: var(
+			--semantic-typography-heading-lg-font-font-style
+		)
+		var(--semantic-typography-heading-lg-font-font-weight)
+		var(--semantic-typography-heading-lg-font-font-size)/var(
+			--semantic-typography-heading-lg-font-line-height
+		)
+		var(--semantic-typography-heading-lg-font-font-family);
+	--semantic-typography-heading-lg-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-lg-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-heading-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-lg-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-lg-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-lg-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-lg-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-md-font: var(
+			--semantic-typography-heading-md-font-font-style
+		)
+		var(--semantic-typography-heading-md-font-font-weight)
+		var(--semantic-typography-heading-md-font-font-size)/var(
+			--semantic-typography-heading-md-font-line-height
+		)
+		var(--semantic-typography-heading-md-font-font-family);
+	--semantic-typography-heading-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-heading-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-md-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-md-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-heading-sm-font: var(
+			--semantic-typography-heading-sm-font-font-style
+		)
+		var(--semantic-typography-heading-sm-font-font-weight)
+		var(--semantic-typography-heading-sm-font-font-size)/var(
+			--semantic-typography-heading-sm-font-line-height
+		)
+		var(--semantic-typography-heading-sm-font-font-family);
+	--semantic-typography-heading-sm-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-heading-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-sm-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-sm-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-xl-font: var(
+			--semantic-typography-heading-xl-font-font-style
+		)
+		var(--semantic-typography-heading-xl-font-font-weight)
+		var(--semantic-typography-heading-xl-font-font-size)/var(
+			--semantic-typography-heading-xl-font-line-height
+		)
+		var(--semantic-typography-heading-xl-font-font-family);
+	--semantic-typography-heading-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-xl-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-heading-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-xl-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-xl-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading-xs-font: var(
+			--semantic-typography-heading-xs-font-font-style
+		)
+		var(--semantic-typography-heading-xs-font-font-weight)
+		var(--semantic-typography-heading-xs-font-font-size)/var(
+			--semantic-typography-heading-xs-font-line-height
+		)
+		var(--semantic-typography-heading-xs-font-font-family);
+	--semantic-typography-heading-xs-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-heading-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading-xs-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading-xs-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-heading2-xl-font: var(
+			--semantic-typography-heading2-xl-font-font-style
+		)
+		var(--semantic-typography-heading2-xl-font-font-weight)
+		var(--semantic-typography-heading2-xl-font-font-size)/var(
+			--semantic-typography-heading2-xl-font-line-height
+		)
+		var(--semantic-typography-heading2-xl-font-font-family);
+	--semantic-typography-heading2-xl-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-heading2-xl-font-font-size: var(
+		--base-typography-size-24-rem
+	);
+	--semantic-typography-heading2-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-heading2-xl-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-bold
+	);
+	--semantic-typography-heading2-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-heading2-xl-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-heading2-xl-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-heading2-xl-letter-spacing: var(
+		--base-typography-letter-spacing-denser-rem
+	);
+	--semantic-typography-help-text-form-compact-md-font: var(
+			--semantic-typography-help-text-form-compact-md-font-font-style
+		)
+		var(--semantic-typography-help-text-form-compact-md-font-font-weight)
+		var(--semantic-typography-help-text-form-compact-md-font-font-size)/var(
+			--semantic-typography-help-text-form-compact-md-font-line-height
+		)
+		var(--semantic-typography-help-text-form-compact-md-font-font-family);
+	--semantic-typography-help-text-form-compact-md-font-font-family: var(
+		--semantic-typography-body-compact-sm-font-font-family
+	);
+	--semantic-typography-help-text-form-compact-md-font-font-size: var(
+		--semantic-typography-body-compact-sm-font-font-size
+	);
+	--semantic-typography-help-text-form-compact-md-font-font-style: var(
+		--semantic-typography-body-compact-sm-font-font-style
+	);
+	--semantic-typography-help-text-form-compact-md-font-font-weight: var(
+		--semantic-typography-body-compact-sm-font-font-weight
+	);
+	--semantic-typography-help-text-form-compact-md-font-letter-spacing: var(
+		--semantic-typography-body-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-help-text-form-compact-md-font-line-height: var(
+		--semantic-typography-body-compact-sm-font-line-height
+	);
+	--semantic-typography-help-text-form-compact-md-font-width: var(
+		--semantic-typography-body-compact-sm-font-width
+	);
+	--semantic-typography-help-text-form-compact-md-letter-spacing: var(
+		--semantic-typography-body-compact-sm-letter-spacing
+	);
+	--semantic-typography-help-text-form-md-font: var(
+			--semantic-typography-help-text-form-md-font-font-style
+		)
+		var(--semantic-typography-help-text-form-md-font-font-weight)
+		var(--semantic-typography-help-text-form-md-font-font-size)/var(
+			--semantic-typography-help-text-form-md-font-line-height
+		)
+		var(--semantic-typography-help-text-form-md-font-font-family);
+	--semantic-typography-help-text-form-md-font-font-family: var(
+		--semantic-typography-body-compact-sm-font-font-family
+	);
+	--semantic-typography-help-text-form-md-font-font-size: var(
+		--semantic-typography-body-compact-sm-font-font-size
+	);
+	--semantic-typography-help-text-form-md-font-font-style: var(
+		--semantic-typography-body-compact-sm-font-font-style
+	);
+	--semantic-typography-help-text-form-md-font-font-weight: var(
+		--semantic-typography-body-compact-sm-font-font-weight
+	);
+	--semantic-typography-help-text-form-md-font-letter-spacing: var(
+		--semantic-typography-body-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-help-text-form-md-font-line-height: var(
+		--semantic-typography-body-compact-sm-font-line-height
+	);
+	--semantic-typography-help-text-form-md-font-width: var(
+		--semantic-typography-body-compact-sm-font-width
+	);
+	--semantic-typography-help-text-form-md-letter-spacing: var(
+		--semantic-typography-body-compact-sm-letter-spacing
+	);
+	--semantic-typography-interactive-md-font: var(
+			--semantic-typography-interactive-md-font-font-style
+		)
+		var(--semantic-typography-interactive-md-font-font-weight)
+		var(--semantic-typography-interactive-md-font-font-size)/var(
+			--semantic-typography-interactive-md-font-line-height
+		)
+		var(--semantic-typography-interactive-md-font-font-family);
+	--semantic-typography-interactive-md-font-font-family: var(
+		--base-typography-family-open-sans
+	);
+	--semantic-typography-interactive-md-font-font-size: var(
+		--base-typography-size-16-rem
+	);
+	--semantic-typography-interactive-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-interactive-md-font-font-weight: var(
+		--base-typography-weight-open-sans-bold
+	);
+	--semantic-typography-interactive-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-interactive-md-font-line-height: var(
+		--base-typography-line-height-interactive
+	);
+	--semantic-typography-interactive-md-font-width: var(
+		--base-typography-width-open-sans
+	);
+	--semantic-typography-interactive-md-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-interactive-sm-font: var(
+			--semantic-typography-interactive-sm-font-font-style
+		)
+		var(--semantic-typography-interactive-sm-font-font-weight)
+		var(--semantic-typography-interactive-sm-font-font-size)/var(
+			--semantic-typography-interactive-sm-font-line-height
+		)
+		var(--semantic-typography-interactive-sm-font-font-family);
+	--semantic-typography-interactive-sm-font-font-family: var(
+		--base-typography-family-open-sans
+	);
+	--semantic-typography-interactive-sm-font-font-size: var(
+		--base-typography-size-14-rem
+	);
+	--semantic-typography-interactive-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-interactive-sm-font-font-weight: var(
+		--base-typography-weight-open-sans-bold
+	);
+	--semantic-typography-interactive-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-interactive-sm-font-line-height: var(
+		--base-typography-line-height-interactive
+	);
+	--semantic-typography-interactive-sm-font-width: var(
+		--base-typography-width-open-sans
+	);
+	--semantic-typography-interactive-sm-letter-spacing: var(
+		--base-typography-letter-spacing-dense-rem
+	);
+	--semantic-typography-interactive-xs-font: var(
+			--semantic-typography-interactive-xs-font-font-style
+		)
+		var(--semantic-typography-interactive-xs-font-font-weight)
+		var(--semantic-typography-interactive-xs-font-font-size)/var(
+			--semantic-typography-interactive-xs-font-line-height
+		)
+		var(--semantic-typography-interactive-xs-font-font-family);
+	--semantic-typography-interactive-xs-font-font-family: var(
+		--base-typography-family-open-sans
+	);
+	--semantic-typography-interactive-xs-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-interactive-xs-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-interactive-xs-font-font-weight: var(
+		--base-typography-weight-open-sans-bold
+	);
+	--semantic-typography-interactive-xs-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-interactive-xs-font-line-height: var(
+		--base-typography-line-height-interactive
+	);
+	--semantic-typography-interactive-xs-font-width: var(
+		--base-typography-width-open-sans
+	);
+	--semantic-typography-interactive-xs-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-label-form-compact-md-font: var(
+			--semantic-typography-label-form-compact-md-font-font-style
+		)
+		var(--semantic-typography-label-form-compact-md-font-font-weight)
+		var(--semantic-typography-label-form-compact-md-font-font-size)/var(
+			--semantic-typography-label-form-compact-md-font-line-height
+		)
+		var(--semantic-typography-label-form-compact-md-font-font-family);
+	--semantic-typography-label-form-compact-md-font-font-family: var(
+		--semantic-typography-heading-compact-md-font-font-family
+	);
+	--semantic-typography-label-form-compact-md-font-font-size: var(
+		--semantic-typography-heading-compact-md-font-font-size
+	);
+	--semantic-typography-label-form-compact-md-font-font-style: var(
+		--semantic-typography-heading-compact-md-font-font-style
+	);
+	--semantic-typography-label-form-compact-md-font-font-weight: var(
+		--semantic-typography-heading-compact-md-font-font-weight
+	);
+	--semantic-typography-label-form-compact-md-font-letter-spacing: var(
+		--semantic-typography-heading-compact-md-font-letter-spacing
+	);
+	--semantic-typography-label-form-compact-md-font-line-height: var(
+		--semantic-typography-heading-compact-md-font-line-height
+	);
+	--semantic-typography-label-form-compact-md-font-width: var(
+		--semantic-typography-heading-compact-md-font-width
+	);
+	--semantic-typography-label-form-compact-md-letter-spacing: var(
+		--semantic-typography-heading-compact-md-letter-spacing
+	);
+	--semantic-typography-label-form-compact-sm-font: var(
+			--semantic-typography-label-form-compact-sm-font-font-style
+		)
+		var(--semantic-typography-label-form-compact-sm-font-font-weight)
+		var(--semantic-typography-label-form-compact-sm-font-font-size)/var(
+			--semantic-typography-label-form-compact-sm-font-line-height
+		)
+		var(--semantic-typography-label-form-compact-sm-font-font-family);
+	--semantic-typography-label-form-compact-sm-font-font-family: var(
+		--semantic-typography-heading-compact-sm-font-font-family
+	);
+	--semantic-typography-label-form-compact-sm-font-font-size: var(
+		--semantic-typography-heading-compact-sm-font-font-size
+	);
+	--semantic-typography-label-form-compact-sm-font-font-style: var(
+		--semantic-typography-heading-compact-sm-font-font-style
+	);
+	--semantic-typography-label-form-compact-sm-font-font-weight: var(
+		--semantic-typography-heading-compact-sm-font-font-weight
+	);
+	--semantic-typography-label-form-compact-sm-font-letter-spacing: var(
+		--semantic-typography-heading-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-label-form-compact-sm-font-line-height: var(
+		--semantic-typography-heading-compact-sm-font-line-height
+	);
+	--semantic-typography-label-form-compact-sm-font-width: var(
+		--semantic-typography-heading-compact-sm-font-width
+	);
+	--semantic-typography-label-form-compact-sm-letter-spacing: var(
+		--semantic-typography-heading-compact-sm-letter-spacing
+	);
+	--semantic-typography-label-form-inline-compact-md-font: var(
+			--semantic-typography-label-form-inline-compact-md-font-font-style
+		)
+		var(--semantic-typography-label-form-inline-compact-md-font-font-weight)
+		var(--semantic-typography-label-form-inline-compact-md-font-font-size)/var(
+			--semantic-typography-label-form-inline-compact-md-font-line-height
+		)
+		var(--semantic-typography-label-form-inline-compact-md-font-font-family);
+	--semantic-typography-label-form-inline-compact-md-font-font-family: var(
+		--semantic-typography-body-compact-md-font-font-family
+	);
+	--semantic-typography-label-form-inline-compact-md-font-font-size: var(
+		--semantic-typography-body-compact-md-font-font-size
+	);
+	--semantic-typography-label-form-inline-compact-md-font-font-style: var(
+		--semantic-typography-body-compact-md-font-font-style
+	);
+	--semantic-typography-label-form-inline-compact-md-font-font-weight: var(
+		--semantic-typography-body-compact-md-font-font-weight
+	);
+	--semantic-typography-label-form-inline-compact-md-font-letter-spacing: var(
+		--semantic-typography-body-compact-md-font-letter-spacing
+	);
+	--semantic-typography-label-form-inline-compact-md-font-line-height: var(
+		--semantic-typography-body-compact-md-font-line-height
+	);
+	--semantic-typography-label-form-inline-compact-md-font-width: var(
+		--semantic-typography-body-compact-md-font-width
+	);
+	--semantic-typography-label-form-inline-compact-md-letter-spacing: var(
+		--semantic-typography-body-compact-md-letter-spacing
+	);
+	--semantic-typography-label-form-inline-compact-sm-font: var(
+			--semantic-typography-label-form-inline-compact-sm-font-font-style
+		)
+		var(--semantic-typography-label-form-inline-compact-sm-font-font-weight)
+		var(--semantic-typography-label-form-inline-compact-sm-font-font-size)/var(
+			--semantic-typography-label-form-inline-compact-sm-font-line-height
+		)
+		var(--semantic-typography-label-form-inline-compact-sm-font-font-family);
+	--semantic-typography-label-form-inline-compact-sm-font-font-family: var(
+		--semantic-typography-body-compact-sm-font-font-family
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-font-size: var(
+		--semantic-typography-body-compact-sm-font-font-size
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-font-style: var(
+		--semantic-typography-body-compact-sm-font-font-style
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-font-weight: var(
+		--semantic-typography-body-compact-sm-font-font-weight
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-letter-spacing: var(
+		--semantic-typography-body-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-line-height: var(
+		--semantic-typography-body-compact-sm-font-line-height
+	);
+	--semantic-typography-label-form-inline-compact-sm-font-width: var(
+		--semantic-typography-body-compact-sm-font-width
+	);
+	--semantic-typography-label-form-inline-compact-sm-letter-spacing: var(
+		--semantic-typography-body-compact-sm-letter-spacing
+	);
+	--semantic-typography-label-form-inline-md-font: var(
+			--semantic-typography-label-form-inline-md-font-font-style
+		)
+		var(--semantic-typography-label-form-inline-md-font-font-weight)
+		var(--semantic-typography-label-form-inline-md-font-font-size)/var(
+			--semantic-typography-label-form-inline-md-font-line-height
+		)
+		var(--semantic-typography-label-form-inline-md-font-font-family);
+	--semantic-typography-label-form-inline-md-font-font-family: var(
+		--semantic-typography-body-compact-md-font-font-family
+	);
+	--semantic-typography-label-form-inline-md-font-font-size: var(
+		--semantic-typography-body-compact-md-font-font-size
+	);
+	--semantic-typography-label-form-inline-md-font-font-style: var(
+		--semantic-typography-body-compact-md-font-font-style
+	);
+	--semantic-typography-label-form-inline-md-font-font-weight: var(
+		--semantic-typography-body-compact-md-font-font-weight
+	);
+	--semantic-typography-label-form-inline-md-font-letter-spacing: var(
+		--semantic-typography-body-compact-md-font-letter-spacing
+	);
+	--semantic-typography-label-form-inline-md-font-line-height: var(
+		--semantic-typography-body-compact-md-font-line-height
+	);
+	--semantic-typography-label-form-inline-md-font-width: var(
+		--semantic-typography-body-compact-md-font-width
+	);
+	--semantic-typography-label-form-inline-md-letter-spacing: var(
+		--semantic-typography-body-compact-md-letter-spacing
+	);
+	--semantic-typography-label-form-inline-sm-font: var(
+			--semantic-typography-label-form-inline-sm-font-font-style
+		)
+		var(--semantic-typography-label-form-inline-sm-font-font-weight)
+		var(--semantic-typography-label-form-inline-sm-font-font-size)/var(
+			--semantic-typography-label-form-inline-sm-font-line-height
+		)
+		var(--semantic-typography-label-form-inline-sm-font-font-family);
+	--semantic-typography-label-form-inline-sm-font-font-family: var(
+		--semantic-typography-body-compact-sm-font-font-family
+	);
+	--semantic-typography-label-form-inline-sm-font-font-size: var(
+		--semantic-typography-body-compact-sm-font-font-size
+	);
+	--semantic-typography-label-form-inline-sm-font-font-style: var(
+		--semantic-typography-body-compact-sm-font-font-style
+	);
+	--semantic-typography-label-form-inline-sm-font-font-weight: var(
+		--semantic-typography-body-compact-sm-font-font-weight
+	);
+	--semantic-typography-label-form-inline-sm-font-letter-spacing: var(
+		--semantic-typography-body-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-label-form-inline-sm-font-line-height: var(
+		--semantic-typography-body-compact-sm-font-line-height
+	);
+	--semantic-typography-label-form-inline-sm-font-width: var(
+		--semantic-typography-body-compact-sm-font-width
+	);
+	--semantic-typography-label-form-inline-sm-letter-spacing: var(
+		--semantic-typography-body-compact-sm-letter-spacing
+	);
+	--semantic-typography-label-form-md-font: var(
+			--semantic-typography-label-form-md-font-font-style
+		)
+		var(--semantic-typography-label-form-md-font-font-weight)
+		var(--semantic-typography-label-form-md-font-font-size)/var(
+			--semantic-typography-label-form-md-font-line-height
+		)
+		var(--semantic-typography-label-form-md-font-font-family);
+	--semantic-typography-label-form-md-font-font-family: var(
+		--semantic-typography-heading-compact-md-font-font-family
+	);
+	--semantic-typography-label-form-md-font-font-size: var(
+		--semantic-typography-heading-compact-md-font-font-size
+	);
+	--semantic-typography-label-form-md-font-font-style: var(
+		--semantic-typography-heading-compact-md-font-font-style
+	);
+	--semantic-typography-label-form-md-font-font-weight: var(
+		--semantic-typography-heading-compact-md-font-font-weight
+	);
+	--semantic-typography-label-form-md-font-letter-spacing: var(
+		--semantic-typography-heading-compact-md-font-letter-spacing
+	);
+	--semantic-typography-label-form-md-font-line-height: var(
+		--semantic-typography-heading-compact-md-font-line-height
+	);
+	--semantic-typography-label-form-md-font-width: var(
+		--semantic-typography-heading-compact-md-font-width
+	);
+	--semantic-typography-label-form-md-letter-spacing: var(
+		--semantic-typography-heading-compact-md-letter-spacing
+	);
+	--semantic-typography-label-form-sm-font: var(
+			--semantic-typography-label-form-sm-font-font-style
+		)
+		var(--semantic-typography-label-form-sm-font-font-weight)
+		var(--semantic-typography-label-form-sm-font-font-size)/var(
+			--semantic-typography-label-form-sm-font-line-height
+		)
+		var(--semantic-typography-label-form-sm-font-font-family);
+	--semantic-typography-label-form-sm-font-font-family: var(
+		--semantic-typography-heading-compact-sm-font-font-family
+	);
+	--semantic-typography-label-form-sm-font-font-size: var(
+		--semantic-typography-heading-compact-sm-font-font-size
+	);
+	--semantic-typography-label-form-sm-font-font-style: var(
+		--semantic-typography-heading-compact-sm-font-font-style
+	);
+	--semantic-typography-label-form-sm-font-font-weight: var(
+		--semantic-typography-heading-compact-sm-font-font-weight
+	);
+	--semantic-typography-label-form-sm-font-letter-spacing: var(
+		--semantic-typography-heading-compact-sm-font-letter-spacing
+	);
+	--semantic-typography-label-form-sm-font-line-height: var(
+		--semantic-typography-heading-compact-sm-font-line-height
+	);
+	--semantic-typography-label-form-sm-font-width: var(
+		--semantic-typography-heading-compact-sm-font-width
+	);
+	--semantic-typography-label-form-sm-letter-spacing: var(
+		--semantic-typography-heading-compact-sm-letter-spacing
+	);
+	--semantic-typography-meta-compact-md-font: var(
+			--semantic-typography-meta-compact-md-font-font-style
+		)
+		var(--semantic-typography-meta-compact-md-font-font-weight)
+		var(--semantic-typography-meta-compact-md-font-font-size)/var(
+			--semantic-typography-meta-compact-md-font-line-height
+		)
+		var(--semantic-typography-meta-compact-md-font-font-family);
+	--semantic-typography-meta-compact-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-meta-compact-md-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-meta-compact-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-meta-compact-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-meta-compact-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-meta-compact-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-meta-compact-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-meta-compact-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-meta-md-font: var(
+			--semantic-typography-meta-md-font-font-style
+		)
+		var(--semantic-typography-meta-md-font-font-weight)
+		var(--semantic-typography-meta-md-font-font-size)/var(
+			--semantic-typography-meta-md-font-line-height
+		)
+		var(--semantic-typography-meta-md-font-font-family);
+	--semantic-typography-meta-md-font-font-family: var(
+		--base-typography-family-open-sans-compact
+	);
+	--semantic-typography-meta-md-font-font-size: var(
+		--base-typography-size-12-rem
+	);
+	--semantic-typography-meta-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-meta-md-font-font-weight: var(
+		--base-typography-weight-open-sans-compact-normal
+	);
+	--semantic-typography-meta-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-meta-md-font-line-height: var(
+		--base-typography-line-height-normal
+	);
+	--semantic-typography-meta-md-font-width: var(
+		--base-typography-width-open-sans-compact
+	);
+	--semantic-typography-meta-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-lg-font: var(
+			--semantic-typography-title-lg-font-font-style
+		)
+		var(--semantic-typography-title-lg-font-font-weight)
+		var(--semantic-typography-title-lg-font-font-size)/var(
+			--semantic-typography-title-lg-font-line-height
+		)
+		var(--semantic-typography-title-lg-font-font-family);
+	--semantic-typography-title-lg-font-font-family: var(
+		--base-typography-family-guardian-headline
+	);
+	--semantic-typography-title-lg-font-font-size: var(
+		--base-typography-size-24-rem
+	);
+	--semantic-typography-title-lg-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-title-lg-font-font-weight: var(
+		--base-typography-weight-guardian-headline-bold
+	);
+	--semantic-typography-title-lg-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-lg-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-title-lg-font-width: 100;
+	--semantic-typography-title-lg-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-md-font: var(
+			--semantic-typography-title-md-font-font-style
+		)
+		var(--semantic-typography-title-md-font-font-weight)
+		var(--semantic-typography-title-md-font-font-size)/var(
+			--semantic-typography-title-md-font-line-height
+		)
+		var(--semantic-typography-title-md-font-font-family);
+	--semantic-typography-title-md-font-font-family: var(
+		--base-typography-family-guardian-headline
+	);
+	--semantic-typography-title-md-font-font-size: var(
+		--base-typography-size-20-rem
+	);
+	--semantic-typography-title-md-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-title-md-font-font-weight: var(
+		--base-typography-weight-guardian-headline-bold
+	);
+	--semantic-typography-title-md-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-md-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-title-md-font-width: 100;
+	--semantic-typography-title-md-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-sm-font: var(
+			--semantic-typography-title-sm-font-font-style
+		)
+		var(--semantic-typography-title-sm-font-font-weight)
+		var(--semantic-typography-title-sm-font-font-size)/var(
+			--semantic-typography-title-sm-font-line-height
+		)
+		var(--semantic-typography-title-sm-font-font-family);
+	--semantic-typography-title-sm-font-font-family: var(
+		--base-typography-family-guardian-headline
+	);
+	--semantic-typography-title-sm-font-font-size: var(
+		--base-typography-size-18-rem
+	);
+	--semantic-typography-title-sm-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-title-sm-font-font-weight: var(
+		--base-typography-weight-guardian-headline-bold
+	);
+	--semantic-typography-title-sm-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-sm-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-title-sm-font-width: 100;
+	--semantic-typography-title-sm-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-xl-font: var(
+			--semantic-typography-title-xl-font-font-style
+		)
+		var(--semantic-typography-title-xl-font-font-weight)
+		var(--semantic-typography-title-xl-font-font-size)/var(
+			--semantic-typography-title-xl-font-line-height
+		)
+		var(--semantic-typography-title-xl-font-font-family);
+	--semantic-typography-title-xl-font-font-family: var(
+		--base-typography-family-guardian-headline
+	);
+	--semantic-typography-title-xl-font-font-size: var(
+		--base-typography-size-32-rem
+	);
+	--semantic-typography-title-xl-font-font-style: var(
+		--base-typography-style-normal
+	);
+	--semantic-typography-title-xl-font-font-weight: var(
+		--base-typography-weight-guardian-headline-bold
+	);
+	--semantic-typography-title-xl-font-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
+	--semantic-typography-title-xl-font-line-height: var(
+		--base-typography-line-height-tight
+	);
+	--semantic-typography-title-xl-font-width: 100;
+	--semantic-typography-title-xl-letter-spacing: var(
+		--base-typography-letter-spacing-default-rem
+	);
 }
 
 :root {

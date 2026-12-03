@@ -15,5 +15,8 @@ export const themes = [
 
 export const modes = ['system', 'light', 'dark'] as const;
 
+export const typographies = ['normal', 'compact'] as const;
+
 export type Theme = (typeof themes)[number];
 export type Mode = (typeof modes)[number];
+export type Typography = (typeof typographies)[number];

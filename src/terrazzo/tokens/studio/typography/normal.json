@@ -1,0 +1,2469 @@
+{
+	"semantic": {
+		"typography": {
+			"articleBodyBoldItalicMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"replacement": "semantic.typography.articleBodyBoldMd.font",
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianTextEgyptian}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.guardianTextEgyptian.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.loose}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"replacement": "{semantic.typography.articleBodyBoldMd.fontWidth}",
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$deprecated": "- Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"replacement": "{semantic.typography.articleBodyBoldMd.letterSpacing}",
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"articleBodyBoldMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianTextEgyptian}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianTextEgyptian.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.loose}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"articleBodyItalicMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"replacement": "semantic.typography.articleBodyMd.font",
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianTextEgyptian}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.guardianTextEgyptian.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.loose}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"articleBodyMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianTextEgyptian}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianTextEgyptian.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.loose}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyBoldLg": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyBoldMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyBoldSm": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyBoldXl": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyBoldXs": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactBoldLg": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactBoldMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactBoldSm": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactBoldXl": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactBoldXs": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicBoldLg": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicBoldMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicBoldSm": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicBoldXl": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicBoldXs": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicLg": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicSm": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"replacement": "{semantic.typography.bodySm.letterSpacing}",
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicXl": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactItalicXs": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactLg": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactSm": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactXl": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyCompactXs": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicBoldLg": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicBoldMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicBoldSm": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicBoldXl": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicBoldXs": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicLg": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicMd": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicSm": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicXl": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"replacement": "{semantic.typography.bodyXl.font}",
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyItalicXs": {
+				"font": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.italic}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyLg": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodySm": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyXl": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"bodyXs": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"heading2Xl": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.24Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denserRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denserRem}"
+				}
+			},
+			"headingCompact2Xl": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.24Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denserRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denserRem}"
+				}
+			},
+			"headingCompactLg": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"headingCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"headingCompactSm": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"headingCompactXl": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denserRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denserRem}"
+				}
+			},
+			"headingCompactXs": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"headingLg": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"headingMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"headingSm": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"headingXl": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denserRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denserRem}"
+				}
+			},
+			"headingXs": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"helpTextFormCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": "{semantic.typography.bodyCompactSm.font}"
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{semantic.typography.bodyCompactSm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodyCompactSm.letterSpacing}"
+				}
+			},
+			"helpTextFormMd": {
+				"font": {
+					"$type": "typography",
+					"$value": "{semantic.typography.bodySm.font}"
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{semantic.typography.bodySm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodySm.letterSpacing}"
+				}
+			},
+			"interactiveMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.16Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.interactive}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"interactiveSm": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.14Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.denseRem}",
+						"lineHeight": "{base.typography.lineHeight.interactive}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.denseRem}"
+				}
+			},
+			"interactiveXs": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.interactive}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"labelFormCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": "{semantic.typography.headingCompactMd.font}"
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{semantic.typography.headingCompactMd.fontWidth}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{semantic.typography.headingCompactMd.letterSpacing}"
+				}
+			},
+			"labelFormCompactSm": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": "{semantic.typography.headingCompactSm.font}"
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{semantic.typography.headingCompactSm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{semantic.typography.headingCompactSm.letterSpacing}"
+				}
+			},
+			"labelFormInlineCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": "{semantic.typography.bodyCompactMd.font}"
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{semantic.typography.bodyCompactMd.fontWidth}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodyCompactMd.letterSpacing}"
+				}
+			},
+			"labelFormInlineCompactSm": {
+				"font": {
+					"$deprecated": true,
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": "{semantic.typography.bodyCompactSm.font}"
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{semantic.typography.bodyCompactSm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodyCompactSm.letterSpacing}"
+				}
+			},
+			"labelFormInlineMd": {
+				"font": {
+					"$type": "typography",
+					"$value": "{semantic.typography.bodyMd.font}"
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{semantic.typography.bodyMd.fontWidth}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodyMd.letterSpacing}"
+				}
+			},
+			"labelFormInlineSm": {
+				"font": {
+					"$type": "typography",
+					"$value": "{semantic.typography.bodySm.font}"
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{semantic.typography.bodySm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{semantic.typography.bodySm.letterSpacing}"
+				}
+			},
+			"labelFormMd": {
+				"font": {
+					"$type": "typography",
+					"$value": "{semantic.typography.headingMd.font}"
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{semantic.typography.headingMd.fontWidth}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{semantic.typography.headingMd.letterSpacing}"
+				}
+			},
+			"labelFormSm": {
+				"font": {
+					"$type": "typography",
+					"$value": "{semantic.typography.headingSm.font}"
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{semantic.typography.headingSm.fontWidth}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{semantic.typography.headingSm.letterSpacing}"
+				}
+			},
+			"metaCompactMd": {
+				"font": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						},
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSansCompact}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSansCompact.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "number",
+					"$value": "{base.typography.width.openSansCompact}"
+				},
+				"letterSpacing": {
+					"$deprecated": "Use \"compact\" typography theme instead.",
+					"$extensions": {
+						"studio.tokens.deprecation": {
+							"severity": "error"
+						}
+					},
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"metaMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.openSans}",
+						"fontSize": "{base.typography.size.12Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.openSans.normal}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.normal}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": "{base.typography.width.openSans}"
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"titleLg": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianHeadline}",
+						"fontSize": "{base.typography.size.24Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianHeadline.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"titleMd": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianHeadline}",
+						"fontSize": "{base.typography.size.20Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianHeadline.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"titleSm": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianHeadline}",
+						"fontSize": "{base.typography.size.18Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianHeadline.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			},
+			"titleXl": {
+				"font": {
+					"$type": "typography",
+					"$value": {
+						"fontFamily": "{base.typography.family.guardianHeadline}",
+						"fontSize": "{base.typography.size.32Rem}",
+						"fontStyle": "{base.typography.style.normal}",
+						"fontWeight": "{base.typography.weight.guardianHeadline.bold}",
+						"letterSpacing": "{base.typography.letterSpacing.defaultRem}",
+						"lineHeight": "{base.typography.lineHeight.tight}"
+					}
+				},
+				"fontWidth": {
+					"$type": "number",
+					"$value": 100
+				},
+				"letterSpacing": {
+					"$type": "dimension",
+					"$value": "{base.typography.letterSpacing.defaultRem}"
+				}
+			}
+		}
+	}
+}
