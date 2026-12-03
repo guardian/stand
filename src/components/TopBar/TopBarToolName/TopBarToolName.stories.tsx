@@ -1,9 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../../styleD/build/typescript/base/colors';
-import { baseRadius } from '../../../styleD/build/typescript/base/radius';
-import { baseSizing } from '../../../styleD/build/typescript/base/sizing';
-import { semanticTypography } from '../../../styleD/build/typescript/semantic/typography';
+import { base, semantic } from '../../../terrazzo/build/stand';
 import { TopBarToolName } from './TopBarToolName';
 
 const meta = {
@@ -68,33 +65,33 @@ export const CustomTheme = {
 			letter: 'S',
 			theme: {
 				color: {
-					background: baseColors.coolPurple[700],
-					text: baseColors.orange[300],
+					background: base.light.colors.coolPurple[700],
+					text: base.light.colors.orange[300],
 				},
-				typography: semanticTypography.bodyItalicLg,
+				typography: semantic.typography.bodyItalicLg,
 			},
 		},
 		theme: {
-			typography: semanticTypography.articleBodyBoldItalicMd,
+			typography: semantic.typography.articleBodyBoldItalicMd,
 			subsection: {
-				typography: semanticTypography.metaCompactMd,
+				typography: semantic.typography.metaCompactMd,
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
-	name: 'cssOverrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	args: {
 		name: 'Songwriter',
 		favicon: {
 			letter: 'S',
 		},
-		cssOverrides: css`
-			border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-			background-color: ${baseColors.orange[700]};
-			color: ${baseColors.warmPurple[300]};
-			border-radius: ${baseRadius.corner4Px};
+		dangerouslyOverrideCss: css`
+			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+			background-color: ${base.light.colors.orange[700]};
+			color: ${base.light.colors.warmPurple[300]};
+			border-radius: ${base.radius.corner4Px};
 		`,
 	},
 } satisfies Story;

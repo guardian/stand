@@ -1,7 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import React from 'react';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { Button } from '../Button/Button';
 import { Dialog, DialogTrigger, Modal } from './Modal';
 import type {
@@ -12,7 +12,14 @@ import type {
 const meta = {
 	title: 'Stand/Tools Design System/Components/Modal',
 	component: Modal,
-	parameters: {},
+	parameters: {
+		// Temporarily disable snapshots as component renders incorrectly due to
+		// elements inserted into the DOM outside the root story container. Because
+		// of this styles to set the colour theme and mode are not applied causing
+		// the component to appear partially unstyled. This will be fixed with the
+		// addition of the Stand provider component in a subsequent PR.
+		chromatic: { disableSnapshot: true },
+	},
 } satisfies Meta<typeof Modal>;
 
 type Story = StoryObj<typeof Modal>;
@@ -154,7 +161,7 @@ export const CustomTheme = {
 				backgroundColor: 'rgba(150, 50, 150, 0.5)',
 			},
 			modal: {
-				backgroundColor: semanticColors.bg.raisedLevel1,
+				backgroundColor: semantic.colors.bg.raisedLevel1,
 			},
 		};
 
@@ -168,10 +175,10 @@ export const CustomTheme = {
 
 		const buttonsTheme: PartialDialogTheme['ctas'] = {
 			gap: '1rem',
-			justifyContent: 'flex-start',
-			md: {
-				flexDirection: 'row-reverse',
-			},
+			// justifyContent: 'flex-start',
+			// md: {
+			// 	flexDirection: 'row-reverse',
+			// },
 		};
 
 		return (
@@ -212,19 +219,19 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {},
 	render: (args) => (
 		<DialogTrigger>
 			<Button>Open Modal</Button>
 			<Modal
 				{...args}
-				cssOverrides={css`
+				dangerouslyOverrideCss={css`
 					border: 2px solid red;
 				`}
 			>
 				<Dialog
-					cssOverrides={css`
+					dangerouslyOverrideCss={css`
 						font-family: monospace;
 					`}
 				>

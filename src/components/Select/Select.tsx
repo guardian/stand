@@ -43,7 +43,7 @@ export function Option({ children, theme = {}, id, ...props }: OptionProps) {
 						isSelected={isSelected}
 						isReadOnly
 						excludeFromTabOrder
-						cssOverrides={css`
+						dangerouslyOverrideCss={css`
 							cursor: auto;
 						`}
 					>
@@ -86,6 +86,8 @@ export function Select({
 	theme = {},
 	placement,
 	shouldFlip,
+	offset = 8,
+	containerPadding = 0,
 	children,
 	...props
 }: SelectProps) {
@@ -131,8 +133,8 @@ export function Select({
 				css={popoverStyles()}
 				placement={placement}
 				shouldFlip={shouldFlip}
-				offset={mergedTheme.shared.offset}
-				containerPadding={mergedTheme.shared.containerPadding}
+				offset={offset}
+				containerPadding={containerPadding}
 			>
 				<ListBox size={size} theme={mergedTheme}>
 					{children}

@@ -1,5 +1,6 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 import PaginationStories, {
 	Default,
 	MiddlePage,
@@ -12,16 +13,11 @@ import PaginationStories, {
 	CollapsesOnSmallScreens,
 	ManyPages,
 } from './Pagination.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 
@@ -84,21 +80,21 @@ const Example = () => {
 
 ## Props
 
-| Name            | Type                                         | Required | Default | Description                                                                                         |
-| --------------- | -------------------------------------------- | -------- | ------- | --------------------------------------------------------------------------------------------------- |
-| `currentPage`   | `number`                                     | Yes      | N/A     | The currently active page (1-based).                                                                |
-| `totalItems`    | `number`                                     | Yes      | N/A     | Total number of items across all pages.                                                             |
-| `pageSize`      | `number`                                     | Yes      | N/A     | Number of items per page. Used to derive the total page count.                                      |
-| `onPageChange`  | `(page: number) => void`                     | Yes      | N/A     | Called with the requested page when the user navigates.                                             |
-| `siblingCount`  | `number`                                     | No       | `1`     | Number of page buttons to show either side of the current page.                                     |
-| `boundaryCount` | `number`                                     | No       | `1`     | Number of page buttons to always show at the start and end.                                         |
-| `showSummary`   | `boolean`                                    | No       | `true`  | Whether to render the results summary.                                                              |
-| `renderSummary` | `(info: PaginationSummaryInfo) => ReactNode` | No       | N/A     | Render prop to customise the results summary text.                                                  |
-| `collapseBelow` | `Breakpoint` (`'sm' \| 'md' \| 'lg'`)        | No       | `'md'`  | Below this breakpoint the page list + summary collapse to a compact prev/next + "Page X of Y" view. |
-| `labels`        | `PaginationLabels`                           | No       | N/A     | Overrides for the accessible labels (nav, previous, next, page, status).                            |
-| `theme`         | `PaginationTheme`                            | No       | N/A     | Custom theme overrides for the Pagination.                                                          |
-| `cssOverrides`  | `SerializedStyles`                           | No       | N/A     | Custom CSS styles for the Pagination.                                                               |
-| `className`     | `string`                                     | No       | N/A     | Additional class name(s) for the Pagination.                                                        |
+| Name                     | Type                                         | Required | Default | Description                                                                                         |
+| ------------------------ | -------------------------------------------- | -------- | ------- | --------------------------------------------------------------------------------------------------- |
+| `currentPage`            | `number`                                     | Yes      | N/A     | The currently active page (1-based).                                                                |
+| `totalItems`             | `number`                                     | Yes      | N/A     | Total number of items across all pages.                                                             |
+| `pageSize`               | `number`                                     | Yes      | N/A     | Number of items per page. Used to derive the total page count.                                      |
+| `onPageChange`           | `(page: number) => void`                     | Yes      | N/A     | Called with the requested page when the user navigates.                                             |
+| `siblingCount`           | `number`                                     | No       | `1`     | Number of page buttons to show either side of the current page.                                     |
+| `boundaryCount`          | `number`                                     | No       | `1`     | Number of page buttons to always show at the start and end.                                         |
+| `showSummary`            | `boolean`                                    | No       | `true`  | Whether to render the results summary.                                                              |
+| `renderSummary`          | `(info: PaginationSummaryInfo) => ReactNode` | No       | N/A     | Render prop to customise the results summary text.                                                  |
+| `collapseBelow`          | `Breakpoint` (`'sm' \| 'md' \| 'lg'`)        | No       | `'md'`  | Below this breakpoint the page list + summary collapse to a compact prev/next + "Page X of Y" view. |
+| `labels`                 | `PaginationLabels`                           | No       | N/A     | Overrides for the accessible labels (nav, previous, next, page, status).                            |
+| `theme`                  | `PaginationTheme`                            | No       | N/A     | Custom theme overrides for the Pagination.                                                          |
+| `dangerouslyOverrideCss` | `SerializedStyles`                           | No       | N/A     | Escape hatch for custom CSS; see warning below.                                                     |
+| `className`              | `string`                                     | No       | N/A     | Additional class name(s) for the Pagination.                                                        |
 
 ## Stories
 
@@ -126,7 +122,7 @@ On narrow screens a full page-number list would overflow horizontally. To avoid 
 
 ## Customisation
 
-We recommend using the Pagination component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the Pagination component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -135,13 +131,13 @@ The `theme` prop allows you to override specific design tokens for the Paginatio
 ```tsx
 import type { PaginationTheme } from '@guardian/stand/Pagination';
 import { Pagination } from '@guardian/stand/Pagination';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: PaginationTheme = {
 	item: {
 		current: {
-			backgroundColor: baseColors.coolPurple[400],
-			borderColor: baseColors.coolPurple[400],
+			backgroundColor: base.light.colors.coolPurple[400],
+			borderColor: base.light.colors.coolPurple[400],
 		},
 	},
 };
@@ -157,17 +153,19 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the Pagination component's root `nav`, if the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
+
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Pagination component's root `nav`, if the theme prop is not sufficient:
 
 ```tsx
 import { Pagination } from '@guardian/stand/Pagination';
-import { baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	gap: ${baseSpacing.spacing8Px};
+	gap: ${base.spacing.spacing8Px};
 `;
 
 const Component = () => (
@@ -176,7 +174,7 @@ const Component = () => (
 		pageSize={20}
 		totalItems={400}
 		onPageChange={() => {}}
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 	/>
 );
 ```
@@ -187,8 +185,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will however be responsible for any additional functionality on top of the styles, for example page-range calculation, navigation and accessibility.
 
-**`css`**
-
 You can import the Pagination styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -196,9 +192,3 @@ You can import the Pagination styles as CSS from the package, make sure that you
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentPagination` variable and the `ComponentPagination` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

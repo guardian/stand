@@ -10,8 +10,7 @@
  *
  * See the `peerDependencies` section of package.json for compatible versions.
  *
- * If you only need the built CSS (./component/layout.css),
- * you don't need to install these.
+ * If you only need the built CSS you don't need to install these.
  */
 export { Layout } from './components/Layout/Layout';
 export type {
@@ -26,5 +25,3 @@ export type {
 	PartialSidebarTheme as SidebarTheme,
 	PartialMainTheme as MainTheme,
 } from './components/Layout/styles';
-export { componentLayout } from './styleD/build/typescript/component/layout';
-export type { ComponentLayout } from './styleD/build/typescript/component/layout';

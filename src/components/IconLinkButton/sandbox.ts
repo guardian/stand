@@ -24,7 +24,7 @@ export const Component = () => (
 `;
 
 // Custom component - CSS example
-export const componentCss = /* css */ `@import '@guardian/stand/component/button.css';
+export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
     /* shared button styles for all variants */
 	.stand-icon-button {
@@ -133,108 +133,4 @@ export const componentHtml = /* html */ `<div class="container">
     <a class="stand-icon-button stand-icon-button-primary" href="#" title="Summon a raven" aria-label="Summon a raven"><span class="material-symbols" aria-hidden="true">raven</span></a>
     <a class="stand-icon-button stand-icon-button-tertiary" data-disabled title="Consult with an owl" aria-label="Consult with an owl"><span class="material-symbols" aria-hidden="true">owl</span></a>
 </div>
-`;
-
-// Custom component - JS example
-export const componentJs = /* javascript */ `	// for ts/js
-	import { componentButton } from "@guardian/stand";
-
-	// example of creating a stylesheet in js
-	const sheet = new CSSStyleSheet();
-
-	// apply the rules to the sheet
-	sheet.replaceSync(\`
-	/* shared button styles for all variants */
-	.js-stand-icon-button {
-		display: \${componentButton.shared.display};
-		-webkit-appearance: \${componentButton.shared.webkitAppearance};
-		text-align: \${componentButton.shared.textAlign};
-		box-shadow: \${componentButton.shared.boxShadow};
-		text-decoration: \${componentButton.shared.textDecoration};
-		cursor: \${componentButton.shared.cursor};
-		justify-content: \${componentButton.shared.justifyContent};
-		align-items: \${componentButton.shared.alignItems};
-	}
-	.js-stand-icon-button:focus-visible {
-		outline: \${componentButton.shared.focusVisible.outline};
-		outline-offset: \${componentButton.shared.focusVisible.outlineOffset};
-	}
-	.js-stand-icon-button:disabled {
-		cursor: \${componentButton.shared.disabled.cursor};
-	}
-
-	/* example setup of button/link button style using md size and emphasised primary variant */
-	.js-stand-icon-button-primary {
-		color: \${componentButton.primary.shared.color};
-		background: \${componentButton.primary.shared.backgroundColor};
-		width: \${componentButton.primary.md.iconButton.width};
-		height: \${componentButton.primary.md.height};
-		padding: 0;
-		font: \${componentButton.primary.md.typography.font};
-		letter-spacing: \${componentButton.primary.md.typography.letterSpacing};
-		font-variation-settings: 'wdth'
-		\${componentButton.primary.md.typography.fontWidth};
-		border: \${componentButton.primary.shared.border};
-		border-radius: \${componentButton.primary.shared.borderRadius};
-	}
-	.js-stand-icon-button-primary:hover {
-		background: \${componentButton.primary.shared.hover.backgroundColor};
-		border: \${componentButton.primary.shared.hover.border}
-	}
-	.js-stand-icon-button-primary:active {
-		background: \${componentButton.primary.shared.active.backgroundColor};
-		border: \${componentButton.primary.shared.active.border};
-	}
-	.js-stand-icon-button-primary:disabled, .js-stand-icon-button-primary[data-disabled] {
-		color: \${componentButton.primary.shared.disabled.color};
-		background: \${componentButton.primary.shared.disabled.backgroundColor};
-		border: \${componentButton.primary.shared.disabled.border};
-	}
-	.js-stand-icon-button-primary > .material-symbols {
-		font-size: \${componentButton.primary.md.icon.size}
-	}
-
-	/* example setup of button/link button style using md size and neutral secondary variant */
-	.js-stand-icon-button-tertiary {
-		color: \${componentButton.tertiary.shared.color};
-		background: \${componentButton.tertiary.shared.backgroundColor};
-		width: \${componentButton.tertiary.md.iconButton.width};
-		height: \${componentButton.tertiary.md.height};
-		padding: 0;
-		font: \${componentButton.tertiary.md.typography.font};
-		letter-spacing: \${componentButton.tertiary.md.typography.letterSpacing};
-		font-variation-settings: 'wdth'
-		\${componentButton.tertiary.md.typography.fontWidth};
-		border: \${componentButton.tertiary.shared.border};
-		border-radius: \${componentButton.tertiary.shared.borderRadius};
-	}
-	.js-stand-icon-button-tertiary:hover {
-		background: \${componentButton.tertiary.shared.hover.backgroundColor};
-		border: \${componentButton.tertiary.shared.hover.border};
-	}
-	.js-stand-icon-button-tertiary:active {
-		background: \${componentButton.tertiary.shared.active.backgroundColor};
-		border: \${componentButton.tertiary.shared.active.border};
-	}
-	.js-stand-icon-button-tertiary:disabled, .js-stand-icon-button-tertiary[data-disabled] {
-		color: \${componentButton.tertiary.shared.disabled.color};
-		background: \${componentButton.tertiary.shared.disabled.backgroundColor};
-		border: \${componentButton.tertiary.shared.disabled.border};
-	}
-	.js-stand-icon-button-tertiary > .material-symbols {
-		font-size: \${componentButton.tertiary.md.icon.size}
-	}
-	\`);
-
-	// update the document with the sheet
-	document.adoptedStyleSheets.push(sheet);
-
-	// modify the dom with the button components using the generated stylesheet
-	document.getElementById("app").innerHTML = \`
-	<div class="container">
-		<a class="js-stand-icon-button js-stand-icon-button-primary" href="#" title="Summon a raven"><span class="material-symbols">raven</span></a>
-		<a class="js-stand-icon-button js-stand-icon-button-tertiary" data-disabled title="Consult with an owl"><span class="material-symbols">owl</span></a>
-	</div>
-	\`;
-
 `;

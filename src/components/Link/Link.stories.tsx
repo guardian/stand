@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { base } from '../../terrazzo/build/stand';
 import { Link } from './Link';
 
 const meta = {
@@ -46,13 +46,13 @@ export const BodyBold = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
 		children: 'Link',
 		href: 'https://www.theguardian.com',
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			text-decoration: none;
-			color: ${baseColors.orange[400]};
+			color: ${base.light.colors.orange[400]};
 		`,
 	},
 } satisfies Story;

@@ -55,24 +55,16 @@ type IndexHtmlProps = {
 	componentName: string;
 } & (
 	| {
-			isVanillaJs: true;
-			isReact?: never;
-			componentHtml?: never;
-	  }
-	| {
 			isReact: true;
-			isVanillaJs?: never;
 			componentHtml?: never;
 	  }
 	| {
 			componentHtml: string;
-			isVanillaJs?: never;
 			isReact?: never;
 	  }
 );
 
 const IndexHtml = ({
-	isVanillaJs,
 	isReact,
 	componentHtml,
 	componentName,
@@ -87,7 +79,6 @@ const IndexHtml = ({
 
 	<body>
 		${isReact ? `<div id="react"></div><script type="module" src="./react.tsx"></script>` : ''}
-		${isVanillaJs ? `<h2>Custom ${componentName} Component | Vanilla JS</h2><div id="app"></div><script type="module" src="./component.js"></script>` : ''}
 		${componentHtml ? `<h2>Custom ${componentName} Component | Vanilla CSS</h2>${componentHtml}` : ''}
 	</body>
 </html>
@@ -97,8 +88,7 @@ const GlobalCss = `
 @import '@guardian/stand/util/reset.css';
 @import url('https://assets.guim.co.uk/fonts/open-sans/OpenSans.css');
 @import "@guardian/stand/fonts/MaterialSymbolsOutlined.css";
-@import '@guardian/stand/semantic/typography.css';
-@import '@guardian/stand/base/spacing.css';
+@import '@guardian/stand/stand.css';
 @font-face {
 	font-family: 'GH Guardian Headline';
 	src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/full-not-hinted/GHGuardianHeadline-Bold.woff2')
@@ -284,41 +274,6 @@ export const SandboxCss = ({
 				},
 				'/component.css': {
 					code: componentCss,
-					active: true,
-				},
-			}}
-		/>
-	);
-};
-
-export const SandboxJs = ({
-	componentJs,
-	componentName,
-}: {
-	componentJs: string;
-	componentName: string;
-}) => {
-	return (
-		<Sandpack
-			files={{
-				'/tsconfig.json': {
-					code: TsConfig,
-					hidden: true,
-				},
-				'/package.json': {
-					code: PackageJson,
-					hidden: true,
-				},
-				'/index.html': {
-					code: IndexHtml({ isVanillaJs: true, componentName }),
-					hidden: true,
-				},
-				'/global.css': {
-					code: GlobalCss,
-					hidden: true,
-				},
-				'/component.js': {
-					code: componentJs,
 					active: true,
 				},
 			}}

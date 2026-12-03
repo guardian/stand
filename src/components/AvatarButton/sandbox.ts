@@ -21,7 +21,7 @@ export const Component = () => {
 `;
 
 // AvatarButton - Custom component - CSS example
-export const componentCss = /* css */ `@import "@guardian/stand/component/avatar.css";
+export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of AvatarButton style using md size and blue color */
     .stand-AvatarButton {
@@ -62,52 +62,3 @@ export const componentHtml = /* html */ `<div class="container">
 		/>
 	</button>
 </div>`;
-
-// AvatarButton - Custom component - JS example
-export const componentJs = /* javascript */ `
-	// for ts/js
-	import { componentAvatar } from "@guardian/stand";
-
-	const style = \`
-	display: \${componentAvatar.shared.display};
-	align-items: \${componentAvatar.shared.alignItems};
-	justify-content: \${componentAvatar.shared.justifyContent};
-	overflow: \${componentAvatar.shared.overflow};
-	flex-shrink: \${componentAvatar.shared.flexShrink};
-	border-radius: \${componentAvatar.shared.borderRadius};
-	background-color: \${componentAvatar.shared.color.blue.background};
-	width: \${componentAvatar.md.size};
-	height: \${componentAvatar.md.size};
-	border: \${componentAvatar.shared.color.blue.border};
-	color: \${componentAvatar.shared.color.blue.text};
-	font: \${componentAvatar.md.typography.font};
-	letter-spacing: \${componentAvatar.md.typography.letterSpacing};
-	font-variation-settings: 'wdth' \${componentAvatar.md.typography.fontWidth};
-
-	background: \${componentAvatar.shared.button.background};
-	border: \${componentAvatar.shared.button.border};
-	padding: \${componentAvatar.shared.button.padding};
-	cursor: \${componentAvatar.shared.button.cursor};
-	\`;
-
-	const imgStyle = \`
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	\`;
-
-	// e.g. adding to DOM using vanilla JS styles
-	document.getElementById("app").innerHTML = \`
-
-	<div class="container">
-		<button style="\${style}">AB</button>
-		<button style="\${style}">
-			<img
-				style="\${imgStyle}"
-				src="https://uploads.guimcode.co.uk/2026/01/27/f85e2e477ce54f4c3b671faa5cd21673aa9f8072fddb5d70a73e6038dc812eec.jpg"
-				alt="Mahesh Makani"
-			/>
-		</button>
-	</div>
-\`;
-`;

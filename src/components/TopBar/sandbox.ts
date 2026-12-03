@@ -12,8 +12,7 @@ export const Component = () => (
 //Custom component - CSS example
 export const componentCss = /* css */ `
 /* import the styles */
-@import '@guardian/stand/component/topBar.css';
-@import '@guardian/stand/component/favicon.css';
+@import '@guardian/stand/stand.css';
 
 .stand-top-bar {
 	display: var(--component-top-bar-display);
@@ -69,64 +68,4 @@ export const componentHtml = /* html */ `
 			<div class="stand-top-bar-item">Item 1</div>
 		</div>
 	</div>
-`;
-
-// TopBar - Custom component - JS example
-export const componentJs = /* javascript */ `
-import { componentTopBar, componentFavicon } from "@guardian/stand";
-
-const style = \`
-	display: \${componentTopBar.display};
-	justify-content: \${componentTopBar.justifyContent};
-	height: \${componentTopBar.height};
-	border: \${componentTopBar.border};
-\`;
-
-const lhsStyle = \`
-	display: \${componentTopBar.display};
-\`;
-
-const toolNameStyle = \`display: \${componentTopBar.ToolName.display};
-	align-items: \${componentTopBar.ToolName.alignItems};
-	gap: \${componentTopBar.ToolName.gap};
-	font: \${componentTopBar.ToolName.typography.font};
-	letter-spacing: \${componentTopBar.ToolName.typography.letterSpacing};
-	font-variation-settings: "wdth" \${componentTopBar.ToolName.typography.fontWidth};
-\`;
-
-const faviconStyle = \`
-	background-color: \${componentFavicon.color.background};
-	display: \${componentFavicon.display};
-	align-items: \${componentFavicon.alignItems};
-	justify-content: \${componentFavicon.justifyContent};
-	width: \${componentFavicon.size};
-	height: \${componentFavicon.size};
-	user-select: \${componentFavicon.userSelect};
-	color: \${componentFavicon.color.text};
-	font: \${componentFavicon.typography.font};
-	letter-spacing: \${componentFavicon.typography.letterSpacing};
-	font-variation-settings: "wdth" \${componentFavicon.typography.fontWidth};
-\`;
-
-const topBarItemStyle = \`display: \${componentTopBar.Item.display};
-	align-items: \${componentTopBar.Item.alignItems};
-	height: \${componentTopBar.Item.height};
-	padding: \${componentTopBar.Item.sm.padding.top} \${componentTopBar.Item.sm.padding.right} \${componentTopBar.Item.sm.padding.bottom} \${componentTopBar.Item.sm.padding.left};
-	border-right: \${componentTopBar.Item.border};
-\`;
-
-document.getElementById("app").innerHTML = \`
-	<div style="\${style}">
-		<div style="\${lhsStyle}">
-			<div style="\${topBarItemStyle}">
-				<div style="\${toolNameStyle}">
-					<div style="\${faviconStyle}">C</div>
-					<div>Composer</div>
-				</div>
-			</div>
-
-			<div style="\${topBarItemStyle}">Item 1</div>
-		</div>
-	</div>
-\`;
 `;

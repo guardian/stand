@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../..';
+import { base } from '../../terrazzo/build/stand';
 import { Radio, RadioGroup } from './RadioGroup';
 
 const meta = {
@@ -130,11 +130,11 @@ export const CustomTheme = {
 				theme={{
 					shared: {
 						radio: {
-							color: baseColors.warmPurple[300],
+							color: base.light.colors.warmPurple[300],
 						},
 
 						indicator: {
-							border: `2px dashed ${baseColors.warmPurple[100]}`,
+							border: `2px dashed ${base.light.colors.warmPurple[100]}`,
 						},
 					},
 				}}
@@ -149,16 +149,16 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	render: () => {
 		return (
 			<RadioGroup
 				label="Label"
 				description="Optional contextual help text"
 				size="sm"
-				cssOverrides={css`
-					border: 2px solid ${baseColors.coolPurple[700]};
-					background-color: ${baseColors.coolPurple[900]};
+				dangerouslyOverrideCss={css`
+					border: 2px solid ${base.light.colors.coolPurple[700]};
+					background-color: ${base.light.colors.coolPurple[900]};
 				`}
 			>
 				<Radio value="Test">Option 1</Radio>

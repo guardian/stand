@@ -21,10 +21,8 @@ export const Component = () => {
 
 // Custom component - CSS example
 export const componentCss = /* css */ `
-/* import the pagination styles */
-@import '@guardian/stand/component/pagination.css';
-/* import the icon styles for the previous/next arrows */
-@import "@guardian/stand/component/icon.css";
+/* import the pagination styles and icon styles for the previous/next arrows */
+@import '@guardian/stand/stand.css';
 
 .stand-pagination {
 	display: var(--component-pagination-shared-display);
@@ -112,82 +110,4 @@ export const componentHtml = /* html */ `<nav class="stand-pagination" aria-labe
 	</button>
 	<span class="stand-pagination-summary">Results: 1–20 of 400</span>
 </nav>
-`;
-
-// Custom component - JS example
-export const componentJs = /* javascript */ `import { componentPagination, componentIcon } from "@guardian/stand";
-
-const navStyles = \`
-	display: \${componentPagination.shared.display};
-	align-items: \${componentPagination.shared.alignItems};
-	gap: \${componentPagination.shared.gap};
-\`;
-
-const listStyles = \`
-	display: \${componentPagination.shared.display};
-	align-items: \${componentPagination.shared.alignItems};
-	gap: \${componentPagination.shared.gap};
-	margin: \${componentPagination.shared.margin};
-	padding: \${componentPagination.shared.padding};
-	list-style: none;
-\`;
-
-const itemStyles = \`
-	box-sizing: border-box;
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	min-width: \${componentPagination.item.minWidth};
-	height: \${componentPagination.item.height};
-	padding: 0 \${componentPagination.item.paddingX};
-	border-radius: \${componentPagination.item.borderRadius};
-	border: \${componentPagination.item.borderWidth} \${componentPagination.item.borderStyle} \${componentPagination.item.borderColor};
-	background-color: \${componentPagination.item.backgroundColor};
-	color: \${componentPagination.item.color};
-	cursor: \${componentPagination.item.cursor};
-	font: \${componentPagination.item.typography.font};
-\`;
-
-const currentItemStyles = itemStyles + \`
-	background-color: \${componentPagination.item.current.backgroundColor};
-	border-color: \${componentPagination.item.current.borderColor};
-	color: \${componentPagination.item.current.color};
-	font: \${componentPagination.item.current.typography.font};
-\`;
-
-const ellipsisStyles = \`
-	display: inline-flex;
-	align-items: center;
-	justify-content: center;
-	min-width: \${componentPagination.ellipsis.minWidth};
-	color: \${componentPagination.ellipsis.color};
-\`;
-
-const summaryStyles = \`
-	margin-left: \${componentPagination.summary.marginLeft};
-	color: \${componentPagination.summary.color};
-	font: \${componentPagination.summary.typography.font};
-\`;
-
-// keep the prev/next arrow glyphs at the small icon size
-const iconStyles = \`font-size: \${componentIcon.sm.size};\`;
-
-document.getElementById("app").innerHTML = \`
-<nav style="\${navStyles}" aria-label="Pagination">
-	<button style="\${itemStyles}" aria-label="Go to previous page">
-		<span class="material-symbols" style="\${iconStyles}">chevron_left</span>
-	</button>
-	<ul style="\${listStyles}">
-		<li><button style="\${currentItemStyles}" aria-current="page">1</button></li>
-		<li><button style="\${itemStyles}">2</button></li>
-		<li><button style="\${itemStyles}">3</button></li>
-		<li aria-hidden="true"><span style="\${ellipsisStyles}">…</span></li>
-		<li><button style="\${itemStyles}">20</button></li>
-	</ul>
-	<button style="\${itemStyles}" aria-label="Go to next page">
-		<span class="material-symbols" style="\${iconStyles}">chevron_right</span>
-	</button>
-	<span style="\${summaryStyles}">Results: 1–20 of 400</span>
-</nav>
-\`;
 `;

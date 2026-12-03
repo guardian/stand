@@ -19,9 +19,7 @@ export const Component = () => {
 `;
 
 // Toolname - Custom component - CSS example
-export const componentCss = /* css */ `@import "@guardian/stand/component/topBar.css";
-	/* import the favicon styles */
-	@import '@guardian/stand/component/favicon.css';
+export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of tool name */
     .stand-topbar-toolname {
@@ -74,62 +72,3 @@ export const componentHtml = /* html */ `<div class="container">
 		</div>
 	</div>
 </div>`;
-
-// Tool name - Custom component - JS example
-export const componentJs = /* javascript */ `
-	// for ts/js
-	import { componentFavicon, componentTopBar, baseColors } from '@guardian/stand';
-
-	const style = \`
-		display: \${componentTopBar.ToolName.display};
-		align-items: \${componentTopBar.ToolName.alignItems};
-		gap: \${componentTopBar.ToolName.gap};
-		font: \${componentTopBar.ToolName.typography.font};
-		letter-spacing: \${componentTopBar.ToolName.typography.letterSpacing};
-		font-variation-settings: "wdth" \${componentTopBar.ToolName.typography.fontWidth};
-	\`;
-
-	const dividerStyle = \`
-		border-right: \${componentTopBar.ToolName.divider.border};
-		height:  \${componentTopBar.ToolName.divider.height};
-	\`;
-
-	const subsectionStyle = \`
-		display: \${componentTopBar.ToolName.display};
-		align-items: \${componentTopBar.ToolName.alignItems};
-		gap: \${componentTopBar.ToolName.subsection.gap};
-		font: \${componentTopBar.ToolName.subsection.typography.font};
-		letter-spacing: \${componentTopBar.ToolName.subsection.typography.letterSpacing};
-		font-variation-settings: "wdth" \${componentTopBar.ToolName.subsection.typography.fontWidth};
-	\`;
-
-	const faviconStyle = \`
-		background-color: \${componentFavicon.color.background};
-		display: \${componentFavicon.display};
-		align-items: \${componentFavicon.alignItems};
-		justify-content: \${componentFavicon.justifyContent};
-		width: \${componentFavicon.size};
-		height: \${componentFavicon.size};
-		user-select: \${componentFavicon.userSelect};
-		color: \${componentFavicon.color.text};
-		font: \${componentFavicon.typography.font};
-		letter-spacing: \${componentFavicon.typography.letterSpacing};
-		font-variation-settings: "wdth" \${componentFavicon.typography.fontWidth};
-	\`;
-
-	// e.g. adding to DOM using vanilla JS styles
-	document.getElementById("app").innerHTML = \`
-
-	<div class="container">
-		<div style="\${style}">
-			<div style="\${faviconStyle}>S</div>
-			<div>Songwriter</div>
-			<div style="\${dividerStyle}">&nbsp;</div>
-			<div style="\${subsectionStyle}">
-				<div><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"></path></svg></div>
-				<div>Article</div>
-			</div>
-		</div>
-	</div>
-\`;
-`;

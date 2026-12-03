@@ -16,5 +16,3 @@
 export { NumberInput } from './components/NumberInput/NumberInput';
 export type { NumberInputProps } from './components/NumberInput/types';
 export type { PartialNumberInputTheme as NumberInputTheme } from './components/NumberInput/styles';
-export { componentNumberInput } from './styleD/build/typescript/component/numberInput';
-export type { ComponentNumberInput } from './styleD/build/typescript/component/numberInput';

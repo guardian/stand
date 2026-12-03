@@ -6,11 +6,12 @@ import TextListInputStories, {
 	WithPlaceholder,
 	WithErrorMessage,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './TextListInput.stories';
 import { SandboxReact } from '../../util/storybook/sandbox/Sandbox';
 import { componentName, componentTsx } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={TextListInputStories} />
 
@@ -61,16 +62,16 @@ const Example = () => (
 
 ## Props
 
-| Name           | Type                         | Required | Default | Description                                                                                |
-| -------------- | ---------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------ |
-| `label`        | `string`                     | Yes      | N/A     | Label for the group of text inputs.                                                        |
-| `size`         | `'sm'` \| `'md'`             | No       | `'md'`  | Controls size of text inputs.                                                              |
-| `placeholder`  | `string`                     | No       | N/A     | Optional placeholder text displayed in empty text inputs.                                  |
-| `errorMessage` | `string`                     | No       | N/A     | Optional error message displayed below the list.                                           |
-| `onChange`     | `(values: string[]) => void` | Yes      | N/A     | Called with the complete array of text strings when an item is added, removed, or updated. |
-| `theme`        | `TextListInputTheme`         | No       | `{}`    | Custom theme overrides for the TextListInput.                                              |
-| `cssOverrides` | `SerializedStyles`           | No       | N/A     | Custom CSS styles for the TextListInput.                                                   |
-| `className`    | `string`                     | No       | N/A     | Additional class name(s) for the TextListInput.                                            |
+| Name                     | Type                         | Required | Default | Description                                                                                |
+| ------------------------ | ---------------------------- | -------- | ------- | ------------------------------------------------------------------------------------------ |
+| `label`                  | `string`                     | Yes      | N/A     | Label for the group of text inputs.                                                        |
+| `size`                   | `'sm'` \| `'md'`             | No       | `'md'`  | Controls size of text inputs.                                                              |
+| `placeholder`            | `string`                     | No       | N/A     | Optional placeholder text displayed in empty text inputs.                                  |
+| `errorMessage`           | `string`                     | No       | N/A     | Optional error message displayed below the list.                                           |
+| `onChange`               | `(values: string[]) => void` | Yes      | N/A     | Called with the complete array of text strings when an item is added, removed, or updated. |
+| `theme`                  | `TextListInputTheme`         | No       | `{}`    | Custom theme overrides for the TextListInput.                                              |
+| `dangerouslyOverrideCss` | `SerializedStyles`           | No       | N/A     | Escape hatch for custom CSS; see warning below.                                            |
+| `className`              | `string`                     | No       | N/A     | Additional class name(s) for the TextListInput.                                            |
 
 ## Stories
 
@@ -98,13 +99,15 @@ const Example = () => (
 
 <Canvas layout="padded" of={CustomTheme} />
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-<Canvas layout="padded" of={CssOverrides} />
+<DangerouslyOverrideCssWarning />
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ## Customisation
 
-We recommend using the TextListInput component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the TextListInput component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -113,7 +116,7 @@ The `theme` prop allows you to override specific design tokens for the TextListI
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import { baseColors, semanticSpacing } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 import {
 	type PartialTextListInputTheme,
 	TextListInput,
@@ -121,10 +124,10 @@ import {
 
 const customTheme: PartialTextListInputTheme = {
 	label: {
-		color: baseColors.orange[200],
+		color: base.light.colors.orange[200],
 	},
 	row: {
-		gap: semanticSpacing.stackXxs,
+		gap: semantic.spacing.stackXxs,
 	},
 };
 
@@ -133,29 +136,31 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the TextListInput component, if the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TextListInput component, if the theme prop is not sufficient:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { css } from '@emotion/react';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { TextListInput } from '@guardian/stand/TextListInput';
 
 const customStyles = css`
 	input,
 	button {
-		color: ${baseColors.blue[200]};
-		border: ${baseSizing.size1Rem} solid ${baseColors.blue[600]};
+		color: ${base.light.colors.blue[200]};
+		border: ${base.sizing.size1Rem} solid ${base.light.colors.blue[600]};
 	}
 `;
 
 const Component = () => (
 	<TextListInput
 		label="Text list"
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 		onChange={() => {}}
 	/>
 );

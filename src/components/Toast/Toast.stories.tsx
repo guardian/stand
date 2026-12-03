@@ -9,6 +9,14 @@ import type { ToastContent, ToastLevel, ToastProps } from './types';
 const meta = {
 	title: 'Stand/Tools Design System/Components/Toast',
 	component: ToastRegion,
+	parameters: {
+		// Temporarily disable snapshots as component renders incorrectly due to
+		// elements inserted into the DOM outside the root story container. Because
+		// of this styles to set the colour theme and mode are not applied causing
+		// the component to appear partially unstyled. This will be fixed with the
+		// addition of the Stand provider component in a subsequent PR.
+		chromatic: { disableSnapshot: true },
+	},
 } satisfies Meta<typeof ToastRegion>;
 
 type Story = StoryObj<typeof ToastRegion>;
@@ -93,7 +101,7 @@ const ThemeIsolationExample = () => {
 										accentColor: '#1054af',
 									},
 								},
-								cssOverrides: css`
+								dangerouslyOverrideCss: css`
 									border-left-width: 0.5rem;
 								`,
 							}

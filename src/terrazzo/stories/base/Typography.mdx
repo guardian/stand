@@ -1,0 +1,66 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import Typography, { Presets } from './Typography.stories.tsx';
+
+<Meta of={Typography} />
+
+# Base - Typography Presets
+
+This palette represents the raw values of the typography tokens.
+
+In most cases, you should not need to use the base tokens directly, and should instead use the semantic color tokens provided by the design system.
+
+## Fonts
+
+See the [semantic typography tokens](/docs/stand-tools-design-system-semantic-typography--docs) for more information on how to use font families in your project.
+
+## Example usage
+
+```ts
+import { css } from '@emotion/react';
+import { base } from '@guardian/stand'; // JS/TS usage
+import '@guardian/stand/stand.css'; // CSS usage
+
+/* JS/TS usage */
+const stringStyleJS = css`
+	font-family: ${base.typography.family.openSans};
+	font-size: ${base.typography.size['14Rem']};
+	font-weight: ${base.typography.weight.openSans.normal};
+	font-variation-settings: 'wdth' ${base.typography.width.openSans};
+	style: ${base.typography.style.normal};
+	line-height: ${base.typography.lineHeight.normal};
+	letter-spacing: ${base.typography.letterSpacing.defaultRem};
+`;
+const objectStyleJS = {
+	fontFamily: base.typography.family.openSans,
+	fontSize: base.typography.size['14Rem'],
+	fontWeight: base.typography.weight.openSans.normal,
+	fontVariationSettings: `'wdth' ${base.typography.width.openSans}`,
+	fontStyle: base.typography.style.normal,
+	lineHeight: base.typography.lineHeight.normal,
+	letterSpacing: base.typography.letterSpacing.defaultRem,
+};
+
+/* CSS usage */
+const stringStyleCSS = css`
+	font-family: var(--base-typography-family-open-sans);
+	font-size: var(--base-typography-size-14-rem);
+	font-weight: var(--base-typography-weight-open-sans-normal);
+	font-variation-settings: 'wdth' var(--base-typography-width-open-sans);
+	font-style: var(--base-typography-style-normal);
+	line-height: var(--base-typography-line-height-normal);
+	letter-spacing: var(--base-typography-letter-spacing-default-rem);
+`;
+const objectStyleCSS = {
+	fontFamily: 'var(--base-typography-family-open-sans)',
+	fontSize: 'var(--base-typography-size-14-rem)',
+	fontWeight: 'var(--base-typography-weight-open-sans-normal)',
+	fontVariationSettings: `'wdth' var(--base-typography-width-open-sans)`,
+	fontStyle: 'var(--base-typography-style-normal)',
+	lineHeight: 'var(--base-typography-line-height-normal)',
+	letterSpacing: 'var(--base-typography-letter-spacing-default-rem)',
+};
+```
+
+## Typography tokens
+
+<Canvas layout="padded" of={Presets} />

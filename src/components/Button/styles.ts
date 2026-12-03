@@ -1,15 +1,14 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentButton } from '../../styleD/build/typescript/component/button';
-import { componentButton } from '../../styleD/build/typescript/component/button';
-import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { ButtonProps } from './types';
 
-export type ButtonTheme = Prettify<ComponentButton>;
+export type ButtonTheme = Prettify<typeof component.button>;
 export type PartialButtonTheme = Prettify<DeepPartial<ButtonTheme>>;
 
-export const defaultButtonTheme: ButtonTheme = componentButton;
+export const defaultButtonTheme: ButtonTheme = component.button;
 
 export const buttonStyles = (
 	theme: ButtonTheme,
@@ -19,15 +18,15 @@ export const buttonStyles = (
 ): SerializedStyles => {
 	return css`
 		/* button/link button reset styles */
-		display: ${theme.shared.display};
-		-webkit-appearance: ${theme.shared.webkitAppearance};
-		text-align: ${theme.shared.textAlign};
-		box-shadow: ${theme.shared.boxShadow};
-		text-decoration: ${theme.shared.textDecoration};
+		display: inline-flex;
+		-webkit-appearance: none;
+		text-align: inherit;
+		box-shadow: none;
+		text-decoration: none;
 		/* button component styles */
-		cursor: ${theme.shared.cursor};
-		justify-content: ${theme.shared.justifyContent};
-		align-items: ${theme.shared.alignItems};
+		cursor: pointer;
+		justify-content: center;
+		align-items: center;
 		color: ${theme[variant].shared.color};
 		background: ${theme[variant].shared.backgroundColor};
 		height: ${theme[variant][size].height};
@@ -74,7 +73,7 @@ export const buttonStyles = (
 
 		&[data-disabled],
 		&:disabled {
-			cursor: ${theme.shared.disabled.cursor};
+			cursor: not-allowed;
 			color: ${theme[variant].shared.disabled.color};
 			background: ${theme[variant].shared.disabled.backgroundColor};
 			border: ${theme[variant].shared.disabled.border};

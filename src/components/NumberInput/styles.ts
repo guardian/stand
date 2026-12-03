@@ -1,18 +1,15 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import {
-	componentNumberInput,
-	type ComponentNumberInput,
-} from '../../styleD/build/typescript/component/numberInput';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { NumberInputProps } from './types';
 
-export type NumberInputTheme = Prettify<ComponentNumberInput>;
+export type NumberInputTheme = Prettify<typeof component.numberInput>;
 export type PartialNumberInputTheme = Prettify<
-	DeepPartial<ComponentNumberInput>
+	DeepPartial<typeof component.numberInput>
 >;
-export const defaultNumberInputTheme: NumberInputTheme = componentNumberInput;
+export const defaultNumberInputTheme: NumberInputTheme = component.numberInput;
 
 export const numberInputStyles = (
 	theme: NumberInputTheme,

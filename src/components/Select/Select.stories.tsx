@@ -2,13 +2,20 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import type { Key } from 'react-aria-components';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { base } from '../../terrazzo/build/stand';
 import { Option, Select } from './Select';
 
 const meta: Meta<typeof Select> = {
 	title: 'Stand/Tools Design System/Components/Select',
 	component: Select,
-	parameters: {},
+	parameters: {
+		// Temporarily disable snapshots as component renders incorrectly due to
+		// elements inserted into the DOM outside the root story container. Because
+		// of this styles to set the colour theme and mode are not applied causing
+		// the component to appear partially unstyled. This will be fixed with the
+		// addition of the Stand provider component in a subsequent PR.
+		chromatic: { disableSnapshot: true },
+	},
 	args: {
 		label: 'Select',
 		children: [
@@ -94,8 +101,8 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				button: {
-					color: baseColors.coolPurple[200],
-					backgroundColor: baseColors.coolPurple[800],
+					color: base.light.colors.coolPurple[200],
+					backgroundColor: base.light.colors.coolPurple[800],
 				},
 				option: {
 					paddingLeft: '3rem',
@@ -103,19 +110,26 @@ export const CustomTheme = {
 			},
 			md: {
 				typography: {
-					font: 'normal 700 1rem/1.3 monospace',
+					font: {
+						fontFamily: 'monospace',
+						fontWeight: '700',
+						fontSize: '1rem',
+						lineHeight: '1.3',
+						fontStyle: 'normal',
+						letterSpacing: 'normal',
+					},
 				},
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			button {
-				color: ${baseColors.red[300]};
-				border: 3px solid ${baseColors.red[800]};
+				color: ${base.light.colors.red[300]};
+				border: 3px solid ${base.light.colors.red[800]};
 			}
 		`,
 	},

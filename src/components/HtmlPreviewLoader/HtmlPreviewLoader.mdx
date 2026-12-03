@@ -1,5 +1,6 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 import HtmlPreviewLoaderStories, {
 	Default,
 	WithReloadButton,
@@ -8,18 +9,13 @@ import HtmlPreviewLoaderStories, {
 	Loading,
 	WithError,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './HtmlPreviewLoader.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 
@@ -74,18 +70,18 @@ export const Component = () => (
 
 ## Props
 
-| Name              | Type                          | Required | Default                | Description                                                               |
-| ----------------- | ----------------------------- | -------- | ---------------------- | ------------------------------------------------------------------------- |
-| `fetchHtml`       | `{ (): Promise<string> }`     | Yes      | N/A                    | Function that resolves to the HTML string to render in the preview frame. |
-| `minHeight`       | `number`                      | No       | `600`                  | Minimum height of the preview frame in pixels.                            |
-| `widthOptions`    | `number[]`                    | No       | `[320, 375, 425, 650]` | Frame widths offered in the segmented control. Pass `[]` to hide it.      |
-| `defaultWidth`    | `number`                      | No       | `650`                  | Initial width used for the preview frame.                                 |
-| `frameBackground` | `CSSProperties['background']` | No       | `'white'`              | Background applied to the iframe.                                         |
-| `allowReloading`  | `boolean`                     | No       | `false`                | Shows a reload button when the preview can be refreshed.                  |
-| `iframeRef`       | `Ref<HTMLIFrameElement>`      | No       | `undefined`            | Ref to the preview iframe, e.g. to scroll its content.                    |
-| `theme`           | `HtmlPreviewLoaderTheme`      | No       | `undefined`            | Theme overrides for the HtmlPreviewLoader.                                |
-| `cssOverrides`    | `SerializedStyles`            | No       | `undefined`            | Custom CSS styles applied to the wrapper.                                 |
-| `className`       | `string`                      | No       | `undefined`            | Additional class name(s) for the HtmlPreviewLoader.                       |
+| Name                     | Type                          | Required | Default                | Description                                                               |
+| ------------------------ | ----------------------------- | -------- | ---------------------- | ------------------------------------------------------------------------- |
+| `fetchHtml`              | `{ (): Promise<string> }`     | Yes      | N/A                    | Function that resolves to the HTML string to render in the preview frame. |
+| `minHeight`              | `number`                      | No       | `600`                  | Minimum height of the preview frame in pixels.                            |
+| `widthOptions`           | `number[]`                    | No       | `[320, 375, 425, 650]` | Frame widths offered in the segmented control. Pass `[]` to hide it.      |
+| `defaultWidth`           | `number`                      | No       | `650`                  | Initial width used for the preview frame.                                 |
+| `frameBackground`        | `CSSProperties['background']` | No       | `'white'`              | Background applied to the iframe.                                         |
+| `allowReloading`         | `boolean`                     | No       | `false`                | Shows a reload button when the preview can be refreshed.                  |
+| `iframeRef`              | `Ref<HTMLIFrameElement>`      | No       | `undefined`            | Ref to the preview iframe, e.g. to scroll its content.                    |
+| `theme`                  | `HtmlPreviewLoaderTheme`      | No       | `undefined`            | Theme overrides for the HtmlPreviewLoader.                                |
+| `dangerouslyOverrideCss` | `SerializedStyles`            | No       | `undefined`            | Escape hatch for custom CSS; see warning below.                           |
+| `className`              | `string`                      | No       | `undefined`            | Additional class name(s) for the HtmlPreviewLoader.                       |
 
 ## Stories
 
@@ -117,13 +113,15 @@ export const Component = () => (
 
 <Canvas layout="padded" of={CustomTheme} />
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-<Canvas layout="padded" of={CssOverrides} />
+<DangerouslyOverrideCssWarning />
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ## Customisation
 
-We recommend using the HtmlPreviewLoader component as provided, but it can be customised with the `theme` or `cssOverrides` props when the default styling needs to be adjusted.
+We recommend using the HtmlPreviewLoader component as provided, but it can be customised with the `theme` prop when the default styling needs to be adjusted.
 
 ### Custom theme
 
@@ -132,12 +130,12 @@ The `theme` prop allows you to override specific design tokens for the HtmlPrevi
 ```tsx
 import type { HtmlPreviewLoaderTheme } from '@guardian/stand/HtmlPreviewLoader';
 import { HtmlPreviewLoader } from '@guardian/stand/HtmlPreviewLoader';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: HtmlPreviewLoaderTheme = {
 	shared: {
 		color: {
-			background: baseColors.coolPurple[700],
+			background: base.light.colors.coolPurple[700],
 		},
 	},
 	paddingBottom: '20px',
@@ -151,9 +149,11 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the HtmlPreviewLoader component when the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
+
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the HtmlPreviewLoader component when the theme prop is not sufficient:
 
 ```tsx
 import { HtmlPreviewLoader } from '@guardian/stand/HtmlPreviewLoader';
@@ -168,7 +168,7 @@ const customStyles = css`
 const Component = () => (
 	<HtmlPreviewLoader
 		fetchHtml={async () => '<div>Preview</div>'}
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 	/>
 );
 ```
@@ -179,8 +179,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will still need to implement any additional functionality on top of the styles, such as loading states, error handling, and accessibility.
 
-**`css`**
-
 You can import the HtmlPreviewLoader styles as CSS from the package, but your build process must support importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -188,9 +186,3 @@ You can import the HtmlPreviewLoader styles as CSS from the package, but your bu
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentHtmlPreviewLoader` variable and the `ComponentHtmlPreviewLoader` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { base } from '../../terrazzo/build/stand';
 import { Checkbox } from './Checkbox';
 
 const meta = {
@@ -178,8 +178,8 @@ export const CustomTheme = {
 				shared: {
 					indicator: {
 						selected: {
-							backgroundColor: baseColors.coolPurple[500],
-							border: `0.0625rem solid ${baseColors.coolPurple[700]}`,
+							backgroundColor: base.light.colors.coolPurple[500],
+							border: `0.0625rem solid ${base.light.colors.coolPurple[700]}`,
 						},
 					},
 				},
@@ -189,13 +189,13 @@ export const CustomTheme = {
 	},
 };
 
-export const CssOverrides = {
-	name: 'CSS Overrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	args: {
 		children: 'Checkbox with CSS overrides',
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			svg {
-				fill: ${baseColors.neutral[800]};
+				fill: ${base.light.colors.neutral[800]};
 			}
 		`,
 	},
