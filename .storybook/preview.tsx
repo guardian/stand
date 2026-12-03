@@ -14,7 +14,7 @@ import { convertTypographyToEmotionStringStyle } from '../src/utils';
 import '../src/util/reset.css';
 
 const Fonts = css`
-    @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
+	@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
 	@import url('https://assets.guim.co.uk/fonts/open-sans/OpenSans.css');
 	@font-face {
 		font-family: 'GH Guardian Headline';
@@ -59,10 +59,10 @@ const Fonts = css`
 `;
 
 const globalStyles = css`
-    body {
-			color: #292929;
-			${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)};
-    }
+	body {
+		color: #292929;
+		${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)};
+	}
 `;
 
 const preview: Preview = {
@@ -81,11 +81,17 @@ const preview: Preview = {
 	decorators: [
 		// Apply default colour theme and mode to all stories
 		(Story, context) => (
-			<span data-stand-theme="blue" data-stand-mode="light">
+			<div
+				data-stand-theme="blue"
+				data-stand-mode="light"
+				css={css`
+					display: contents;
+				`}
+			>
 				<Global styles={[Fonts, globalStyles]} />
 				<Story />
-			</span>
-		)
+			</div>
+		),
 	],
 };
 
