@@ -84,6 +84,7 @@ const preview: Preview = {
 			<div
 				data-stand-theme="blue"
 				data-stand-mode="light"
+				data-stand-typography="normal"
 				css={css`
 					display: contents;
 				`}

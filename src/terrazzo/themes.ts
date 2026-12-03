@@ -14,3 +14,5 @@ export const themes = [
 ] as const;
 
 export const modes = ['light', 'dark'] as const;
+
+export const typography = ['normal', 'compact'] as const;

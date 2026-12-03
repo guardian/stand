@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-02T16:58:07Z"
+generated_at = "2026-12-03T17:03:37Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -11,10 +11,10 @@ dependencies = []
   name = "stand"
   inline = true
   source_ref_type = "branch"
-  source_ref_name = "next"
+  source_ref_name = "next-typography-theme"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:0d59e57e358a03bdbf5212ffa228c22e8d31bdd5e3a2ba37f82f971b5a72bc2d"
-  updated_at = "2026-12-02T16:58:07Z"
+  output_hash = "sha256:5c7d16c02637a8fada9957c7a79c43abaaa0efe6e98aab86b1bf7c8d9131b211"
+  updated_at = "2026-12-03T17:03:37Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -84,10 +84,22 @@ dependencies = []
 
   [[exports.files]]
     path = "semantic/semantic.json"
-    hash = "sha256:776fc84d39be05d69a962907238584c7b64591a54baaf34babae222583b530e2"
-    size = 60827
+    hash = "sha256:86d56623cb4ef59443a9b6f7d597f0bd87901bdcbb9103b2ea52e6c70e0fd1a4"
+    size = 6123
+    tokens = 0
+
+  [[exports.files]]
+    path = "typography/compact.json"
+    hash = "sha256:90d8df79a4f230e87c9db6e7e4d3b9fc5f4e82ec8569ad8e63a0552a6dc8fa22"
+    size = 90654
+    tokens = 0
+
+  [[exports.files]]
+    path = "typography/normal.json"
+    hash = "sha256:df2ae65fc2c73f6b2a1f2399f4a2e554258b0515f0b2c26c4fd877480adfeefc"
+    size = 89982
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:9a730fbe1ae8ff484d6f6d6d76f892349da0cea15baf8f77abafc830a7e425d0"
+  lockfile_hash = "sha256:23c05960b78d6d19511b468f146762e95c8aa856910f6d1f1d972bc973af2066"
   algorithm = "sha256"
