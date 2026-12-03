@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { build, defineConfig, parse } from '@terrazzo/parser';
 import css from '@terrazzo/plugin-css';
 import cssInJs from '@terrazzo/plugin-css-in-js';
-import { modes, themes } from './themes';
+import { modes, themes, typography } from './themes';
 
 const config: ReturnType<typeof defineConfig> = defineConfig(
 	{
@@ -16,7 +16,7 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 					{
 						input: {},
 						include: ['base.**', 'semantic.**'],
-						exclude: ['semantic.colors.**'],
+						exclude: ['semantic.colors.**', 'semantic.typography.**'],
 						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
 					},
 					...themes.map((theme) => ({
@@ -30,6 +30,12 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 						include: ['semantic.colors.**'],
 						prepare: (contents: string) =>
 							`[data-stand-mode="${mode}"] {\n  ${contents}\n}`,
+					})),
+					...typography.map((variant) => ({
+						input: { typography: variant },
+						include: ['semantic.typography.**'],
+						prepare: (contents: string) =>
+							`[data-stand-typography="${variant}"] {\n  ${contents}\n}`,
 					})),
 					{
 						input: {},
