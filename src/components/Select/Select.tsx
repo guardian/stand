@@ -1,5 +1,5 @@
 import { css } from '@emotion/react';
-import React from 'react';
+import React, { useContext } from 'react';
 import {
 	Button,
 	Popover,
@@ -13,6 +13,7 @@ import { mergeDeep } from '../../util/mergeDeep';
 import { Checkbox } from '../Checkbox/Checkbox';
 import { FormInputContainer } from '../Form/Form';
 import { Icon } from '../Icon/Icon';
+import { StandThemeContext } from '../Stand/Stand';
 import {
 	buttonStyles,
 	defaultSelectTheme,
@@ -92,6 +93,7 @@ export function Select({
 	...props
 }: SelectProps) {
 	const mergedTheme = mergeDeep(defaultSelectTheme, theme);
+	const globalTheme = useContext(StandThemeContext);
 
 	return (
 		<FormInputContainer
@@ -135,6 +137,8 @@ export function Select({
 				shouldFlip={shouldFlip}
 				offset={offset}
 				containerPadding={containerPadding}
+				data-stand-theme={globalTheme.theme}
+				data-stand-mode={globalTheme.mode}
 			>
 				<ListBox size={size} theme={mergedTheme}>
 					{children}
