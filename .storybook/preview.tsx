@@ -8,10 +8,11 @@
  */
 import { Global, css } from '@emotion/react';
 import type { Preview } from '@storybook/react-vite';
-import '../src/terrazzo/build/stand.css';
+import { Stand } from '../src/Stand';
 import { semantic } from '../src/terrazzo/build/stand';
-import { convertTypographyToEmotionStringStyle } from '../src/utils';
+import '../src/terrazzo/build/stand.css';
 import '../src/util/reset.css';
+import { convertTypographyToEmotionStringStyle } from '../src/utils';
 
 const Fonts = css`
 	@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
@@ -81,16 +82,10 @@ const preview: Preview = {
 	decorators: [
 		// Apply default colour theme and mode to all stories
 		(Story, context) => (
-			<div
-				data-stand-theme="blue"
-				data-stand-mode="light"
-				css={css`
-					display: contents;
-				`}
-			>
+			<Stand>
 				<Global styles={[Fonts, globalStyles]} />
 				<Story />
-			</div>
+			</Stand>
 		),
 	],
 };
