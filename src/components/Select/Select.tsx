@@ -1,5 +1,5 @@
 import { css } from '@emotion/react';
-import React, { useContext } from 'react';
+import React from 'react';
 import {
 	Button,
 	Popover,
@@ -8,12 +8,12 @@ import {
 	Select as ReactAriaSelect,
 	SelectValue,
 } from 'react-aria-components';
+import { useStandTheme } from '../../Stand';
 import { intersperse } from '../../util/intersperse';
 import { mergeDeep } from '../../util/mergeDeep';
 import { Checkbox } from '../Checkbox/Checkbox';
 import { FormInputContainer } from '../Form/Form';
 import { Icon } from '../Icon/Icon';
-import { StandThemeContext } from '../Stand/Stand';
 import {
 	buttonStyles,
 	defaultSelectTheme,
@@ -93,7 +93,7 @@ export function Select({
 	...props
 }: SelectProps) {
 	const mergedTheme = mergeDeep(defaultSelectTheme, theme);
-	const globalTheme = useContext(StandThemeContext);
+	const globalTheme = useStandTheme();
 
 	return (
 		<FormInputContainer
