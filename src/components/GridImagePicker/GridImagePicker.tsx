@@ -72,7 +72,7 @@ export const GridImagePicker = ({
 			setFailureFeedBack('Could not identify file to use');
 			return;
 		}
-		setImageSize(asset.dimensions?.width);
+		setImageSize(asset.dimensions.width);
 		setAssetUrl(asset.file);
 
 		handleCropData({

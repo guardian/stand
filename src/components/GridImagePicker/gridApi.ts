@@ -25,12 +25,11 @@ export const extractAsset = (
 	maximumSize: number | undefined,
 ): CropAsset | undefined => {
 	const assetsSmallestFirst = crop.assets?.sort(
-		(assetA, assetB) =>
-			(assetA.dimensions?.width ?? 0) - (assetB.dimensions?.width ?? 0),
+		(assetA, assetB) => assetA.dimensions.width - assetB.dimensions.width,
 	);
 	const matchingAsset = assetsSmallestFirst?.find(
 		(asset) =>
-			asset.dimensions?.width &&
+			asset.dimensions.width &&
 			asset.dimensions.width >= (minimumSize ?? 200) &&
 			asset.dimensions.width <= (maximumSize ?? Infinity),
 	);
