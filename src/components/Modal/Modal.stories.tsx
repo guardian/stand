@@ -12,14 +12,6 @@ import type {
 const meta = {
 	title: 'Stand/Tools Design System/Components/Modal',
 	component: Modal,
-	parameters: {
-		// Temporarily disable snapshots as component renders incorrectly due to
-		// elements inserted into the DOM outside the root story container. Because
-		// of this styles to set the colour theme and mode are not applied causing
-		// the component to appear partially unstyled. This will be fixed with the
-		// addition of the Stand provider component in a subsequent PR.
-		chromatic: { disableSnapshot: true },
-	},
 } satisfies Meta<typeof Modal>;
 
 type Story = StoryObj<typeof Modal>;

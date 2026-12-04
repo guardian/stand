@@ -9,15 +9,6 @@ import { Menu, MenuItem, MenuSection, MenuSeparator, MenuToggle } from './Menu';
 const meta = {
 	title: 'Stand/Tools Design System/Components/Menu',
 	component: Menu,
-	parameters: {
-		// Temporarily disable snapshots as component renders incorrectly due to
-		// elements inserted into the DOM outside the root story container. Because
-		// of this styles to set the colour theme and mode are not applied causing
-		// the component to appear partially unstyled. This will be fixed with the
-		// addition of the Stand provider component in a subsequent PR.
-		chromatic: { disableSnapshot: true },
-	},
-	args: {},
 } satisfies Meta<typeof Menu>;
 
 type Story = StoryObj<typeof Menu>;

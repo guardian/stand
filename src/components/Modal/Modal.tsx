@@ -6,6 +6,7 @@ import {
 	Modal as ReactAriaModal,
 	ModalOverlay as ReactAriaModalOverlay,
 } from 'react-aria-components';
+import { useStandTheme } from '../../Stand';
 import { mergeDeep } from '../../util/mergeDeep';
 import { AvatarButton } from '../AvatarButton/AvatarButton';
 import { Button } from '../Button/Button';
@@ -39,9 +40,15 @@ export const Modal = ({
 	...props
 }: ModalProps) => {
 	const mergedTheme = mergeDeep(defaultModalTheme, theme);
+	const globalTheme = useStandTheme();
 
 	return (
-		<ReactAriaModalOverlay css={modalOverlayStyles(mergedTheme)} {...props}>
+		<ReactAriaModalOverlay
+			css={modalOverlayStyles(mergedTheme)}
+			data-stand-theme={globalTheme.theme}
+			data-stand-mode={globalTheme.mode}
+			{...props}
+		>
 			<ReactAriaModal css={[modalStyles(mergedTheme), dangerouslyOverrideCss]}>
 				{children}
 			</ReactAriaModal>

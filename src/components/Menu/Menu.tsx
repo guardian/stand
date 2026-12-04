@@ -9,6 +9,7 @@ import {
 	Separator as ReactAriaSeparator,
 } from 'react-aria-components';
 import { Icon } from '../../Icon';
+import { useStandTheme } from '../../Stand';
 import { mergeDeep } from '../../util/mergeDeep';
 import type { DefaultPropsWithChildren } from '../../util/types';
 import {
@@ -43,10 +44,13 @@ function Popover({
 	...props
 }: MenuPopoverProps) {
 	const mergedTheme = mergeDeep(defaultMenuPopoverTheme, theme);
+	const globalTheme = useStandTheme();
 
 	return (
 		<ReactAriaPopover
 			css={[menuPopoverStyles(mergedTheme, { size }), dangerouslyOverrideCss]}
+			data-stand-theme={globalTheme.theme}
+			data-stand-mode={globalTheme.mode}
 			{...props}
 		>
 			{children}

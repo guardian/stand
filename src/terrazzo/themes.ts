@@ -14,3 +14,6 @@ export const themes = [
 ] as const;
 
 export const modes = ['light', 'dark'] as const;
+
+export type Theme = (typeof themes)[number];
+export type Mode = (typeof modes)[number];
