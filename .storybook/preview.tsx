@@ -10,7 +10,6 @@ import { Global, css } from '@emotion/react';
 import type { Preview } from '@storybook/react-vite';
 import { Stand } from '../src/Stand';
 import { semantic } from '../src/terrazzo/build/stand';
-import '../src/terrazzo/build/stand.css';
 import '../src/util/reset.css';
 import { convertTypographyToEmotionStringStyle } from '../src/utils';
 
