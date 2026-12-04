@@ -1,4 +1,3 @@
-import { useContext } from 'react';
 import {
 	Text as ReactAriaText,
 	UNSTABLE_Toast as ReactAriaToast,
@@ -8,8 +7,8 @@ import {
 } from 'react-aria-components';
 import { Icon } from '../../Icon';
 import { IconButton } from '../../IconButton';
+import { useStandTheme } from '../../Stand';
 import { mergeDeep } from '../../util/mergeDeep';
-import { StandThemeContext } from '../Stand/Stand';
 import {
 	defaultToastTheme,
 	toastAdditionalInfoStyles,
@@ -50,7 +49,7 @@ export function ToastRegion({
 	...props
 }: ToastRegionProps) {
 	const mergedTheme = mergeToastTheme(toastProps?.theme);
-	const globalTheme = useContext(StandThemeContext);
+	const globalTheme = useStandTheme();
 
 	return (
 		<ReactAriaToastRegion
