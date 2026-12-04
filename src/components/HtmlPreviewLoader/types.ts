@@ -14,6 +14,16 @@ type CommonProps = {
 	 * `contentWindow` / `contentDocument`, e.g. to scroll the content.
 	 */
 	iframeRef?: Ref<HTMLIFrameElement>;
+	/**
+	 * Prevents clicks (including middle clicks) on links inside the preview
+	 * from navigating the iframe, which would otherwise replace the previewed
+	 * content. The sandbox already blocks popups and top-level navigation, but
+	 * not the iframe navigating itself. Defaults to `true`; set to `false` to
+	 * allow links to navigate the frame.
+	 * Not supported in WebKit/Safari, which doesn't run event listeners on
+	 * documents in a sandboxed iframe without `allow-scripts`.
+	 */
+	blockLinks?: boolean;
 };
 
 export type HtmlPreviewLoaderProps = DefaultProps<HtmlPreviewLoaderTheme> &

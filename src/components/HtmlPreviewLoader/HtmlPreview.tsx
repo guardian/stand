@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { mergeDeep } from '../../util/mergeDeep';
 import { AlertBanner } from '../AlertBanner/AlertBanner';
 import { Button } from '../Button/Button';
@@ -7,6 +7,7 @@ import {
 	SegmentedControl,
 	SegmentedControlItem,
 } from '../SegmentedControl/SegmentedControl';
+import { assignRef, blockIframeLinks } from './lib';
 import {
 	alertBannerContentsStyle,
 	centeredStyle,
@@ -33,6 +34,7 @@ export const HtmlPreview = ({
 	frameBackground = 'white',
 	allowReloading = false,
 	iframeRef,
+	blockLinks = true,
 	cssOverrides,
 	theme,
 }: HtmlPreviewProps) => {
@@ -40,6 +42,23 @@ export const HtmlPreview = ({
 	const [frameWidth, setFrameWidth] = useState(defaultWidth);
 	const showReloadButton =
 		allowReloading && !errorMessage && !isLoading && !!attemptLoad;
+
+	const internalIframeRef = useRef<HTMLIFrameElement | null>(null);
+	const setIframeRef = useCallback(
+		(element: HTMLIFrameElement | null) => {
+			internalIframeRef.current = element;
+			assignRef(iframeRef, element);
+		},
+		[iframeRef],
+	);
+
+	useEffect(() => {
+		const iframe = internalIframeRef.current;
+		if (!blockLinks || !iframe) {
+			return;
+		}
+		return blockIframeLinks(iframe);
+	}, [blockLinks, html]);
 
 	return (
 		<div
@@ -63,7 +82,7 @@ export const HtmlPreview = ({
 
 				{html && (
 					<iframe
-						ref={iframeRef}
+						ref={setIframeRef}
 						sandbox="allow-same-origin"
 						style={{
 							minWidth: frameWidth,

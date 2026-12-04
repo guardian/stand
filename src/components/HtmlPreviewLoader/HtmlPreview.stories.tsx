@@ -8,6 +8,12 @@ const meta = {
 	parameters: {},
 } satisfies Meta<typeof HtmlPreview>;
 
+const htmlWithLinks = `<div style="font-family: sans-serif; padding: 16px;">
+	<p>Clicking these links does not navigate the preview by default.</p>
+	<p><a href="https://www.theguardian.com">A link</a></p>
+	<p><a href="https://www.theguardian.com"><strong>A link containing nested elements</strong></a></p>
+</div>`;
+
 type Story = StoryObj<typeof HtmlPreview>;
 
 export const Default = {
@@ -39,6 +45,19 @@ export const WithContentAndError = {
 	args: {
 		html: articleEmail,
 		errorMessage: 'failed to load',
+	},
+} satisfies Story;
+
+export const WithLinks = {
+	args: {
+		html: htmlWithLinks,
+	},
+} satisfies Story;
+
+export const WithLinksNotBlocked = {
+	args: {
+		html: htmlWithLinks,
+		blockLinks: false,
 	},
 } satisfies Story;
 
