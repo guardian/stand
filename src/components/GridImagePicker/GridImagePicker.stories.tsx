@@ -41,6 +41,20 @@ const largeCropTheme = {
 
 export const Default: Story = {};
 
+export const ForTrailImage: Story = {
+	args: {
+		imageTypeDescription: 'Trail Image',
+		searchParams:
+			'cropType=landscape&defaultCropType=defer_to_grids_own_default',
+	},
+};
+export const ForVerticalVideo: Story = {
+	args: {
+		imageTypeDescription: 'Vertical Video Image',
+		searchParams: 'cropType=verticalVideo&customRatio=verticalVideo,9,16',
+	},
+};
+
 export const WithNoDisabledControls: Story = {
 	args: {
 		hideDisabledButtons: true,

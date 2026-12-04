@@ -5,17 +5,13 @@ import { InlineMessage } from '../InlineMessage/InlineMessage';
 import { LinkButton } from '../LinkButton/LinkButton';
 import { PickerIframeModal } from '../PickerIframeModal/PickerIframeModal';
 import { CopyTextButton } from './CopyTextButton';
-import {
-	checkCropHasAllowedAspectRatio,
-	extractAsset,
-	validateGridData,
-} from './gridApi';
+import { extractAsset, validateGridData } from './gridApi';
 import { GridIcon } from './GridIcon';
 import {
+	DEFAULT_GRID_PARAMS,
 	getCropPageUrl,
 	getCropSelectPage,
-	getGridImageUrl,
-	getImageOrCropPageUrl,
+	getGridAssetUrl,
 	getImageSearchPage,
 } from './gridUri';
 import {
@@ -34,7 +30,6 @@ export const GridImagePicker = ({
 	gridUri,
 	gridImageSourceDomain,
 	handleCropData,
-	allowedAspectRatios,
 	initialValues,
 	noThumbnail,
 	theme = {},
@@ -43,6 +38,8 @@ export const GridImagePicker = ({
 	initialFailure,
 	maximumAssetSize,
 	minimumAssetSize,
+	searchParams = DEFAULT_GRID_PARAMS,
+	imageTypeDescription = 'Image',
 }: GridImagePickerProps) => {
 	const mergedTheme = mergeDeep(defaultGridImagePickerTheme, theme);
 	const [gridPageOpen, seGridPageOpen] = useState<'search' | 'image'>();
@@ -53,23 +50,20 @@ export const GridImagePicker = ({
 	const [cropId, setCropId] = useState(initialValues?.cropId);
 	const [imageSize, setImageSize] = useState(initialValues?.imageSize);
 
-	const gridUiLink = imageId && getImageOrCropPageUrl(gridUri, imageId, cropId);
+	const gridUiLink = imageId
+		? cropId
+			? getCropPageUrl(gridUri, imageId, cropId)
+			: `${gridUri}/images/${imageId}`
+		: undefined;
 
 	const previewUrl =
 		assetUrl ??
 		(cropId && imageId && gridImageSourceDomain
-			? getGridImageUrl(gridImageSourceDomain, imageId, cropId, imageSize)
+			? getGridAssetUrl(gridImageSourceDomain, imageId, cropId, imageSize)
 			: undefined);
 
 	const handleImageAndCrop = ({ crop, image }: ImageAndCrop) => {
 		setImageId(image.id);
-		if (!checkCropHasAllowedAspectRatio(crop, allowedAspectRatios)) {
-			setCropId(undefined);
-			setFailureFeedBack(
-				`Please select crop with the right aspect rato (${allowedAspectRatios?.join(' or ')})`,
-			);
-			return;
-		}
 		setCropId(crop.id);
 		const asset = extractAsset(crop, minimumAssetSize, maximumAssetSize);
 		const imageAssetUrl = asset?.file;
@@ -92,11 +86,13 @@ export const GridImagePicker = ({
 
 	const iframeHref = gridPageOpen
 		? imageId && gridPageOpen === 'image'
-			? getCropSelectPage(gridUri, imageId)
-			: getImageSearchPage(gridUri)
+			? getCropSelectPage(gridUri, imageId, searchParams)
+			: getImageSearchPage(gridUri, searchParams)
 		: undefined;
 
-	const imageButtonLabel = imageId ? 'Change Image' : 'Pick Image';
+	const imageButtonLabel = imageId
+		? `Change ${imageTypeDescription}`
+		: `Pick ${imageTypeDescription}`;
 
 	return (
 		<section css={gridImagePickerStyles(mergedTheme)}>
@@ -190,7 +186,7 @@ export const GridImagePicker = ({
 				closeAfterHandling
 				href={iframeHref}
 				closeModal={() => seGridPageOpen(undefined)}
-				title={'Pick an image'}
+				title={`Pick ${imageTypeDescription}`}
 				validate={validateGridData}
 				handleData={handleImageAndCrop}
 			/>
