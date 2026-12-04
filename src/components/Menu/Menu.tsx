@@ -1,4 +1,4 @@
-import React, { useContext } from 'react';
+import React from 'react';
 import {
 	Header,
 	Menu as ReactAriaMenu,
@@ -9,9 +9,9 @@ import {
 	Separator as ReactAriaSeparator,
 } from 'react-aria-components';
 import { Icon } from '../../Icon';
+import { useStandTheme } from '../../Stand';
 import { mergeDeep } from '../../util/mergeDeep';
 import type { DefaultPropsWithChildren } from '../../util/types';
-import { StandThemeContext } from '../Stand/Stand';
 import {
 	defaultMenuItemTheme,
 	defaultMenuPopoverTheme,
@@ -44,7 +44,7 @@ function Popover({
 	...props
 }: MenuPopoverProps) {
 	const mergedTheme = mergeDeep(defaultMenuPopoverTheme, theme);
-	const globalTheme = useContext(StandThemeContext);
+	const globalTheme = useStandTheme();
 
 	return (
 		<ReactAriaPopover
