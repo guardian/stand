@@ -9,14 +9,6 @@ import { PickerIframeModal } from './PickerIframeModal';
 const meta = {
 	title: 'Stand/Shareable non-Design System Components/PickerIframeModal',
 	component: PickerIframeModal,
-	parameters: {
-		// Temporarily disable snapshots as component renders incorrectly due to
-		// elements inserted into the DOM outside the root story container. Because
-		// of this styles to set the colour theme and mode are not applied causing
-		// the component to appear partially unstyled. This will be fixed with the
-		// addition of the Stand provider component in a subsequent PR.
-		chromatic: { disableSnapshot: true },
-	},
 	args: {
 		handleData(data: unknown) {
 			console.log('data', data);

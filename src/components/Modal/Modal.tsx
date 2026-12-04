@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import {
 	Dialog as ReactAriaDialog,
 	DialogTrigger as ReactAriaDialogTrigger,
@@ -10,6 +10,7 @@ import { mergeDeep } from '../../util/mergeDeep';
 import { AvatarButton } from '../AvatarButton/AvatarButton';
 import { Button } from '../Button/Button';
 import { IconButton } from '../IconButton/IconButton';
+import { StandThemeContext } from '../Stand/Stand';
 import { defaultTypographyTheme, typographyStyles } from '../Typography/styles';
 import {
 	defaultDialogTheme,
@@ -39,9 +40,15 @@ export const Modal = ({
 	...props
 }: ModalProps) => {
 	const mergedTheme = mergeDeep(defaultModalTheme, theme);
+	const globalTheme = useContext(StandThemeContext);
 
 	return (
-		<ReactAriaModalOverlay css={modalOverlayStyles(mergedTheme)} {...props}>
+		<ReactAriaModalOverlay
+			css={modalOverlayStyles(mergedTheme)}
+			data-stand-theme={globalTheme.theme}
+			data-stand-mode={globalTheme.mode}
+			{...props}
+		>
 			<ReactAriaModal css={[modalStyles(mergedTheme), dangerouslyOverrideCss]}>
 				{children}
 			</ReactAriaModal>
