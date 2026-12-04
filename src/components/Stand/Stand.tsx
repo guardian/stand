@@ -1,27 +1,46 @@
-import { css, Global } from '@emotion/react';
-import { type ReactNode } from 'react';
-import standStyles from '../../terrazzo/build/stand.css?inline';
+import { css } from '@emotion/react';
+import { createContext, type ReactNode, useContext } from 'react';
 import type { Mode, Theme } from '../../terrazzo/themes';
+
+export type StandTheme = {
+	theme: Theme;
+	mode: Mode;
+};
+
+export const StandThemeContext = createContext<StandTheme>({
+	theme: 'blue',
+	mode: 'light',
+});
 
 export const Stand = ({
 	theme,
 	mode,
 	children,
 }: {
-	theme: Theme;
-	mode: Mode;
+	theme?: Theme;
+	mode?: Mode;
 	children: ReactNode;
 }) => {
+	const currentTheme = useContext(StandThemeContext);
+	theme ??= currentTheme.theme;
+	mode ??= currentTheme.mode;
+
 	return (
-		<div
-			data-stand-theme={theme}
-			data-stand-mode={mode}
-			css={css`
-				display: contents;
-			`}
+		<StandThemeContext.Provider
+			value={{
+				theme: theme,
+				mode: mode,
+			}}
 		>
-			<Global styles={standStyles} />
-			{children}
-		</div>
+			<div
+				data-stand-theme={theme}
+				data-stand-mode={mode}
+				css={css`
+					display: contents;
+				`}
+			>
+				{children}
+			</div>
+		</StandThemeContext.Provider>
 	);
 };
