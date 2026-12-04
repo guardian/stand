@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-10-19T15:18:45Z"
+generated_at = "2026-12-02T09:59:40Z"
 cli_version = "dev"
 
 [[dependencies]]
@@ -112,6 +112,33 @@ cli_version = "dev"
     tokens = 0
     modified_at = "2026-10-19T15:18:45Z"
 
+[[exports]]
+  name = "stand"
+  inline = true
+  source_ref_type = "branch"
+  source_ref_name = "main"
+  preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
+  output_hash = "sha256:1b2ad37684718be98cfe6e90c301b6632deaed9fca0261aa0fe5ff7b79780f38"
+  updated_at = "2026-12-02T09:59:40Z"
+
+  [[exports.files]]
+    path = "base/base.json"
+    hash = "sha256:cc4995fe57ddb802ad9b59654eef8462a558a96c31ddd278be7d3d738d1ecd69"
+    size = 49540
+    tokens = 0
+
+  [[exports.files]]
+    path = "component/component.json"
+    hash = "sha256:4a8307603f305877989fe1a7eb8f90e9a3345bf26aa7c8d84d1ea8d562b03b59"
+    size = 185650
+    tokens = 0
+
+  [[exports.files]]
+    path = "semantic/semantic.json"
+    hash = "sha256:c632fb51a06b391f8424f32fc170345dbe093c885a4d3b5cd082670438a15117"
+    size = 72310
+    tokens = 0
+
 [integrity]
-  lockfile_hash = "sha256:13e1eabe21bdf5e2c9e4a2fb76364c092fd7439547d14ad773f01397a2625eba"
+  lockfile_hash = "sha256:2f6208283377c3f2b2844fd7f3de34019f1373aca4412f256582b53b58e0c61d"
   algorithm = "sha256"

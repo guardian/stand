@@ -1,6 +1,6 @@
 {
 	"name": "@guardian/stand",
-	"version": "2.1.0",
+	"version": "2.2.1",
 	"repository": {
 		"url": "https://github.com/guardian/stand"
 	},
@@ -76,6 +76,16 @@
 			"require": {
 				"types": "./dist/Button.d.cts",
 				"default": "./dist/Button.cjs"
+			}
+		},
+		"./SegmentedControl": {
+			"import": {
+				"types": "./dist/SegmentedControl.d.ts",
+				"default": "./dist/SegmentedControl.js"
+			},
+			"require": {
+				"types": "./dist/SegmentedControl.d.cts",
+				"default": "./dist/SegmentedControl.cjs"
 			}
 		},
 		"./ButtonGroup": {
@@ -206,6 +216,16 @@
 			"require": {
 				"types": "./dist/SearchInput.d.cts",
 				"default": "./dist/SearchInput.cjs"
+			}
+		},
+		"./NumberInput": {
+			"import": {
+				"types": "./dist/NumberInput.d.ts",
+				"default": "./dist/NumberInput.js"
+			},
+			"require": {
+				"types": "./dist/NumberInput.d.cts",
+				"default": "./dist/NumberInput.cjs"
 			}
 		},
 		"./TextInput": {
@@ -505,6 +525,7 @@
 		"./component/pagination.css": "./dist/styleD/build/css/component/pagination.css",
 		"./component/button.css": "./dist/styleD/build/css/component/button.css",
 		"./component/buttonGroup.css": "./dist/styleD/build/css/component/buttonGroup.css",
+		"./component/segmentedControl.css": "./dist/styleD/build/css/component/segmentedControl.css",
 		"./component/typography.css": "./dist/styleD/build/css/component/typography.css",
 		"./component/icon.css": "./dist/styleD/build/css/component/icon.css",
 		"./component/favicon.css": "./dist/styleD/build/css/component/favicon.css",
@@ -515,6 +536,7 @@
 		"./component/select.css": "./dist/styleD/build/css/component/select.css",
 		"./component/searchInput.css": "./dist/styleD/build/css/component/searchInput.css",
 		"./component/textInput.css": "./dist/styleD/build/css/component/textInput.css",
+		"./component/numberInput.css": "./dist/styleD/build/css/component/numberInput.css",
 		"./component/radioGroup.css": "./dist/styleD/build/css/component/radioGroup.css",
 		"./component/checkbox.css": "./dist/styleD/build/css/component/checkbox.css",
 		"./component/toggleSwitch.css": "./dist/styleD/build/css/component/toggleSwitch.css",
@@ -560,6 +582,9 @@
 			],
 			"ButtonGroup": [
 				"./dist/ButtonGroup.d.ts"
+			],
+			"SegmentedControl": [
+				"./dist/SegmentedControl.d.ts"
 			],
 			"LinkButton": [
 				"./dist/LinkButton.d.ts"
@@ -614,6 +639,9 @@
 			],
 			"TextInput": [
 				"./dist/TextInput.d.ts"
+			],
+			"NumberInput": [
+				"./dist/NumberInput.d.ts"
 			],
 			"RadioGroup": [
 				"./dist/RadioGroup.d.ts"
@@ -705,7 +733,7 @@
 	},
 	"devDependencies": {
 		"@arethetypeswrong/core": "0.18.5",
-		"@changesets/cli": "3.0.3",
+		"@changesets/cli": "3.1.0",
 		"@codesandbox/sandpack-react": "2.20.0",
 		"@emotion/react": "11.11.4",
 		"@guardian/eslint-config": "16.0.0",
@@ -715,28 +743,28 @@
 		"@internationalized/date": "3.12.1",
 		"@material-design-icons/svg": "0.14.15",
 		"@playwright/experimental-ct-react17": "1.62.1",
-		"@storybook/addon-a11y": "10.6.3",
-		"@storybook/addon-docs": "10.6.3",
-		"@storybook/addon-themes": "10.6.3",
-		"@storybook/react-vite": "10.6.3",
+		"@storybook/addon-a11y": "10.6.9",
+		"@storybook/addon-docs": "10.6.9",
+		"@storybook/addon-themes": "10.6.9",
+		"@storybook/react-vite": "10.6.9",
 		"@testing-library/dom": "^10.4.2",
-		"@testing-library/jest-dom": "7.0.1",
-		"@tsdown/css": "0.23.1",
+		"@testing-library/jest-dom": "8.0.0",
+		"@tsdown/css": "0.23.7",
 		"@types/jest": "30.0.0",
-		"@types/node": "24.19.2",
+		"@types/node": "24.19.4",
 		"@types/react": "17.0.76",
 		"@types/react-dom": "17.0.25",
 		"@typescript/typescript6": "6.0.2",
 		"change-case": "5.4.4",
 		"eslint": "9.39.3",
 		"eslint-plugin-check-file": "3.3.2",
-		"eslint-plugin-storybook": "10.6.3",
+		"eslint-plugin-storybook": "10.6.9",
 		"husky": "9.1.7",
 		"jest": "30.5.2",
 		"jest-environment-jsdom": "30.5.2",
-		"knip": "^6.42.1",
-		"lint-staged": "17.6.0",
-		"prettier": "3.9.10",
+		"knip": "^6.49.0",
+		"lint-staged": "17.6.3",
+		"prettier": "3.10.1",
 		"prosemirror-dropcursor": "1.8.2",
 		"prosemirror-history": "1.4.1",
 		"prosemirror-keymap": "1.2.2",
@@ -748,15 +776,15 @@
 		"react-aria-components": "1.14.0",
 		"react-dom": "17.0.2",
 		"remark-gfm": "4.0.1",
-		"rimraf": "^6.1.3",
+		"rimraf": "^6.1.4",
 		"sort-package-json": "4.1.0",
-		"storybook": "10.6.3",
-		"style-dictionary": "5.7.0",
+		"storybook": "10.6.9",
+		"style-dictionary": "5.8.0",
 		"ts-jest": "29.4.15",
-		"tsdown": "0.23.1",
-		"tslib": "2.8.1",
+		"tsdown": "0.23.7",
+		"tslib": "2.9.1",
 		"typescript": "5.1.3",
-		"vite": "8.3.5",
+		"vite": "8.4.0",
 		"vite-plugin-svgr": "5.2.0",
 		"zod": "4.6.5"
 	},
@@ -820,7 +848,7 @@
 			"optional": true
 		}
 	},
-	"packageManager": "pnpm@12.6.0+sha512.3ef68f951cb111ac204b4a5a16f0b2ddf0da56a96e0413e81d855d9f0b55ef926714709028e1cd00c405c2c5fb7b9e8ec4dc46777c805d0373c2f2ff00fd20ec",
+	"packageManager": "pnpm@12.25.1",
 	"//exports": "Each component has its own entry point for optimal tree-shaking. Main entry point only includes design tokens and utilities. New components/foundations should follow the same pattern.",
 	"//typesVersions": "Provides backward compatibility for TypeScript moduleResolution: node - maps subpath imports to correct type definition files. When adding new components with their own entry points, ensure to add them here."
 }

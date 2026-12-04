@@ -47,6 +47,7 @@
 	--component-checkbox-input-shared-indicator-selected-svg-fill: #ffffff;
 	--component-checkbox-input-shared-indicator-svg-fill: none;
 	--component-checkbox-input-shared-indicator-transition: all 200ms;
+	--component-checkbox-input-shared-indicator-unselected-background-color: #ffffff;
 	--component-checkbox-input-shared-label-align-self: center;
 	--component-checkbox-input-shared-position: relative;
 	--component-checkbox-input-sm-indicator-size: 1.25rem;

@@ -29,14 +29,12 @@ const failToFetch = async () => {
 
 export const Default = {
 	args: {
-		title: 'html preview',
 		fetchHtml: fetchBreakingNewsHtml,
 	},
 } satisfies Story;
 
 export const WithReloadButton = {
 	args: {
-		title: 'html preview',
 		fetchHtml: fetchBreakingNewsHtml,
 		allowReloading: true,
 	},
@@ -44,8 +42,7 @@ export const WithReloadButton = {
 
 export const WithCustomWidthOptions = {
 	args: {
-		title: 'html preview',
-		fetchHtml: fetchBreakingNewsHtml,
+		fetchHtml: fetchArticleHtml,
 		widthOptions: [200, 400],
 		defaultWidth: 400,
 	},
@@ -53,27 +50,14 @@ export const WithCustomWidthOptions = {
 
 export const WithoutWidthOptions = {
 	args: {
-		title: 'html preview',
 		fetchHtml: fetchBreakingNewsHtml,
 		widthOptions: [],
 		defaultWidth: 500,
 	},
 } satisfies Story;
 
-export const CustomTitleMarkup = {
-	args: {
-		title: (
-			<div>
-				This title needs a <button>button</button>
-			</div>
-		),
-		fetchHtml: fetchArticleHtml,
-	},
-} satisfies Story;
-
 export const Loading = {
 	args: {
-		title: 'html preview that never loads',
 		fetchHtml: () => {
 			return new Promise<string>(() => {});
 		},
@@ -82,14 +66,12 @@ export const Loading = {
 
 export const WithError = {
 	args: {
-		title: 'html preview that fails',
 		fetchHtml: failToFetch,
 	},
 } satisfies Story;
 
 export const CustomTheme = {
 	args: {
-		title: 'html preview that never loads',
 		fetchHtml: fetchBreakingNewsHtml,
 		theme: {
 			shared: {
@@ -98,9 +80,6 @@ export const CustomTheme = {
 				},
 			},
 			paddingBottom: '20px',
-			previewFrame: {
-				backgroundColor: 'lime',
-			},
 		},
 	},
 } satisfies Story;

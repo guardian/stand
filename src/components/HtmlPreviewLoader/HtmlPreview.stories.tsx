@@ -12,14 +12,12 @@ type Story = StoryObj<typeof HtmlPreview>;
 
 export const Default = {
 	args: {
-		title: 'html preview',
 		html: articleEmail,
 	},
 } satisfies Story;
 
 export const Loading = {
 	args: {
-		title: 'html preview that never loads',
 		isLoading: true,
 	},
 } satisfies Story;
@@ -27,7 +25,6 @@ export const Loading = {
 export const Reloading = {
 	args: {
 		html: articleEmail,
-		title: 'html preview that never loads',
 		isLoading: true,
 	},
 } satisfies Story;
@@ -47,7 +44,6 @@ export const WithContentAndError = {
 
 export const CustomTheme = {
 	args: {
-		title: 'html preview that never loads',
 		html: articleEmail,
 		theme: {
 			shared: {
@@ -56,9 +52,6 @@ export const CustomTheme = {
 				},
 			},
 			paddingBottom: '20px',
-			previewFrame: {
-				backgroundColor: 'lime',
-			},
 		},
 	},
 } satisfies Story;

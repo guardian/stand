@@ -80,6 +80,9 @@ export const componentCheckbox = {
 					fill: 'none',
 				},
 				transition: 'all 200ms',
+				unselected: {
+					backgroundColor: '#ffffff',
+				},
 			},
 			label: {
 				alignSelf: 'center',
