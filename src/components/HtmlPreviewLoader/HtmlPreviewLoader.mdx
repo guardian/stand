@@ -83,6 +83,7 @@ export const Component = () => (
 | `frameBackground` | `CSSProperties['background']` | No       | `'white'`              | Background applied to the iframe.                                         |
 | `allowReloading`  | `boolean`                     | No       | `false`                | Shows a reload button when the preview can be refreshed.                  |
 | `iframeRef`       | `Ref<HTMLIFrameElement>`      | No       | `undefined`            | Ref to the preview iframe, e.g. to scroll its content.                    |
+| `blockLinks`      | `boolean`                     | No       | `true`                 | Prevents clicks on links inside the preview from navigating the iframe.   |
 | `theme`           | `HtmlPreviewLoaderTheme`      | No       | `undefined`            | Theme overrides for the HtmlPreviewLoader.                                |
 | `cssOverrides`    | `SerializedStyles`            | No       | `undefined`            | Custom CSS styles applied to the wrapper.                                 |
 | `className`       | `string`                      | No       | `undefined`            | Additional class name(s) for the HtmlPreviewLoader.                       |
