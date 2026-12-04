@@ -4,6 +4,8 @@ import TooltipStories, {
 	PlacementStart,
 	PlacementTop,
 	PlacementBottom,
+	CustomIcon,
+	CustomSvgIcon,
 	CustomTheme,
 	CssOverrides,
 } from './Tooltip.stories';
@@ -56,12 +58,13 @@ const Example = () => <Tooltip placement="end">Tooltip text</Tooltip>;
 
 ## Props
 
-| Name           | Type                                          | Required | Default | Description                               |
-| -------------- | --------------------------------------------- | -------- | ------- | ----------------------------------------- |
-| `placement`    | `'top'` \| `'bottom'` \| `'start'` \| `'end'` | No       | 'end'   | Position of tooltip relative to trigger.  |
-| `theme`        | `TooltipTheme`                                | No       | N/A     | Custom theme overrides for the Tooltip.   |
-| `cssOverrides` | `SerializedStyles`                            | No       | N/A     | Custom CSS styles for the Tooltip.        |
-| `className`    | `string`                                      | No       | N/A     | Additional class name(s) for the Tooltip. |
+| Name           | Type                                          | Required | Default         | Description                                                        |
+| -------------- | --------------------------------------------- | -------- | --------------- | ------------------------------------------------------------------ |
+| `placement`    | `'top'` \| `'bottom'` \| `'start'` \| `'end'` | No       | 'end'           | Position of tooltip relative to trigger.                           |
+| `icon`         | `MaterialSymbol` \| `ReactNode`               | No       | 'question_mark' | Icon in the trigger button. A Material Symbol name or SVG element. |
+| `theme`        | `TooltipTheme`                                | No       | N/A             | Custom theme overrides for the Tooltip.                            |
+| `cssOverrides` | `SerializedStyles`                            | No       | N/A             | Custom CSS styles for the Tooltip.                                 |
+| `className`    | `string`                                      | No       | N/A             | Additional class name(s) for the Tooltip.                          |
 
 ## Stories
 
@@ -69,6 +72,8 @@ const Example = () => <Tooltip placement="end">Tooltip text</Tooltip>;
 <Canvas layout="padded" of={PlacementStart} />
 <Canvas layout="padded" of={PlacementTop} />
 <Canvas layout="padded" of={PlacementBottom} />
+<Canvas layout="padded" of={CustomIcon} />
+<Canvas layout="padded" of={CustomSvgIcon} />
 
 ## Customisation
 
