@@ -4922,7 +4922,7 @@
 				"thumb": {
 					"backgroundColor": {
 						"$type": "color",
-						"$value": "{semantic.colors.fill.unselectedStrong}"
+						"$value": "{semantic.colors.fill.weak}"
 					},
 					"borderRadius": {
 						"$type": "dimension",
@@ -5601,15 +5601,15 @@
 					"typography": {
 						"font": {
 							"$type": "typography",
-							"$value": "{semantic.typography.headingCompactMd.font}"
+							"$value": "{semantic.typography.headingMd.font}"
 						},
 						"fontWidth": {
 							"$type": "number",
-							"$value": "{semantic.typography.headingCompactMd.fontWidth}"
+							"$value": "{semantic.typography.headingMd.fontWidth}"
 						},
 						"letterSpacing": {
 							"$type": "dimension",
-							"$value": "{semantic.typography.headingCompactMd.letterSpacing}"
+							"$value": "{semantic.typography.headingMd.letterSpacing}"
 						}
 					}
 				},

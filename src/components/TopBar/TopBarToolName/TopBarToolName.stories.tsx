@@ -74,7 +74,7 @@ export const CustomTheme = {
 		theme: {
 			typography: semantic.typography.articleBodyBoldItalicMd,
 			subsection: {
-				typography: semantic.typography.metaCompactMd,
+				typography: semantic.typography.metaMd,
 			},
 		},
 	},

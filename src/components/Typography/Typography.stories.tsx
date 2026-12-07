@@ -30,14 +30,6 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const HeadingCompact = {
-	args: {
-		element: 'h1',
-		variant: 'headingCompact2Xl',
-		children: 'Heading Compact',
-	},
-} satisfies Story;
-
 export const Nested = {
 	render: () => {
 		return (

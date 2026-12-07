@@ -11,13 +11,13 @@ describe('Typography Tokens', () => {
 		it('should convert semantic typography to css string', () => {
 			const titleSmToken = semantic.typography.titleSm;
 			const headingXlToken = semantic.typography.headingXl;
-			const bodyCompactLgToken = semantic.typography.bodyCompactLg;
+			const bodyItalicLgToken = semantic.typography.bodyItalicLg;
 
 			const titleSmStyles = convertTypographyToEmotionStringStyle(titleSmToken);
 			const headingXlStyles =
 				convertTypographyToEmotionStringStyle(headingXlToken);
-			const bodyCompactLgStyles =
-				convertTypographyToEmotionStringStyle(bodyCompactLgToken);
+			const bodyItalicLgStyles =
+				convertTypographyToEmotionStringStyle(bodyItalicLgToken);
 
 			expect(replaceNewLines(titleSmStyles.styles)).toBe(
 				'font-family: var(--semantic-typography-title-sm-font-font-family);font-size: var(--semantic-typography-title-sm-font-font-size);font-style: var(--semantic-typography-title-sm-font-font-style);font-weight: var(--semantic-typography-title-sm-font-font-weight);line-height: var(--semantic-typography-title-sm-font-line-height);letter-spacing: var(--semantic-typography-title-sm-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-title-sm-font-width);',
@@ -25,8 +25,8 @@ describe('Typography Tokens', () => {
 			expect(replaceNewLines(headingXlStyles.styles)).toBe(
 				'font-family: var(--semantic-typography-heading-xl-font-font-family);font-size: var(--semantic-typography-heading-xl-font-font-size);font-style: var(--semantic-typography-heading-xl-font-font-style);font-weight: var(--semantic-typography-heading-xl-font-font-weight);line-height: var(--semantic-typography-heading-xl-font-line-height);letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-heading-xl-font-width);',
 			);
-			expect(replaceNewLines(bodyCompactLgStyles.styles)).toBe(
-				'font-family: var(--semantic-typography-body-compact-lg-font-font-family);font-size: var(--semantic-typography-body-compact-lg-font-font-size);font-style: var(--semantic-typography-body-compact-lg-font-font-style);font-weight: var(--semantic-typography-body-compact-lg-font-font-weight);line-height: var(--semantic-typography-body-compact-lg-font-line-height);letter-spacing: var(--semantic-typography-body-compact-lg-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-body-compact-lg-font-width);',
+			expect(replaceNewLines(bodyItalicLgStyles.styles)).toBe(
+				'font-family: var(--semantic-typography-body-italic-lg-font-font-family);font-size: var(--semantic-typography-body-italic-lg-font-font-size);font-style: var(--semantic-typography-body-italic-lg-font-font-style);font-weight: var(--semantic-typography-body-italic-lg-font-font-weight);line-height: var(--semantic-typography-body-italic-lg-font-line-height);letter-spacing: var(--semantic-typography-body-italic-lg-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-body-italic-lg-font-width);',
 			);
 		});
 	});
@@ -35,13 +35,13 @@ describe('Typography Tokens', () => {
 		it('should convert semantic typography to emotion object styles', () => {
 			const titleSmToken = semantic.typography.titleSm;
 			const headingXlToken = semantic.typography.headingXl;
-			const bodyCompactLgToken = semantic.typography.bodyCompactLg;
+			const bodyItalicLgToken = semantic.typography.bodyItalicLg;
 
 			const titleSmStyles = convertTypographyToEmotionObjectStyle(titleSmToken);
 			const headingXlStyles =
 				convertTypographyToEmotionObjectStyle(headingXlToken);
-			const bodyCompactLgStyles =
-				convertTypographyToEmotionObjectStyle(bodyCompactLgToken);
+			const bodyItalicLgStyles =
+				convertTypographyToEmotionObjectStyle(bodyItalicLgToken);
 
 			expect(titleSmStyles).toEqual({
 				fontFamily: 'var(--semantic-typography-title-sm-font-font-family)',
@@ -63,19 +63,19 @@ describe('Typography Tokens', () => {
 				fontVariationSettings:
 					'"wdth" var(--semantic-typography-heading-xl-font-width)',
 			});
-			expect(bodyCompactLgStyles).toEqual({
+			expect(bodyItalicLgStyles).toEqual({
 				fontFamily:
-					'var(--semantic-typography-body-compact-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-compact-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-compact-lg-font-font-style)',
+					'var(--semantic-typography-body-italic-lg-font-font-family)',
+				fontSize: 'var(--semantic-typography-body-italic-lg-font-font-size)',
+				fontStyle: 'var(--semantic-typography-body-italic-lg-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-compact-lg-font-font-weight)',
+					'var(--semantic-typography-body-italic-lg-font-font-weight)',
 				lineHeight:
-					'var(--semantic-typography-body-compact-lg-font-line-height)',
+					'var(--semantic-typography-body-italic-lg-font-line-height)',
 				letterSpacing:
-					'var(--semantic-typography-body-compact-lg-letter-spacing)',
+					'var(--semantic-typography-body-italic-lg-letter-spacing)',
 				fontVariationSettings:
-					'"wdth" var(--semantic-typography-body-compact-lg-font-width)',
+					'"wdth" var(--semantic-typography-body-italic-lg-font-width)',
 			});
 		});
 	});

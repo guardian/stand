@@ -3694,13 +3694,10 @@ export const semantic: {
 			tealWeak: string;
 			tealWeakHover: string;
 			tealWeakPressed: string;
-			unselectedHoverStrong: string;
 			unselectedHoverWeak: string;
 			unselectedHoverWeaker: string;
-			unselectedPressedStrong: string;
 			unselectedPressedWeak: string;
 			unselectedPressedWeaker: string;
-			unselectedStrong: string;
 			unselectedWeak: string;
 			unselectedWeaker: string;
 			warmPurpleWeak: string;
@@ -3953,246 +3950,6 @@ export const semantic: {
 			fontWidth: string;
 			letterSpacing: string;
 		};
-		bodyCompactBoldLg: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactBoldMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactBoldSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactBoldXl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactBoldXs: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicBoldLg: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicBoldMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicBoldSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicBoldXl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicBoldXs: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicLg: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicXl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactItalicXs: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactLg: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactXl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		bodyCompactXs: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
 		bodyItalicBoldLg: {
 			font: {
 				fontFamily: string;
@@ -4385,78 +4142,6 @@ export const semantic: {
 			fontWidth: string;
 			letterSpacing: string;
 		};
-		headingCompact2Xl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		headingCompactLg: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		headingCompactMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		headingCompactSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		headingCompactXl: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		headingCompactXs: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
 		headingLg: {
 			font: {
 				fontFamily: string;
@@ -4517,18 +4202,6 @@ export const semantic: {
 			fontWidth: string;
 			letterSpacing: string;
 		};
-		helpTextFormCompactMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
 		helpTextFormMd: {
 			font: {
 				fontFamily: string;
@@ -4577,54 +4250,6 @@ export const semantic: {
 			fontWidth: string;
 			letterSpacing: string;
 		};
-		labelFormCompactMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		labelFormCompactSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		labelFormInlineCompactMd: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		labelFormInlineCompactSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
 		labelFormInlineMd: {
 			font: {
 				fontFamily: string;
@@ -4662,18 +4287,6 @@ export const semantic: {
 			letterSpacing: string;
 		};
 		labelFormSm: {
-			font: {
-				fontFamily: string;
-				fontSize: string;
-				fontStyle: string;
-				fontWeight: string;
-				letterSpacing: string;
-				lineHeight: string;
-			};
-			fontWidth: string;
-			letterSpacing: string;
-		};
-		metaCompactMd: {
 			font: {
 				fontFamily: string;
 				fontSize: string;
