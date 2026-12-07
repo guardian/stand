@@ -98,15 +98,15 @@
 					"typography": {
 						"font": {
 							"$type": "typography",
-							"$value": "{semantic.typography.bodyCompactXs.font}"
+							"$value": "{semantic.typography.bodyXs.font}"
 						},
 						"fontWidth": {
 							"$type": "number",
-							"$value": "{semantic.typography.bodyCompactXs.fontWidth}"
+							"$value": "{semantic.typography.bodyXs.fontWidth}"
 						},
 						"letterSpacing": {
 							"$type": "dimension",
-							"$value": "{semantic.typography.bodyCompactXs.letterSpacing}"
+							"$value": "{semantic.typography.bodyXs.letterSpacing}"
 						}
 					}
 				}

@@ -95,6 +95,9 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 				'core/required-typography-properties': 'error',
 			},
 		},
+		ignore: {
+			deprecated: true,
+		},
 	},
 	{ cwd: new URL('./', import.meta.url) },
 );

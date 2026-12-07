@@ -7,7 +7,7 @@ export const componentTsx = /* javascript */ `import { Typography } from '@guard
 export const Component = () => (
 	<>
 		{/* Paragraph element with default body-md preset and text children */}
-		<Typography element="h2" variant="heading-compact-xl">Wow! A heading!</Typography>
+		<Typography element="h2" variant="heading-xl">Wow! A heading!</Typography>
 
 		{/* Paragraph element with default body-md preset and text children */}
 		<Typography>Body text here</Typography>
@@ -27,11 +27,11 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
     	color: var(--component-typography-color);
     }
 
-    /* example setup of heading-compact-xl */
-    .stand-typography-heading-compact-xl {
-		font: var(--semantic-typography-heading-compact-xl-font);
-		letter-spacing: var(--semantic-typography-heading-compact-xl-letter-spacing);
-		font-variation-settings: "wdth" var(--semantic-typography-heading-compact-xl-font-width);
+    /* example setup of heading-xl */
+    .stand-typography-heading-xl {
+		font: var(--semantic-typography-heading-xl-font);
+		letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);
+		font-variation-settings: "wdth" var(--semantic-typography-heading-xl-font-width);
 	}
 
     /* example setup of standard body text */
@@ -50,7 +50,7 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 `;
 
 export const componentHtml = /* html */ `<div class="container flow-column">
-    <h2 class="stand-typography stand-typography-heading-compact-xl">Wow! A heading!</h2>
+    <h2 class="stand-typography stand-typography-heading-xl">Wow! A heading!</h2>
 
 	<p class="stand-typography stand-typography-body-md">Body text here</p>
 

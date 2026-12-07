@@ -3,16 +3,11 @@
 		"typography": {
 			"articleBodyBoldItalicMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
 							"hiddenFromPublishing": false,
 							"scopes": []
-						},
-						"studio.tokens.deprecation": {
-							"replacement": "semantic.typography.articleBodyBoldMd.font",
-							"severity": "error"
 						}
 					},
 					"$type": "typography",
@@ -26,24 +21,10 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"replacement": "{semantic.typography.articleBodyBoldMd.fontWidth}",
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": 100
 				},
 				"letterSpacing": {
-					"$deprecated": "- Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"replacement": "{semantic.typography.articleBodyBoldMd.letterSpacing}",
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
@@ -71,16 +52,11 @@
 			},
 			"articleBodyItalicMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
 							"hiddenFromPublishing": false,
 							"scopes": []
-						},
-						"studio.tokens.deprecation": {
-							"replacement": "semantic.typography.articleBodyMd.font",
-							"severity": "error"
 						}
 					},
 					"$type": "typography",
@@ -94,22 +70,10 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": 100
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
@@ -462,7 +426,7 @@
 			},
 			"bodyCompactItalicBoldLg": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -484,7 +448,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -494,7 +458,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -506,7 +470,7 @@
 			},
 			"bodyCompactItalicBoldMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -538,7 +502,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -550,7 +514,7 @@
 			},
 			"bodyCompactItalicBoldSm": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -572,7 +536,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -582,7 +546,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -594,7 +558,7 @@
 			},
 			"bodyCompactItalicBoldXl": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -616,7 +580,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -626,7 +590,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -638,7 +602,7 @@
 			},
 			"bodyCompactItalicBoldXs": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -660,7 +624,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -670,7 +634,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -682,7 +646,7 @@
 			},
 			"bodyCompactItalicLg": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -704,7 +668,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -714,7 +678,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -726,7 +690,7 @@
 			},
 			"bodyCompactItalicMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -748,7 +712,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -758,7 +722,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -770,7 +734,7 @@
 			},
 			"bodyCompactItalicSm": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -792,7 +756,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -802,7 +766,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"replacement": "{semantic.typography.bodySm.letterSpacing}",
@@ -815,7 +779,7 @@
 			},
 			"bodyCompactItalicXl": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -837,7 +801,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -847,7 +811,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -859,7 +823,7 @@
 			},
 			"bodyCompactItalicXs": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"com.figma": {
 							"codeSyntax": {},
@@ -881,7 +845,7 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -891,7 +855,7 @@
 					"$value": "{base.typography.width.openSansCompact}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant. Use \"compact\" typography theme instead.",
+					"$deprecated": "Use \"compact\" typography theme instead.",
 					"$extensions": {
 						"studio.tokens.deprecation": {
 							"severity": "error"
@@ -1123,10 +1087,11 @@
 			},
 			"bodyItalicBoldLg": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1140,32 +1105,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicBoldMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1179,32 +1133,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicBoldSm": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1218,32 +1161,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicBoldXl": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1257,32 +1189,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicBoldXs": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1296,32 +1217,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicLg": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1335,32 +1245,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicMd": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1374,34 +1273,16 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicSm": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "typography",
 					"$value": {
 						"fontFamily": "{base.typography.family.openSans}",
@@ -1413,33 +1294,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicXl": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"replacement": "{semantic.typography.bodyXl.font}",
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1453,32 +1322,21 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
 			},
 			"bodyItalicXs": {
 				"font": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
 					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
 						}
 					},
 					"$type": "typography",
@@ -1492,22 +1350,10 @@
 					}
 				},
 				"fontWidth": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "number",
 					"$value": "{base.typography.width.openSans}"
 				},
 				"letterSpacing": {
-					"$deprecated": "Use `\u003cem\u003e` or `\u003ci\u003e` html tag instead with normal variant.",
-					"$extensions": {
-						"studio.tokens.deprecation": {
-							"severity": "error"
-						}
-					},
 					"$type": "dimension",
 					"$value": "{base.typography.letterSpacing.defaultRem}"
 				}
@@ -2046,6 +1892,13 @@
 			},
 			"helpTextFormMd": {
 				"font": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": []
+						}
+					},
 					"$type": "typography",
 					"$value": "{semantic.typography.bodySm.font}"
 				},
