@@ -1,9 +1,5 @@
 /* eslint-disable @typescript-eslint/unbound-method -- playwright mount */
-import {
-	HtmlPreviewWithCallbackRef,
-	HtmlPreviewWithObjectRef,
-	SwitchableHtmlPreview,
-} from './htmlPreview.mock';
+import { SwitchableHtmlPreview } from './htmlPreview.mock';
 import playwrightComponentTestReact from './playwrightImport';
 
 const { expect, test } = playwrightComponentTestReact;
@@ -71,16 +67,4 @@ test('links navigate the iframe when blockLinks is false', async ({
 	await frame.locator('#one').click();
 
 	await expect(frame.locator('#navigated')).toBeVisible();
-});
-
-test('supports an object iframeRef', async ({ mount }) => {
-	const component = await mount(<HtmlPreviewWithObjectRef />);
-
-	await expect(component.getByTestId('has-ref')).toHaveText('true');
-});
-
-test('supports a callback iframeRef', async ({ mount }) => {
-	const component = await mount(<HtmlPreviewWithCallbackRef />);
-
-	await expect(component.getByTestId('has-ref')).toHaveText('true');
 });

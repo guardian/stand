@@ -1,4 +1,5 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
+import type { SyntheticEvent } from 'react';
 import { mergeDeep } from '../../util/mergeDeep';
 import { AlertBanner } from '../AlertBanner/AlertBanner';
 import { Button } from '../Button/Button';
@@ -7,7 +8,6 @@ import {
 	SegmentedControl,
 	SegmentedControlItem,
 } from '../SegmentedControl/SegmentedControl';
-import { assignRef, blockIframeLinks } from './lib';
 import {
 	alertBannerContentsStyle,
 	centeredStyle,
@@ -22,6 +22,21 @@ import {
 import type { HtmlPreviewProps } from './types';
 
 const defaultWidthOptions = [320, 375, 425, 650];
+
+const preventLinkNavigation = (event: Event) => {
+	// the target belongs to the iframe's realm, so `instanceof Element` is unreliable
+	const target = event.target as Partial<Element> | null;
+	if (target?.closest?.('a')) {
+		event.preventDefault();
+	}
+};
+
+// each srcDoc load creates a new document, so old listeners are discarded with it
+const blockLinksOnLoad = (event: SyntheticEvent<HTMLIFrameElement>) => {
+	const doc = event.currentTarget.contentDocument;
+	doc?.addEventListener('click', preventLinkNavigation);
+	doc?.addEventListener('auxclick', preventLinkNavigation);
+};
 
 export const HtmlPreview = ({
 	html,
@@ -42,23 +57,6 @@ export const HtmlPreview = ({
 	const [frameWidth, setFrameWidth] = useState(defaultWidth);
 	const showReloadButton =
 		allowReloading && !errorMessage && !isLoading && !!attemptLoad;
-
-	const internalIframeRef = useRef<HTMLIFrameElement | null>(null);
-	const setIframeRef = useCallback(
-		(element: HTMLIFrameElement | null) => {
-			internalIframeRef.current = element;
-			assignRef(iframeRef, element);
-		},
-		[iframeRef],
-	);
-
-	useEffect(() => {
-		const iframe = internalIframeRef.current;
-		if (!blockLinks || !iframe) {
-			return;
-		}
-		return blockIframeLinks(iframe);
-	}, [blockLinks, html]);
 
 	return (
 		<div
@@ -82,7 +80,8 @@ export const HtmlPreview = ({
 
 				{html && (
 					<iframe
-						ref={setIframeRef}
+						ref={iframeRef}
+						onLoad={blockLinks ? blockLinksOnLoad : undefined}
 						sandbox="allow-same-origin"
 						style={{
 							minWidth: frameWidth,
