@@ -1,5 +1,11 @@
 # @guardian/stand
 
+## 2.3.0
+
+### Minor Changes
+
+- 5ea4579: Add `icon` prop to `Tooltip` to customise the trigger icon (Material Symbol name or SVG element).
+
 ## 2.2.1
 
 ### Patch Changes
