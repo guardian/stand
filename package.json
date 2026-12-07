@@ -749,7 +749,7 @@
 		"husky": "9.1.7",
 		"jest": "30.5.2",
 		"jest-environment-jsdom": "30.5.2",
-		"knip": "^6.49.0",
+		"knip": "^6.51.1",
 		"lint-staged": "17.6.3",
 		"prettier": "3.10.1",
 		"prosemirror-dropcursor": "1.8.2",
