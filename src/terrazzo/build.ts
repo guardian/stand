@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { build, defineConfig, parse } from '@terrazzo/parser';
 import css from '@terrazzo/plugin-css';
 import cssInJs from '@terrazzo/plugin-css-in-js';
-import { modes, themes } from './themes';
+import { themes } from './themes';
 
 const config: ReturnType<typeof defineConfig> = defineConfig(
 	{
@@ -25,17 +25,30 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 						prepare: (contents: string) =>
 							`[data-stand-theme="${theme}"] {\n  ${contents}\n}`,
 					})),
-					...modes.map((mode) => ({
-						input: { mode },
+					{
+						input: { mode: 'light' },
+						include: ['semantic.colors.**'],
+						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+					},
+					{
+						input: { mode: 'dark' },
 						include: ['semantic.colors.**'],
 						prepare: (contents: string) =>
-							`[data-stand-mode="${mode}"] {\n  ${contents}\n}`,
-					})),
+							`:root[data-stand-mode="dark"] {
+  ${contents}
+}
+
+@media(prefers-color-scheme: dark) {
+  :root:not([data-stand-mode="light"]) {
+    ${contents}
+  }
+}
+`,
+					},
 					{
 						input: {},
 						include: ['component.**'],
-						prepare: (contents: string) =>
-							`[data-stand-theme] {\n  ${contents}\n}`,
+						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
 					},
 				],
 			}),
