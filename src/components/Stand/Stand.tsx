@@ -1,6 +1,13 @@
 import { css, Global } from '@emotion/react';
-import { createContext, type ReactNode, useContext, useEffect } from 'react';
+import {
+	createContext,
+	type ReactNode,
+	useContext,
+	useEffect,
+	useState,
+} from 'react';
 import standStyles from '../../terrazzo/build/stand.css?inline';
+import { modes, themes } from '../../terrazzo/themes';
 import type { Mode, Theme } from '../../terrazzo/themes';
 
 export type StandTheme = {
@@ -17,6 +24,25 @@ export const StandThemeContext = createContext<StandTheme>({
 
 export const useStandTheme = () => useContext(StandThemeContext);
 
+// Read and validate HTML attributes for the root element.
+const readRootAttribute = <T extends string>(
+	root: HTMLElement,
+	name: string,
+	values: readonly T[],
+): T | undefined => {
+	const attribute = root.getAttribute(name);
+	const value = values.find((candidate) => candidate === attribute);
+	if (attribute !== null && value === undefined) {
+		console.warn(`Invalid ${name} value "${attribute}"; ignoring it.`);
+	}
+	return value;
+};
+
+/**
+ * Apply the document-wide theme and provide it to descendants, including portals.
+ * Use once at the top level. For SSR, pass the same values to this provider and
+ * the HTML root to avoid a theme change after hydration.
+ */
 export const Stand = ({
 	theme,
 	mode,
@@ -26,52 +52,61 @@ export const Stand = ({
 	mode?: Mode;
 	children: ReactNode;
 }) => {
-	const globalTheme = useStandTheme();
-	const localTheme = theme ?? globalTheme.theme;
-	const localMode = mode ?? globalTheme.mode;
-	const isRoot = globalTheme.isRoot;
+	const { isRoot } = useStandTheme();
 
+	const [rootTheme, setRootTheme] = useState<{
+		theme?: Theme;
+		mode?: Mode;
+	} | null>(null);
+
+	const resolvedTheme = theme ?? rootTheme?.theme ?? 'blue';
+	const resolvedMode = mode ?? rootTheme?.mode ?? 'light';
+
+	// Capture attributes after hydration and before the provider writes to HTML.
+	// Server rendering and the first client render therefore use props or defaults.
 	useEffect(() => {
-		if (!isRoot) {
+		if (rootTheme === null) {
+			const rootElement = document.documentElement;
+			// eslint-disable-next-line react-hooks/set-state-in-effect -- Read the DOM after hydration.
+			setRootTheme({
+				theme: readRootAttribute(rootElement, 'data-stand-theme', themes),
+				mode: readRootAttribute(rootElement, 'data-stand-mode', modes),
+			});
+		}
+	}, [rootTheme]);
+
+	// Apply the resolved theme and mode to the HTML root element and set the background color.
+	useEffect(() => {
+		if (rootTheme === null) {
 			return;
 		}
 		const rootElement = document.documentElement;
-		rootElement.setAttribute('data-stand-theme', localTheme);
-		rootElement.setAttribute('data-stand-mode', localMode);
+		rootElement.setAttribute('data-stand-theme', resolvedTheme);
+		rootElement.setAttribute('data-stand-mode', resolvedMode);
 		rootElement.style.backgroundColor = 'var(--semantic-colors-bg-base)';
-	}, [localTheme, localMode, isRoot]);
+	}, [rootTheme, resolvedTheme, resolvedMode]);
+
+	if (!isRoot) {
+		throw new Error('Stand must be used once at the root of your application.');
+	}
 
 	return (
 		<StandThemeContext.Provider
 			value={{
-				theme: localTheme,
-				mode: localMode,
+				theme: resolvedTheme,
+				mode: resolvedMode,
 				isRoot: false,
 			}}
 		>
-			{isRoot ? (
-				<>
-					<Global
-						styles={[
-							standStyles,
-							css`
-								background-color: var(--semantic-colors-bg-base);
-							`,
-						]}
-					/>
-					{children}
-				</>
-			) : (
-				<div
-					data-stand-theme={localTheme}
-					data-stand-mode={localMode}
-					css={css`
-						display: contents;
-					`}
-				>
-					{children}
-				</div>
-			)}
+			<Global
+				styles={[
+					standStyles,
+					css`
+						background-color: var(--semantic-colors-bg-base);
+					`,
+				]}
+			/>
+			{children}
 		</StandThemeContext.Provider>
 	);
 };
