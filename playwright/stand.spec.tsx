@@ -14,7 +14,7 @@ test.describe('Stand', () => {
 		);
 		const normalFontWidth = await root.evaluate((element) =>
 			getComputedStyle(element)
-				.getPropertyValue('--semantic-typography-body-md-font-width')
+				.getPropertyValue('--stand-semantic-typography-body-md-font-width')
 				.trim(),
 		);
 
@@ -23,7 +23,7 @@ test.describe('Stand', () => {
 		);
 		const compactFontWidth = await root.evaluate((element) =>
 			getComputedStyle(element)
-				.getPropertyValue('--semantic-typography-body-md-font-width')
+				.getPropertyValue('--stand-semantic-typography-body-md-font-width')
 				.trim(),
 		);
 
@@ -68,12 +68,12 @@ test.describe('Stand', () => {
 		await expect(root).not.toHaveAttribute('data-stand-mode');
 		await expect(page.getByText('Theme: blue, mode: system')).toHaveCount(2);
 		const lightBackground = await root.evaluate((element) =>
-			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 
 		await page.emulateMedia({ colorScheme: 'dark' });
 		const darkBackground = await root.evaluate((element) =>
-			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 
 		expect(darkBackground).not.toBe(lightBackground);
@@ -81,7 +81,7 @@ test.describe('Stand', () => {
 		await component.update(<StandExample mode="light" />);
 		await expect(root).toHaveAttribute('data-stand-mode', 'light');
 		const explicitLightBackground = await root.evaluate((element) =>
-			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 		expect(explicitLightBackground).toBe(lightBackground);
 
@@ -89,7 +89,7 @@ test.describe('Stand', () => {
 		await component.update(<StandExample mode="dark" />);
 		await expect(root).toHaveAttribute('data-stand-mode', 'dark');
 		const explicitDarkBackground = await root.evaluate((element) =>
-			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 		expect(explicitDarkBackground).toBe(darkBackground);
 	});
