@@ -2,772 +2,803 @@ export const base = {
 	dark: {
 		colors: {
 			blue: {
-				50: 'var(--base-dark-colors-blue-50)',
-				100: 'var(--base-dark-colors-blue-100)',
-				200: 'var(--base-dark-colors-blue-200)',
-				300: 'var(--base-dark-colors-blue-300)',
-				400: 'var(--base-dark-colors-blue-400)',
-				500: 'var(--base-dark-colors-blue-500)',
-				600: 'var(--base-dark-colors-blue-600)',
-				700: 'var(--base-dark-colors-blue-700)',
-				800: 'var(--base-dark-colors-blue-800)',
-				900: 'var(--base-dark-colors-blue-900)',
-				950: 'var(--base-dark-colors-blue-950)',
+				50: 'var(--stand-base-dark-colors-blue-50)',
+				100: 'var(--stand-base-dark-colors-blue-100)',
+				200: 'var(--stand-base-dark-colors-blue-200)',
+				300: 'var(--stand-base-dark-colors-blue-300)',
+				400: 'var(--stand-base-dark-colors-blue-400)',
+				500: 'var(--stand-base-dark-colors-blue-500)',
+				600: 'var(--stand-base-dark-colors-blue-600)',
+				700: 'var(--stand-base-dark-colors-blue-700)',
+				800: 'var(--stand-base-dark-colors-blue-800)',
+				900: 'var(--stand-base-dark-colors-blue-900)',
+				950: 'var(--stand-base-dark-colors-blue-950)',
 			},
 			coolPurple: {
-				50: 'var(--base-dark-colors-cool-purple-50)',
-				100: 'var(--base-dark-colors-cool-purple-100)',
-				200: 'var(--base-dark-colors-cool-purple-200)',
-				300: 'var(--base-dark-colors-cool-purple-300)',
-				400: 'var(--base-dark-colors-cool-purple-400)',
-				500: 'var(--base-dark-colors-cool-purple-500)',
-				600: 'var(--base-dark-colors-cool-purple-600)',
-				700: 'var(--base-dark-colors-cool-purple-700)',
-				800: 'var(--base-dark-colors-cool-purple-800)',
-				900: 'var(--base-dark-colors-cool-purple-900)',
-				950: 'var(--base-dark-colors-cool-purple-950)',
+				50: 'var(--stand-base-dark-colors-cool-purple-50)',
+				100: 'var(--stand-base-dark-colors-cool-purple-100)',
+				200: 'var(--stand-base-dark-colors-cool-purple-200)',
+				300: 'var(--stand-base-dark-colors-cool-purple-300)',
+				400: 'var(--stand-base-dark-colors-cool-purple-400)',
+				500: 'var(--stand-base-dark-colors-cool-purple-500)',
+				600: 'var(--stand-base-dark-colors-cool-purple-600)',
+				700: 'var(--stand-base-dark-colors-cool-purple-700)',
+				800: 'var(--stand-base-dark-colors-cool-purple-800)',
+				900: 'var(--stand-base-dark-colors-cool-purple-900)',
+				950: 'var(--stand-base-dark-colors-cool-purple-950)',
 			},
 			cyan: {
-				50: 'var(--base-dark-colors-cyan-50)',
-				100: 'var(--base-dark-colors-cyan-100)',
-				200: 'var(--base-dark-colors-cyan-200)',
-				300: 'var(--base-dark-colors-cyan-300)',
-				400: 'var(--base-dark-colors-cyan-400)',
-				500: 'var(--base-dark-colors-cyan-500)',
-				600: 'var(--base-dark-colors-cyan-600)',
-				700: 'var(--base-dark-colors-cyan-700)',
-				800: 'var(--base-dark-colors-cyan-800)',
-				900: 'var(--base-dark-colors-cyan-900)',
-				950: 'var(--base-dark-colors-cyan-950)',
+				50: 'var(--stand-base-dark-colors-cyan-50)',
+				100: 'var(--stand-base-dark-colors-cyan-100)',
+				200: 'var(--stand-base-dark-colors-cyan-200)',
+				300: 'var(--stand-base-dark-colors-cyan-300)',
+				400: 'var(--stand-base-dark-colors-cyan-400)',
+				500: 'var(--stand-base-dark-colors-cyan-500)',
+				600: 'var(--stand-base-dark-colors-cyan-600)',
+				700: 'var(--stand-base-dark-colors-cyan-700)',
+				800: 'var(--stand-base-dark-colors-cyan-800)',
+				900: 'var(--stand-base-dark-colors-cyan-900)',
+				950: 'var(--stand-base-dark-colors-cyan-950)',
 			},
 			green: {
-				50: 'var(--base-dark-colors-green-50)',
-				100: 'var(--base-dark-colors-green-100)',
-				200: 'var(--base-dark-colors-green-200)',
-				300: 'var(--base-dark-colors-green-300)',
-				400: 'var(--base-dark-colors-green-400)',
-				500: 'var(--base-dark-colors-green-500)',
-				600: 'var(--base-dark-colors-green-600)',
-				700: 'var(--base-dark-colors-green-700)',
-				800: 'var(--base-dark-colors-green-800)',
-				900: 'var(--base-dark-colors-green-900)',
-				950: 'var(--base-dark-colors-green-950)',
+				50: 'var(--stand-base-dark-colors-green-50)',
+				100: 'var(--stand-base-dark-colors-green-100)',
+				200: 'var(--stand-base-dark-colors-green-200)',
+				300: 'var(--stand-base-dark-colors-green-300)',
+				400: 'var(--stand-base-dark-colors-green-400)',
+				500: 'var(--stand-base-dark-colors-green-500)',
+				600: 'var(--stand-base-dark-colors-green-600)',
+				700: 'var(--stand-base-dark-colors-green-700)',
+				800: 'var(--stand-base-dark-colors-green-800)',
+				900: 'var(--stand-base-dark-colors-green-900)',
+				950: 'var(--stand-base-dark-colors-green-950)',
 			},
 			magenta: {
-				50: 'var(--base-dark-colors-magenta-50)',
-				100: 'var(--base-dark-colors-magenta-100)',
-				200: 'var(--base-dark-colors-magenta-200)',
-				300: 'var(--base-dark-colors-magenta-300)',
-				400: 'var(--base-dark-colors-magenta-400)',
-				500: 'var(--base-dark-colors-magenta-500)',
-				600: 'var(--base-dark-colors-magenta-600)',
-				700: 'var(--base-dark-colors-magenta-700)',
-				800: 'var(--base-dark-colors-magenta-800)',
-				900: 'var(--base-dark-colors-magenta-900)',
-				950: 'var(--base-dark-colors-magenta-950)',
+				50: 'var(--stand-base-dark-colors-magenta-50)',
+				100: 'var(--stand-base-dark-colors-magenta-100)',
+				200: 'var(--stand-base-dark-colors-magenta-200)',
+				300: 'var(--stand-base-dark-colors-magenta-300)',
+				400: 'var(--stand-base-dark-colors-magenta-400)',
+				500: 'var(--stand-base-dark-colors-magenta-500)',
+				600: 'var(--stand-base-dark-colors-magenta-600)',
+				700: 'var(--stand-base-dark-colors-magenta-700)',
+				800: 'var(--stand-base-dark-colors-magenta-800)',
+				900: 'var(--stand-base-dark-colors-magenta-900)',
+				950: 'var(--stand-base-dark-colors-magenta-950)',
 			},
 			neutral: {
-				0: 'var(--base-dark-colors-neutral-0)',
-				50: 'var(--base-dark-colors-neutral-50)',
-				100: 'var(--base-dark-colors-neutral-100)',
-				200: 'var(--base-dark-colors-neutral-200)',
-				300: 'var(--base-dark-colors-neutral-300)',
-				400: 'var(--base-dark-colors-neutral-400)',
-				500: 'var(--base-dark-colors-neutral-500)',
-				550: 'var(--base-dark-colors-neutral-550)',
-				600: 'var(--base-dark-colors-neutral-600)',
-				625: 'var(--base-dark-colors-neutral-625)',
-				650: 'var(--base-dark-colors-neutral-650)',
-				700: 'var(--base-dark-colors-neutral-700)',
-				750: 'var(--base-dark-colors-neutral-750)',
-				800: 'var(--base-dark-colors-neutral-800)',
-				850: 'var(--base-dark-colors-neutral-850)',
-				900: 'var(--base-dark-colors-neutral-900)',
+				0: 'var(--stand-base-dark-colors-neutral-0)',
+				50: 'var(--stand-base-dark-colors-neutral-50)',
+				100: 'var(--stand-base-dark-colors-neutral-100)',
+				200: 'var(--stand-base-dark-colors-neutral-200)',
+				300: 'var(--stand-base-dark-colors-neutral-300)',
+				400: 'var(--stand-base-dark-colors-neutral-400)',
+				500: 'var(--stand-base-dark-colors-neutral-500)',
+				550: 'var(--stand-base-dark-colors-neutral-550)',
+				600: 'var(--stand-base-dark-colors-neutral-600)',
+				625: 'var(--stand-base-dark-colors-neutral-625)',
+				650: 'var(--stand-base-dark-colors-neutral-650)',
+				700: 'var(--stand-base-dark-colors-neutral-700)',
+				750: 'var(--stand-base-dark-colors-neutral-750)',
+				800: 'var(--stand-base-dark-colors-neutral-800)',
+				850: 'var(--stand-base-dark-colors-neutral-850)',
+				900: 'var(--stand-base-dark-colors-neutral-900)',
 			},
 			orange: {
-				50: 'var(--base-dark-colors-orange-50)',
-				100: 'var(--base-dark-colors-orange-100)',
-				200: 'var(--base-dark-colors-orange-200)',
-				300: 'var(--base-dark-colors-orange-300)',
-				400: 'var(--base-dark-colors-orange-400)',
-				500: 'var(--base-dark-colors-orange-500)',
-				600: 'var(--base-dark-colors-orange-600)',
-				700: 'var(--base-dark-colors-orange-700)',
-				800: 'var(--base-dark-colors-orange-800)',
-				900: 'var(--base-dark-colors-orange-900)',
-				950: 'var(--base-dark-colors-orange-950)',
+				50: 'var(--stand-base-dark-colors-orange-50)',
+				100: 'var(--stand-base-dark-colors-orange-100)',
+				200: 'var(--stand-base-dark-colors-orange-200)',
+				300: 'var(--stand-base-dark-colors-orange-300)',
+				400: 'var(--stand-base-dark-colors-orange-400)',
+				500: 'var(--stand-base-dark-colors-orange-500)',
+				600: 'var(--stand-base-dark-colors-orange-600)',
+				700: 'var(--stand-base-dark-colors-orange-700)',
+				800: 'var(--stand-base-dark-colors-orange-800)',
+				900: 'var(--stand-base-dark-colors-orange-900)',
+				950: 'var(--stand-base-dark-colors-orange-950)',
 			},
 			red: {
-				50: 'var(--base-dark-colors-red-50)',
-				100: 'var(--base-dark-colors-red-100)',
-				200: 'var(--base-dark-colors-red-200)',
-				300: 'var(--base-dark-colors-red-300)',
-				400: 'var(--base-dark-colors-red-400)',
-				500: 'var(--base-dark-colors-red-500)',
-				600: 'var(--base-dark-colors-red-600)',
-				700: 'var(--base-dark-colors-red-700)',
-				800: 'var(--base-dark-colors-red-800)',
-				900: 'var(--base-dark-colors-red-900)',
-				950: 'var(--base-dark-colors-red-950)',
+				50: 'var(--stand-base-dark-colors-red-50)',
+				100: 'var(--stand-base-dark-colors-red-100)',
+				200: 'var(--stand-base-dark-colors-red-200)',
+				300: 'var(--stand-base-dark-colors-red-300)',
+				400: 'var(--stand-base-dark-colors-red-400)',
+				500: 'var(--stand-base-dark-colors-red-500)',
+				600: 'var(--stand-base-dark-colors-red-600)',
+				700: 'var(--stand-base-dark-colors-red-700)',
+				800: 'var(--stand-base-dark-colors-red-800)',
+				900: 'var(--stand-base-dark-colors-red-900)',
+				950: 'var(--stand-base-dark-colors-red-950)',
 			},
 			teal: {
-				50: 'var(--base-dark-colors-teal-50)',
-				100: 'var(--base-dark-colors-teal-100)',
-				200: 'var(--base-dark-colors-teal-200)',
-				300: 'var(--base-dark-colors-teal-300)',
-				400: 'var(--base-dark-colors-teal-400)',
-				500: 'var(--base-dark-colors-teal-500)',
-				600: 'var(--base-dark-colors-teal-600)',
-				700: 'var(--base-dark-colors-teal-700)',
-				800: 'var(--base-dark-colors-teal-800)',
-				900: 'var(--base-dark-colors-teal-900)',
-				950: 'var(--base-dark-colors-teal-950)',
+				50: 'var(--stand-base-dark-colors-teal-50)',
+				100: 'var(--stand-base-dark-colors-teal-100)',
+				200: 'var(--stand-base-dark-colors-teal-200)',
+				300: 'var(--stand-base-dark-colors-teal-300)',
+				400: 'var(--stand-base-dark-colors-teal-400)',
+				500: 'var(--stand-base-dark-colors-teal-500)',
+				600: 'var(--stand-base-dark-colors-teal-600)',
+				700: 'var(--stand-base-dark-colors-teal-700)',
+				800: 'var(--stand-base-dark-colors-teal-800)',
+				900: 'var(--stand-base-dark-colors-teal-900)',
+				950: 'var(--stand-base-dark-colors-teal-950)',
 			},
 			transparent: {
-				66: 'var(--base-dark-colors-transparent-66)',
-				'00': 'var(--base-dark-colors-transparent-00)',
+				66: 'var(--stand-base-dark-colors-transparent-66)',
+				'00': 'var(--stand-base-dark-colors-transparent-00)',
 			},
 			warmPurple: {
-				50: 'var(--base-dark-colors-warm-purple-50)',
-				100: 'var(--base-dark-colors-warm-purple-100)',
-				200: 'var(--base-dark-colors-warm-purple-200)',
-				300: 'var(--base-dark-colors-warm-purple-300)',
-				400: 'var(--base-dark-colors-warm-purple-400)',
-				500: 'var(--base-dark-colors-warm-purple-500)',
-				600: 'var(--base-dark-colors-warm-purple-600)',
-				700: 'var(--base-dark-colors-warm-purple-700)',
-				800: 'var(--base-dark-colors-warm-purple-800)',
-				900: 'var(--base-dark-colors-warm-purple-900)',
-				950: 'var(--base-dark-colors-warm-purple-950)',
+				50: 'var(--stand-base-dark-colors-warm-purple-50)',
+				100: 'var(--stand-base-dark-colors-warm-purple-100)',
+				200: 'var(--stand-base-dark-colors-warm-purple-200)',
+				300: 'var(--stand-base-dark-colors-warm-purple-300)',
+				400: 'var(--stand-base-dark-colors-warm-purple-400)',
+				500: 'var(--stand-base-dark-colors-warm-purple-500)',
+				600: 'var(--stand-base-dark-colors-warm-purple-600)',
+				700: 'var(--stand-base-dark-colors-warm-purple-700)',
+				800: 'var(--stand-base-dark-colors-warm-purple-800)',
+				900: 'var(--stand-base-dark-colors-warm-purple-900)',
+				950: 'var(--stand-base-dark-colors-warm-purple-950)',
 			},
 			yellow: {
-				50: 'var(--base-dark-colors-yellow-50)',
-				100: 'var(--base-dark-colors-yellow-100)',
-				200: 'var(--base-dark-colors-yellow-200)',
-				300: 'var(--base-dark-colors-yellow-300)',
-				400: 'var(--base-dark-colors-yellow-400)',
-				500: 'var(--base-dark-colors-yellow-500)',
-				600: 'var(--base-dark-colors-yellow-600)',
-				700: 'var(--base-dark-colors-yellow-700)',
-				800: 'var(--base-dark-colors-yellow-800)',
-				900: 'var(--base-dark-colors-yellow-900)',
-				950: 'var(--base-dark-colors-yellow-950)',
+				50: 'var(--stand-base-dark-colors-yellow-50)',
+				100: 'var(--stand-base-dark-colors-yellow-100)',
+				200: 'var(--stand-base-dark-colors-yellow-200)',
+				300: 'var(--stand-base-dark-colors-yellow-300)',
+				400: 'var(--stand-base-dark-colors-yellow-400)',
+				500: 'var(--stand-base-dark-colors-yellow-500)',
+				600: 'var(--stand-base-dark-colors-yellow-600)',
+				700: 'var(--stand-base-dark-colors-yellow-700)',
+				800: 'var(--stand-base-dark-colors-yellow-800)',
+				900: 'var(--stand-base-dark-colors-yellow-900)',
+				950: 'var(--stand-base-dark-colors-yellow-950)',
 			},
 		},
 	},
 	light: {
 		colors: {
 			blue: {
-				50: 'var(--base-light-colors-blue-50)',
-				100: 'var(--base-light-colors-blue-100)',
-				200: 'var(--base-light-colors-blue-200)',
-				300: 'var(--base-light-colors-blue-300)',
-				400: 'var(--base-light-colors-blue-400)',
-				500: 'var(--base-light-colors-blue-500)',
-				600: 'var(--base-light-colors-blue-600)',
-				700: 'var(--base-light-colors-blue-700)',
-				800: 'var(--base-light-colors-blue-800)',
-				900: 'var(--base-light-colors-blue-900)',
-				950: 'var(--base-light-colors-blue-950)',
+				50: 'var(--stand-base-light-colors-blue-50)',
+				100: 'var(--stand-base-light-colors-blue-100)',
+				200: 'var(--stand-base-light-colors-blue-200)',
+				300: 'var(--stand-base-light-colors-blue-300)',
+				400: 'var(--stand-base-light-colors-blue-400)',
+				500: 'var(--stand-base-light-colors-blue-500)',
+				600: 'var(--stand-base-light-colors-blue-600)',
+				700: 'var(--stand-base-light-colors-blue-700)',
+				800: 'var(--stand-base-light-colors-blue-800)',
+				900: 'var(--stand-base-light-colors-blue-900)',
+				950: 'var(--stand-base-light-colors-blue-950)',
 			},
 			coolPurple: {
-				50: 'var(--base-light-colors-cool-purple-50)',
-				100: 'var(--base-light-colors-cool-purple-100)',
-				200: 'var(--base-light-colors-cool-purple-200)',
-				300: 'var(--base-light-colors-cool-purple-300)',
-				400: 'var(--base-light-colors-cool-purple-400)',
-				500: 'var(--base-light-colors-cool-purple-500)',
-				600: 'var(--base-light-colors-cool-purple-600)',
-				700: 'var(--base-light-colors-cool-purple-700)',
-				800: 'var(--base-light-colors-cool-purple-800)',
-				900: 'var(--base-light-colors-cool-purple-900)',
-				950: 'var(--base-light-colors-cool-purple-950)',
+				50: 'var(--stand-base-light-colors-cool-purple-50)',
+				100: 'var(--stand-base-light-colors-cool-purple-100)',
+				200: 'var(--stand-base-light-colors-cool-purple-200)',
+				300: 'var(--stand-base-light-colors-cool-purple-300)',
+				400: 'var(--stand-base-light-colors-cool-purple-400)',
+				500: 'var(--stand-base-light-colors-cool-purple-500)',
+				600: 'var(--stand-base-light-colors-cool-purple-600)',
+				700: 'var(--stand-base-light-colors-cool-purple-700)',
+				800: 'var(--stand-base-light-colors-cool-purple-800)',
+				900: 'var(--stand-base-light-colors-cool-purple-900)',
+				950: 'var(--stand-base-light-colors-cool-purple-950)',
 			},
 			cyan: {
-				50: 'var(--base-light-colors-cyan-50)',
-				100: 'var(--base-light-colors-cyan-100)',
-				200: 'var(--base-light-colors-cyan-200)',
-				300: 'var(--base-light-colors-cyan-300)',
-				400: 'var(--base-light-colors-cyan-400)',
-				500: 'var(--base-light-colors-cyan-500)',
-				600: 'var(--base-light-colors-cyan-600)',
-				700: 'var(--base-light-colors-cyan-700)',
-				800: 'var(--base-light-colors-cyan-800)',
-				900: 'var(--base-light-colors-cyan-900)',
-				950: 'var(--base-light-colors-cyan-950)',
+				50: 'var(--stand-base-light-colors-cyan-50)',
+				100: 'var(--stand-base-light-colors-cyan-100)',
+				200: 'var(--stand-base-light-colors-cyan-200)',
+				300: 'var(--stand-base-light-colors-cyan-300)',
+				400: 'var(--stand-base-light-colors-cyan-400)',
+				500: 'var(--stand-base-light-colors-cyan-500)',
+				600: 'var(--stand-base-light-colors-cyan-600)',
+				700: 'var(--stand-base-light-colors-cyan-700)',
+				800: 'var(--stand-base-light-colors-cyan-800)',
+				900: 'var(--stand-base-light-colors-cyan-900)',
+				950: 'var(--stand-base-light-colors-cyan-950)',
 			},
 			green: {
-				50: 'var(--base-light-colors-green-50)',
-				100: 'var(--base-light-colors-green-100)',
-				200: 'var(--base-light-colors-green-200)',
-				300: 'var(--base-light-colors-green-300)',
-				400: 'var(--base-light-colors-green-400)',
-				500: 'var(--base-light-colors-green-500)',
-				600: 'var(--base-light-colors-green-600)',
-				700: 'var(--base-light-colors-green-700)',
-				800: 'var(--base-light-colors-green-800)',
-				900: 'var(--base-light-colors-green-900)',
-				950: 'var(--base-light-colors-green-950)',
+				50: 'var(--stand-base-light-colors-green-50)',
+				100: 'var(--stand-base-light-colors-green-100)',
+				200: 'var(--stand-base-light-colors-green-200)',
+				300: 'var(--stand-base-light-colors-green-300)',
+				400: 'var(--stand-base-light-colors-green-400)',
+				500: 'var(--stand-base-light-colors-green-500)',
+				600: 'var(--stand-base-light-colors-green-600)',
+				700: 'var(--stand-base-light-colors-green-700)',
+				800: 'var(--stand-base-light-colors-green-800)',
+				900: 'var(--stand-base-light-colors-green-900)',
+				950: 'var(--stand-base-light-colors-green-950)',
 			},
 			magenta: {
-				50: 'var(--base-light-colors-magenta-50)',
-				100: 'var(--base-light-colors-magenta-100)',
-				200: 'var(--base-light-colors-magenta-200)',
-				300: 'var(--base-light-colors-magenta-300)',
-				400: 'var(--base-light-colors-magenta-400)',
-				500: 'var(--base-light-colors-magenta-500)',
-				600: 'var(--base-light-colors-magenta-600)',
-				700: 'var(--base-light-colors-magenta-700)',
-				800: 'var(--base-light-colors-magenta-800)',
-				900: 'var(--base-light-colors-magenta-900)',
-				950: 'var(--base-light-colors-magenta-950)',
+				50: 'var(--stand-base-light-colors-magenta-50)',
+				100: 'var(--stand-base-light-colors-magenta-100)',
+				200: 'var(--stand-base-light-colors-magenta-200)',
+				300: 'var(--stand-base-light-colors-magenta-300)',
+				400: 'var(--stand-base-light-colors-magenta-400)',
+				500: 'var(--stand-base-light-colors-magenta-500)',
+				600: 'var(--stand-base-light-colors-magenta-600)',
+				700: 'var(--stand-base-light-colors-magenta-700)',
+				800: 'var(--stand-base-light-colors-magenta-800)',
+				900: 'var(--stand-base-light-colors-magenta-900)',
+				950: 'var(--stand-base-light-colors-magenta-950)',
 			},
 			neutral: {
-				0: 'var(--base-light-colors-neutral-0)',
-				50: 'var(--base-light-colors-neutral-50)',
-				100: 'var(--base-light-colors-neutral-100)',
-				200: 'var(--base-light-colors-neutral-200)',
-				300: 'var(--base-light-colors-neutral-300)',
-				400: 'var(--base-light-colors-neutral-400)',
-				500: 'var(--base-light-colors-neutral-500)',
-				550: 'var(--base-light-colors-neutral-550)',
-				600: 'var(--base-light-colors-neutral-600)',
-				625: 'var(--base-light-colors-neutral-625)',
-				650: 'var(--base-light-colors-neutral-650)',
-				700: 'var(--base-light-colors-neutral-700)',
-				750: 'var(--base-light-colors-neutral-750)',
-				800: 'var(--base-light-colors-neutral-800)',
-				850: 'var(--base-light-colors-neutral-850)',
-				900: 'var(--base-light-colors-neutral-900)',
+				0: 'var(--stand-base-light-colors-neutral-0)',
+				50: 'var(--stand-base-light-colors-neutral-50)',
+				100: 'var(--stand-base-light-colors-neutral-100)',
+				200: 'var(--stand-base-light-colors-neutral-200)',
+				300: 'var(--stand-base-light-colors-neutral-300)',
+				400: 'var(--stand-base-light-colors-neutral-400)',
+				500: 'var(--stand-base-light-colors-neutral-500)',
+				550: 'var(--stand-base-light-colors-neutral-550)',
+				600: 'var(--stand-base-light-colors-neutral-600)',
+				625: 'var(--stand-base-light-colors-neutral-625)',
+				650: 'var(--stand-base-light-colors-neutral-650)',
+				700: 'var(--stand-base-light-colors-neutral-700)',
+				750: 'var(--stand-base-light-colors-neutral-750)',
+				800: 'var(--stand-base-light-colors-neutral-800)',
+				850: 'var(--stand-base-light-colors-neutral-850)',
+				900: 'var(--stand-base-light-colors-neutral-900)',
 			},
 			orange: {
-				50: 'var(--base-light-colors-orange-50)',
-				100: 'var(--base-light-colors-orange-100)',
-				200: 'var(--base-light-colors-orange-200)',
-				300: 'var(--base-light-colors-orange-300)',
-				400: 'var(--base-light-colors-orange-400)',
-				500: 'var(--base-light-colors-orange-500)',
-				600: 'var(--base-light-colors-orange-600)',
-				700: 'var(--base-light-colors-orange-700)',
-				800: 'var(--base-light-colors-orange-800)',
-				900: 'var(--base-light-colors-orange-900)',
-				950: 'var(--base-light-colors-orange-950)',
+				50: 'var(--stand-base-light-colors-orange-50)',
+				100: 'var(--stand-base-light-colors-orange-100)',
+				200: 'var(--stand-base-light-colors-orange-200)',
+				300: 'var(--stand-base-light-colors-orange-300)',
+				400: 'var(--stand-base-light-colors-orange-400)',
+				500: 'var(--stand-base-light-colors-orange-500)',
+				600: 'var(--stand-base-light-colors-orange-600)',
+				700: 'var(--stand-base-light-colors-orange-700)',
+				800: 'var(--stand-base-light-colors-orange-800)',
+				900: 'var(--stand-base-light-colors-orange-900)',
+				950: 'var(--stand-base-light-colors-orange-950)',
 			},
 			red: {
-				50: 'var(--base-light-colors-red-50)',
-				100: 'var(--base-light-colors-red-100)',
-				200: 'var(--base-light-colors-red-200)',
-				300: 'var(--base-light-colors-red-300)',
-				400: 'var(--base-light-colors-red-400)',
-				500: 'var(--base-light-colors-red-500)',
-				600: 'var(--base-light-colors-red-600)',
-				700: 'var(--base-light-colors-red-700)',
-				800: 'var(--base-light-colors-red-800)',
-				900: 'var(--base-light-colors-red-900)',
-				950: 'var(--base-light-colors-red-950)',
+				50: 'var(--stand-base-light-colors-red-50)',
+				100: 'var(--stand-base-light-colors-red-100)',
+				200: 'var(--stand-base-light-colors-red-200)',
+				300: 'var(--stand-base-light-colors-red-300)',
+				400: 'var(--stand-base-light-colors-red-400)',
+				500: 'var(--stand-base-light-colors-red-500)',
+				600: 'var(--stand-base-light-colors-red-600)',
+				700: 'var(--stand-base-light-colors-red-700)',
+				800: 'var(--stand-base-light-colors-red-800)',
+				900: 'var(--stand-base-light-colors-red-900)',
+				950: 'var(--stand-base-light-colors-red-950)',
 			},
 			teal: {
-				50: 'var(--base-light-colors-teal-50)',
-				100: 'var(--base-light-colors-teal-100)',
-				200: 'var(--base-light-colors-teal-200)',
-				300: 'var(--base-light-colors-teal-300)',
-				400: 'var(--base-light-colors-teal-400)',
-				500: 'var(--base-light-colors-teal-500)',
-				600: 'var(--base-light-colors-teal-600)',
-				700: 'var(--base-light-colors-teal-700)',
-				800: 'var(--base-light-colors-teal-800)',
-				900: 'var(--base-light-colors-teal-900)',
-				950: 'var(--base-light-colors-teal-950)',
+				50: 'var(--stand-base-light-colors-teal-50)',
+				100: 'var(--stand-base-light-colors-teal-100)',
+				200: 'var(--stand-base-light-colors-teal-200)',
+				300: 'var(--stand-base-light-colors-teal-300)',
+				400: 'var(--stand-base-light-colors-teal-400)',
+				500: 'var(--stand-base-light-colors-teal-500)',
+				600: 'var(--stand-base-light-colors-teal-600)',
+				700: 'var(--stand-base-light-colors-teal-700)',
+				800: 'var(--stand-base-light-colors-teal-800)',
+				900: 'var(--stand-base-light-colors-teal-900)',
+				950: 'var(--stand-base-light-colors-teal-950)',
 			},
 			transparent: {
-				66: 'var(--base-light-colors-transparent-66)',
-				'00': 'var(--base-light-colors-transparent-00)',
+				66: 'var(--stand-base-light-colors-transparent-66)',
+				'00': 'var(--stand-base-light-colors-transparent-00)',
 			},
 			warmPurple: {
-				50: 'var(--base-light-colors-warm-purple-50)',
-				100: 'var(--base-light-colors-warm-purple-100)',
-				200: 'var(--base-light-colors-warm-purple-200)',
-				300: 'var(--base-light-colors-warm-purple-300)',
-				400: 'var(--base-light-colors-warm-purple-400)',
-				500: 'var(--base-light-colors-warm-purple-500)',
-				600: 'var(--base-light-colors-warm-purple-600)',
-				700: 'var(--base-light-colors-warm-purple-700)',
-				800: 'var(--base-light-colors-warm-purple-800)',
-				900: 'var(--base-light-colors-warm-purple-900)',
-				950: 'var(--base-light-colors-warm-purple-950)',
+				50: 'var(--stand-base-light-colors-warm-purple-50)',
+				100: 'var(--stand-base-light-colors-warm-purple-100)',
+				200: 'var(--stand-base-light-colors-warm-purple-200)',
+				300: 'var(--stand-base-light-colors-warm-purple-300)',
+				400: 'var(--stand-base-light-colors-warm-purple-400)',
+				500: 'var(--stand-base-light-colors-warm-purple-500)',
+				600: 'var(--stand-base-light-colors-warm-purple-600)',
+				700: 'var(--stand-base-light-colors-warm-purple-700)',
+				800: 'var(--stand-base-light-colors-warm-purple-800)',
+				900: 'var(--stand-base-light-colors-warm-purple-900)',
+				950: 'var(--stand-base-light-colors-warm-purple-950)',
 			},
 			yellow: {
-				50: 'var(--base-light-colors-yellow-50)',
-				100: 'var(--base-light-colors-yellow-100)',
-				200: 'var(--base-light-colors-yellow-200)',
-				300: 'var(--base-light-colors-yellow-300)',
-				400: 'var(--base-light-colors-yellow-400)',
-				500: 'var(--base-light-colors-yellow-500)',
-				600: 'var(--base-light-colors-yellow-600)',
-				700: 'var(--base-light-colors-yellow-700)',
-				800: 'var(--base-light-colors-yellow-800)',
-				900: 'var(--base-light-colors-yellow-900)',
-				950: 'var(--base-light-colors-yellow-950)',
+				50: 'var(--stand-base-light-colors-yellow-50)',
+				100: 'var(--stand-base-light-colors-yellow-100)',
+				200: 'var(--stand-base-light-colors-yellow-200)',
+				300: 'var(--stand-base-light-colors-yellow-300)',
+				400: 'var(--stand-base-light-colors-yellow-400)',
+				500: 'var(--stand-base-light-colors-yellow-500)',
+				600: 'var(--stand-base-light-colors-yellow-600)',
+				700: 'var(--stand-base-light-colors-yellow-700)',
+				800: 'var(--stand-base-light-colors-yellow-800)',
+				900: 'var(--stand-base-light-colors-yellow-900)',
+				950: 'var(--stand-base-light-colors-yellow-950)',
 			},
 		},
 	},
 	radius: {
-		corner2Px: 'var(--base-radius-corner2-px)',
-		corner2Rem: 'var(--base-radius-corner2-rem)',
-		corner4Px: 'var(--base-radius-corner4-px)',
-		corner4Rem: 'var(--base-radius-corner4-rem)',
-		corner8Px: 'var(--base-radius-corner8-px)',
-		corner8Rem: 'var(--base-radius-corner8-rem)',
+		corner2Px: 'var(--stand-base-radius-corner2-px)',
+		corner2Rem: 'var(--stand-base-radius-corner2-rem)',
+		corner4Px: 'var(--stand-base-radius-corner4-px)',
+		corner4Rem: 'var(--stand-base-radius-corner4-rem)',
+		corner8Px: 'var(--stand-base-radius-corner8-px)',
+		corner8Rem: 'var(--stand-base-radius-corner8-rem)',
 	},
 	sizing: {
-		size1Px: 'var(--base-sizing-size1-px)',
-		size1Rem: 'var(--base-sizing-size1-rem)',
-		size2Px: 'var(--base-sizing-size2-px)',
-		size2Rem: 'var(--base-sizing-size2-rem)',
-		size8Px: 'var(--base-sizing-size8-px)',
-		size8Rem: 'var(--base-sizing-size8-rem)',
-		size14Px: 'var(--base-sizing-size14-px)',
-		size14Rem: 'var(--base-sizing-size14-rem)',
-		size16Px: 'var(--base-sizing-size16-px)',
-		size16Rem: 'var(--base-sizing-size16-rem)',
-		size18Px: 'var(--base-sizing-size18-px)',
-		size18Rem: 'var(--base-sizing-size18-rem)',
-		size20Px: 'var(--base-sizing-size20-px)',
-		size20Rem: 'var(--base-sizing-size20-rem)',
-		size24Px: 'var(--base-sizing-size24-px)',
-		size24Rem: 'var(--base-sizing-size24-rem)',
-		size32Px: 'var(--base-sizing-size32-px)',
-		size32Rem: 'var(--base-sizing-size32-rem)',
-		size40Px: 'var(--base-sizing-size40-px)',
-		size40Rem: 'var(--base-sizing-size40-rem)',
-		size48Px: 'var(--base-sizing-size48-px)',
-		size48Rem: 'var(--base-sizing-size48-rem)',
+		size1Px: 'var(--stand-base-sizing-size1-px)',
+		size1Rem: 'var(--stand-base-sizing-size1-rem)',
+		size2Px: 'var(--stand-base-sizing-size2-px)',
+		size2Rem: 'var(--stand-base-sizing-size2-rem)',
+		size8Px: 'var(--stand-base-sizing-size8-px)',
+		size8Rem: 'var(--stand-base-sizing-size8-rem)',
+		size14Px: 'var(--stand-base-sizing-size14-px)',
+		size14Rem: 'var(--stand-base-sizing-size14-rem)',
+		size16Px: 'var(--stand-base-sizing-size16-px)',
+		size16Rem: 'var(--stand-base-sizing-size16-rem)',
+		size18Px: 'var(--stand-base-sizing-size18-px)',
+		size18Rem: 'var(--stand-base-sizing-size18-rem)',
+		size20Px: 'var(--stand-base-sizing-size20-px)',
+		size20Rem: 'var(--stand-base-sizing-size20-rem)',
+		size24Px: 'var(--stand-base-sizing-size24-px)',
+		size24Rem: 'var(--stand-base-sizing-size24-rem)',
+		size32Px: 'var(--stand-base-sizing-size32-px)',
+		size32Rem: 'var(--stand-base-sizing-size32-rem)',
+		size40Px: 'var(--stand-base-sizing-size40-px)',
+		size40Rem: 'var(--stand-base-sizing-size40-rem)',
+		size48Px: 'var(--stand-base-sizing-size48-px)',
+		size48Rem: 'var(--stand-base-sizing-size48-rem)',
 	},
 	spacing: {
-		'2Px': 'var(--base-spacing-2-px)',
-		'2Rem': 'var(--base-spacing-2-rem)',
-		'4Px': 'var(--base-spacing-4-px)',
-		'4Rem': 'var(--base-spacing-4-rem)',
-		'6Px': 'var(--base-spacing-6-px)',
-		'6Rem': 'var(--base-spacing-6-rem)',
-		'8Px': 'var(--base-spacing-8-px)',
-		'8Rem': 'var(--base-spacing-8-rem)',
-		'10Px': 'var(--base-spacing-10-px)',
-		'10Rem': 'var(--base-spacing-10-rem)',
-		'12Px': 'var(--base-spacing-12-px)',
-		'12Rem': 'var(--base-spacing-12-rem)',
-		'16Px': 'var(--base-spacing-16-px)',
-		'16Rem': 'var(--base-spacing-16-rem)',
-		'20Px': 'var(--base-spacing-20-px)',
-		'20Rem': 'var(--base-spacing-20-rem)',
-		'24Px': 'var(--base-spacing-24-px)',
-		'24Rem': 'var(--base-spacing-24-rem)',
-		'32Px': 'var(--base-spacing-32-px)',
-		'32Rem': 'var(--base-spacing-32-rem)',
-		'36Px': 'var(--base-spacing-36-px)',
-		'36Rem': 'var(--base-spacing-36-rem)',
-		'40Px': 'var(--base-spacing-40-px)',
-		'40Rem': 'var(--base-spacing-40-rem)',
-		'48Px': 'var(--base-spacing-48-px)',
-		'48Rem': 'var(--base-spacing-48-rem)',
-		'64Px': 'var(--base-spacing-64-px)',
-		'64Rem': 'var(--base-spacing-64-rem)',
-		'72Px': 'var(--base-spacing-72-px)',
-		'72Rem': 'var(--base-spacing-72-rem)',
-		'80Px': 'var(--base-spacing-80-px)',
-		'80Rem': 'var(--base-spacing-80-rem)',
-		'96Px': 'var(--base-spacing-96-px)',
-		'96Rem': 'var(--base-spacing-96-rem)',
+		'2Px': 'var(--stand-base-spacing-2-px)',
+		'2Rem': 'var(--stand-base-spacing-2-rem)',
+		'4Px': 'var(--stand-base-spacing-4-px)',
+		'4Rem': 'var(--stand-base-spacing-4-rem)',
+		'6Px': 'var(--stand-base-spacing-6-px)',
+		'6Rem': 'var(--stand-base-spacing-6-rem)',
+		'8Px': 'var(--stand-base-spacing-8-px)',
+		'8Rem': 'var(--stand-base-spacing-8-rem)',
+		'10Px': 'var(--stand-base-spacing-10-px)',
+		'10Rem': 'var(--stand-base-spacing-10-rem)',
+		'12Px': 'var(--stand-base-spacing-12-px)',
+		'12Rem': 'var(--stand-base-spacing-12-rem)',
+		'16Px': 'var(--stand-base-spacing-16-px)',
+		'16Rem': 'var(--stand-base-spacing-16-rem)',
+		'20Px': 'var(--stand-base-spacing-20-px)',
+		'20Rem': 'var(--stand-base-spacing-20-rem)',
+		'24Px': 'var(--stand-base-spacing-24-px)',
+		'24Rem': 'var(--stand-base-spacing-24-rem)',
+		'32Px': 'var(--stand-base-spacing-32-px)',
+		'32Rem': 'var(--stand-base-spacing-32-rem)',
+		'36Px': 'var(--stand-base-spacing-36-px)',
+		'36Rem': 'var(--stand-base-spacing-36-rem)',
+		'40Px': 'var(--stand-base-spacing-40-px)',
+		'40Rem': 'var(--stand-base-spacing-40-rem)',
+		'48Px': 'var(--stand-base-spacing-48-px)',
+		'48Rem': 'var(--stand-base-spacing-48-rem)',
+		'64Px': 'var(--stand-base-spacing-64-px)',
+		'64Rem': 'var(--stand-base-spacing-64-rem)',
+		'72Px': 'var(--stand-base-spacing-72-px)',
+		'72Rem': 'var(--stand-base-spacing-72-rem)',
+		'80Px': 'var(--stand-base-spacing-80-px)',
+		'80Rem': 'var(--stand-base-spacing-80-rem)',
+		'96Px': 'var(--stand-base-spacing-96-px)',
+		'96Rem': 'var(--stand-base-spacing-96-rem)',
 	},
 	typography: {
 		family: {
-			guardianHeadline: 'var(--base-typography-family-guardian-headline)',
+			guardianHeadline: 'var(--stand-base-typography-family-guardian-headline)',
 			guardianTextEgyptian:
-				'var(--base-typography-family-guardian-text-egyptian)',
-			openSans: 'var(--base-typography-family-open-sans)',
-			openSansCompact: 'var(--base-typography-family-open-sans-compact)',
+				'var(--stand-base-typography-family-guardian-text-egyptian)',
+			openSans: 'var(--stand-base-typography-family-open-sans)',
+			openSansCompact: 'var(--stand-base-typography-family-open-sans-compact)',
 		},
 		letterSpacing: {
-			defaultPx: 'var(--base-typography-letter-spacing-default-px)',
-			defaultRem: 'var(--base-typography-letter-spacing-default-rem)',
-			densePx: 'var(--base-typography-letter-spacing-dense-px)',
-			denseRem: 'var(--base-typography-letter-spacing-dense-rem)',
-			denserPx: 'var(--base-typography-letter-spacing-denser-px)',
-			denserRem: 'var(--base-typography-letter-spacing-denser-rem)',
-			densestPx: 'var(--base-typography-letter-spacing-densest-px)',
-			densestRem: 'var(--base-typography-letter-spacing-densest-rem)',
+			defaultPx: 'var(--stand-base-typography-letter-spacing-default-px)',
+			defaultRem: 'var(--stand-base-typography-letter-spacing-default-rem)',
+			densePx: 'var(--stand-base-typography-letter-spacing-dense-px)',
+			denseRem: 'var(--stand-base-typography-letter-spacing-dense-rem)',
+			denserPx: 'var(--stand-base-typography-letter-spacing-denser-px)',
+			denserRem: 'var(--stand-base-typography-letter-spacing-denser-rem)',
+			densestPx: 'var(--stand-base-typography-letter-spacing-densest-px)',
+			densestRem: 'var(--stand-base-typography-letter-spacing-densest-rem)',
 		},
 		lineHeight: {
-			interactive: 'var(--base-typography-line-height-interactive)',
-			loose: 'var(--base-typography-line-height-loose)',
-			normal: 'var(--base-typography-line-height-normal)',
-			tight: 'var(--base-typography-line-height-tight)',
+			interactive: 'var(--stand-base-typography-line-height-interactive)',
+			loose: 'var(--stand-base-typography-line-height-loose)',
+			normal: 'var(--stand-base-typography-line-height-normal)',
+			tight: 'var(--stand-base-typography-line-height-tight)',
 		},
 		size: {
-			'12Px': 'var(--base-typography-size-12-px)',
-			'12Rem': 'var(--base-typography-size-12-rem)',
-			'14Px': 'var(--base-typography-size-14-px)',
-			'14Rem': 'var(--base-typography-size-14-rem)',
-			'16Px': 'var(--base-typography-size-16-px)',
-			'16Rem': 'var(--base-typography-size-16-rem)',
-			'18Px': 'var(--base-typography-size-18-px)',
-			'18Rem': 'var(--base-typography-size-18-rem)',
-			'20Px': 'var(--base-typography-size-20-px)',
-			'20Rem': 'var(--base-typography-size-20-rem)',
-			'24Px': 'var(--base-typography-size-24-px)',
-			'24Rem': 'var(--base-typography-size-24-rem)',
-			'28Px': 'var(--base-typography-size-28-px)',
-			'28Rem': 'var(--base-typography-size-28-rem)',
-			'32Px': 'var(--base-typography-size-32-px)',
-			'32Rem': 'var(--base-typography-size-32-rem)',
-			'36Px': 'var(--base-typography-size-36-px)',
-			'36Rem': 'var(--base-typography-size-36-rem)',
-			'42Px': 'var(--base-typography-size-42-px)',
-			'42Rem': 'var(--base-typography-size-42-rem)',
-			'48Px': 'var(--base-typography-size-48-px)',
-			'48Rem': 'var(--base-typography-size-48-rem)',
+			'12Px': 'var(--stand-base-typography-size-12-px)',
+			'12Rem': 'var(--stand-base-typography-size-12-rem)',
+			'14Px': 'var(--stand-base-typography-size-14-px)',
+			'14Rem': 'var(--stand-base-typography-size-14-rem)',
+			'16Px': 'var(--stand-base-typography-size-16-px)',
+			'16Rem': 'var(--stand-base-typography-size-16-rem)',
+			'18Px': 'var(--stand-base-typography-size-18-px)',
+			'18Rem': 'var(--stand-base-typography-size-18-rem)',
+			'20Px': 'var(--stand-base-typography-size-20-px)',
+			'20Rem': 'var(--stand-base-typography-size-20-rem)',
+			'24Px': 'var(--stand-base-typography-size-24-px)',
+			'24Rem': 'var(--stand-base-typography-size-24-rem)',
+			'28Px': 'var(--stand-base-typography-size-28-px)',
+			'28Rem': 'var(--stand-base-typography-size-28-rem)',
+			'32Px': 'var(--stand-base-typography-size-32-px)',
+			'32Rem': 'var(--stand-base-typography-size-32-rem)',
+			'36Px': 'var(--stand-base-typography-size-36-px)',
+			'36Rem': 'var(--stand-base-typography-size-36-rem)',
+			'42Px': 'var(--stand-base-typography-size-42-px)',
+			'42Rem': 'var(--stand-base-typography-size-42-rem)',
+			'48Px': 'var(--stand-base-typography-size-48-px)',
+			'48Rem': 'var(--stand-base-typography-size-48-rem)',
 		},
 		style: {
-			italic: 'var(--base-typography-style-italic)',
-			normal: 'var(--base-typography-style-normal)',
+			italic: 'var(--stand-base-typography-style-italic)',
+			normal: 'var(--stand-base-typography-style-normal)',
 		},
 		weight: {
 			guardianHeadline: {
-				bold: 'var(--base-typography-weight-guardian-headline-bold)',
+				bold: 'var(--stand-base-typography-weight-guardian-headline-bold)',
 			},
 			guardianTextEgyptian: {
-				bold: 'var(--base-typography-weight-guardian-text-egyptian-bold)',
-				normal: 'var(--base-typography-weight-guardian-text-egyptian-normal)',
+				bold: 'var(--stand-base-typography-weight-guardian-text-egyptian-bold)',
+				normal:
+					'var(--stand-base-typography-weight-guardian-text-egyptian-normal)',
 			},
 			openSans: {
-				bold: 'var(--base-typography-weight-open-sans-bold)',
-				light: 'var(--base-typography-weight-open-sans-light)',
-				normal: 'var(--base-typography-weight-open-sans-normal)',
-				semiBold: 'var(--base-typography-weight-open-sans-semi-bold)',
+				bold: 'var(--stand-base-typography-weight-open-sans-bold)',
+				light: 'var(--stand-base-typography-weight-open-sans-light)',
+				normal: 'var(--stand-base-typography-weight-open-sans-normal)',
+				semiBold: 'var(--stand-base-typography-weight-open-sans-semi-bold)',
 			},
 			openSansCompact: {
-				bold: 'var(--base-typography-weight-open-sans-compact-bold)',
-				light: 'var(--base-typography-weight-open-sans-compact-light)',
-				normal: 'var(--base-typography-weight-open-sans-compact-normal)',
-				semiBold: 'var(--base-typography-weight-open-sans-compact-semi-bold)',
+				bold: 'var(--stand-base-typography-weight-open-sans-compact-bold)',
+				light: 'var(--stand-base-typography-weight-open-sans-compact-light)',
+				normal: 'var(--stand-base-typography-weight-open-sans-compact-normal)',
+				semiBold:
+					'var(--stand-base-typography-weight-open-sans-compact-semi-bold)',
 			},
 		},
 		width: {
-			openSans: 'var(--base-typography-width-open-sans)',
-			openSansCompact: 'var(--base-typography-width-open-sans-compact)',
+			openSans: 'var(--stand-base-typography-width-open-sans)',
+			openSansCompact: 'var(--stand-base-typography-width-open-sans-compact)',
 		},
 	},
 };
 export const component = {
 	alertBanner: {
 		error: {
-			backgroundColor: 'var(--component-alert-banner-error-background-color)',
+			backgroundColor:
+				'var(--stand-component-alert-banner-error-background-color)',
 			icon: {
-				color: 'var(--component-alert-banner-error-icon-color)',
+				color: 'var(--stand-component-alert-banner-error-icon-color)',
 			},
 		},
 		information: {
 			backgroundColor:
-				'var(--component-alert-banner-information-background-color)',
+				'var(--stand-component-alert-banner-information-background-color)',
 			icon: {
-				color: 'var(--component-alert-banner-information-icon-color)',
+				color: 'var(--stand-component-alert-banner-information-icon-color)',
 			},
 		},
 		shared: {
 			content: {
-				color: 'var(--component-alert-banner-shared-content-color)',
-				gap: 'var(--component-alert-banner-shared-content-gap)',
-				height: 'var(--component-alert-banner-shared-content-height)',
+				color: 'var(--stand-component-alert-banner-shared-content-color)',
+				gap: 'var(--stand-component-alert-banner-shared-content-gap)',
+				height: 'var(--stand-component-alert-banner-shared-content-height)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-alert-banner-shared-content-typography-font-font-family)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-font-family)',
 						fontSize:
-							'var(--component-alert-banner-shared-content-typography-font-font-size)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-font-size)',
 						fontStyle:
-							'var(--component-alert-banner-shared-content-typography-font-font-style)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-font-style)',
 						fontWeight:
-							'var(--component-alert-banner-shared-content-typography-font-font-weight)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-alert-banner-shared-content-typography-font-letter-spacing)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-alert-banner-shared-content-typography-font-line-height)',
+							'var(--stand-component-alert-banner-shared-content-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-alert-banner-shared-content-typography-font-width)',
+						'var(--stand-component-alert-banner-shared-content-typography-font-width)',
 					letterSpacing:
-						'var(--component-alert-banner-shared-content-typography-letter-spacing)',
+						'var(--stand-component-alert-banner-shared-content-typography-letter-spacing)',
 				},
 			},
-			height: 'var(--component-alert-banner-shared-height)',
+			height: 'var(--stand-component-alert-banner-shared-height)',
 			padding: {
-				bottom: 'var(--component-alert-banner-shared-padding-bottom)',
-				left: 'var(--component-alert-banner-shared-padding-left)',
-				right: 'var(--component-alert-banner-shared-padding-right)',
-				top: 'var(--component-alert-banner-shared-padding-top)',
+				bottom: 'var(--stand-component-alert-banner-shared-padding-bottom)',
+				left: 'var(--stand-component-alert-banner-shared-padding-left)',
+				right: 'var(--stand-component-alert-banner-shared-padding-right)',
+				top: 'var(--stand-component-alert-banner-shared-padding-top)',
 			},
-			width: 'var(--component-alert-banner-shared-width)',
+			width: 'var(--stand-component-alert-banner-shared-width)',
 		},
 		success: {
-			backgroundColor: 'var(--component-alert-banner-success-background-color)',
+			backgroundColor:
+				'var(--stand-component-alert-banner-success-background-color)',
 			icon: {
-				color: 'var(--component-alert-banner-success-icon-color)',
+				color: 'var(--stand-component-alert-banner-success-icon-color)',
 			},
 		},
 		warning: {
-			backgroundColor: 'var(--component-alert-banner-warning-background-color)',
+			backgroundColor:
+				'var(--stand-component-alert-banner-warning-background-color)',
 			icon: {
-				color: 'var(--component-alert-banner-warning-icon-color)',
+				color: 'var(--stand-component-alert-banner-warning-icon-color)',
 			},
 		},
 	},
 	autocomplete: {
 		icon: {
-			color: 'var(--component-autocomplete-icon-color)',
-			paddingX: 'var(--component-autocomplete-icon-padding-x)',
-			size: 'var(--component-autocomplete-icon-size)',
+			color: 'var(--stand-component-autocomplete-icon-color)',
+			paddingX: 'var(--stand-component-autocomplete-icon-padding-x)',
+			size: 'var(--stand-component-autocomplete-icon-size)',
 		},
 		input: {
-			backgroundColor: 'var(--component-autocomplete-input-background-color)',
-			borderColor: 'var(--component-autocomplete-input-border-color)',
-			borderRadius: 'var(--component-autocomplete-input-border-radius)',
-			borderStyle: 'var(--component-autocomplete-input-border-style)',
-			borderWidth: 'var(--component-autocomplete-input-border-width)',
-			color: 'var(--component-autocomplete-input-color)',
+			backgroundColor:
+				'var(--stand-component-autocomplete-input-background-color)',
+			borderColor: 'var(--stand-component-autocomplete-input-border-color)',
+			borderRadius: 'var(--stand-component-autocomplete-input-border-radius)',
+			borderStyle: 'var(--stand-component-autocomplete-input-border-style)',
+			borderWidth: 'var(--stand-component-autocomplete-input-border-width)',
+			color: 'var(--stand-component-autocomplete-input-color)',
 			disabled: {
 				backgroundColor:
-					'var(--component-autocomplete-input-disabled-background-color)',
-				border: 'var(--component-autocomplete-input-disabled-border)',
-				color: 'var(--component-autocomplete-input-disabled-color)',
-				cursor: 'var(--component-autocomplete-input-disabled-cursor)',
+					'var(--stand-component-autocomplete-input-disabled-background-color)',
+				border: 'var(--stand-component-autocomplete-input-disabled-border)',
+				color: 'var(--stand-component-autocomplete-input-disabled-color)',
+				cursor: 'var(--stand-component-autocomplete-input-disabled-cursor)',
 			},
 			focused: {
-				outline: 'var(--component-autocomplete-input-focused-outline)',
+				outline: 'var(--stand-component-autocomplete-input-focused-outline)',
 				outlineOffset:
-					'var(--component-autocomplete-input-focused-outline-offset)',
+					'var(--stand-component-autocomplete-input-focused-outline-offset)',
 			},
 			hover: {
 				backgroundColor:
-					'var(--component-autocomplete-input-hover-background-color)',
+					'var(--stand-component-autocomplete-input-hover-background-color)',
 			},
-			padding: 'var(--component-autocomplete-input-padding)',
+			padding: 'var(--stand-component-autocomplete-input-padding)',
 		},
 		listbox: {
-			backgroundColor: 'var(--component-autocomplete-listbox-background-color)',
-			borderColor: 'var(--component-autocomplete-listbox-border-color)',
-			borderStyle: 'var(--component-autocomplete-listbox-border-style)',
-			borderWidth: 'var(--component-autocomplete-listbox-border-width)',
+			backgroundColor:
+				'var(--stand-component-autocomplete-listbox-background-color)',
+			borderColor: 'var(--stand-component-autocomplete-listbox-border-color)',
+			borderStyle: 'var(--stand-component-autocomplete-listbox-border-style)',
+			borderWidth: 'var(--stand-component-autocomplete-listbox-border-width)',
 			item: {
 				backgroundFocusedColor:
-					'var(--component-autocomplete-listbox-item-background-focused-color)',
+					'var(--stand-component-autocomplete-listbox-item-background-focused-color)',
 				backgroundHoverColor:
-					'var(--component-autocomplete-listbox-item-background-hover-color)',
-				color: 'var(--component-autocomplete-listbox-item-color)',
+					'var(--stand-component-autocomplete-listbox-item-background-hover-color)',
+				color: 'var(--stand-component-autocomplete-listbox-item-color)',
 				colorFocused:
-					'var(--component-autocomplete-listbox-item-color-focused)',
-				colorHover: 'var(--component-autocomplete-listbox-item-color-hover)',
-				paddingX: 'var(--component-autocomplete-listbox-item-padding-x)',
-				paddingY: 'var(--component-autocomplete-listbox-item-padding-y)',
+					'var(--stand-component-autocomplete-listbox-item-color-focused)',
+				colorHover:
+					'var(--stand-component-autocomplete-listbox-item-color-hover)',
+				paddingX: 'var(--stand-component-autocomplete-listbox-item-padding-x)',
+				paddingY: 'var(--stand-component-autocomplete-listbox-item-padding-y)',
 			},
-			paddingX: 'var(--component-autocomplete-listbox-padding-x)',
-			paddingY: 'var(--component-autocomplete-listbox-padding-y)',
+			paddingX: 'var(--stand-component-autocomplete-listbox-padding-x)',
+			paddingY: 'var(--stand-component-autocomplete-listbox-padding-y)',
 		},
 	},
 	avatar: {
 		md: {
-			size: 'var(--component-avatar-md-size)',
+			size: 'var(--stand-component-avatar-md-size)',
 			typography: {
 				font: {
-					fontFamily: 'var(--component-avatar-md-typography-font-font-family)',
-					fontSize: 'var(--component-avatar-md-typography-font-font-size)',
-					fontStyle: 'var(--component-avatar-md-typography-font-font-style)',
-					fontWeight: 'var(--component-avatar-md-typography-font-font-weight)',
+					fontFamily:
+						'var(--stand-component-avatar-md-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-avatar-md-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-avatar-md-typography-font-font-style)',
+					fontWeight:
+						'var(--stand-component-avatar-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-avatar-md-typography-font-letter-spacing)',
-					lineHeight: 'var(--component-avatar-md-typography-font-line-height)',
+						'var(--stand-component-avatar-md-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--stand-component-avatar-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-avatar-md-typography-font-width)',
-				letterSpacing: 'var(--component-avatar-md-typography-letter-spacing)',
+				fontWidth: 'var(--stand-component-avatar-md-typography-font-width)',
+				letterSpacing:
+					'var(--stand-component-avatar-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			borderRadius: 'var(--component-avatar-shared-border-radius)',
+			borderRadius: 'var(--stand-component-avatar-shared-border-radius)',
 			button: {
-				background: 'var(--component-avatar-shared-button-background)',
-				border: 'var(--component-avatar-shared-button-border)',
-				padding: 'var(--component-avatar-shared-button-padding)',
+				background: 'var(--stand-component-avatar-shared-button-background)',
+				border: 'var(--stand-component-avatar-shared-button-border)',
+				padding: 'var(--stand-component-avatar-shared-button-padding)',
 			},
 			color: {
 				blue: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-blue-active-background)',
+							'var(--stand-component-avatar-shared-color-blue-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-blue-background)',
-					border: 'var(--component-avatar-shared-color-blue-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-blue-background)',
+					border: 'var(--stand-component-avatar-shared-color-blue-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-blue-hover-background)',
+							'var(--stand-component-avatar-shared-color-blue-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-blue-text)',
+					text: 'var(--stand-component-avatar-shared-color-blue-text)',
 				},
 				coolPurple: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-cool-purple-active-background)',
+							'var(--stand-component-avatar-shared-color-cool-purple-active-background)',
 					},
 					background:
-						'var(--component-avatar-shared-color-cool-purple-background)',
-					border: 'var(--component-avatar-shared-color-cool-purple-border)',
+						'var(--stand-component-avatar-shared-color-cool-purple-background)',
+					border:
+						'var(--stand-component-avatar-shared-color-cool-purple-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-cool-purple-hover-background)',
+							'var(--stand-component-avatar-shared-color-cool-purple-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-cool-purple-text)',
+					text: 'var(--stand-component-avatar-shared-color-cool-purple-text)',
 				},
 				cyan: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-cyan-active-background)',
+							'var(--stand-component-avatar-shared-color-cyan-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-cyan-background)',
-					border: 'var(--component-avatar-shared-color-cyan-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-cyan-background)',
+					border: 'var(--stand-component-avatar-shared-color-cyan-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-cyan-hover-background)',
+							'var(--stand-component-avatar-shared-color-cyan-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-cyan-text)',
+					text: 'var(--stand-component-avatar-shared-color-cyan-text)',
 				},
 				green: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-green-active-background)',
+							'var(--stand-component-avatar-shared-color-green-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-green-background)',
-					border: 'var(--component-avatar-shared-color-green-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-green-background)',
+					border: 'var(--stand-component-avatar-shared-color-green-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-green-hover-background)',
+							'var(--stand-component-avatar-shared-color-green-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-green-text)',
+					text: 'var(--stand-component-avatar-shared-color-green-text)',
 				},
 				magenta: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-magenta-active-background)',
+							'var(--stand-component-avatar-shared-color-magenta-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-magenta-background)',
-					border: 'var(--component-avatar-shared-color-magenta-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-magenta-background)',
+					border: 'var(--stand-component-avatar-shared-color-magenta-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-magenta-hover-background)',
+							'var(--stand-component-avatar-shared-color-magenta-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-magenta-text)',
+					text: 'var(--stand-component-avatar-shared-color-magenta-text)',
 				},
 				orange: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-orange-active-background)',
+							'var(--stand-component-avatar-shared-color-orange-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-orange-background)',
-					border: 'var(--component-avatar-shared-color-orange-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-orange-background)',
+					border: 'var(--stand-component-avatar-shared-color-orange-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-orange-hover-background)',
+							'var(--stand-component-avatar-shared-color-orange-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-orange-text)',
+					text: 'var(--stand-component-avatar-shared-color-orange-text)',
 				},
 				outlined: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-outlined-active-background)',
+							'var(--stand-component-avatar-shared-color-outlined-active-background)',
 					},
 					background:
-						'var(--component-avatar-shared-color-outlined-background)',
-					border: 'var(--component-avatar-shared-color-outlined-border)',
+						'var(--stand-component-avatar-shared-color-outlined-background)',
+					border: 'var(--stand-component-avatar-shared-color-outlined-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-outlined-hover-background)',
+							'var(--stand-component-avatar-shared-color-outlined-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-outlined-text)',
+					text: 'var(--stand-component-avatar-shared-color-outlined-text)',
 				},
 				red: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-red-active-background)',
+							'var(--stand-component-avatar-shared-color-red-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-red-background)',
-					border: 'var(--component-avatar-shared-color-red-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-red-background)',
+					border: 'var(--stand-component-avatar-shared-color-red-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-red-hover-background)',
+							'var(--stand-component-avatar-shared-color-red-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-red-text)',
+					text: 'var(--stand-component-avatar-shared-color-red-text)',
 				},
 				teal: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-teal-active-background)',
+							'var(--stand-component-avatar-shared-color-teal-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-teal-background)',
-					border: 'var(--component-avatar-shared-color-teal-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-teal-background)',
+					border: 'var(--stand-component-avatar-shared-color-teal-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-teal-hover-background)',
+							'var(--stand-component-avatar-shared-color-teal-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-teal-text)',
+					text: 'var(--stand-component-avatar-shared-color-teal-text)',
 				},
 				warmPurple: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-warm-purple-active-background)',
+							'var(--stand-component-avatar-shared-color-warm-purple-active-background)',
 					},
 					background:
-						'var(--component-avatar-shared-color-warm-purple-background)',
-					border: 'var(--component-avatar-shared-color-warm-purple-border)',
+						'var(--stand-component-avatar-shared-color-warm-purple-background)',
+					border:
+						'var(--stand-component-avatar-shared-color-warm-purple-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-warm-purple-hover-background)',
+							'var(--stand-component-avatar-shared-color-warm-purple-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-warm-purple-text)',
+					text: 'var(--stand-component-avatar-shared-color-warm-purple-text)',
 				},
 				yellow: {
 					active: {
 						background:
-							'var(--component-avatar-shared-color-yellow-active-background)',
+							'var(--stand-component-avatar-shared-color-yellow-active-background)',
 					},
-					background: 'var(--component-avatar-shared-color-yellow-background)',
-					border: 'var(--component-avatar-shared-color-yellow-border)',
+					background:
+						'var(--stand-component-avatar-shared-color-yellow-background)',
+					border: 'var(--stand-component-avatar-shared-color-yellow-border)',
 					hover: {
 						background:
-							'var(--component-avatar-shared-color-yellow-hover-background)',
+							'var(--stand-component-avatar-shared-color-yellow-hover-background)',
 					},
-					text: 'var(--component-avatar-shared-color-yellow-text)',
+					text: 'var(--stand-component-avatar-shared-color-yellow-text)',
 				},
 			},
 			link: {
 				focusVisible: {
-					outline: 'var(--component-avatar-shared-link-focus-visible-outline)',
+					outline:
+						'var(--stand-component-avatar-shared-link-focus-visible-outline)',
 					outlineOffset:
-						'var(--component-avatar-shared-link-focus-visible-outline-offset)',
+						'var(--stand-component-avatar-shared-link-focus-visible-outline-offset)',
 				},
-				width: 'var(--component-avatar-shared-link-width)',
+				width: 'var(--stand-component-avatar-shared-link-width)',
 			},
 		},
 		sm: {
-			size: 'var(--component-avatar-sm-size)',
+			size: 'var(--stand-component-avatar-sm-size)',
 			typography: {
 				font: {
-					fontFamily: 'var(--component-avatar-sm-typography-font-font-family)',
-					fontSize: 'var(--component-avatar-sm-typography-font-font-size)',
-					fontStyle: 'var(--component-avatar-sm-typography-font-font-style)',
-					fontWeight: 'var(--component-avatar-sm-typography-font-font-weight)',
+					fontFamily:
+						'var(--stand-component-avatar-sm-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-avatar-sm-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-avatar-sm-typography-font-font-style)',
+					fontWeight:
+						'var(--stand-component-avatar-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-avatar-sm-typography-font-letter-spacing)',
-					lineHeight: 'var(--component-avatar-sm-typography-font-line-height)',
+						'var(--stand-component-avatar-sm-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--stand-component-avatar-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-avatar-sm-typography-font-width)',
-				letterSpacing: 'var(--component-avatar-sm-typography-letter-spacing)',
+				fontWidth: 'var(--stand-component-avatar-sm-typography-font-width)',
+				letterSpacing:
+					'var(--stand-component-avatar-sm-typography-letter-spacing)',
 			},
 		},
 	},
@@ -777,13 +808,15 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-green-weight-light-background)',
-						color: 'var(--component-badge-color-green-weight-light-color)',
+							'var(--stand-component-badge-color-green-weight-light-background)',
+						color:
+							'var(--stand-component-badge-color-green-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-green-weight-strong-background)',
-						color: 'var(--component-badge-color-green-weight-strong-color)',
+							'var(--stand-component-badge-color-green-weight-strong-background)',
+						color:
+							'var(--stand-component-badge-color-green-weight-strong-color)',
 					},
 				},
 			},
@@ -791,13 +824,14 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-grey-weight-light-background)',
-						color: 'var(--component-badge-color-grey-weight-light-color)',
+							'var(--stand-component-badge-color-grey-weight-light-background)',
+						color: 'var(--stand-component-badge-color-grey-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-grey-weight-strong-background)',
-						color: 'var(--component-badge-color-grey-weight-strong-color)',
+							'var(--stand-component-badge-color-grey-weight-strong-background)',
+						color:
+							'var(--stand-component-badge-color-grey-weight-strong-color)',
 					},
 				},
 			},
@@ -805,13 +839,15 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-orange-weight-light-background)',
-						color: 'var(--component-badge-color-orange-weight-light-color)',
+							'var(--stand-component-badge-color-orange-weight-light-background)',
+						color:
+							'var(--stand-component-badge-color-orange-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-orange-weight-strong-background)',
-						color: 'var(--component-badge-color-orange-weight-strong-color)',
+							'var(--stand-component-badge-color-orange-weight-strong-background)',
+						color:
+							'var(--stand-component-badge-color-orange-weight-strong-color)',
 					},
 				},
 			},
@@ -819,13 +855,13 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-red-weight-light-background)',
-						color: 'var(--component-badge-color-red-weight-light-color)',
+							'var(--stand-component-badge-color-red-weight-light-background)',
+						color: 'var(--stand-component-badge-color-red-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-red-weight-strong-background)',
-						color: 'var(--component-badge-color-red-weight-strong-color)',
+							'var(--stand-component-badge-color-red-weight-strong-background)',
+						color: 'var(--stand-component-badge-color-red-weight-strong-color)',
 					},
 				},
 			},
@@ -833,15 +869,15 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-warm-purple-weight-light-background)',
+							'var(--stand-component-badge-color-warm-purple-weight-light-background)',
 						color:
-							'var(--component-badge-color-warm-purple-weight-light-color)',
+							'var(--stand-component-badge-color-warm-purple-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-warm-purple-weight-strong-background)',
+							'var(--stand-component-badge-color-warm-purple-weight-strong-background)',
 						color:
-							'var(--component-badge-color-warm-purple-weight-strong-color)',
+							'var(--stand-component-badge-color-warm-purple-weight-strong-color)',
 					},
 				},
 			},
@@ -849,13 +885,15 @@ export const component = {
 				weight: {
 					light: {
 						background:
-							'var(--component-badge-color-yellow-weight-light-background)',
-						color: 'var(--component-badge-color-yellow-weight-light-color)',
+							'var(--stand-component-badge-color-yellow-weight-light-background)',
+						color:
+							'var(--stand-component-badge-color-yellow-weight-light-color)',
 					},
 					strong: {
 						background:
-							'var(--component-badge-color-yellow-weight-strong-background)',
-						color: 'var(--component-badge-color-yellow-weight-strong-color)',
+							'var(--stand-component-badge-color-yellow-weight-strong-background)',
+						color:
+							'var(--stand-component-badge-color-yellow-weight-strong-color)',
 					},
 				},
 			},
@@ -863,162 +901,162 @@ export const component = {
 		size: {
 			md: {
 				padding: {
-					bottom: 'var(--component-badge-size-md-padding-bottom)',
-					left: 'var(--component-badge-size-md-padding-left)',
-					right: 'var(--component-badge-size-md-padding-right)',
-					top: 'var(--component-badge-size-md-padding-top)',
+					bottom: 'var(--stand-component-badge-size-md-padding-bottom)',
+					left: 'var(--stand-component-badge-size-md-padding-left)',
+					right: 'var(--stand-component-badge-size-md-padding-right)',
+					top: 'var(--stand-component-badge-size-md-padding-top)',
 				},
 				weight: {
 					light: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-md-weight-light-typography-font-font-family)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-md-weight-light-typography-font-font-size)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-md-weight-light-typography-font-font-style)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-md-weight-light-typography-font-font-weight)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-md-weight-light-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-md-weight-light-typography-font-line-height)',
+									'var(--stand-component-badge-size-md-weight-light-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-md-weight-light-typography-font-width)',
+								'var(--stand-component-badge-size-md-weight-light-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-md-weight-light-typography-letter-spacing)',
+								'var(--stand-component-badge-size-md-weight-light-typography-letter-spacing)',
 						},
 					},
 					strong: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-md-weight-strong-typography-font-font-family)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-md-weight-strong-typography-font-font-size)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-md-weight-strong-typography-font-font-style)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-md-weight-strong-typography-font-font-weight)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-md-weight-strong-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-md-weight-strong-typography-font-line-height)',
+									'var(--stand-component-badge-size-md-weight-strong-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-md-weight-strong-typography-font-width)',
+								'var(--stand-component-badge-size-md-weight-strong-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-md-weight-strong-typography-letter-spacing)',
+								'var(--stand-component-badge-size-md-weight-strong-typography-letter-spacing)',
 						},
 					},
 				},
 			},
 			sm: {
 				padding: {
-					bottom: 'var(--component-badge-size-sm-padding-bottom)',
-					left: 'var(--component-badge-size-sm-padding-left)',
-					right: 'var(--component-badge-size-sm-padding-right)',
-					top: 'var(--component-badge-size-sm-padding-top)',
+					bottom: 'var(--stand-component-badge-size-sm-padding-bottom)',
+					left: 'var(--stand-component-badge-size-sm-padding-left)',
+					right: 'var(--stand-component-badge-size-sm-padding-right)',
+					top: 'var(--stand-component-badge-size-sm-padding-top)',
 				},
 				weight: {
 					light: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-sm-weight-light-typography-font-font-family)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-sm-weight-light-typography-font-font-size)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-sm-weight-light-typography-font-font-style)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-sm-weight-light-typography-font-font-weight)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-sm-weight-light-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-sm-weight-light-typography-font-line-height)',
+									'var(--stand-component-badge-size-sm-weight-light-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-sm-weight-light-typography-font-width)',
+								'var(--stand-component-badge-size-sm-weight-light-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-sm-weight-light-typography-letter-spacing)',
+								'var(--stand-component-badge-size-sm-weight-light-typography-letter-spacing)',
 						},
 					},
 					strong: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-sm-weight-strong-typography-font-font-family)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-sm-weight-strong-typography-font-font-size)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-sm-weight-strong-typography-font-font-style)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-sm-weight-strong-typography-font-font-weight)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-sm-weight-strong-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-sm-weight-strong-typography-font-line-height)',
+									'var(--stand-component-badge-size-sm-weight-strong-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-sm-weight-strong-typography-font-width)',
+								'var(--stand-component-badge-size-sm-weight-strong-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-sm-weight-strong-typography-letter-spacing)',
+								'var(--stand-component-badge-size-sm-weight-strong-typography-letter-spacing)',
 						},
 					},
 				},
 			},
 			xs: {
 				padding: {
-					bottom: 'var(--component-badge-size-xs-padding-bottom)',
-					left: 'var(--component-badge-size-xs-padding-left)',
-					right: 'var(--component-badge-size-xs-padding-right)',
-					top: 'var(--component-badge-size-xs-padding-top)',
+					bottom: 'var(--stand-component-badge-size-xs-padding-bottom)',
+					left: 'var(--stand-component-badge-size-xs-padding-left)',
+					right: 'var(--stand-component-badge-size-xs-padding-right)',
+					top: 'var(--stand-component-badge-size-xs-padding-top)',
 				},
 				weight: {
 					light: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-xs-weight-light-typography-font-font-family)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-xs-weight-light-typography-font-font-size)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-xs-weight-light-typography-font-font-style)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-xs-weight-light-typography-font-font-weight)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-xs-weight-light-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-xs-weight-light-typography-font-line-height)',
+									'var(--stand-component-badge-size-xs-weight-light-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-xs-weight-light-typography-font-width)',
+								'var(--stand-component-badge-size-xs-weight-light-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-xs-weight-light-typography-letter-spacing)',
+								'var(--stand-component-badge-size-xs-weight-light-typography-letter-spacing)',
 						},
 					},
 					strong: {
 						typography: {
 							font: {
 								fontFamily:
-									'var(--component-badge-size-xs-weight-strong-typography-font-font-family)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-font-family)',
 								fontSize:
-									'var(--component-badge-size-xs-weight-strong-typography-font-font-size)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-font-size)',
 								fontStyle:
-									'var(--component-badge-size-xs-weight-strong-typography-font-font-style)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-font-style)',
 								fontWeight:
-									'var(--component-badge-size-xs-weight-strong-typography-font-font-weight)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-font-weight)',
 								letterSpacing:
-									'var(--component-badge-size-xs-weight-strong-typography-font-letter-spacing)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-letter-spacing)',
 								lineHeight:
-									'var(--component-badge-size-xs-weight-strong-typography-font-line-height)',
+									'var(--stand-component-badge-size-xs-weight-strong-typography-font-line-height)',
 							},
 							fontWidth:
-								'var(--component-badge-size-xs-weight-strong-typography-font-width)',
+								'var(--stand-component-badge-size-xs-weight-strong-typography-font-width)',
 							letterSpacing:
-								'var(--component-badge-size-xs-weight-strong-typography-letter-spacing)',
+								'var(--stand-component-badge-size-xs-weight-strong-typography-letter-spacing)',
 						},
 					},
 				},
@@ -1028,743 +1066,761 @@ export const component = {
 	button: {
 		primary: {
 			lg: {
-				height: 'var(--component-button-primary-lg-height)',
+				height: 'var(--stand-component-button-primary-lg-height)',
 				icon: {
-					gap: 'var(--component-button-primary-lg-icon-gap)',
-					size: 'var(--component-button-primary-lg-icon-size)',
+					gap: 'var(--stand-component-button-primary-lg-icon-gap)',
+					size: 'var(--stand-component-button-primary-lg-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-primary-lg-icon-button-width)',
+					width: 'var(--stand-component-button-primary-lg-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-primary-lg-padding-bottom)',
-					left: 'var(--component-button-primary-lg-padding-left)',
-					right: 'var(--component-button-primary-lg-padding-right)',
-					top: 'var(--component-button-primary-lg-padding-top)',
+					bottom: 'var(--stand-component-button-primary-lg-padding-bottom)',
+					left: 'var(--stand-component-button-primary-lg-padding-left)',
+					right: 'var(--stand-component-button-primary-lg-padding-right)',
+					top: 'var(--stand-component-button-primary-lg-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-primary-lg-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-primary-lg-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-primary-lg-typography-font-font-family)',
+							'var(--stand-component-button-primary-lg-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-primary-lg-typography-font-font-size)',
+							'var(--stand-component-button-primary-lg-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-primary-lg-typography-font-font-style)',
+							'var(--stand-component-button-primary-lg-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-primary-lg-typography-font-font-weight)',
+							'var(--stand-component-button-primary-lg-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-primary-lg-typography-font-letter-spacing)',
+							'var(--stand-component-button-primary-lg-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-primary-lg-typography-font-line-height)',
+							'var(--stand-component-button-primary-lg-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-button-primary-lg-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-button-primary-lg-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-primary-lg-typography-letter-spacing)',
+						'var(--stand-component-button-primary-lg-typography-letter-spacing)',
 				},
 			},
 			md: {
-				height: 'var(--component-button-primary-md-height)',
+				height: 'var(--stand-component-button-primary-md-height)',
 				icon: {
-					gap: 'var(--component-button-primary-md-icon-gap)',
-					size: 'var(--component-button-primary-md-icon-size)',
+					gap: 'var(--stand-component-button-primary-md-icon-gap)',
+					size: 'var(--stand-component-button-primary-md-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-primary-md-icon-button-width)',
+					width: 'var(--stand-component-button-primary-md-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-primary-md-padding-bottom)',
-					left: 'var(--component-button-primary-md-padding-left)',
-					right: 'var(--component-button-primary-md-padding-right)',
-					top: 'var(--component-button-primary-md-padding-top)',
+					bottom: 'var(--stand-component-button-primary-md-padding-bottom)',
+					left: 'var(--stand-component-button-primary-md-padding-left)',
+					right: 'var(--stand-component-button-primary-md-padding-right)',
+					top: 'var(--stand-component-button-primary-md-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-primary-md-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-primary-md-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-primary-md-typography-font-font-family)',
+							'var(--stand-component-button-primary-md-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-primary-md-typography-font-font-size)',
+							'var(--stand-component-button-primary-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-primary-md-typography-font-font-style)',
+							'var(--stand-component-button-primary-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-primary-md-typography-font-font-weight)',
+							'var(--stand-component-button-primary-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-primary-md-typography-font-letter-spacing)',
+							'var(--stand-component-button-primary-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-primary-md-typography-font-line-height)',
+							'var(--stand-component-button-primary-md-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-button-primary-md-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-button-primary-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-primary-md-typography-letter-spacing)',
+						'var(--stand-component-button-primary-md-typography-letter-spacing)',
 				},
 			},
 			shared: {
 				active: {
 					backgroundColor:
-						'var(--component-button-primary-shared-active-background-color)',
-					border: 'var(--component-button-primary-shared-active-border)',
+						'var(--stand-component-button-primary-shared-active-background-color)',
+					border: 'var(--stand-component-button-primary-shared-active-border)',
 				},
 				backgroundColor:
-					'var(--component-button-primary-shared-background-color)',
-				border: 'var(--component-button-primary-shared-border)',
-				borderRadius: 'var(--component-button-primary-shared-border-radius)',
-				color: 'var(--component-button-primary-shared-color)',
+					'var(--stand-component-button-primary-shared-background-color)',
+				border: 'var(--stand-component-button-primary-shared-border)',
+				borderRadius:
+					'var(--stand-component-button-primary-shared-border-radius)',
+				color: 'var(--stand-component-button-primary-shared-color)',
 				disabled: {
 					backgroundColor:
-						'var(--component-button-primary-shared-disabled-background-color)',
-					border: 'var(--component-button-primary-shared-disabled-border)',
-					color: 'var(--component-button-primary-shared-disabled-color)',
+						'var(--stand-component-button-primary-shared-disabled-background-color)',
+					border:
+						'var(--stand-component-button-primary-shared-disabled-border)',
+					color: 'var(--stand-component-button-primary-shared-disabled-color)',
 				},
 				hover: {
 					backgroundColor:
-						'var(--component-button-primary-shared-hover-background-color)',
-					border: 'var(--component-button-primary-shared-hover-border)',
+						'var(--stand-component-button-primary-shared-hover-background-color)',
+					border: 'var(--stand-component-button-primary-shared-hover-border)',
 				},
 			},
 			sm: {
-				height: 'var(--component-button-primary-sm-height)',
+				height: 'var(--stand-component-button-primary-sm-height)',
 				icon: {
-					gap: 'var(--component-button-primary-sm-icon-gap)',
-					size: 'var(--component-button-primary-sm-icon-size)',
+					gap: 'var(--stand-component-button-primary-sm-icon-gap)',
+					size: 'var(--stand-component-button-primary-sm-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-primary-sm-icon-button-width)',
+					width: 'var(--stand-component-button-primary-sm-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-primary-sm-padding-bottom)',
-					left: 'var(--component-button-primary-sm-padding-left)',
-					right: 'var(--component-button-primary-sm-padding-right)',
-					top: 'var(--component-button-primary-sm-padding-top)',
+					bottom: 'var(--stand-component-button-primary-sm-padding-bottom)',
+					left: 'var(--stand-component-button-primary-sm-padding-left)',
+					right: 'var(--stand-component-button-primary-sm-padding-right)',
+					top: 'var(--stand-component-button-primary-sm-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-primary-sm-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-primary-sm-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-primary-sm-typography-font-font-family)',
+							'var(--stand-component-button-primary-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-primary-sm-typography-font-font-size)',
+							'var(--stand-component-button-primary-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-primary-sm-typography-font-font-style)',
+							'var(--stand-component-button-primary-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-primary-sm-typography-font-font-weight)',
+							'var(--stand-component-button-primary-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-primary-sm-typography-font-letter-spacing)',
+							'var(--stand-component-button-primary-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-primary-sm-typography-font-line-height)',
+							'var(--stand-component-button-primary-sm-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-button-primary-sm-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-button-primary-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-primary-sm-typography-letter-spacing)',
+						'var(--stand-component-button-primary-sm-typography-letter-spacing)',
 				},
 			},
 			xs: {
-				height: 'var(--component-button-primary-xs-height)',
+				height: 'var(--stand-component-button-primary-xs-height)',
 				icon: {
-					gap: 'var(--component-button-primary-xs-icon-gap)',
-					size: 'var(--component-button-primary-xs-icon-size)',
+					gap: 'var(--stand-component-button-primary-xs-icon-gap)',
+					size: 'var(--stand-component-button-primary-xs-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-primary-xs-icon-button-width)',
+					width: 'var(--stand-component-button-primary-xs-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-primary-xs-padding-bottom)',
-					left: 'var(--component-button-primary-xs-padding-left)',
-					right: 'var(--component-button-primary-xs-padding-right)',
-					top: 'var(--component-button-primary-xs-padding-top)',
+					bottom: 'var(--stand-component-button-primary-xs-padding-bottom)',
+					left: 'var(--stand-component-button-primary-xs-padding-left)',
+					right: 'var(--stand-component-button-primary-xs-padding-right)',
+					top: 'var(--stand-component-button-primary-xs-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-primary-xs-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-primary-xs-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-primary-xs-typography-font-font-family)',
+							'var(--stand-component-button-primary-xs-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-primary-xs-typography-font-font-size)',
+							'var(--stand-component-button-primary-xs-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-primary-xs-typography-font-font-style)',
+							'var(--stand-component-button-primary-xs-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-primary-xs-typography-font-font-weight)',
+							'var(--stand-component-button-primary-xs-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-primary-xs-typography-font-letter-spacing)',
+							'var(--stand-component-button-primary-xs-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-primary-xs-typography-font-line-height)',
+							'var(--stand-component-button-primary-xs-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-button-primary-xs-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-button-primary-xs-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-primary-xs-typography-letter-spacing)',
+						'var(--stand-component-button-primary-xs-typography-letter-spacing)',
 				},
 			},
 		},
 		secondary: {
 			lg: {
-				height: 'var(--component-button-secondary-lg-height)',
+				height: 'var(--stand-component-button-secondary-lg-height)',
 				icon: {
-					gap: 'var(--component-button-secondary-lg-icon-gap)',
-					size: 'var(--component-button-secondary-lg-icon-size)',
+					gap: 'var(--stand-component-button-secondary-lg-icon-gap)',
+					size: 'var(--stand-component-button-secondary-lg-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-secondary-lg-icon-button-width)',
+					width: 'var(--stand-component-button-secondary-lg-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-secondary-lg-padding-bottom)',
-					left: 'var(--component-button-secondary-lg-padding-left)',
-					right: 'var(--component-button-secondary-lg-padding-right)',
-					top: 'var(--component-button-secondary-lg-padding-top)',
+					bottom: 'var(--stand-component-button-secondary-lg-padding-bottom)',
+					left: 'var(--stand-component-button-secondary-lg-padding-left)',
+					right: 'var(--stand-component-button-secondary-lg-padding-right)',
+					top: 'var(--stand-component-button-secondary-lg-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-secondary-lg-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-secondary-lg-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-secondary-lg-typography-font-font-family)',
+							'var(--stand-component-button-secondary-lg-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-secondary-lg-typography-font-font-size)',
+							'var(--stand-component-button-secondary-lg-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-secondary-lg-typography-font-font-style)',
+							'var(--stand-component-button-secondary-lg-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-secondary-lg-typography-font-font-weight)',
+							'var(--stand-component-button-secondary-lg-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-secondary-lg-typography-font-letter-spacing)',
+							'var(--stand-component-button-secondary-lg-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-secondary-lg-typography-font-line-height)',
+							'var(--stand-component-button-secondary-lg-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-secondary-lg-typography-font-width)',
+						'var(--stand-component-button-secondary-lg-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-secondary-lg-typography-letter-spacing)',
+						'var(--stand-component-button-secondary-lg-typography-letter-spacing)',
 				},
 			},
 			md: {
-				height: 'var(--component-button-secondary-md-height)',
+				height: 'var(--stand-component-button-secondary-md-height)',
 				icon: {
-					gap: 'var(--component-button-secondary-md-icon-gap)',
-					size: 'var(--component-button-secondary-md-icon-size)',
+					gap: 'var(--stand-component-button-secondary-md-icon-gap)',
+					size: 'var(--stand-component-button-secondary-md-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-secondary-md-icon-button-width)',
+					width: 'var(--stand-component-button-secondary-md-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-secondary-md-padding-bottom)',
-					left: 'var(--component-button-secondary-md-padding-left)',
-					right: 'var(--component-button-secondary-md-padding-right)',
-					top: 'var(--component-button-secondary-md-padding-top)',
+					bottom: 'var(--stand-component-button-secondary-md-padding-bottom)',
+					left: 'var(--stand-component-button-secondary-md-padding-left)',
+					right: 'var(--stand-component-button-secondary-md-padding-right)',
+					top: 'var(--stand-component-button-secondary-md-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-secondary-md-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-secondary-md-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-secondary-md-typography-font-font-family)',
+							'var(--stand-component-button-secondary-md-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-secondary-md-typography-font-font-size)',
+							'var(--stand-component-button-secondary-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-secondary-md-typography-font-font-style)',
+							'var(--stand-component-button-secondary-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-secondary-md-typography-font-font-weight)',
+							'var(--stand-component-button-secondary-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-secondary-md-typography-font-letter-spacing)',
+							'var(--stand-component-button-secondary-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-secondary-md-typography-font-line-height)',
+							'var(--stand-component-button-secondary-md-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-secondary-md-typography-font-width)',
+						'var(--stand-component-button-secondary-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-secondary-md-typography-letter-spacing)',
+						'var(--stand-component-button-secondary-md-typography-letter-spacing)',
 				},
 			},
 			shared: {
 				active: {
 					backgroundColor:
-						'var(--component-button-secondary-shared-active-background-color)',
-					border: 'var(--component-button-secondary-shared-active-border)',
+						'var(--stand-component-button-secondary-shared-active-background-color)',
+					border:
+						'var(--stand-component-button-secondary-shared-active-border)',
 				},
 				backgroundColor:
-					'var(--component-button-secondary-shared-background-color)',
-				border: 'var(--component-button-secondary-shared-border)',
-				borderRadius: 'var(--component-button-secondary-shared-border-radius)',
-				color: 'var(--component-button-secondary-shared-color)',
+					'var(--stand-component-button-secondary-shared-background-color)',
+				border: 'var(--stand-component-button-secondary-shared-border)',
+				borderRadius:
+					'var(--stand-component-button-secondary-shared-border-radius)',
+				color: 'var(--stand-component-button-secondary-shared-color)',
 				disabled: {
 					backgroundColor:
-						'var(--component-button-secondary-shared-disabled-background-color)',
-					border: 'var(--component-button-secondary-shared-disabled-border)',
-					color: 'var(--component-button-secondary-shared-disabled-color)',
+						'var(--stand-component-button-secondary-shared-disabled-background-color)',
+					border:
+						'var(--stand-component-button-secondary-shared-disabled-border)',
+					color:
+						'var(--stand-component-button-secondary-shared-disabled-color)',
 				},
 				hover: {
 					backgroundColor:
-						'var(--component-button-secondary-shared-hover-background-color)',
-					border: 'var(--component-button-secondary-shared-hover-border)',
+						'var(--stand-component-button-secondary-shared-hover-background-color)',
+					border: 'var(--stand-component-button-secondary-shared-hover-border)',
 				},
 			},
 			sm: {
-				height: 'var(--component-button-secondary-sm-height)',
+				height: 'var(--stand-component-button-secondary-sm-height)',
 				icon: {
-					gap: 'var(--component-button-secondary-sm-icon-gap)',
-					size: 'var(--component-button-secondary-sm-icon-size)',
+					gap: 'var(--stand-component-button-secondary-sm-icon-gap)',
+					size: 'var(--stand-component-button-secondary-sm-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-secondary-sm-icon-button-width)',
+					width: 'var(--stand-component-button-secondary-sm-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-secondary-sm-padding-bottom)',
-					left: 'var(--component-button-secondary-sm-padding-left)',
-					right: 'var(--component-button-secondary-sm-padding-right)',
-					top: 'var(--component-button-secondary-sm-padding-top)',
+					bottom: 'var(--stand-component-button-secondary-sm-padding-bottom)',
+					left: 'var(--stand-component-button-secondary-sm-padding-left)',
+					right: 'var(--stand-component-button-secondary-sm-padding-right)',
+					top: 'var(--stand-component-button-secondary-sm-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-secondary-sm-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-secondary-sm-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-secondary-sm-typography-font-font-family)',
+							'var(--stand-component-button-secondary-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-secondary-sm-typography-font-font-size)',
+							'var(--stand-component-button-secondary-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-secondary-sm-typography-font-font-style)',
+							'var(--stand-component-button-secondary-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-secondary-sm-typography-font-font-weight)',
+							'var(--stand-component-button-secondary-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-secondary-sm-typography-font-letter-spacing)',
+							'var(--stand-component-button-secondary-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-secondary-sm-typography-font-line-height)',
+							'var(--stand-component-button-secondary-sm-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-secondary-sm-typography-font-width)',
+						'var(--stand-component-button-secondary-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-secondary-sm-typography-letter-spacing)',
+						'var(--stand-component-button-secondary-sm-typography-letter-spacing)',
 				},
 			},
 			xs: {
-				height: 'var(--component-button-secondary-xs-height)',
+				height: 'var(--stand-component-button-secondary-xs-height)',
 				icon: {
-					gap: 'var(--component-button-secondary-xs-icon-gap)',
-					size: 'var(--component-button-secondary-xs-icon-size)',
+					gap: 'var(--stand-component-button-secondary-xs-icon-gap)',
+					size: 'var(--stand-component-button-secondary-xs-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-secondary-xs-icon-button-width)',
+					width: 'var(--stand-component-button-secondary-xs-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-secondary-xs-padding-bottom)',
-					left: 'var(--component-button-secondary-xs-padding-left)',
-					right: 'var(--component-button-secondary-xs-padding-right)',
-					top: 'var(--component-button-secondary-xs-padding-top)',
+					bottom: 'var(--stand-component-button-secondary-xs-padding-bottom)',
+					left: 'var(--stand-component-button-secondary-xs-padding-left)',
+					right: 'var(--stand-component-button-secondary-xs-padding-right)',
+					top: 'var(--stand-component-button-secondary-xs-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-secondary-xs-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-secondary-xs-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-secondary-xs-typography-font-font-family)',
+							'var(--stand-component-button-secondary-xs-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-secondary-xs-typography-font-font-size)',
+							'var(--stand-component-button-secondary-xs-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-secondary-xs-typography-font-font-style)',
+							'var(--stand-component-button-secondary-xs-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-secondary-xs-typography-font-font-weight)',
+							'var(--stand-component-button-secondary-xs-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-secondary-xs-typography-font-letter-spacing)',
+							'var(--stand-component-button-secondary-xs-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-secondary-xs-typography-font-line-height)',
+							'var(--stand-component-button-secondary-xs-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-secondary-xs-typography-font-width)',
+						'var(--stand-component-button-secondary-xs-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-secondary-xs-typography-letter-spacing)',
+						'var(--stand-component-button-secondary-xs-typography-letter-spacing)',
 				},
 			},
 		},
 		shared: {
 			focusVisible: {
-				outline: 'var(--component-button-shared-focus-visible-outline)',
+				outline: 'var(--stand-component-button-shared-focus-visible-outline)',
 				outlineOffset:
-					'var(--component-button-shared-focus-visible-outline-offset)',
+					'var(--stand-component-button-shared-focus-visible-outline-offset)',
 			},
 		},
 		tertiary: {
 			lg: {
-				height: 'var(--component-button-tertiary-lg-height)',
+				height: 'var(--stand-component-button-tertiary-lg-height)',
 				icon: {
-					gap: 'var(--component-button-tertiary-lg-icon-gap)',
-					size: 'var(--component-button-tertiary-lg-icon-size)',
+					gap: 'var(--stand-component-button-tertiary-lg-icon-gap)',
+					size: 'var(--stand-component-button-tertiary-lg-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-tertiary-lg-icon-button-width)',
+					width: 'var(--stand-component-button-tertiary-lg-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-tertiary-lg-padding-bottom)',
-					left: 'var(--component-button-tertiary-lg-padding-left)',
-					right: 'var(--component-button-tertiary-lg-padding-right)',
-					top: 'var(--component-button-tertiary-lg-padding-top)',
+					bottom: 'var(--stand-component-button-tertiary-lg-padding-bottom)',
+					left: 'var(--stand-component-button-tertiary-lg-padding-left)',
+					right: 'var(--stand-component-button-tertiary-lg-padding-right)',
+					top: 'var(--stand-component-button-tertiary-lg-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-tertiary-lg-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-tertiary-lg-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-tertiary-lg-typography-font-font-family)',
+							'var(--stand-component-button-tertiary-lg-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-tertiary-lg-typography-font-font-size)',
+							'var(--stand-component-button-tertiary-lg-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-tertiary-lg-typography-font-font-style)',
+							'var(--stand-component-button-tertiary-lg-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-tertiary-lg-typography-font-font-weight)',
+							'var(--stand-component-button-tertiary-lg-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-tertiary-lg-typography-font-letter-spacing)',
+							'var(--stand-component-button-tertiary-lg-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-tertiary-lg-typography-font-line-height)',
+							'var(--stand-component-button-tertiary-lg-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-tertiary-lg-typography-font-width)',
+						'var(--stand-component-button-tertiary-lg-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-tertiary-lg-typography-letter-spacing)',
+						'var(--stand-component-button-tertiary-lg-typography-letter-spacing)',
 				},
 			},
 			md: {
-				height: 'var(--component-button-tertiary-md-height)',
+				height: 'var(--stand-component-button-tertiary-md-height)',
 				icon: {
-					gap: 'var(--component-button-tertiary-md-icon-gap)',
-					size: 'var(--component-button-tertiary-md-icon-size)',
+					gap: 'var(--stand-component-button-tertiary-md-icon-gap)',
+					size: 'var(--stand-component-button-tertiary-md-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-tertiary-md-icon-button-width)',
+					width: 'var(--stand-component-button-tertiary-md-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-tertiary-md-padding-bottom)',
-					left: 'var(--component-button-tertiary-md-padding-left)',
-					right: 'var(--component-button-tertiary-md-padding-right)',
-					top: 'var(--component-button-tertiary-md-padding-top)',
+					bottom: 'var(--stand-component-button-tertiary-md-padding-bottom)',
+					left: 'var(--stand-component-button-tertiary-md-padding-left)',
+					right: 'var(--stand-component-button-tertiary-md-padding-right)',
+					top: 'var(--stand-component-button-tertiary-md-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-tertiary-md-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-tertiary-md-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-tertiary-md-typography-font-font-family)',
+							'var(--stand-component-button-tertiary-md-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-tertiary-md-typography-font-font-size)',
+							'var(--stand-component-button-tertiary-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-tertiary-md-typography-font-font-style)',
+							'var(--stand-component-button-tertiary-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-tertiary-md-typography-font-font-weight)',
+							'var(--stand-component-button-tertiary-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-tertiary-md-typography-font-letter-spacing)',
+							'var(--stand-component-button-tertiary-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-tertiary-md-typography-font-line-height)',
+							'var(--stand-component-button-tertiary-md-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-tertiary-md-typography-font-width)',
+						'var(--stand-component-button-tertiary-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-tertiary-md-typography-letter-spacing)',
+						'var(--stand-component-button-tertiary-md-typography-letter-spacing)',
 				},
 			},
 			shared: {
 				active: {
 					backgroundColor:
-						'var(--component-button-tertiary-shared-active-background-color)',
-					border: 'var(--component-button-tertiary-shared-active-border)',
+						'var(--stand-component-button-tertiary-shared-active-background-color)',
+					border: 'var(--stand-component-button-tertiary-shared-active-border)',
 				},
 				backgroundColor:
-					'var(--component-button-tertiary-shared-background-color)',
-				border: 'var(--component-button-tertiary-shared-border)',
-				borderRadius: 'var(--component-button-tertiary-shared-border-radius)',
-				color: 'var(--component-button-tertiary-shared-color)',
+					'var(--stand-component-button-tertiary-shared-background-color)',
+				border: 'var(--stand-component-button-tertiary-shared-border)',
+				borderRadius:
+					'var(--stand-component-button-tertiary-shared-border-radius)',
+				color: 'var(--stand-component-button-tertiary-shared-color)',
 				disabled: {
 					backgroundColor:
-						'var(--component-button-tertiary-shared-disabled-background-color)',
-					border: 'var(--component-button-tertiary-shared-disabled-border)',
-					color: 'var(--component-button-tertiary-shared-disabled-color)',
+						'var(--stand-component-button-tertiary-shared-disabled-background-color)',
+					border:
+						'var(--stand-component-button-tertiary-shared-disabled-border)',
+					color: 'var(--stand-component-button-tertiary-shared-disabled-color)',
 				},
 				hover: {
 					backgroundColor:
-						'var(--component-button-tertiary-shared-hover-background-color)',
-					border: 'var(--component-button-tertiary-shared-hover-border)',
+						'var(--stand-component-button-tertiary-shared-hover-background-color)',
+					border: 'var(--stand-component-button-tertiary-shared-hover-border)',
 				},
 			},
 			sm: {
-				height: 'var(--component-button-tertiary-sm-height)',
+				height: 'var(--stand-component-button-tertiary-sm-height)',
 				icon: {
-					gap: 'var(--component-button-tertiary-sm-icon-gap)',
-					size: 'var(--component-button-tertiary-sm-icon-size)',
+					gap: 'var(--stand-component-button-tertiary-sm-icon-gap)',
+					size: 'var(--stand-component-button-tertiary-sm-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-tertiary-sm-icon-button-width)',
+					width: 'var(--stand-component-button-tertiary-sm-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-tertiary-sm-padding-bottom)',
-					left: 'var(--component-button-tertiary-sm-padding-left)',
-					right: 'var(--component-button-tertiary-sm-padding-right)',
-					top: 'var(--component-button-tertiary-sm-padding-top)',
+					bottom: 'var(--stand-component-button-tertiary-sm-padding-bottom)',
+					left: 'var(--stand-component-button-tertiary-sm-padding-left)',
+					right: 'var(--stand-component-button-tertiary-sm-padding-right)',
+					top: 'var(--stand-component-button-tertiary-sm-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-tertiary-sm-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-tertiary-sm-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-tertiary-sm-typography-font-font-family)',
+							'var(--stand-component-button-tertiary-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-tertiary-sm-typography-font-font-size)',
+							'var(--stand-component-button-tertiary-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-tertiary-sm-typography-font-font-style)',
+							'var(--stand-component-button-tertiary-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-tertiary-sm-typography-font-font-weight)',
+							'var(--stand-component-button-tertiary-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-tertiary-sm-typography-font-letter-spacing)',
+							'var(--stand-component-button-tertiary-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-tertiary-sm-typography-font-line-height)',
+							'var(--stand-component-button-tertiary-sm-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-tertiary-sm-typography-font-width)',
+						'var(--stand-component-button-tertiary-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-tertiary-sm-typography-letter-spacing)',
+						'var(--stand-component-button-tertiary-sm-typography-letter-spacing)',
 				},
 			},
 			xs: {
-				height: 'var(--component-button-tertiary-xs-height)',
+				height: 'var(--stand-component-button-tertiary-xs-height)',
 				icon: {
-					gap: 'var(--component-button-tertiary-xs-icon-gap)',
-					size: 'var(--component-button-tertiary-xs-icon-size)',
+					gap: 'var(--stand-component-button-tertiary-xs-icon-gap)',
+					size: 'var(--stand-component-button-tertiary-xs-icon-size)',
 				},
 				iconButton: {
-					width: 'var(--component-button-tertiary-xs-icon-button-width)',
+					width: 'var(--stand-component-button-tertiary-xs-icon-button-width)',
 				},
 				padding: {
-					bottom: 'var(--component-button-tertiary-xs-padding-bottom)',
-					left: 'var(--component-button-tertiary-xs-padding-left)',
-					right: 'var(--component-button-tertiary-xs-padding-right)',
-					top: 'var(--component-button-tertiary-xs-padding-top)',
+					bottom: 'var(--stand-component-button-tertiary-xs-padding-bottom)',
+					left: 'var(--stand-component-button-tertiary-xs-padding-left)',
+					right: 'var(--stand-component-button-tertiary-xs-padding-right)',
+					top: 'var(--stand-component-button-tertiary-xs-padding-top)',
 					withIcon: {
 						iconLeft: {
-							left: 'var(--component-button-tertiary-xs-padding-with-icon-icon-left-left)',
+							left: 'var(--stand-component-button-tertiary-xs-padding-with-icon-icon-left-left)',
 						},
 					},
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-button-tertiary-xs-typography-font-font-family)',
+							'var(--stand-component-button-tertiary-xs-typography-font-font-family)',
 						fontSize:
-							'var(--component-button-tertiary-xs-typography-font-font-size)',
+							'var(--stand-component-button-tertiary-xs-typography-font-font-size)',
 						fontStyle:
-							'var(--component-button-tertiary-xs-typography-font-font-style)',
+							'var(--stand-component-button-tertiary-xs-typography-font-font-style)',
 						fontWeight:
-							'var(--component-button-tertiary-xs-typography-font-font-weight)',
+							'var(--stand-component-button-tertiary-xs-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-button-tertiary-xs-typography-font-letter-spacing)',
+							'var(--stand-component-button-tertiary-xs-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-button-tertiary-xs-typography-font-line-height)',
+							'var(--stand-component-button-tertiary-xs-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-button-tertiary-xs-typography-font-width)',
+						'var(--stand-component-button-tertiary-xs-typography-font-width)',
 					letterSpacing:
-						'var(--component-button-tertiary-xs-typography-letter-spacing)',
+						'var(--stand-component-button-tertiary-xs-typography-letter-spacing)',
 				},
 			},
 		},
 	},
 	buttonGroup: {
-		gap: 'var(--component-button-group-gap)',
-		width: 'var(--component-button-group-width)',
+		gap: 'var(--stand-component-button-group-gap)',
+		width: 'var(--stand-component-button-group-width)',
 	},
 	byline: {
-		backgroundColor: 'var(--component-byline-background-color)',
-		borderColor: 'var(--component-byline-border-color)',
-		borderStyle: 'var(--component-byline-border-style)',
-		borderWidth: 'var(--component-byline-border-width)',
+		backgroundColor: 'var(--stand-component-byline-background-color)',
+		borderColor: 'var(--stand-component-byline-border-color)',
+		borderStyle: 'var(--stand-component-byline-border-style)',
+		borderWidth: 'var(--stand-component-byline-border-width)',
 		chip: {
-			borderColor: 'var(--component-byline-chip-border-color)',
-			borderRadius: 'var(--component-byline-chip-border-radius)',
-			borderStyle: 'var(--component-byline-chip-border-style)',
-			borderWidth: 'var(--component-byline-chip-border-width)',
-			color: 'var(--component-byline-chip-color)',
-			paddingX: 'var(--component-byline-chip-padding-x)',
-			paddingY: 'var(--component-byline-chip-padding-y)',
-			selectedBorderColor: 'var(--component-byline-chip-selected-border-color)',
+			borderColor: 'var(--stand-component-byline-chip-border-color)',
+			borderRadius: 'var(--stand-component-byline-chip-border-radius)',
+			borderStyle: 'var(--stand-component-byline-chip-border-style)',
+			borderWidth: 'var(--stand-component-byline-chip-border-width)',
+			color: 'var(--stand-component-byline-chip-color)',
+			paddingX: 'var(--stand-component-byline-chip-padding-x)',
+			paddingY: 'var(--stand-component-byline-chip-padding-y)',
+			selectedBorderColor:
+				'var(--stand-component-byline-chip-selected-border-color)',
 			taggedBackgroundColor:
-				'var(--component-byline-chip-tagged-background-color)',
-			untaggedColor: 'var(--component-byline-chip-untagged-color)',
+				'var(--stand-component-byline-chip-tagged-background-color)',
+			untaggedColor: 'var(--stand-component-byline-chip-untagged-color)',
 		},
-		color: 'var(--component-byline-color)',
+		color: 'var(--stand-component-byline-color)',
 		dropdown: {
-			backgroundColor: 'var(--component-byline-dropdown-background-color)',
-			borderColor: 'var(--component-byline-dropdown-border-color)',
-			borderStyle: 'var(--component-byline-dropdown-border-style)',
-			borderWidth: 'var(--component-byline-dropdown-border-width)',
+			backgroundColor:
+				'var(--stand-component-byline-dropdown-background-color)',
+			borderColor: 'var(--stand-component-byline-dropdown-border-color)',
+			borderStyle: 'var(--stand-component-byline-dropdown-border-style)',
+			borderWidth: 'var(--stand-component-byline-dropdown-border-width)',
 			li: {
 				borderBottomColor:
-					'var(--component-byline-dropdown-li-border-bottom-color)',
+					'var(--stand-component-byline-dropdown-li-border-bottom-color)',
 				borderBottomStyle:
-					'var(--component-byline-dropdown-li-border-bottom-style)',
+					'var(--stand-component-byline-dropdown-li-border-bottom-style)',
 				borderBottomWidth:
-					'var(--component-byline-dropdown-li-border-bottom-width)',
-				color: 'var(--component-byline-dropdown-li-color)',
+					'var(--stand-component-byline-dropdown-li-border-bottom-width)',
+				color: 'var(--stand-component-byline-dropdown-li-color)',
 				selectedBackgroundColor:
-					'var(--component-byline-dropdown-li-selected-background-color)',
-				selectedColor: 'var(--component-byline-dropdown-li-selected-color)',
+					'var(--stand-component-byline-dropdown-li-selected-background-color)',
+				selectedColor:
+					'var(--stand-component-byline-dropdown-li-selected-color)',
 			},
-			maxHeight: 'var(--component-byline-dropdown-max-height)',
+			maxHeight: 'var(--stand-component-byline-dropdown-max-height)',
 		},
-		invisiblesColor: 'var(--component-byline-invisibles-color)',
-		lineHeight: 'var(--component-byline-line-height)',
-		placeholderColor: 'var(--component-byline-placeholder-color)',
+		invisiblesColor: 'var(--stand-component-byline-invisibles-color)',
+		lineHeight: 'var(--stand-component-byline-line-height)',
+		placeholderColor: 'var(--stand-component-byline-placeholder-color)',
 		readonlyBackgroundColor:
-			'var(--component-byline-readonly-background-color)',
+			'var(--stand-component-byline-readonly-background-color)',
 	},
 	checkbox: {
 		group: {
 			md: {
-				gap: 'var(--component-checkbox-group-md-gap)',
-				marginBottom: 'var(--component-checkbox-group-md-margin-bottom)',
-				marginTop: 'var(--component-checkbox-group-md-margin-top)',
+				gap: 'var(--stand-component-checkbox-group-md-gap)',
+				marginBottom: 'var(--stand-component-checkbox-group-md-margin-bottom)',
+				marginTop: 'var(--stand-component-checkbox-group-md-margin-top)',
 			},
 			sm: {
-				gap: 'var(--component-checkbox-group-sm-gap)',
-				marginBottom: 'var(--component-checkbox-group-sm-margin-bottom)',
-				marginTop: 'var(--component-checkbox-group-sm-margin-top)',
+				gap: 'var(--stand-component-checkbox-group-sm-gap)',
+				marginBottom: 'var(--stand-component-checkbox-group-sm-margin-bottom)',
+				marginTop: 'var(--stand-component-checkbox-group-sm-margin-top)',
 			},
 		},
 		input: {
 			md: {
 				indicator: {
-					size: 'var(--component-checkbox-input-md-indicator-size)',
+					size: 'var(--stand-component-checkbox-input-md-indicator-size)',
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-checkbox-input-md-typography-font-font-family)',
+							'var(--stand-component-checkbox-input-md-typography-font-font-family)',
 						fontSize:
-							'var(--component-checkbox-input-md-typography-font-font-size)',
+							'var(--stand-component-checkbox-input-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-checkbox-input-md-typography-font-font-style)',
+							'var(--stand-component-checkbox-input-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-checkbox-input-md-typography-font-font-weight)',
+							'var(--stand-component-checkbox-input-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-checkbox-input-md-typography-font-letter-spacing)',
+							'var(--stand-component-checkbox-input-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-checkbox-input-md-typography-font-line-height)',
+							'var(--stand-component-checkbox-input-md-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-checkbox-input-md-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-checkbox-input-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-checkbox-input-md-typography-letter-spacing)',
+						'var(--stand-component-checkbox-input-md-typography-letter-spacing)',
 				},
 			},
 			shared: {
-				color: 'var(--component-checkbox-input-shared-color)',
+				color: 'var(--stand-component-checkbox-input-shared-color)',
 				disabled: {
-					color: 'var(--component-checkbox-input-shared-disabled-color)',
+					color: 'var(--stand-component-checkbox-input-shared-disabled-color)',
 					indicator: {
 						border:
-							'var(--component-checkbox-input-shared-disabled-indicator-border)',
+							'var(--stand-component-checkbox-input-shared-disabled-indicator-border)',
 						selected: {
 							backgroundColor:
-								'var(--component-checkbox-input-shared-disabled-indicator-selected-background-color)',
+								'var(--stand-component-checkbox-input-shared-disabled-indicator-selected-background-color)',
 						},
 					},
 				},
-				gap: 'var(--component-checkbox-input-shared-gap)',
+				gap: 'var(--stand-component-checkbox-input-shared-gap)',
 				indicator: {
-					border: 'var(--component-checkbox-input-shared-indicator-border)',
+					border:
+						'var(--stand-component-checkbox-input-shared-indicator-border)',
 					borderRadius:
-						'var(--component-checkbox-input-shared-indicator-border-radius)',
+						'var(--stand-component-checkbox-input-shared-indicator-border-radius)',
 					check: {
 						height:
-							'var(--component-checkbox-input-shared-indicator-check-height)',
+							'var(--stand-component-checkbox-input-shared-indicator-check-height)',
 						width:
-							'var(--component-checkbox-input-shared-indicator-check-width)',
+							'var(--stand-component-checkbox-input-shared-indicator-check-width)',
 					},
 					error: {
 						backgroundColor:
-							'var(--component-checkbox-input-shared-indicator-error-background-color)',
+							'var(--stand-component-checkbox-input-shared-indicator-error-background-color)',
 						border:
-							'var(--component-checkbox-input-shared-indicator-error-border)',
+							'var(--stand-component-checkbox-input-shared-indicator-error-border)',
 					},
 					focusVisible: {
 						outline:
-							'var(--component-checkbox-input-shared-indicator-focus-visible-outline)',
+							'var(--stand-component-checkbox-input-shared-indicator-focus-visible-outline)',
 						outlineOffset:
-							'var(--component-checkbox-input-shared-indicator-focus-visible-outline-offset)',
+							'var(--stand-component-checkbox-input-shared-indicator-focus-visible-outline-offset)',
 					},
 					indeterminate: {
 						height:
-							'var(--component-checkbox-input-shared-indicator-indeterminate-height)',
+							'var(--stand-component-checkbox-input-shared-indicator-indeterminate-height)',
 						width:
-							'var(--component-checkbox-input-shared-indicator-indeterminate-width)',
+							'var(--stand-component-checkbox-input-shared-indicator-indeterminate-width)',
 					},
 					selected: {
 						backgroundColor:
-							'var(--component-checkbox-input-shared-indicator-selected-background-color)',
+							'var(--stand-component-checkbox-input-shared-indicator-selected-background-color)',
 						border:
-							'var(--component-checkbox-input-shared-indicator-selected-border)',
+							'var(--stand-component-checkbox-input-shared-indicator-selected-border)',
 						svg: {
-							fill: 'var(--component-checkbox-input-shared-indicator-selected-svg-fill)',
+							fill: 'var(--stand-component-checkbox-input-shared-indicator-selected-svg-fill)',
 						},
 					},
 					svg: {
-						fill: 'var(--component-checkbox-input-shared-indicator-svg-fill)',
+						fill: 'var(--stand-component-checkbox-input-shared-indicator-svg-fill)',
 					},
 					unselected: {
 						backgroundColor:
-							'var(--component-checkbox-input-shared-indicator-unselected-background-color)',
+							'var(--stand-component-checkbox-input-shared-indicator-unselected-background-color)',
 					},
 				},
 			},
 			sm: {
 				indicator: {
-					size: 'var(--component-checkbox-input-sm-indicator-size)',
+					size: 'var(--stand-component-checkbox-input-sm-indicator-size)',
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-checkbox-input-sm-typography-font-font-family)',
+							'var(--stand-component-checkbox-input-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-checkbox-input-sm-typography-font-font-size)',
+							'var(--stand-component-checkbox-input-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-checkbox-input-sm-typography-font-font-style)',
+							'var(--stand-component-checkbox-input-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-checkbox-input-sm-typography-font-font-weight)',
+							'var(--stand-component-checkbox-input-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-checkbox-input-sm-typography-font-letter-spacing)',
+							'var(--stand-component-checkbox-input-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-checkbox-input-sm-typography-font-line-height)',
+							'var(--stand-component-checkbox-input-sm-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-checkbox-input-sm-typography-font-width)',
+					fontWidth:
+						'var(--stand-component-checkbox-input-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-checkbox-input-sm-typography-letter-spacing)',
+						'var(--stand-component-checkbox-input-sm-typography-letter-spacing)',
 				},
 			},
 		},
@@ -1775,55 +1831,57 @@ export const component = {
 				shared: {
 					disabled: {
 						color:
-							'var(--component-date-picker-calendar-cell-shared-disabled-color)',
+							'var(--stand-component-date-picker-calendar-cell-shared-disabled-color)',
 					},
 					focusVisible: {
 						outline:
-							'var(--component-date-picker-calendar-cell-shared-focus-visible-outline)',
+							'var(--stand-component-date-picker-calendar-cell-shared-focus-visible-outline)',
 					},
 					hovered: {
 						backgroundColor:
-							'var(--component-date-picker-calendar-cell-shared-hovered-background-color)',
+							'var(--stand-component-date-picker-calendar-cell-shared-hovered-background-color)',
 					},
 					pressed: {
 						backgroundColor:
-							'var(--component-date-picker-calendar-cell-shared-pressed-background-color)',
+							'var(--stand-component-date-picker-calendar-cell-shared-pressed-background-color)',
 					},
 					selected: {
 						backgroundColor:
-							'var(--component-date-picker-calendar-cell-shared-selected-background-color)',
+							'var(--stand-component-date-picker-calendar-cell-shared-selected-background-color)',
 					},
-					width: 'var(--component-date-picker-calendar-cell-shared-width)',
+					width:
+						'var(--stand-component-date-picker-calendar-cell-shared-width)',
 				},
 			},
 			grid: {
 				shared: {
 					borderSpacing:
-						'var(--component-date-picker-calendar-grid-shared-border-spacing)',
+						'var(--stand-component-date-picker-calendar-grid-shared-border-spacing)',
 					th: {
 						height:
-							'var(--component-date-picker-calendar-grid-shared-th-height)',
-						width: 'var(--component-date-picker-calendar-grid-shared-th-width)',
+							'var(--stand-component-date-picker-calendar-grid-shared-th-height)',
+						width:
+							'var(--stand-component-date-picker-calendar-grid-shared-th-width)',
 					},
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-font-family)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-font-family)',
 							fontSize:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-font-size)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-font-size)',
 							fontStyle:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-font-style)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-font-style)',
 							fontWeight:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-font-weight)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-letter-spacing)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-date-picker-calendar-grid-shared-typography-font-line-height)',
+								'var(--stand-component-date-picker-calendar-grid-shared-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-date-picker-calendar-grid-shared-typography-font-width)',
+							'var(--stand-component-date-picker-calendar-grid-shared-typography-font-width)',
 						letterSpacing:
-							'var(--component-date-picker-calendar-grid-shared-typography-letter-spacing)',
+							'var(--stand-component-date-picker-calendar-grid-shared-typography-letter-spacing)',
 					},
 				},
 			},
@@ -1831,71 +1889,71 @@ export const component = {
 				shared: {
 					button: {
 						backgroundColor:
-							'var(--component-date-picker-calendar-header-shared-button-background-color)',
+							'var(--stand-component-date-picker-calendar-header-shared-button-background-color)',
 						border:
-							'var(--component-date-picker-calendar-header-shared-button-border)',
+							'var(--stand-component-date-picker-calendar-header-shared-button-border)',
 						color:
-							'var(--component-date-picker-calendar-header-shared-button-color)',
+							'var(--stand-component-date-picker-calendar-header-shared-button-color)',
 						disabled: {
 							color:
-								'var(--component-date-picker-calendar-header-shared-button-disabled-color)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-disabled-color)',
 						},
 						focusVisible: {
 							outline:
-								'var(--component-date-picker-calendar-header-shared-button-focus-visible-outline)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-focus-visible-outline)',
 						},
 						height:
-							'var(--component-date-picker-calendar-header-shared-button-height)',
+							'var(--stand-component-date-picker-calendar-header-shared-button-height)',
 						hovered: {
 							backgroundColor:
-								'var(--component-date-picker-calendar-header-shared-button-hovered-background-color)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-hovered-background-color)',
 						},
 						margin: {
 							bottom:
-								'var(--component-date-picker-calendar-header-shared-button-margin-bottom)',
-							left: 'var(--component-date-picker-calendar-header-shared-button-margin-left)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-margin-bottom)',
+							left: 'var(--stand-component-date-picker-calendar-header-shared-button-margin-left)',
 							right:
-								'var(--component-date-picker-calendar-header-shared-button-margin-right)',
-							top: 'var(--component-date-picker-calendar-header-shared-button-margin-top)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-margin-right)',
+							top: 'var(--stand-component-date-picker-calendar-header-shared-button-margin-top)',
 						},
 						padding: {
 							bottom:
-								'var(--component-date-picker-calendar-header-shared-button-padding-bottom)',
-							left: 'var(--component-date-picker-calendar-header-shared-button-padding-left)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-padding-bottom)',
+							left: 'var(--stand-component-date-picker-calendar-header-shared-button-padding-left)',
 							right:
-								'var(--component-date-picker-calendar-header-shared-button-padding-right)',
-							top: 'var(--component-date-picker-calendar-header-shared-button-padding-top)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-padding-right)',
+							top: 'var(--stand-component-date-picker-calendar-header-shared-button-padding-top)',
 						},
 						pressed: {
 							backgroundColor:
-								'var(--component-date-picker-calendar-header-shared-button-pressed-background-color)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-pressed-background-color)',
 						},
 						selected: {
 							backgroundColor:
-								'var(--component-date-picker-calendar-header-shared-button-selected-background-color)',
+								'var(--stand-component-date-picker-calendar-header-shared-button-selected-background-color)',
 						},
 						width:
-							'var(--component-date-picker-calendar-header-shared-button-width)',
+							'var(--stand-component-date-picker-calendar-header-shared-button-width)',
 					},
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-date-picker-calendar-header-shared-typography-font-font-family)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-font-family)',
 							fontSize:
-								'var(--component-date-picker-calendar-header-shared-typography-font-font-size)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-font-size)',
 							fontStyle:
-								'var(--component-date-picker-calendar-header-shared-typography-font-font-style)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-font-style)',
 							fontWeight:
-								'var(--component-date-picker-calendar-header-shared-typography-font-font-weight)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-date-picker-calendar-header-shared-typography-font-letter-spacing)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-date-picker-calendar-header-shared-typography-font-line-height)',
+								'var(--stand-component-date-picker-calendar-header-shared-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-date-picker-calendar-header-shared-typography-font-width)',
+							'var(--stand-component-date-picker-calendar-header-shared-typography-font-width)',
 						letterSpacing:
-							'var(--component-date-picker-calendar-header-shared-typography-letter-spacing)',
+							'var(--stand-component-date-picker-calendar-header-shared-typography-letter-spacing)',
 					},
 				},
 			},
@@ -1903,72 +1961,81 @@ export const component = {
 		picker: {
 			shared: {
 				backgroundColor:
-					'var(--component-date-picker-picker-shared-background-color)',
-				border: 'var(--component-date-picker-picker-shared-border)',
+					'var(--stand-component-date-picker-picker-shared-background-color)',
+				border: 'var(--stand-component-date-picker-picker-shared-border)',
 				borderRadius:
-					'var(--component-date-picker-picker-shared-border-radius)',
+					'var(--stand-component-date-picker-picker-shared-border-radius)',
 				button: {
 					backgroundColor:
-						'var(--component-date-picker-picker-shared-button-background-color)',
-					border: 'var(--component-date-picker-picker-shared-button-border)',
-					color: 'var(--component-date-picker-picker-shared-button-color)',
+						'var(--stand-component-date-picker-picker-shared-button-background-color)',
+					border:
+						'var(--stand-component-date-picker-picker-shared-button-border)',
+					color:
+						'var(--stand-component-date-picker-picker-shared-button-color)',
 					disabled: {
 						color:
-							'var(--component-date-picker-picker-shared-button-disabled-color)',
+							'var(--stand-component-date-picker-picker-shared-button-disabled-color)',
 					},
 					margin: {
 						bottom:
-							'var(--component-date-picker-picker-shared-button-margin-bottom)',
-						left: 'var(--component-date-picker-picker-shared-button-margin-left)',
+							'var(--stand-component-date-picker-picker-shared-button-margin-bottom)',
+						left: 'var(--stand-component-date-picker-picker-shared-button-margin-left)',
 						right:
-							'var(--component-date-picker-picker-shared-button-margin-right)',
-						top: 'var(--component-date-picker-picker-shared-button-margin-top)',
+							'var(--stand-component-date-picker-picker-shared-button-margin-right)',
+						top: 'var(--stand-component-date-picker-picker-shared-button-margin-top)',
 					},
 					padding: {
 						bottom:
-							'var(--component-date-picker-picker-shared-button-padding-bottom)',
-						left: 'var(--component-date-picker-picker-shared-button-padding-left)',
+							'var(--stand-component-date-picker-picker-shared-button-padding-bottom)',
+						left: 'var(--stand-component-date-picker-picker-shared-button-padding-left)',
 						right:
-							'var(--component-date-picker-picker-shared-button-padding-right)',
-						top: 'var(--component-date-picker-picker-shared-button-padding-top)',
+							'var(--stand-component-date-picker-picker-shared-button-padding-right)',
+						top: 'var(--stand-component-date-picker-picker-shared-button-padding-top)',
 					},
 				},
 				disabled: {
 					backgroundColor:
-						'var(--component-date-picker-picker-shared-disabled-background-color)',
-					color: 'var(--component-date-picker-picker-shared-disabled-color)',
+						'var(--stand-component-date-picker-picker-shared-disabled-background-color)',
+					color:
+						'var(--stand-component-date-picker-picker-shared-disabled-color)',
 				},
 				focusVisible: {
 					outline:
-						'var(--component-date-picker-picker-shared-focus-visible-outline)',
+						'var(--stand-component-date-picker-picker-shared-focus-visible-outline)',
 				},
-				gap: 'var(--component-date-picker-picker-shared-gap)',
-				height: 'var(--component-date-picker-picker-shared-height)',
+				gap: 'var(--stand-component-date-picker-picker-shared-gap)',
+				height: 'var(--stand-component-date-picker-picker-shared-height)',
 				invalid: {
-					border: 'var(--component-date-picker-picker-shared-invalid-border)',
+					border:
+						'var(--stand-component-date-picker-picker-shared-invalid-border)',
 				},
 				padding: {
-					bottom: 'var(--component-date-picker-picker-shared-padding-bottom)',
-					left: 'var(--component-date-picker-picker-shared-padding-left)',
-					right: 'var(--component-date-picker-picker-shared-padding-right)',
-					top: 'var(--component-date-picker-picker-shared-padding-top)',
+					bottom:
+						'var(--stand-component-date-picker-picker-shared-padding-bottom)',
+					left: 'var(--stand-component-date-picker-picker-shared-padding-left)',
+					right:
+						'var(--stand-component-date-picker-picker-shared-padding-right)',
+					top: 'var(--stand-component-date-picker-picker-shared-padding-top)',
 				},
-				width: 'var(--component-date-picker-picker-shared-width)',
+				width: 'var(--stand-component-date-picker-picker-shared-width)',
 			},
 		},
 		popover: {
 			shared: {
 				backgroundColor:
-					'var(--component-date-picker-popover-shared-background-color)',
-				boxShadow: 'var(--component-date-picker-popover-shared-box-shadow)',
+					'var(--stand-component-date-picker-popover-shared-background-color)',
+				boxShadow:
+					'var(--stand-component-date-picker-popover-shared-box-shadow)',
 				containerPadding:
-					'var(--component-date-picker-popover-shared-container-padding)',
-				offset: 'var(--component-date-picker-popover-shared-offset)',
+					'var(--stand-component-date-picker-popover-shared-container-padding)',
+				offset: 'var(--stand-component-date-picker-popover-shared-offset)',
 				padding: {
-					bottom: 'var(--component-date-picker-popover-shared-padding-bottom)',
-					left: 'var(--component-date-picker-popover-shared-padding-left)',
-					right: 'var(--component-date-picker-popover-shared-padding-right)',
-					top: 'var(--component-date-picker-popover-shared-padding-top)',
+					bottom:
+						'var(--stand-component-date-picker-popover-shared-padding-bottom)',
+					left: 'var(--stand-component-date-picker-popover-shared-padding-left)',
+					right:
+						'var(--stand-component-date-picker-popover-shared-padding-right)',
+					top: 'var(--stand-component-date-picker-popover-shared-padding-top)',
 				},
 			},
 		},
@@ -1976,10 +2043,10 @@ export const component = {
 			shared: {
 				placeholder: {
 					color:
-						'var(--component-date-picker-segment-shared-placeholder-color)',
+						'var(--stand-component-date-picker-segment-shared-placeholder-color)',
 					focusVisible: {
 						outline:
-							'var(--component-date-picker-segment-shared-placeholder-focus-visible-outline)',
+							'var(--stand-component-date-picker-segment-shared-placeholder-focus-visible-outline)',
 					},
 				},
 			},
@@ -1987,24 +2054,28 @@ export const component = {
 	},
 	favicon: {
 		color: {
-			background: 'var(--component-favicon-color-background)',
-			backgroundInverse: 'var(--component-favicon-color-background-inverse)',
-			text: 'var(--component-favicon-color-text)',
-			textInverse: 'var(--component-favicon-color-text-inverse)',
+			background: 'var(--stand-component-favicon-color-background)',
+			backgroundInverse:
+				'var(--stand-component-favicon-color-background-inverse)',
+			text: 'var(--stand-component-favicon-color-text)',
+			textInverse: 'var(--stand-component-favicon-color-text-inverse)',
 		},
-		size: 'var(--component-favicon-size)',
+		size: 'var(--stand-component-favicon-size)',
 		typography: {
 			font: {
-				fontFamily: 'var(--component-favicon-typography-font-font-family)',
-				fontSize: 'var(--component-favicon-typography-font-font-size)',
-				fontStyle: 'var(--component-favicon-typography-font-font-style)',
-				fontWeight: 'var(--component-favicon-typography-font-font-weight)',
+				fontFamily:
+					'var(--stand-component-favicon-typography-font-font-family)',
+				fontSize: 'var(--stand-component-favicon-typography-font-font-size)',
+				fontStyle: 'var(--stand-component-favicon-typography-font-font-style)',
+				fontWeight:
+					'var(--stand-component-favicon-typography-font-font-weight)',
 				letterSpacing:
-					'var(--component-favicon-typography-font-letter-spacing)',
-				lineHeight: 'var(--component-favicon-typography-font-line-height)',
+					'var(--stand-component-favicon-typography-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-component-favicon-typography-font-line-height)',
 			},
-			fontWidth: 'var(--component-favicon-typography-font-width)',
-			letterSpacing: 'var(--component-favicon-typography-letter-spacing)',
+			fontWidth: 'var(--stand-component-favicon-typography-font-width)',
+			letterSpacing: 'var(--stand-component-favicon-typography-letter-spacing)',
 		},
 	},
 	form: {
@@ -2014,62 +2085,64 @@ export const component = {
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-form-input-md-label-typography-font-font-family)',
+								'var(--stand-component-form-input-md-label-typography-font-font-family)',
 							fontSize:
-								'var(--component-form-input-md-label-typography-font-font-size)',
+								'var(--stand-component-form-input-md-label-typography-font-font-size)',
 							fontStyle:
-								'var(--component-form-input-md-label-typography-font-font-style)',
+								'var(--stand-component-form-input-md-label-typography-font-font-style)',
 							fontWeight:
-								'var(--component-form-input-md-label-typography-font-font-weight)',
+								'var(--stand-component-form-input-md-label-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-form-input-md-label-typography-font-letter-spacing)',
+								'var(--stand-component-form-input-md-label-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-form-input-md-label-typography-font-line-height)',
+								'var(--stand-component-form-input-md-label-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-form-input-md-label-typography-font-width)',
+							'var(--stand-component-form-input-md-label-typography-font-width)',
 						letterSpacing:
-							'var(--component-form-input-md-label-typography-letter-spacing)',
+							'var(--stand-component-form-input-md-label-typography-letter-spacing)',
 					},
 				},
 			},
 			shared: {
 				container: {
-					gap: 'var(--component-form-input-shared-container-gap)',
-					maxWidth: 'var(--component-form-input-shared-container-max-width)',
-					width: 'var(--component-form-input-shared-container-width)',
+					gap: 'var(--stand-component-form-input-shared-container-gap)',
+					maxWidth:
+						'var(--stand-component-form-input-shared-container-max-width)',
+					width: 'var(--stand-component-form-input-shared-container-width)',
 				},
 				description: {
-					color: 'var(--component-form-input-shared-description-color)',
+					color: 'var(--stand-component-form-input-shared-description-color)',
 					disabled: {
 						color:
-							'var(--component-form-input-shared-description-disabled-color)',
+							'var(--stand-component-form-input-shared-description-disabled-color)',
 					},
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-form-input-shared-description-typography-font-font-family)',
+								'var(--stand-component-form-input-shared-description-typography-font-font-family)',
 							fontSize:
-								'var(--component-form-input-shared-description-typography-font-font-size)',
+								'var(--stand-component-form-input-shared-description-typography-font-font-size)',
 							fontStyle:
-								'var(--component-form-input-shared-description-typography-font-font-style)',
+								'var(--stand-component-form-input-shared-description-typography-font-font-style)',
 							fontWeight:
-								'var(--component-form-input-shared-description-typography-font-font-weight)',
+								'var(--stand-component-form-input-shared-description-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-form-input-shared-description-typography-font-letter-spacing)',
+								'var(--stand-component-form-input-shared-description-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-form-input-shared-description-typography-font-line-height)',
+								'var(--stand-component-form-input-shared-description-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-form-input-shared-description-typography-font-width)',
+							'var(--stand-component-form-input-shared-description-typography-font-width)',
 						letterSpacing:
-							'var(--component-form-input-shared-description-typography-letter-spacing)',
+							'var(--stand-component-form-input-shared-description-typography-letter-spacing)',
 					},
 				},
 				label: {
-					color: 'var(--component-form-input-shared-label-color)',
+					color: 'var(--stand-component-form-input-shared-label-color)',
 					disabled: {
-						color: 'var(--component-form-input-shared-label-disabled-color)',
+						color:
+							'var(--stand-component-form-input-shared-label-disabled-color)',
 					},
 				},
 			},
@@ -2078,22 +2151,22 @@ export const component = {
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-form-input-sm-label-typography-font-font-family)',
+								'var(--stand-component-form-input-sm-label-typography-font-font-family)',
 							fontSize:
-								'var(--component-form-input-sm-label-typography-font-font-size)',
+								'var(--stand-component-form-input-sm-label-typography-font-font-size)',
 							fontStyle:
-								'var(--component-form-input-sm-label-typography-font-font-style)',
+								'var(--stand-component-form-input-sm-label-typography-font-font-style)',
 							fontWeight:
-								'var(--component-form-input-sm-label-typography-font-font-weight)',
+								'var(--stand-component-form-input-sm-label-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-form-input-sm-label-typography-font-letter-spacing)',
+								'var(--stand-component-form-input-sm-label-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-form-input-sm-label-typography-font-line-height)',
+								'var(--stand-component-form-input-sm-label-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-form-input-sm-label-typography-font-width)',
+							'var(--stand-component-form-input-sm-label-typography-font-width)',
 						letterSpacing:
-							'var(--component-form-input-sm-label-typography-letter-spacing)',
+							'var(--stand-component-form-input-sm-label-typography-letter-spacing)',
 					},
 				},
 			},
@@ -2101,376 +2174,386 @@ export const component = {
 	},
 	grid: {
 		lg: {
-			columns: 'var(--component-grid-lg-columns)',
-			gap: 'var(--component-grid-lg-gap)',
-			padding: 'var(--component-grid-lg-padding)',
+			columns: 'var(--stand-component-grid-lg-columns)',
+			gap: 'var(--stand-component-grid-lg-gap)',
+			padding: 'var(--stand-component-grid-lg-padding)',
 		},
 		md: {
-			columns: 'var(--component-grid-md-columns)',
-			gap: 'var(--component-grid-md-gap)',
-			padding: 'var(--component-grid-md-padding)',
+			columns: 'var(--stand-component-grid-md-columns)',
+			gap: 'var(--stand-component-grid-md-gap)',
+			padding: 'var(--stand-component-grid-md-padding)',
 		},
 		shared: {
-			width: 'var(--component-grid-shared-width)',
+			width: 'var(--stand-component-grid-shared-width)',
 		},
 		sm: {
-			columns: 'var(--component-grid-sm-columns)',
-			gap: 'var(--component-grid-sm-gap)',
-			padding: 'var(--component-grid-sm-padding)',
+			columns: 'var(--stand-component-grid-sm-columns)',
+			gap: 'var(--stand-component-grid-sm-gap)',
+			padding: 'var(--stand-component-grid-sm-padding)',
 		},
 	},
 	htmlPreviewLoader: {
-		gap: 'var(--component-html-preview-loader-gap)',
+		gap: 'var(--stand-component-html-preview-loader-gap)',
 		loadingIcon: {
-			color: 'var(--component-html-preview-loader-loading-icon-color)',
-			size: 'var(--component-html-preview-loader-loading-icon-size)',
+			color: 'var(--stand-component-html-preview-loader-loading-icon-color)',
+			size: 'var(--stand-component-html-preview-loader-loading-icon-size)',
 		},
-		paddingBottom: 'var(--component-html-preview-loader-padding-bottom)',
-		paddingLeft: 'var(--component-html-preview-loader-padding-left)',
-		paddingRight: 'var(--component-html-preview-loader-padding-right)',
-		paddingTop: 'var(--component-html-preview-loader-padding-top)',
+		paddingBottom: 'var(--stand-component-html-preview-loader-padding-bottom)',
+		paddingLeft: 'var(--stand-component-html-preview-loader-padding-left)',
+		paddingRight: 'var(--stand-component-html-preview-loader-padding-right)',
+		paddingTop: 'var(--stand-component-html-preview-loader-padding-top)',
 		shared: {
 			color: {
 				background:
-					'var(--component-html-preview-loader-shared-color-background)',
-				text: 'var(--component-html-preview-loader-shared-color-text)',
+					'var(--stand-component-html-preview-loader-shared-color-background)',
+				text: 'var(--stand-component-html-preview-loader-shared-color-text)',
 			},
 		},
 	},
 	icon: {
 		lg: {
-			size: 'var(--component-icon-lg-size)',
+			size: 'var(--stand-component-icon-lg-size)',
 		},
 		md: {
-			size: 'var(--component-icon-md-size)',
+			size: 'var(--stand-component-icon-md-size)',
 		},
 		sm: {
-			size: 'var(--component-icon-sm-size)',
+			size: 'var(--stand-component-icon-sm-size)',
 		},
 		xs: {
-			size: 'var(--component-icon-xs-size)',
+			size: 'var(--stand-component-icon-xs-size)',
 		},
 	},
 	inlineMessage: {
 		error: {
-			color: 'var(--component-inline-message-error-color)',
+			color: 'var(--stand-component-inline-message-error-color)',
 		},
 		information: {
-			color: 'var(--component-inline-message-information-color)',
+			color: 'var(--stand-component-inline-message-information-color)',
 		},
 		shared: {
-			gap: 'var(--component-inline-message-shared-gap)',
+			gap: 'var(--stand-component-inline-message-shared-gap)',
 			icon: {
-				size: 'var(--component-inline-message-shared-icon-size)',
+				size: 'var(--stand-component-inline-message-shared-icon-size)',
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-inline-message-shared-typography-font-font-family)',
+						'var(--stand-component-inline-message-shared-typography-font-font-family)',
 					fontSize:
-						'var(--component-inline-message-shared-typography-font-font-size)',
+						'var(--stand-component-inline-message-shared-typography-font-font-size)',
 					fontStyle:
-						'var(--component-inline-message-shared-typography-font-font-style)',
+						'var(--stand-component-inline-message-shared-typography-font-font-style)',
 					fontWeight:
-						'var(--component-inline-message-shared-typography-font-font-weight)',
+						'var(--stand-component-inline-message-shared-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-inline-message-shared-typography-font-letter-spacing)',
+						'var(--stand-component-inline-message-shared-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-inline-message-shared-typography-font-line-height)',
+						'var(--stand-component-inline-message-shared-typography-font-line-height)',
 				},
 				fontWidth:
-					'var(--component-inline-message-shared-typography-font-width)',
+					'var(--stand-component-inline-message-shared-typography-font-width)',
 				letterSpacing:
-					'var(--component-inline-message-shared-typography-letter-spacing)',
+					'var(--stand-component-inline-message-shared-typography-letter-spacing)',
 			},
 		},
 		success: {
-			color: 'var(--component-inline-message-success-color)',
+			color: 'var(--stand-component-inline-message-success-color)',
 		},
 	},
 	intendedAudienceSignifier: {
-		alignItems: 'var(--component-intended-audience-signifier-align-items)',
-		borderColor: 'var(--component-intended-audience-signifier-border-color)',
-		borderRadius: 'var(--component-intended-audience-signifier-border-radius)',
-		borderStyle: 'var(--component-intended-audience-signifier-border-style)',
-		borderWidth: 'var(--component-intended-audience-signifier-border-width)',
-		boxSizing: 'var(--component-intended-audience-signifier-box-sizing)',
+		alignItems:
+			'var(--stand-component-intended-audience-signifier-align-items)',
+		borderColor:
+			'var(--stand-component-intended-audience-signifier-border-color)',
+		borderRadius:
+			'var(--stand-component-intended-audience-signifier-border-radius)',
+		borderStyle:
+			'var(--stand-component-intended-audience-signifier-border-style)',
+		borderWidth:
+			'var(--stand-component-intended-audience-signifier-border-width)',
+		boxSizing: 'var(--stand-component-intended-audience-signifier-box-sizing)',
 		chevron: {
-			fill: 'var(--component-intended-audience-signifier-chevron-fill)',
-			size: 'var(--component-intended-audience-signifier-chevron-size)',
+			fill: 'var(--stand-component-intended-audience-signifier-chevron-fill)',
+			size: 'var(--stand-component-intended-audience-signifier-chevron-size)',
 		},
-		color: 'var(--component-intended-audience-signifier-color)',
-		display: 'var(--component-intended-audience-signifier-display)',
+		color: 'var(--stand-component-intended-audience-signifier-color)',
+		display: 'var(--stand-component-intended-audience-signifier-display)',
 		flexDirection:
-			'var(--component-intended-audience-signifier-flex-direction)',
-		gap: 'var(--component-intended-audience-signifier-gap)',
+			'var(--stand-component-intended-audience-signifier-flex-direction)',
+		gap: 'var(--stand-component-intended-audience-signifier-gap)',
 		justifyContent:
-			'var(--component-intended-audience-signifier-justify-content)',
-		paddingX: 'var(--component-intended-audience-signifier-padding-x)',
-		paddingY: 'var(--component-intended-audience-signifier-padding-y)',
+			'var(--stand-component-intended-audience-signifier-justify-content)',
+		paddingX: 'var(--stand-component-intended-audience-signifier-padding-x)',
+		paddingY: 'var(--stand-component-intended-audience-signifier-padding-y)',
 		svg: {
-			height: 'var(--component-intended-audience-signifier-svg-height)',
-			width: 'var(--component-intended-audience-signifier-svg-width)',
+			height: 'var(--stand-component-intended-audience-signifier-svg-height)',
+			width: 'var(--stand-component-intended-audience-signifier-svg-width)',
 		},
 		typography: {
 			lineHeight:
-				'var(--component-intended-audience-signifier-typography-line-height)',
+				'var(--stand-component-intended-audience-signifier-typography-line-height)',
 		},
-		width: 'var(--component-intended-audience-signifier-width)',
+		width: 'var(--stand-component-intended-audience-signifier-width)',
 	},
 	layout: {
 		layout: {
 			shared: {
-				minHeight: 'var(--component-layout-layout-shared-min-height)',
-				width: 'var(--component-layout-layout-shared-width)',
+				minHeight: 'var(--stand-component-layout-layout-shared-min-height)',
+				width: 'var(--stand-component-layout-layout-shared-width)',
 			},
 		},
 		main: {
 			lg: {
 				padding: {
-					bottom: 'var(--component-layout-main-lg-padding-bottom)',
-					top: 'var(--component-layout-main-lg-padding-top)',
+					bottom: 'var(--stand-component-layout-main-lg-padding-bottom)',
+					top: 'var(--stand-component-layout-main-lg-padding-top)',
 				},
 			},
-			maxWidth: 'var(--component-layout-main-max-width)',
+			maxWidth: 'var(--stand-component-layout-main-max-width)',
 			md: {
 				padding: {
-					bottom: 'var(--component-layout-main-md-padding-bottom)',
-					top: 'var(--component-layout-main-md-padding-top)',
+					bottom: 'var(--stand-component-layout-main-md-padding-bottom)',
+					top: 'var(--stand-component-layout-main-md-padding-top)',
 				},
 			},
 			sm: {
 				padding: {
-					bottom: 'var(--component-layout-main-sm-padding-bottom)',
-					top: 'var(--component-layout-main-sm-padding-top)',
+					bottom: 'var(--stand-component-layout-main-sm-padding-bottom)',
+					top: 'var(--stand-component-layout-main-sm-padding-top)',
 				},
 			},
 		},
 		sidebar: {
 			lg: {
-				width: 'var(--component-layout-sidebar-lg-width)',
+				width: 'var(--stand-component-layout-sidebar-lg-width)',
 			},
 			md: {
-				width: 'var(--component-layout-sidebar-md-width)',
+				width: 'var(--stand-component-layout-sidebar-md-width)',
 			},
 		},
 	},
 	link: {
 		shared: {
 			disabled: {
-				color: 'var(--component-link-shared-disabled-color)',
+				color: 'var(--stand-component-link-shared-disabled-color)',
 			},
 			enabled: {
-				color: 'var(--component-link-shared-enabled-color)',
+				color: 'var(--stand-component-link-shared-enabled-color)',
 			},
 			focus: {
-				outline: 'var(--component-link-shared-focus-outline)',
+				outline: 'var(--stand-component-link-shared-focus-outline)',
 			},
 			hover: {
-				color: 'var(--component-link-shared-hover-color)',
+				color: 'var(--stand-component-link-shared-hover-color)',
 			},
 			pressed: {
-				color: 'var(--component-link-shared-pressed-color)',
+				color: 'var(--stand-component-link-shared-pressed-color)',
 			},
 		},
 	},
 	menu: {
 		menu: {
 			shared: {
-				backgroundColor: 'var(--component-menu-menu-shared-background-color)',
-				border: 'var(--component-menu-menu-shared-border)',
+				backgroundColor:
+					'var(--stand-component-menu-menu-shared-background-color)',
+				border: 'var(--stand-component-menu-menu-shared-border)',
 			},
 		},
 		menuItem: {
 			md: {
 				icon: {
-					lineHeight: 'var(--component-menu-menu-item-md-icon-line-height)',
-					size: 'var(--component-menu-menu-item-md-icon-size)',
+					lineHeight:
+						'var(--stand-component-menu-menu-item-md-icon-line-height)',
+					size: 'var(--stand-component-menu-menu-item-md-icon-size)',
 				},
 			},
 			shared: {
 				aside: {
-					color: 'var(--component-menu-menu-item-shared-aside-color)',
+					color: 'var(--stand-component-menu-menu-item-shared-aside-color)',
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-menu-menu-item-shared-aside-typography-font-font-family)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-font-family)',
 							fontSize:
-								'var(--component-menu-menu-item-shared-aside-typography-font-font-size)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-font-size)',
 							fontStyle:
-								'var(--component-menu-menu-item-shared-aside-typography-font-font-style)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-font-style)',
 							fontWeight:
-								'var(--component-menu-menu-item-shared-aside-typography-font-font-weight)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-menu-menu-item-shared-aside-typography-font-letter-spacing)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-menu-menu-item-shared-aside-typography-font-line-height)',
+								'var(--stand-component-menu-menu-item-shared-aside-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-menu-menu-item-shared-aside-typography-font-width)',
+							'var(--stand-component-menu-menu-item-shared-aside-typography-font-width)',
 						letterSpacing:
-							'var(--component-menu-menu-item-shared-aside-typography-letter-spacing)',
+							'var(--stand-component-menu-menu-item-shared-aside-typography-letter-spacing)',
 					},
 				},
 				backgroundColor:
-					'var(--component-menu-menu-item-shared-background-color)',
-				borderBottom: 'var(--component-menu-menu-item-shared-border-bottom)',
+					'var(--stand-component-menu-menu-item-shared-background-color)',
+				borderBottom:
+					'var(--stand-component-menu-menu-item-shared-border-bottom)',
 				description: {
-					color: 'var(--component-menu-menu-item-shared-description-color)',
+					color:
+						'var(--stand-component-menu-menu-item-shared-description-color)',
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-menu-menu-item-shared-description-typography-font-font-family)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-font-family)',
 							fontSize:
-								'var(--component-menu-menu-item-shared-description-typography-font-font-size)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-font-size)',
 							fontStyle:
-								'var(--component-menu-menu-item-shared-description-typography-font-font-style)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-font-style)',
 							fontWeight:
-								'var(--component-menu-menu-item-shared-description-typography-font-font-weight)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-menu-menu-item-shared-description-typography-font-letter-spacing)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-menu-menu-item-shared-description-typography-font-line-height)',
+								'var(--stand-component-menu-menu-item-shared-description-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-menu-menu-item-shared-description-typography-font-width)',
+							'var(--stand-component-menu-menu-item-shared-description-typography-font-width)',
 						letterSpacing:
-							'var(--component-menu-menu-item-shared-description-typography-letter-spacing)',
+							'var(--stand-component-menu-menu-item-shared-description-typography-letter-spacing)',
 					},
 				},
 				focusVisible: {
 					outline:
-						'var(--component-menu-menu-item-shared-focus-visible-outline)',
+						'var(--stand-component-menu-menu-item-shared-focus-visible-outline)',
 					outlineOffset:
-						'var(--component-menu-menu-item-shared-focus-visible-outline-offset)',
+						'var(--stand-component-menu-menu-item-shared-focus-visible-outline-offset)',
 				},
-				gap: 'var(--component-menu-menu-item-shared-gap)',
+				gap: 'var(--stand-component-menu-menu-item-shared-gap)',
 				gridTemplateColumns:
-					'var(--component-menu-menu-item-shared-grid-template-columns)',
+					'var(--stand-component-menu-menu-item-shared-grid-template-columns)',
 				hover: {
 					backgroundColor:
-						'var(--component-menu-menu-item-shared-hover-background-color)',
+						'var(--stand-component-menu-menu-item-shared-hover-background-color)',
 				},
 				icon: {
-					color: 'var(--component-menu-menu-item-shared-icon-color)',
+					color: 'var(--stand-component-menu-menu-item-shared-icon-color)',
 				},
 				label: {
-					color: 'var(--component-menu-menu-item-shared-label-color)',
+					color: 'var(--stand-component-menu-menu-item-shared-label-color)',
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-menu-menu-item-shared-label-typography-font-font-family)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-font-family)',
 							fontSize:
-								'var(--component-menu-menu-item-shared-label-typography-font-font-size)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-font-size)',
 							fontStyle:
-								'var(--component-menu-menu-item-shared-label-typography-font-font-style)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-font-style)',
 							fontWeight:
-								'var(--component-menu-menu-item-shared-label-typography-font-font-weight)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-menu-menu-item-shared-label-typography-font-letter-spacing)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-menu-menu-item-shared-label-typography-font-line-height)',
+								'var(--stand-component-menu-menu-item-shared-label-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-menu-menu-item-shared-label-typography-font-width)',
+							'var(--stand-component-menu-menu-item-shared-label-typography-font-width)',
 						letterSpacing:
-							'var(--component-menu-menu-item-shared-label-typography-letter-spacing)',
+							'var(--stand-component-menu-menu-item-shared-label-typography-letter-spacing)',
 					},
 				},
 				lastChild: {
 					borderBottom:
-						'var(--component-menu-menu-item-shared-last-child-border-bottom)',
+						'var(--stand-component-menu-menu-item-shared-last-child-border-bottom)',
 				},
 				padding: {
-					bottom: 'var(--component-menu-menu-item-shared-padding-bottom)',
-					left: 'var(--component-menu-menu-item-shared-padding-left)',
-					right: 'var(--component-menu-menu-item-shared-padding-right)',
-					top: 'var(--component-menu-menu-item-shared-padding-top)',
+					bottom: 'var(--stand-component-menu-menu-item-shared-padding-bottom)',
+					left: 'var(--stand-component-menu-menu-item-shared-padding-left)',
+					right: 'var(--stand-component-menu-menu-item-shared-padding-right)',
+					top: 'var(--stand-component-menu-menu-item-shared-padding-top)',
 				},
 				pressed: {
 					backgroundColor:
-						'var(--component-menu-menu-item-shared-pressed-background-color)',
+						'var(--stand-component-menu-menu-item-shared-pressed-background-color)',
 				},
 			},
 			sm: {
 				icon: {
-					lineHeight: 'var(--component-menu-menu-item-sm-icon-line-height)',
-					size: 'var(--component-menu-menu-item-sm-icon-size)',
+					lineHeight:
+						'var(--stand-component-menu-menu-item-sm-icon-line-height)',
+					size: 'var(--stand-component-menu-menu-item-sm-icon-size)',
 				},
 			},
 		},
 		menuPopover: {
 			md: {
-				maxWidth: 'var(--component-menu-menu-popover-md-max-width)',
-				width: 'var(--component-menu-menu-popover-md-width)',
+				maxWidth: 'var(--stand-component-menu-menu-popover-md-max-width)',
+				width: 'var(--stand-component-menu-menu-popover-md-width)',
 			},
 			shared: {
-				shadow: 'var(--component-menu-menu-popover-shared-shadow)',
+				shadow: 'var(--stand-component-menu-menu-popover-shared-shadow)',
 			},
 			sm: {
-				maxWidth: 'var(--component-menu-menu-popover-sm-max-width)',
-				width: 'var(--component-menu-menu-popover-sm-width)',
+				maxWidth: 'var(--stand-component-menu-menu-popover-sm-max-width)',
+				width: 'var(--stand-component-menu-menu-popover-sm-width)',
 			},
 		},
 		menuSection: {
 			header: {
 				md: {
-					height: 'var(--component-menu-menu-section-header-md-height)',
+					height: 'var(--stand-component-menu-menu-section-header-md-height)',
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-menu-menu-section-header-md-typography-font-font-family)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-font-family)',
 							fontSize:
-								'var(--component-menu-menu-section-header-md-typography-font-font-size)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-font-size)',
 							fontStyle:
-								'var(--component-menu-menu-section-header-md-typography-font-font-style)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-font-style)',
 							fontWeight:
-								'var(--component-menu-menu-section-header-md-typography-font-font-weight)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-menu-menu-section-header-md-typography-font-letter-spacing)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-menu-menu-section-header-md-typography-font-line-height)',
+								'var(--stand-component-menu-menu-section-header-md-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-menu-menu-section-header-md-typography-font-width)',
+							'var(--stand-component-menu-menu-section-header-md-typography-font-width)',
 						letterSpacing:
-							'var(--component-menu-menu-section-header-md-typography-letter-spacing)',
+							'var(--stand-component-menu-menu-section-header-md-typography-letter-spacing)',
 					},
 				},
 				shared: {
 					backgroundColor:
-						'var(--component-menu-menu-section-header-shared-background-color)',
-					color: 'var(--component-menu-menu-section-header-shared-color)',
+						'var(--stand-component-menu-menu-section-header-shared-background-color)',
+					color: 'var(--stand-component-menu-menu-section-header-shared-color)',
 					padding: {
 						bottom:
-							'var(--component-menu-menu-section-header-shared-padding-bottom)',
-						left: 'var(--component-menu-menu-section-header-shared-padding-left)',
+							'var(--stand-component-menu-menu-section-header-shared-padding-bottom)',
+						left: 'var(--stand-component-menu-menu-section-header-shared-padding-left)',
 						right:
-							'var(--component-menu-menu-section-header-shared-padding-right)',
-						top: 'var(--component-menu-menu-section-header-shared-padding-top)',
+							'var(--stand-component-menu-menu-section-header-shared-padding-right)',
+						top: 'var(--stand-component-menu-menu-section-header-shared-padding-top)',
 					},
 				},
 				sm: {
-					height: 'var(--component-menu-menu-section-header-sm-height)',
+					height: 'var(--stand-component-menu-menu-section-header-sm-height)',
 					typography: {
 						font: {
 							fontFamily:
-								'var(--component-menu-menu-section-header-sm-typography-font-font-family)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-font-family)',
 							fontSize:
-								'var(--component-menu-menu-section-header-sm-typography-font-font-size)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-font-size)',
 							fontStyle:
-								'var(--component-menu-menu-section-header-sm-typography-font-font-style)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-font-style)',
 							fontWeight:
-								'var(--component-menu-menu-section-header-sm-typography-font-font-weight)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-font-weight)',
 							letterSpacing:
-								'var(--component-menu-menu-section-header-sm-typography-font-letter-spacing)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-letter-spacing)',
 							lineHeight:
-								'var(--component-menu-menu-section-header-sm-typography-font-line-height)',
+								'var(--stand-component-menu-menu-section-header-sm-typography-font-line-height)',
 						},
 						fontWidth:
-							'var(--component-menu-menu-section-header-sm-typography-font-width)',
+							'var(--stand-component-menu-menu-section-header-sm-typography-font-width)',
 						letterSpacing:
-							'var(--component-menu-menu-section-header-sm-typography-letter-spacing)',
+							'var(--stand-component-menu-menu-section-header-sm-typography-letter-spacing)',
 					},
 				},
 			},
@@ -2478,643 +2561,687 @@ export const component = {
 		menuSeparator: {
 			shared: {
 				backgroundColor:
-					'var(--component-menu-menu-separator-shared-background-color)',
-				height: 'var(--component-menu-menu-separator-shared-height)',
-				width: 'var(--component-menu-menu-separator-shared-width)',
+					'var(--stand-component-menu-menu-separator-shared-background-color)',
+				height: 'var(--stand-component-menu-menu-separator-shared-height)',
+				width: 'var(--stand-component-menu-menu-separator-shared-width)',
 			},
 		},
 	},
 	modal: {
 		dialog: {
 			children: {
-				marginBottom: 'var(--component-modal-dialog-children-margin-bottom)',
+				marginBottom:
+					'var(--stand-component-modal-dialog-children-margin-bottom)',
 			},
 			ctas: {
-				gap: 'var(--component-modal-dialog-ctas-gap)',
+				gap: 'var(--stand-component-modal-dialog-ctas-gap)',
 			},
 			dismiss: {
-				border: 'var(--component-modal-dialog-dismiss-border)',
-				height: 'var(--component-modal-dialog-dismiss-height)',
+				border: 'var(--stand-component-modal-dialog-dismiss-border)',
+				height: 'var(--stand-component-modal-dialog-dismiss-height)',
 				hovered: {
 					background:
-						'var(--component-modal-dialog-dismiss-hovered-background)',
-					border: 'var(--component-modal-dialog-dismiss-hovered-border)',
+						'var(--stand-component-modal-dialog-dismiss-hovered-background)',
+					border: 'var(--stand-component-modal-dialog-dismiss-hovered-border)',
 				},
-				marginBottom: 'var(--component-modal-dialog-dismiss-margin-bottom)',
-				marginLeft: 'var(--component-modal-dialog-dismiss-margin-left)',
-				width: 'var(--component-modal-dialog-dismiss-width)',
+				marginBottom:
+					'var(--stand-component-modal-dialog-dismiss-margin-bottom)',
+				marginLeft: 'var(--stand-component-modal-dialog-dismiss-margin-left)',
+				width: 'var(--stand-component-modal-dialog-dismiss-width)',
 			},
 			title: {
-				marginBottom: 'var(--component-modal-dialog-title-margin-bottom)',
+				marginBottom: 'var(--stand-component-modal-dialog-title-margin-bottom)',
 			},
 		},
 		modal: {
-			backgroundColor: 'var(--component-modal-modal-background-color)',
-			borderRadius: 'var(--component-modal-modal-border-radius)',
-			boxShadow: 'var(--component-modal-modal-box-shadow)',
-			maxHeight: 'var(--component-modal-modal-max-height)',
-			maxWidth: 'var(--component-modal-modal-max-width)',
+			backgroundColor: 'var(--stand-component-modal-modal-background-color)',
+			borderRadius: 'var(--stand-component-modal-modal-border-radius)',
+			boxShadow: 'var(--stand-component-modal-modal-box-shadow)',
+			maxHeight: 'var(--stand-component-modal-modal-max-height)',
+			maxWidth: 'var(--stand-component-modal-modal-max-width)',
 			padding: {
-				bottom: 'var(--component-modal-modal-padding-bottom)',
-				left: 'var(--component-modal-modal-padding-left)',
-				right: 'var(--component-modal-modal-padding-right)',
-				top: 'var(--component-modal-modal-padding-top)',
+				bottom: 'var(--stand-component-modal-modal-padding-bottom)',
+				left: 'var(--stand-component-modal-modal-padding-left)',
+				right: 'var(--stand-component-modal-modal-padding-right)',
+				top: 'var(--stand-component-modal-modal-padding-top)',
 			},
-			width: 'var(--component-modal-modal-width)',
+			width: 'var(--stand-component-modal-modal-width)',
 		},
 		overlay: {
-			backgroundColor: 'var(--component-modal-overlay-background-color)',
-			height: 'var(--component-modal-overlay-height)',
-			width: 'var(--component-modal-overlay-width)',
+			backgroundColor: 'var(--stand-component-modal-overlay-background-color)',
+			height: 'var(--stand-component-modal-overlay-height)',
+			width: 'var(--stand-component-modal-overlay-width)',
 		},
 	},
 	numberInput: {
 		md: {
-			buttonWidth: 'var(--component-number-input-md-button-width)',
-			dividerHeight: 'var(--component-number-input-md-divider-height)',
-			height: 'var(--component-number-input-md-height)',
+			buttonWidth: 'var(--stand-component-number-input-md-button-width)',
+			dividerHeight: 'var(--stand-component-number-input-md-divider-height)',
+			height: 'var(--stand-component-number-input-md-height)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-number-input-md-typography-font-font-family)',
+						'var(--stand-component-number-input-md-typography-font-font-family)',
 					fontSize:
-						'var(--component-number-input-md-typography-font-font-size)',
+						'var(--stand-component-number-input-md-typography-font-font-size)',
 					fontStyle:
-						'var(--component-number-input-md-typography-font-font-style)',
+						'var(--stand-component-number-input-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-number-input-md-typography-font-font-weight)',
+						'var(--stand-component-number-input-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-number-input-md-typography-font-letter-spacing)',
+						'var(--stand-component-number-input-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-number-input-md-typography-font-line-height)',
+						'var(--stand-component-number-input-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-number-input-md-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-number-input-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-number-input-md-typography-letter-spacing)',
+					'var(--stand-component-number-input-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			backgroundColor: 'var(--component-number-input-shared-background-color)',
-			border: 'var(--component-number-input-shared-border)',
-			borderRadius: 'var(--component-number-input-shared-border-radius)',
+			backgroundColor:
+				'var(--stand-component-number-input-shared-background-color)',
+			border: 'var(--stand-component-number-input-shared-border)',
+			borderRadius: 'var(--stand-component-number-input-shared-border-radius)',
 			button: {
-				color: 'var(--component-number-input-shared-button-color)',
+				color: 'var(--stand-component-number-input-shared-button-color)',
 				hovered: {
 					backgroundColor:
-						'var(--component-number-input-shared-button-hovered-background-color)',
+						'var(--stand-component-number-input-shared-button-hovered-background-color)',
 				},
 				pressed: {
 					backgroundColor:
-						'var(--component-number-input-shared-button-pressed-background-color)',
+						'var(--stand-component-number-input-shared-button-pressed-background-color)',
 				},
 			},
-			color: 'var(--component-number-input-shared-color)',
+			color: 'var(--stand-component-number-input-shared-color)',
 			disabled: {
-				border: 'var(--component-number-input-shared-disabled-border)',
-				color: 'var(--component-number-input-shared-disabled-color)',
+				border: 'var(--stand-component-number-input-shared-disabled-border)',
+				color: 'var(--stand-component-number-input-shared-disabled-color)',
 				dividerColor:
-					'var(--component-number-input-shared-disabled-divider-color)',
+					'var(--stand-component-number-input-shared-disabled-divider-color)',
 			},
 			divider: {
-				color: 'var(--component-number-input-shared-divider-color)',
-				width: 'var(--component-number-input-shared-divider-width)',
+				color: 'var(--stand-component-number-input-shared-divider-color)',
+				width: 'var(--stand-component-number-input-shared-divider-width)',
 			},
 			error: {
-				border: 'var(--component-number-input-shared-error-border)',
+				border: 'var(--stand-component-number-input-shared-error-border)',
 			},
 			focused: {
-				offset: 'var(--component-number-input-shared-focused-offset)',
-				outline: 'var(--component-number-input-shared-focused-outline)',
+				offset: 'var(--stand-component-number-input-shared-focused-offset)',
+				outline: 'var(--stand-component-number-input-shared-focused-outline)',
 			},
-			marginTop: 'var(--component-number-input-shared-margin-top)',
-			maxWidth: 'var(--component-number-input-shared-max-width)',
-			paddingInline: 'var(--component-number-input-shared-padding-inline)',
+			marginTop: 'var(--stand-component-number-input-shared-margin-top)',
+			maxWidth: 'var(--stand-component-number-input-shared-max-width)',
+			paddingInline:
+				'var(--stand-component-number-input-shared-padding-inline)',
 			placeholderColor:
-				'var(--component-number-input-shared-placeholder-color)',
+				'var(--stand-component-number-input-shared-placeholder-color)',
 		},
 		sm: {
-			buttonWidth: 'var(--component-number-input-sm-button-width)',
-			dividerHeight: 'var(--component-number-input-sm-divider-height)',
-			height: 'var(--component-number-input-sm-height)',
+			buttonWidth: 'var(--stand-component-number-input-sm-button-width)',
+			dividerHeight: 'var(--stand-component-number-input-sm-divider-height)',
+			height: 'var(--stand-component-number-input-sm-height)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-number-input-sm-typography-font-font-family)',
+						'var(--stand-component-number-input-sm-typography-font-font-family)',
 					fontSize:
-						'var(--component-number-input-sm-typography-font-font-size)',
+						'var(--stand-component-number-input-sm-typography-font-font-size)',
 					fontStyle:
-						'var(--component-number-input-sm-typography-font-font-style)',
+						'var(--stand-component-number-input-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-number-input-sm-typography-font-font-weight)',
+						'var(--stand-component-number-input-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-number-input-sm-typography-font-letter-spacing)',
+						'var(--stand-component-number-input-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-number-input-sm-typography-font-line-height)',
+						'var(--stand-component-number-input-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-number-input-sm-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-number-input-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-number-input-sm-typography-letter-spacing)',
+					'var(--stand-component-number-input-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	pagination: {
 		ellipsis: {
-			color: 'var(--component-pagination-ellipsis-color)',
-			minWidth: 'var(--component-pagination-ellipsis-min-width)',
+			color: 'var(--stand-component-pagination-ellipsis-color)',
+			minWidth: 'var(--stand-component-pagination-ellipsis-min-width)',
 		},
 		item: {
 			active: {
 				backgroundColor:
-					'var(--component-pagination-item-active-background-color)',
+					'var(--stand-component-pagination-item-active-background-color)',
 			},
-			backgroundColor: 'var(--component-pagination-item-background-color)',
-			borderColor: 'var(--component-pagination-item-border-color)',
-			borderRadius: 'var(--component-pagination-item-border-radius)',
-			borderStyle: 'var(--component-pagination-item-border-style)',
-			borderWidth: 'var(--component-pagination-item-border-width)',
-			color: 'var(--component-pagination-item-color)',
+			backgroundColor:
+				'var(--stand-component-pagination-item-background-color)',
+			borderColor: 'var(--stand-component-pagination-item-border-color)',
+			borderRadius: 'var(--stand-component-pagination-item-border-radius)',
+			borderStyle: 'var(--stand-component-pagination-item-border-style)',
+			borderWidth: 'var(--stand-component-pagination-item-border-width)',
+			color: 'var(--stand-component-pagination-item-color)',
 			current: {
 				backgroundColor:
-					'var(--component-pagination-item-current-background-color)',
-				borderColor: 'var(--component-pagination-item-current-border-color)',
-				color: 'var(--component-pagination-item-current-color)',
+					'var(--stand-component-pagination-item-current-background-color)',
+				borderColor:
+					'var(--stand-component-pagination-item-current-border-color)',
+				color: 'var(--stand-component-pagination-item-current-color)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-pagination-item-current-typography-font-font-family)',
+							'var(--stand-component-pagination-item-current-typography-font-font-family)',
 						fontSize:
-							'var(--component-pagination-item-current-typography-font-font-size)',
+							'var(--stand-component-pagination-item-current-typography-font-font-size)',
 						fontStyle:
-							'var(--component-pagination-item-current-typography-font-font-style)',
+							'var(--stand-component-pagination-item-current-typography-font-font-style)',
 						fontWeight:
-							'var(--component-pagination-item-current-typography-font-font-weight)',
+							'var(--stand-component-pagination-item-current-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-pagination-item-current-typography-font-letter-spacing)',
+							'var(--stand-component-pagination-item-current-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-pagination-item-current-typography-font-line-height)',
+							'var(--stand-component-pagination-item-current-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-pagination-item-current-typography-font-width)',
+						'var(--stand-component-pagination-item-current-typography-font-width)',
 					letterSpacing:
-						'var(--component-pagination-item-current-typography-letter-spacing)',
+						'var(--stand-component-pagination-item-current-typography-letter-spacing)',
 				},
 			},
-			cursor: 'var(--component-pagination-item-cursor)',
+			cursor: 'var(--stand-component-pagination-item-cursor)',
 			disabled: {
 				backgroundColor:
-					'var(--component-pagination-item-disabled-background-color)',
-				borderColor: 'var(--component-pagination-item-disabled-border-color)',
-				color: 'var(--component-pagination-item-disabled-color)',
-				cursor: 'var(--component-pagination-item-disabled-cursor)',
+					'var(--stand-component-pagination-item-disabled-background-color)',
+				borderColor:
+					'var(--stand-component-pagination-item-disabled-border-color)',
+				color: 'var(--stand-component-pagination-item-disabled-color)',
+				cursor: 'var(--stand-component-pagination-item-disabled-cursor)',
 			},
 			focusVisible: {
 				outlineColor:
-					'var(--component-pagination-item-focus-visible-outline-color)',
+					'var(--stand-component-pagination-item-focus-visible-outline-color)',
 				outlineOffset:
-					'var(--component-pagination-item-focus-visible-outline-offset)',
+					'var(--stand-component-pagination-item-focus-visible-outline-offset)',
 				outlineWidth:
-					'var(--component-pagination-item-focus-visible-outline-width)',
+					'var(--stand-component-pagination-item-focus-visible-outline-width)',
 			},
-			height: 'var(--component-pagination-item-height)',
+			height: 'var(--stand-component-pagination-item-height)',
 			hover: {
 				backgroundColor:
-					'var(--component-pagination-item-hover-background-color)',
-				borderColor: 'var(--component-pagination-item-hover-border-color)',
+					'var(--stand-component-pagination-item-hover-background-color)',
+				borderColor:
+					'var(--stand-component-pagination-item-hover-border-color)',
 			},
-			minWidth: 'var(--component-pagination-item-min-width)',
-			paddingX: 'var(--component-pagination-item-padding-x)',
-			paddingY: 'var(--component-pagination-item-padding-y)',
+			minWidth: 'var(--stand-component-pagination-item-min-width)',
+			paddingX: 'var(--stand-component-pagination-item-padding-x)',
+			paddingY: 'var(--stand-component-pagination-item-padding-y)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-pagination-item-typography-font-font-family)',
+						'var(--stand-component-pagination-item-typography-font-font-family)',
 					fontSize:
-						'var(--component-pagination-item-typography-font-font-size)',
+						'var(--stand-component-pagination-item-typography-font-font-size)',
 					fontStyle:
-						'var(--component-pagination-item-typography-font-font-style)',
+						'var(--stand-component-pagination-item-typography-font-font-style)',
 					fontWeight:
-						'var(--component-pagination-item-typography-font-font-weight)',
+						'var(--stand-component-pagination-item-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-pagination-item-typography-font-letter-spacing)',
+						'var(--stand-component-pagination-item-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-pagination-item-typography-font-line-height)',
+						'var(--stand-component-pagination-item-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-pagination-item-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-pagination-item-typography-font-width)',
 				letterSpacing:
-					'var(--component-pagination-item-typography-letter-spacing)',
+					'var(--stand-component-pagination-item-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			alignItems: 'var(--component-pagination-shared-align-items)',
-			display: 'var(--component-pagination-shared-display)',
-			gap: 'var(--component-pagination-shared-gap)',
-			margin: 'var(--component-pagination-shared-margin)',
-			padding: 'var(--component-pagination-shared-padding)',
+			alignItems: 'var(--stand-component-pagination-shared-align-items)',
+			display: 'var(--stand-component-pagination-shared-display)',
+			gap: 'var(--stand-component-pagination-shared-gap)',
+			margin: 'var(--stand-component-pagination-shared-margin)',
+			padding: 'var(--stand-component-pagination-shared-padding)',
 		},
 		summary: {
-			color: 'var(--component-pagination-summary-color)',
-			marginLeft: 'var(--component-pagination-summary-margin-left)',
+			color: 'var(--stand-component-pagination-summary-color)',
+			marginLeft: 'var(--stand-component-pagination-summary-margin-left)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-pagination-summary-typography-font-font-family)',
+						'var(--stand-component-pagination-summary-typography-font-font-family)',
 					fontSize:
-						'var(--component-pagination-summary-typography-font-font-size)',
+						'var(--stand-component-pagination-summary-typography-font-font-size)',
 					fontStyle:
-						'var(--component-pagination-summary-typography-font-font-style)',
+						'var(--stand-component-pagination-summary-typography-font-font-style)',
 					fontWeight:
-						'var(--component-pagination-summary-typography-font-font-weight)',
+						'var(--stand-component-pagination-summary-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-pagination-summary-typography-font-letter-spacing)',
+						'var(--stand-component-pagination-summary-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-pagination-summary-typography-font-line-height)',
+						'var(--stand-component-pagination-summary-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-pagination-summary-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-pagination-summary-typography-font-width)',
 				letterSpacing:
-					'var(--component-pagination-summary-typography-letter-spacing)',
+					'var(--stand-component-pagination-summary-typography-letter-spacing)',
 			},
 		},
 	},
 	pickerIframeModal: {
 		headerContents: {
 			alignItems:
-				'var(--component-picker-iframe-modal-header-contents-align-items)',
-			display: 'var(--component-picker-iframe-modal-header-contents-display)',
+				'var(--stand-component-picker-iframe-modal-header-contents-align-items)',
+			display:
+				'var(--stand-component-picker-iframe-modal-header-contents-display)',
 			justifyContent:
-				'var(--component-picker-iframe-modal-header-contents-justify-content)',
+				'var(--stand-component-picker-iframe-modal-header-contents-justify-content)',
 		},
 		iframe: {
 			backgroundColor:
-				'var(--component-picker-iframe-modal-iframe-background-color)',
-			height: 'var(--component-picker-iframe-modal-iframe-height)',
+				'var(--stand-component-picker-iframe-modal-iframe-background-color)',
+			height: 'var(--stand-component-picker-iframe-modal-iframe-height)',
 			margin: {
-				bottom: 'var(--component-picker-iframe-modal-iframe-margin-bottom)',
-				left: 'var(--component-picker-iframe-modal-iframe-margin-left)',
-				right: 'var(--component-picker-iframe-modal-iframe-margin-right)',
-				top: 'var(--component-picker-iframe-modal-iframe-margin-top)',
+				bottom:
+					'var(--stand-component-picker-iframe-modal-iframe-margin-bottom)',
+				left: 'var(--stand-component-picker-iframe-modal-iframe-margin-left)',
+				right: 'var(--stand-component-picker-iframe-modal-iframe-margin-right)',
+				top: 'var(--stand-component-picker-iframe-modal-iframe-margin-top)',
 			},
-			maxHeight: 'var(--component-picker-iframe-modal-iframe-max-height)',
-			width: 'var(--component-picker-iframe-modal-iframe-width)',
+			maxHeight: 'var(--stand-component-picker-iframe-modal-iframe-max-height)',
+			width: 'var(--stand-component-picker-iframe-modal-iframe-width)',
 		},
 		iframeContainer: {
 			padding: {
 				bottom:
-					'var(--component-picker-iframe-modal-iframe-container-padding-bottom)',
-				left: 'var(--component-picker-iframe-modal-iframe-container-padding-left)',
+					'var(--stand-component-picker-iframe-modal-iframe-container-padding-bottom)',
+				left: 'var(--stand-component-picker-iframe-modal-iframe-container-padding-left)',
 				right:
-					'var(--component-picker-iframe-modal-iframe-container-padding-right)',
-				top: 'var(--component-picker-iframe-modal-iframe-container-padding-top)',
+					'var(--stand-component-picker-iframe-modal-iframe-container-padding-right)',
+				top: 'var(--stand-component-picker-iframe-modal-iframe-container-padding-top)',
 			},
 		},
 	},
 	radioGroup: {
 		md: {
-			gap: 'var(--component-radio-group-md-gap)',
+			gap: 'var(--stand-component-radio-group-md-gap)',
 			indicator: {
-				height: 'var(--component-radio-group-md-indicator-height)',
-				width: 'var(--component-radio-group-md-indicator-width)',
+				height: 'var(--stand-component-radio-group-md-indicator-height)',
+				width: 'var(--stand-component-radio-group-md-indicator-width)',
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-radio-group-md-typography-font-font-family)',
-					fontSize: 'var(--component-radio-group-md-typography-font-font-size)',
+						'var(--stand-component-radio-group-md-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-radio-group-md-typography-font-font-size)',
 					fontStyle:
-						'var(--component-radio-group-md-typography-font-font-style)',
+						'var(--stand-component-radio-group-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-radio-group-md-typography-font-font-weight)',
+						'var(--stand-component-radio-group-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-radio-group-md-typography-font-letter-spacing)',
+						'var(--stand-component-radio-group-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-radio-group-md-typography-font-line-height)',
+						'var(--stand-component-radio-group-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-radio-group-md-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-radio-group-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-radio-group-md-typography-letter-spacing)',
+					'var(--stand-component-radio-group-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
 			indicator: {
-				border: 'var(--component-radio-group-shared-indicator-border)',
+				border: 'var(--stand-component-radio-group-shared-indicator-border)',
 				borderRadius:
-					'var(--component-radio-group-shared-indicator-border-radius)',
+					'var(--stand-component-radio-group-shared-indicator-border-radius)',
 				disabled: {
 					border:
-						'var(--component-radio-group-shared-indicator-disabled-border)',
+						'var(--stand-component-radio-group-shared-indicator-disabled-border)',
 				},
 				focused: {
 					outline:
-						'var(--component-radio-group-shared-indicator-focused-outline)',
+						'var(--stand-component-radio-group-shared-indicator-focused-outline)',
 					outlineOffset:
-						'var(--component-radio-group-shared-indicator-focused-outline-offset)',
+						'var(--stand-component-radio-group-shared-indicator-focused-outline-offset)',
 				},
 				invalid: {
 					after: {
 						backgroundColor:
-							'var(--component-radio-group-shared-indicator-invalid-after-background-color)',
+							'var(--stand-component-radio-group-shared-indicator-invalid-after-background-color)',
 					},
 					border:
-						'var(--component-radio-group-shared-indicator-invalid-border)',
+						'var(--stand-component-radio-group-shared-indicator-invalid-border)',
 				},
 				selected: {
 					after: {
 						backgroundColor:
-							'var(--component-radio-group-shared-indicator-selected-after-background-color)',
+							'var(--stand-component-radio-group-shared-indicator-selected-after-background-color)',
 						scale:
-							'var(--component-radio-group-shared-indicator-selected-after-scale)',
+							'var(--stand-component-radio-group-shared-indicator-selected-after-scale)',
 					},
 					border:
-						'var(--component-radio-group-shared-indicator-selected-border)',
+						'var(--stand-component-radio-group-shared-indicator-selected-border)',
 					disabled: {
 						after: {
 							backgroundColor:
-								'var(--component-radio-group-shared-indicator-selected-disabled-after-background-color)',
+								'var(--stand-component-radio-group-shared-indicator-selected-disabled-after-background-color)',
 						},
 						border:
-							'var(--component-radio-group-shared-indicator-selected-disabled-border)',
+							'var(--stand-component-radio-group-shared-indicator-selected-disabled-border)',
 					},
 					invalid: {
 						border:
-							'var(--component-radio-group-shared-indicator-selected-invalid-border)',
+							'var(--stand-component-radio-group-shared-indicator-selected-invalid-border)',
 					},
 				},
 			},
-			marginBottom: 'var(--component-radio-group-shared-margin-bottom)',
-			marginTop: 'var(--component-radio-group-shared-margin-top)',
+			marginBottom: 'var(--stand-component-radio-group-shared-margin-bottom)',
+			marginTop: 'var(--stand-component-radio-group-shared-margin-top)',
 			radio: {
-				color: 'var(--component-radio-group-shared-radio-color)',
+				color: 'var(--stand-component-radio-group-shared-radio-color)',
 				disabled: {
-					color: 'var(--component-radio-group-shared-radio-disabled-color)',
+					color:
+						'var(--stand-component-radio-group-shared-radio-disabled-color)',
 				},
-				gap: 'var(--component-radio-group-shared-radio-gap)',
+				gap: 'var(--stand-component-radio-group-shared-radio-gap)',
 			},
 		},
 		sm: {
-			gap: 'var(--component-radio-group-sm-gap)',
+			gap: 'var(--stand-component-radio-group-sm-gap)',
 			indicator: {
-				height: 'var(--component-radio-group-sm-indicator-height)',
-				width: 'var(--component-radio-group-sm-indicator-width)',
+				height: 'var(--stand-component-radio-group-sm-indicator-height)',
+				width: 'var(--stand-component-radio-group-sm-indicator-width)',
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-radio-group-sm-typography-font-font-family)',
-					fontSize: 'var(--component-radio-group-sm-typography-font-font-size)',
+						'var(--stand-component-radio-group-sm-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-radio-group-sm-typography-font-font-size)',
 					fontStyle:
-						'var(--component-radio-group-sm-typography-font-font-style)',
+						'var(--stand-component-radio-group-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-radio-group-sm-typography-font-font-weight)',
+						'var(--stand-component-radio-group-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-radio-group-sm-typography-font-letter-spacing)',
+						'var(--stand-component-radio-group-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-radio-group-sm-typography-font-line-height)',
+						'var(--stand-component-radio-group-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-radio-group-sm-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-radio-group-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-radio-group-sm-typography-letter-spacing)',
+					'var(--stand-component-radio-group-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	searchInput: {
 		md: {
-			height: 'var(--component-search-input-md-height)',
-			iconMarginRight: 'var(--component-search-input-md-icon-margin-right)',
+			height: 'var(--stand-component-search-input-md-height)',
+			iconMarginRight:
+				'var(--stand-component-search-input-md-icon-margin-right)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-search-input-md-typography-font-font-family)',
+						'var(--stand-component-search-input-md-typography-font-font-family)',
 					fontSize:
-						'var(--component-search-input-md-typography-font-font-size)',
+						'var(--stand-component-search-input-md-typography-font-font-size)',
 					fontStyle:
-						'var(--component-search-input-md-typography-font-font-style)',
+						'var(--stand-component-search-input-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-search-input-md-typography-font-font-weight)',
+						'var(--stand-component-search-input-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-search-input-md-typography-font-letter-spacing)',
+						'var(--stand-component-search-input-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-search-input-md-typography-font-line-height)',
+						'var(--stand-component-search-input-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-search-input-md-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-search-input-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-search-input-md-typography-letter-spacing)',
+					'var(--stand-component-search-input-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			backgroundColor: 'var(--component-search-input-shared-background-color)',
-			border: 'var(--component-search-input-shared-border)',
-			borderRadius: 'var(--component-search-input-shared-border-radius)',
-			color: 'var(--component-search-input-shared-color)',
+			backgroundColor:
+				'var(--stand-component-search-input-shared-background-color)',
+			border: 'var(--stand-component-search-input-shared-border)',
+			borderRadius: 'var(--stand-component-search-input-shared-border-radius)',
+			color: 'var(--stand-component-search-input-shared-color)',
 			disabled: {
 				backgroundColor:
-					'var(--component-search-input-shared-disabled-background-color)',
-				border: 'var(--component-search-input-shared-disabled-border)',
-				color: 'var(--component-search-input-shared-disabled-color)',
+					'var(--stand-component-search-input-shared-disabled-background-color)',
+				border: 'var(--stand-component-search-input-shared-disabled-border)',
+				color: 'var(--stand-component-search-input-shared-disabled-color)',
 			},
 			error: {
-				border: 'var(--component-search-input-shared-error-border)',
+				border: 'var(--stand-component-search-input-shared-error-border)',
 			},
 			focused: {
-				outline: 'var(--component-search-input-shared-focused-outline)',
+				outline: 'var(--stand-component-search-input-shared-focused-outline)',
 			},
-			marginTop: 'var(--component-search-input-shared-margin-top)',
+			marginTop: 'var(--stand-component-search-input-shared-margin-top)',
 			padding: {
-				bottom: 'var(--component-search-input-shared-padding-bottom)',
-				left: 'var(--component-search-input-shared-padding-left)',
-				right: 'var(--component-search-input-shared-padding-right)',
-				top: 'var(--component-search-input-shared-padding-top)',
+				bottom: 'var(--stand-component-search-input-shared-padding-bottom)',
+				left: 'var(--stand-component-search-input-shared-padding-left)',
+				right: 'var(--stand-component-search-input-shared-padding-right)',
+				top: 'var(--stand-component-search-input-shared-padding-top)',
 			},
 			placeholderColor:
-				'var(--component-search-input-shared-placeholder-color)',
+				'var(--stand-component-search-input-shared-placeholder-color)',
 		},
 		sm: {
-			height: 'var(--component-search-input-sm-height)',
-			iconMarginRight: 'var(--component-search-input-sm-icon-margin-right)',
+			height: 'var(--stand-component-search-input-sm-height)',
+			iconMarginRight:
+				'var(--stand-component-search-input-sm-icon-margin-right)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-search-input-sm-typography-font-font-family)',
+						'var(--stand-component-search-input-sm-typography-font-font-family)',
 					fontSize:
-						'var(--component-search-input-sm-typography-font-font-size)',
+						'var(--stand-component-search-input-sm-typography-font-font-size)',
 					fontStyle:
-						'var(--component-search-input-sm-typography-font-font-style)',
+						'var(--stand-component-search-input-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-search-input-sm-typography-font-font-weight)',
+						'var(--stand-component-search-input-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-search-input-sm-typography-font-letter-spacing)',
+						'var(--stand-component-search-input-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-search-input-sm-typography-font-line-height)',
+						'var(--stand-component-search-input-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-search-input-sm-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-search-input-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-search-input-sm-typography-letter-spacing)',
+					'var(--stand-component-search-input-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	segmentedControl: {
 		group: {
 			backgroundColor:
-				'var(--component-segmented-control-group-background-color)',
-			borderRadius: 'var(--component-segmented-control-group-border-radius)',
+				'var(--stand-component-segmented-control-group-background-color)',
+			borderRadius:
+				'var(--stand-component-segmented-control-group-border-radius)',
 		},
 		item: {
 			shared: {
 				borderColor:
-					'var(--component-segmented-control-item-shared-border-color)',
+					'var(--stand-component-segmented-control-item-shared-border-color)',
 				borderWidth:
-					'var(--component-segmented-control-item-shared-border-width)',
-				color: 'var(--component-segmented-control-item-shared-color)',
+					'var(--stand-component-segmented-control-item-shared-border-width)',
+				color: 'var(--stand-component-segmented-control-item-shared-color)',
 				focusVisible: {
 					outlineColor:
-						'var(--component-segmented-control-item-shared-focus-visible-outline-color)',
+						'var(--stand-component-segmented-control-item-shared-focus-visible-outline-color)',
 					outlineOffset:
-						'var(--component-segmented-control-item-shared-focus-visible-outline-offset)',
+						'var(--stand-component-segmented-control-item-shared-focus-visible-outline-offset)',
 					outlineWidth:
-						'var(--component-segmented-control-item-shared-focus-visible-outline-width)',
+						'var(--stand-component-segmented-control-item-shared-focus-visible-outline-width)',
 				},
 				hover: {
 					backgroundColor:
-						'var(--component-segmented-control-item-shared-hover-background-color)',
+						'var(--stand-component-segmented-control-item-shared-hover-background-color)',
 				},
 				lineHeight:
-					'var(--component-segmented-control-item-shared-line-height)',
+					'var(--stand-component-segmented-control-item-shared-line-height)',
 				pressed: {
 					backgroundColor:
-						'var(--component-segmented-control-item-shared-pressed-background-color)',
+						'var(--stand-component-segmented-control-item-shared-pressed-background-color)',
 				},
 				selected: {
 					backgroundColor:
-						'var(--component-segmented-control-item-shared-selected-background-color)',
+						'var(--stand-component-segmented-control-item-shared-selected-background-color)',
 					borderColor:
-						'var(--component-segmented-control-item-shared-selected-border-color)',
+						'var(--stand-component-segmented-control-item-shared-selected-border-color)',
 					color:
-						'var(--component-segmented-control-item-shared-selected-color)',
+						'var(--stand-component-segmented-control-item-shared-selected-color)',
 					hover: {
 						backgroundColor:
-							'var(--component-segmented-control-item-shared-selected-hover-background-color)',
+							'var(--stand-component-segmented-control-item-shared-selected-hover-background-color)',
 					},
 					pressed: {
 						backgroundColor:
-							'var(--component-segmented-control-item-shared-selected-pressed-background-color)',
+							'var(--stand-component-segmented-control-item-shared-selected-pressed-background-color)',
 					},
 				},
 			},
 			sm: {
-				height: 'var(--component-segmented-control-item-sm-height)',
+				height: 'var(--stand-component-segmented-control-item-sm-height)',
 				paddingInline:
-					'var(--component-segmented-control-item-sm-padding-inline)',
+					'var(--stand-component-segmented-control-item-sm-padding-inline)',
 				separatorInset:
-					'var(--component-segmented-control-item-sm-separator-inset)',
+					'var(--stand-component-segmented-control-item-sm-separator-inset)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-segmented-control-item-sm-typography-font-font-family)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-segmented-control-item-sm-typography-font-font-size)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-segmented-control-item-sm-typography-font-font-style)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-segmented-control-item-sm-typography-font-font-weight)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-segmented-control-item-sm-typography-font-letter-spacing)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-segmented-control-item-sm-typography-font-line-height)',
+							'var(--stand-component-segmented-control-item-sm-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-segmented-control-item-sm-typography-font-width)',
+						'var(--stand-component-segmented-control-item-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-segmented-control-item-sm-typography-letter-spacing)',
+						'var(--stand-component-segmented-control-item-sm-typography-letter-spacing)',
 				},
 			},
 		},
 	},
 	select: {
 		md: {
-			height: 'var(--component-select-md-height)',
+			height: 'var(--stand-component-select-md-height)',
 			typography: {
 				font: {
-					fontFamily: 'var(--component-select-md-typography-font-font-family)',
-					fontSize: 'var(--component-select-md-typography-font-font-size)',
-					fontStyle: 'var(--component-select-md-typography-font-font-style)',
-					fontWeight: 'var(--component-select-md-typography-font-font-weight)',
+					fontFamily:
+						'var(--stand-component-select-md-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-select-md-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-select-md-typography-font-font-style)',
+					fontWeight:
+						'var(--stand-component-select-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-select-md-typography-font-letter-spacing)',
-					lineHeight: 'var(--component-select-md-typography-font-line-height)',
+						'var(--stand-component-select-md-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--stand-component-select-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-select-md-typography-font-width)',
-				letterSpacing: 'var(--component-select-md-typography-letter-spacing)',
+				fontWidth: 'var(--stand-component-select-md-typography-font-width)',
+				letterSpacing:
+					'var(--stand-component-select-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
 			button: {
 				backgroundColor:
-					'var(--component-select-shared-button-background-color)',
-				border: 'var(--component-select-shared-button-border)',
-				borderRadius: 'var(--component-select-shared-button-border-radius)',
-				color: 'var(--component-select-shared-button-color)',
+					'var(--stand-component-select-shared-button-background-color)',
+				border: 'var(--stand-component-select-shared-button-border)',
+				borderRadius:
+					'var(--stand-component-select-shared-button-border-radius)',
+				color: 'var(--stand-component-select-shared-button-color)',
 				disabled: {
 					backgroundColor:
-						'var(--component-select-shared-button-disabled-background-color)',
-					border: 'var(--component-select-shared-button-disabled-border)',
-					color: 'var(--component-select-shared-button-disabled-color)',
+						'var(--stand-component-select-shared-button-disabled-background-color)',
+					border: 'var(--stand-component-select-shared-button-disabled-border)',
+					color: 'var(--stand-component-select-shared-button-disabled-color)',
 				},
 				error: {
-					border: 'var(--component-select-shared-button-error-border)',
+					border: 'var(--stand-component-select-shared-button-error-border)',
 				},
 				focused: {
-					outline: 'var(--component-select-shared-button-focused-outline)',
+					outline:
+						'var(--stand-component-select-shared-button-focused-outline)',
 					outlineOffset:
-						'var(--component-select-shared-button-focused-outline-offset)',
+						'var(--stand-component-select-shared-button-focused-outline-offset)',
 				},
-				marginTop: 'var(--component-select-shared-button-margin-top)',
-				paddingLeft: 'var(--component-select-shared-button-padding-left)',
-				paddingRight: 'var(--component-select-shared-button-padding-right)',
+				marginTop: 'var(--stand-component-select-shared-button-margin-top)',
+				paddingLeft: 'var(--stand-component-select-shared-button-padding-left)',
+				paddingRight:
+					'var(--stand-component-select-shared-button-padding-right)',
 			},
-			containerPadding: 'var(--component-select-shared-container-padding)',
+			containerPadding:
+				'var(--stand-component-select-shared-container-padding)',
 			hover: {
 				backgroundColor:
-					'var(--component-select-shared-hover-background-color)',
-				outline: 'var(--component-select-shared-hover-outline)',
+					'var(--stand-component-select-shared-hover-background-color)',
+				outline: 'var(--stand-component-select-shared-hover-outline)',
 			},
 			listBox: {
 				backgroundColor:
-					'var(--component-select-shared-list-box-background-color)',
-				border: 'var(--component-select-shared-list-box-border)',
-				shadow: 'var(--component-select-shared-list-box-shadow)',
+					'var(--stand-component-select-shared-list-box-background-color)',
+				border: 'var(--stand-component-select-shared-list-box-border)',
+				shadow: 'var(--stand-component-select-shared-list-box-shadow)',
 			},
-			offset: 'var(--component-select-shared-offset)',
+			offset: 'var(--stand-component-select-shared-offset)',
 			option: {
 				focused: {
 					backgroundColor:
-						'var(--component-select-shared-option-focused-background-color)',
-					outline: 'var(--component-select-shared-option-focused-outline)',
+						'var(--stand-component-select-shared-option-focused-background-color)',
+					outline:
+						'var(--stand-component-select-shared-option-focused-outline)',
 					outlineOffset:
-						'var(--component-select-shared-option-focused-outline-offset)',
+						'var(--stand-component-select-shared-option-focused-outline-offset)',
 				},
-				paddingBottom: 'var(--component-select-shared-option-padding-bottom)',
-				paddingLeft: 'var(--component-select-shared-option-padding-left)',
-				paddingRight: 'var(--component-select-shared-option-padding-right)',
-				paddingTop: 'var(--component-select-shared-option-padding-top)',
+				paddingBottom:
+					'var(--stand-component-select-shared-option-padding-bottom)',
+				paddingLeft: 'var(--stand-component-select-shared-option-padding-left)',
+				paddingRight:
+					'var(--stand-component-select-shared-option-padding-right)',
+				paddingTop: 'var(--stand-component-select-shared-option-padding-top)',
 			},
 			pressed: {
 				backgroundColor:
-					'var(--component-select-shared-pressed-background-color)',
+					'var(--stand-component-select-shared-pressed-background-color)',
 			},
-			width: 'var(--component-select-shared-width)',
+			width: 'var(--stand-component-select-shared-width)',
 		},
 		sm: {
-			height: 'var(--component-select-sm-height)',
+			height: 'var(--stand-component-select-sm-height)',
 			typography: {
 				font: {
-					fontFamily: 'var(--component-select-sm-typography-font-font-family)',
-					fontSize: 'var(--component-select-sm-typography-font-font-size)',
-					fontStyle: 'var(--component-select-sm-typography-font-font-style)',
-					fontWeight: 'var(--component-select-sm-typography-font-font-weight)',
+					fontFamily:
+						'var(--stand-component-select-sm-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-select-sm-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-select-sm-typography-font-font-style)',
+					fontWeight:
+						'var(--stand-component-select-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-select-sm-typography-font-letter-spacing)',
-					lineHeight: 'var(--component-select-sm-typography-font-line-height)',
+						'var(--stand-component-select-sm-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--stand-component-select-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-select-sm-typography-font-width)',
-				letterSpacing: 'var(--component-select-sm-typography-letter-spacing)',
+				fontWidth: 'var(--stand-component-select-sm-typography-font-width)',
+				letterSpacing:
+					'var(--stand-component-select-sm-typography-letter-spacing)',
 			},
 		},
 	},
@@ -3122,267 +3249,282 @@ export const component = {
 		mobileToggle: {
 			shared: {
 				backgroundColor:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-background-color)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-background-color)',
 				border:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-border)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-border)',
 				display:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-display)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-display)',
 				height:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-height)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-height)',
 				hovered: {
 					backgroundColor:
-						'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-hovered-background-color)',
+						'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-hovered-background-color)',
 				},
 				paddingInline:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-padding-inline)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-padding-inline)',
 				pressed: {
 					backgroundColor:
-						'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-pressed-background-color)',
+						'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-pressed-background-color)',
 				},
 				width:
-					'var(--component-sidebar-stepper-navigation-mobile-toggle-shared-width)',
+					'var(--stand-component-sidebar-stepper-navigation-mobile-toggle-shared-width)',
 			},
 		},
 		navigation: {
 			shared: {
 				border:
-					'var(--component-sidebar-stepper-navigation-navigation-shared-border)',
+					'var(--stand-component-sidebar-stepper-navigation-navigation-shared-border)',
 				height:
-					'var(--component-sidebar-stepper-navigation-navigation-shared-height)',
+					'var(--stand-component-sidebar-stepper-navigation-navigation-shared-height)',
 			},
 		},
 		statusRow: {
 			shared: {
 				display:
-					'var(--component-sidebar-stepper-navigation-status-row-shared-display)',
-				gap: 'var(--component-sidebar-stepper-navigation-status-row-shared-gap)',
+					'var(--stand-component-sidebar-stepper-navigation-status-row-shared-display)',
+				gap: 'var(--stand-component-sidebar-stepper-navigation-status-row-shared-gap)',
 				icon: {
 					completeColor:
-						'var(--component-sidebar-stepper-navigation-status-row-shared-icon-complete-color)',
+						'var(--stand-component-sidebar-stepper-navigation-status-row-shared-icon-complete-color)',
 					incompleteColor:
-						'var(--component-sidebar-stepper-navigation-status-row-shared-icon-incomplete-color)',
+						'var(--stand-component-sidebar-stepper-navigation-status-row-shared-icon-incomplete-color)',
 					optionalColor:
-						'var(--component-sidebar-stepper-navigation-status-row-shared-icon-optional-color)',
-					size: 'var(--component-sidebar-stepper-navigation-status-row-shared-icon-size)',
+						'var(--stand-component-sidebar-stepper-navigation-status-row-shared-icon-optional-color)',
+					size: 'var(--stand-component-sidebar-stepper-navigation-status-row-shared-icon-size)',
 				},
 				text: {
 					color:
-						'var(--component-sidebar-stepper-navigation-status-row-shared-text-color)',
+						'var(--stand-component-sidebar-stepper-navigation-status-row-shared-text-color)',
 					disabledColor:
-						'var(--component-sidebar-stepper-navigation-status-row-shared-text-disabled-color)',
+						'var(--stand-component-sidebar-stepper-navigation-status-row-shared-text-disabled-color)',
 				},
 			},
 		},
 		step: {
 			shared: {
 				backgroundColor:
-					'var(--component-sidebar-stepper-navigation-step-shared-background-color)',
+					'var(--stand-component-sidebar-stepper-navigation-step-shared-background-color)',
 				border:
-					'var(--component-sidebar-stepper-navigation-step-shared-border)',
+					'var(--stand-component-sidebar-stepper-navigation-step-shared-border)',
 				currentBackgroundColor:
-					'var(--component-sidebar-stepper-navigation-step-shared-current-background-color)',
+					'var(--stand-component-sidebar-stepper-navigation-step-shared-current-background-color)',
 				height:
-					'var(--component-sidebar-stepper-navigation-step-shared-height)',
+					'var(--stand-component-sidebar-stepper-navigation-step-shared-height)',
 				numberColumnWidth:
-					'var(--component-sidebar-stepper-navigation-step-shared-number-column-width)',
+					'var(--stand-component-sidebar-stepper-navigation-step-shared-number-column-width)',
 				text: {
 					color:
-						'var(--component-sidebar-stepper-navigation-step-shared-text-color)',
+						'var(--stand-component-sidebar-stepper-navigation-step-shared-text-color)',
 					disabledColor:
-						'var(--component-sidebar-stepper-navigation-step-shared-text-disabled-color)',
+						'var(--stand-component-sidebar-stepper-navigation-step-shared-text-disabled-color)',
 					inverseColor:
-						'var(--component-sidebar-stepper-navigation-step-shared-text-inverse-color)',
+						'var(--stand-component-sidebar-stepper-navigation-step-shared-text-inverse-color)',
 				},
 			},
 		},
 		stepContent: {
 			shared: {
-				gap: 'var(--component-sidebar-stepper-navigation-step-content-shared-gap)',
+				gap: 'var(--stand-component-sidebar-stepper-navigation-step-content-shared-gap)',
 				marginLeft:
-					'var(--component-sidebar-stepper-navigation-step-content-shared-margin-left)',
+					'var(--stand-component-sidebar-stepper-navigation-step-content-shared-margin-left)',
 			},
 		},
 		stepNumber: {
 			shared: {
 				backgroundColor:
-					'var(--component-sidebar-stepper-navigation-step-number-shared-background-color)',
+					'var(--stand-component-sidebar-stepper-navigation-step-number-shared-background-color)',
 				height:
-					'var(--component-sidebar-stepper-navigation-step-number-shared-height)',
+					'var(--stand-component-sidebar-stepper-navigation-step-number-shared-height)',
 			},
 		},
 	},
 	table: {
 		cell: {
-			paddingBlock: 'var(--component-table-cell-padding-block)',
-			paddingInline: 'var(--component-table-cell-padding-inline)',
+			paddingBlock: 'var(--stand-component-table-cell-padding-block)',
+			paddingInline: 'var(--stand-component-table-cell-padding-inline)',
 			typography: {
 				font: {
-					fontFamily: 'var(--component-table-cell-typography-font-font-family)',
-					fontSize: 'var(--component-table-cell-typography-font-font-size)',
-					fontStyle: 'var(--component-table-cell-typography-font-font-style)',
-					fontWeight: 'var(--component-table-cell-typography-font-font-weight)',
+					fontFamily:
+						'var(--stand-component-table-cell-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-table-cell-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-table-cell-typography-font-font-style)',
+					fontWeight:
+						'var(--stand-component-table-cell-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-table-cell-typography-font-letter-spacing)',
-					lineHeight: 'var(--component-table-cell-typography-font-line-height)',
+						'var(--stand-component-table-cell-typography-font-letter-spacing)',
+					lineHeight:
+						'var(--stand-component-table-cell-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-table-cell-typography-font-width)',
-				letterSpacing: 'var(--component-table-cell-typography-letter-spacing)',
+				fontWidth: 'var(--stand-component-table-cell-typography-font-width)',
+				letterSpacing:
+					'var(--stand-component-table-cell-typography-letter-spacing)',
 			},
 		},
 		columnHeader: {
-			minHeight: 'var(--component-table-column-header-min-height)',
+			minHeight: 'var(--stand-component-table-column-header-min-height)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-table-column-header-typography-font-font-family)',
+						'var(--stand-component-table-column-header-typography-font-font-family)',
 					fontSize:
-						'var(--component-table-column-header-typography-font-font-size)',
+						'var(--stand-component-table-column-header-typography-font-font-size)',
 					fontStyle:
-						'var(--component-table-column-header-typography-font-font-style)',
+						'var(--stand-component-table-column-header-typography-font-font-style)',
 					fontWeight:
-						'var(--component-table-column-header-typography-font-font-weight)',
+						'var(--stand-component-table-column-header-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-table-column-header-typography-font-letter-spacing)',
+						'var(--stand-component-table-column-header-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-table-column-header-typography-font-line-height)',
+						'var(--stand-component-table-column-header-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-table-column-header-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-table-column-header-typography-font-width)',
 				letterSpacing:
-					'var(--component-table-column-header-typography-letter-spacing)',
+					'var(--stand-component-table-column-header-typography-letter-spacing)',
 			},
 		},
 		compactLabel: {
-			color: 'var(--component-table-compact-label-color)',
-			gap: 'var(--component-table-compact-label-gap)',
+			color: 'var(--stand-component-table-compact-label-color)',
+			gap: 'var(--stand-component-table-compact-label-gap)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-table-compact-label-typography-font-font-family)',
+						'var(--stand-component-table-compact-label-typography-font-font-family)',
 					fontSize:
-						'var(--component-table-compact-label-typography-font-font-size)',
+						'var(--stand-component-table-compact-label-typography-font-font-size)',
 					fontStyle:
-						'var(--component-table-compact-label-typography-font-font-style)',
+						'var(--stand-component-table-compact-label-typography-font-font-style)',
 					fontWeight:
-						'var(--component-table-compact-label-typography-font-font-weight)',
+						'var(--stand-component-table-compact-label-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-table-compact-label-typography-font-letter-spacing)',
+						'var(--stand-component-table-compact-label-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-table-compact-label-typography-font-line-height)',
+						'var(--stand-component-table-compact-label-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-table-compact-label-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-table-compact-label-typography-font-width)',
 				letterSpacing:
-					'var(--component-table-compact-label-typography-letter-spacing)',
+					'var(--stand-component-table-compact-label-typography-letter-spacing)',
 			},
 		},
 		header: {
-			backgroundColor: 'var(--component-table-header-background-color)',
-			border: 'var(--component-table-header-border)',
+			backgroundColor: 'var(--stand-component-table-header-background-color)',
+			border: 'var(--stand-component-table-header-border)',
 		},
 		row: {
-			backgroundColor: 'var(--component-table-row-background-color)',
-			border: 'var(--component-table-row-border)',
+			backgroundColor: 'var(--stand-component-table-row-background-color)',
+			border: 'var(--stand-component-table-row-border)',
 			focusVisible: {
-				outline: 'var(--component-table-row-focus-visible-outline)',
+				outline: 'var(--stand-component-table-row-focus-visible-outline)',
 				outlineOffset:
-					'var(--component-table-row-focus-visible-outline-offset)',
+					'var(--stand-component-table-row-focus-visible-outline-offset)',
 			},
-			hoverBackgroundColor: 'var(--component-table-row-hover-background-color)',
+			hoverBackgroundColor:
+				'var(--stand-component-table-row-hover-background-color)',
 		},
 		table: {
-			backgroundColor: 'var(--component-table-table-background-color)',
-			border: 'var(--component-table-table-border)',
-			borderRadius: 'var(--component-table-table-border-radius)',
-			color: 'var(--component-table-table-color)',
-			width: 'var(--component-table-table-width)',
+			backgroundColor: 'var(--stand-component-table-table-background-color)',
+			border: 'var(--stand-component-table-table-border)',
+			borderRadius: 'var(--stand-component-table-table-border-radius)',
+			color: 'var(--stand-component-table-table-color)',
+			width: 'var(--stand-component-table-table-width)',
 		},
 	},
 	tabs: {
 		tab: {
 			md: {
-				height: 'var(--component-tabs-tab-md-height)',
+				height: 'var(--stand-component-tabs-tab-md-height)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-tabs-tab-md-typography-font-font-family)',
-						fontSize: 'var(--component-tabs-tab-md-typography-font-font-size)',
+							'var(--stand-component-tabs-tab-md-typography-font-font-family)',
+						fontSize:
+							'var(--stand-component-tabs-tab-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-tabs-tab-md-typography-font-font-style)',
+							'var(--stand-component-tabs-tab-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-tabs-tab-md-typography-font-font-weight)',
+							'var(--stand-component-tabs-tab-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-tabs-tab-md-typography-font-letter-spacing)',
+							'var(--stand-component-tabs-tab-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-tabs-tab-md-typography-font-line-height)',
+							'var(--stand-component-tabs-tab-md-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-tabs-tab-md-typography-font-width)',
+					fontWidth: 'var(--stand-component-tabs-tab-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-tabs-tab-md-typography-letter-spacing)',
+						'var(--stand-component-tabs-tab-md-typography-letter-spacing)',
 				},
 			},
 			shared: {
-				border: 'var(--component-tabs-tab-shared-border)',
-				color: 'var(--component-tabs-tab-shared-color)',
+				border: 'var(--stand-component-tabs-tab-shared-border)',
+				color: 'var(--stand-component-tabs-tab-shared-color)',
 				disabled: {
-					color: 'var(--component-tabs-tab-shared-disabled-color)',
+					color: 'var(--stand-component-tabs-tab-shared-disabled-color)',
 				},
 				focusVisible: {
-					outline: 'var(--component-tabs-tab-shared-focus-visible-outline)',
+					outline:
+						'var(--stand-component-tabs-tab-shared-focus-visible-outline)',
 					outlineOffset:
-						'var(--component-tabs-tab-shared-focus-visible-outline-offset)',
+						'var(--stand-component-tabs-tab-shared-focus-visible-outline-offset)',
 				},
-				gap: 'var(--component-tabs-tab-shared-gap)',
+				gap: 'var(--stand-component-tabs-tab-shared-gap)',
 				padding: {
-					bottom: 'var(--component-tabs-tab-shared-padding-bottom)',
-					left: 'var(--component-tabs-tab-shared-padding-left)',
-					right: 'var(--component-tabs-tab-shared-padding-right)',
-					top: 'var(--component-tabs-tab-shared-padding-top)',
+					bottom: 'var(--stand-component-tabs-tab-shared-padding-bottom)',
+					left: 'var(--stand-component-tabs-tab-shared-padding-left)',
+					right: 'var(--stand-component-tabs-tab-shared-padding-right)',
+					top: 'var(--stand-component-tabs-tab-shared-padding-top)',
 					verticalRight:
-						'var(--component-tabs-tab-shared-padding-vertical-right)',
+						'var(--stand-component-tabs-tab-shared-padding-vertical-right)',
 					withIcon: {
-						right: 'var(--component-tabs-tab-shared-padding-with-icon-right)',
+						right:
+							'var(--stand-component-tabs-tab-shared-padding-with-icon-right)',
 						verticalRight:
-							'var(--component-tabs-tab-shared-padding-with-icon-vertical-right)',
+							'var(--stand-component-tabs-tab-shared-padding-with-icon-vertical-right)',
 					},
 				},
 				selected: {
-					background: 'var(--component-tabs-tab-shared-selected-background)',
+					background:
+						'var(--stand-component-tabs-tab-shared-selected-background)',
 					border: {
 						background:
-							'var(--component-tabs-tab-shared-selected-border-background)',
-						border: 'var(--component-tabs-tab-shared-selected-border-border)',
-						size: 'var(--component-tabs-tab-shared-selected-border-size)',
+							'var(--stand-component-tabs-tab-shared-selected-border-background)',
+						border:
+							'var(--stand-component-tabs-tab-shared-selected-border-border)',
+						size: 'var(--stand-component-tabs-tab-shared-selected-border-size)',
 					},
 				},
 			},
 			sm: {
-				height: 'var(--component-tabs-tab-sm-height)',
+				height: 'var(--stand-component-tabs-tab-sm-height)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-tabs-tab-sm-typography-font-font-family)',
-						fontSize: 'var(--component-tabs-tab-sm-typography-font-font-size)',
+							'var(--stand-component-tabs-tab-sm-typography-font-font-family)',
+						fontSize:
+							'var(--stand-component-tabs-tab-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-tabs-tab-sm-typography-font-font-style)',
+							'var(--stand-component-tabs-tab-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-tabs-tab-sm-typography-font-font-weight)',
+							'var(--stand-component-tabs-tab-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-tabs-tab-sm-typography-font-letter-spacing)',
+							'var(--stand-component-tabs-tab-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-tabs-tab-sm-typography-font-line-height)',
+							'var(--stand-component-tabs-tab-sm-typography-font-line-height)',
 					},
-					fontWidth: 'var(--component-tabs-tab-sm-typography-font-width)',
+					fontWidth: 'var(--stand-component-tabs-tab-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-tabs-tab-sm-typography-letter-spacing)',
+						'var(--stand-component-tabs-tab-sm-typography-letter-spacing)',
 				},
 			},
 		},
 		tabs: {
 			shared: {
-				maxWidth: 'var(--component-tabs-tabs-shared-max-width)',
+				maxWidth: 'var(--stand-component-tabs-tabs-shared-max-width)',
 				orientation: {
 					vertical: {
 						width:
-							'var(--component-tabs-tabs-shared-orientation-vertical-width)',
+							'var(--stand-component-tabs-tabs-shared-orientation-vertical-width)',
 					},
 				},
 			},
@@ -3390,93 +3532,96 @@ export const component = {
 	},
 	tagPicker: {
 		offlineSection: {
-			gap: 'var(--component-tag-picker-offline-section-gap)',
+			gap: 'var(--stand-component-tag-picker-offline-section-gap)',
 			justifyContent:
-				'var(--component-tag-picker-offline-section-justify-content)',
+				'var(--stand-component-tag-picker-offline-section-justify-content)',
 		},
 		search: {
-			width: 'var(--component-tag-picker-search-width)',
+			width: 'var(--stand-component-tag-picker-search-width)',
 		},
 		select: {
-			flexBasis: 'var(--component-tag-picker-select-flex-basis)',
+			flexBasis: 'var(--stand-component-tag-picker-select-flex-basis)',
 		},
 		shared: {
-			gap: 'var(--component-tag-picker-shared-gap)',
-			width: 'var(--component-tag-picker-shared-width)',
+			gap: 'var(--stand-component-tag-picker-shared-gap)',
+			width: 'var(--stand-component-tag-picker-shared-width)',
 		},
 	},
 	tagTable: {
 		addButton: {
-			backgroundColor: 'var(--component-tag-table-add-button-background-color)',
+			backgroundColor:
+				'var(--stand-component-tag-table-add-button-background-color)',
 			backgroundHoverColor:
-				'var(--component-tag-table-add-button-background-hover-color)',
-			color: 'var(--component-tag-table-add-button-color)',
-			fontSize: 'var(--component-tag-table-add-button-font-size)',
-			fontWeight: 'var(--component-tag-table-add-button-font-weight)',
-			paddingX: 'var(--component-tag-table-add-button-padding-x)',
-			paddingY: 'var(--component-tag-table-add-button-padding-y)',
+				'var(--stand-component-tag-table-add-button-background-hover-color)',
+			color: 'var(--stand-component-tag-table-add-button-color)',
+			fontSize: 'var(--stand-component-tag-table-add-button-font-size)',
+			fontWeight: 'var(--stand-component-tag-table-add-button-font-weight)',
+			paddingX: 'var(--stand-component-tag-table-add-button-padding-x)',
+			paddingY: 'var(--stand-component-tag-table-add-button-padding-y)',
 		},
 		cell: {
 			borderBetweenCells: {
 				borderColor:
-					'var(--component-tag-table-cell-border-between-cells-border-color)',
+					'var(--stand-component-tag-table-cell-border-between-cells-border-color)',
 				borderStyle:
-					'var(--component-tag-table-cell-border-between-cells-border-style)',
+					'var(--stand-component-tag-table-cell-border-between-cells-border-style)',
 				borderWidth:
-					'var(--component-tag-table-cell-border-between-cells-border-width)',
+					'var(--stand-component-tag-table-cell-border-between-cells-border-width)',
 			},
 			firstCellPaddingLeft:
-				'var(--component-tag-table-cell-first-cell-padding-left)',
-			paddingX: 'var(--component-tag-table-cell-padding-x)',
-			paddingY: 'var(--component-tag-table-cell-padding-y)',
+				'var(--stand-component-tag-table-cell-first-cell-padding-left)',
+			paddingX: 'var(--stand-component-tag-table-cell-padding-x)',
+			paddingY: 'var(--stand-component-tag-table-cell-padding-y)',
 		},
 		header: {
-			backgroundColor: 'var(--component-tag-table-header-background-color)',
-			gap: 'var(--component-tag-table-header-gap)',
-			paddingBottom: 'var(--component-tag-table-header-padding-bottom)',
-			paddingLeft: 'var(--component-tag-table-header-padding-left)',
-			paddingRight: 'var(--component-tag-table-header-padding-right)',
-			paddingTop: 'var(--component-tag-table-header-padding-top)',
+			backgroundColor:
+				'var(--stand-component-tag-table-header-background-color)',
+			gap: 'var(--stand-component-tag-table-header-gap)',
+			paddingBottom: 'var(--stand-component-tag-table-header-padding-bottom)',
+			paddingLeft: 'var(--stand-component-tag-table-header-padding-left)',
+			paddingRight: 'var(--stand-component-tag-table-header-padding-right)',
+			paddingTop: 'var(--stand-component-tag-table-header-padding-top)',
 		},
 		heading: {
-			fontSize: 'var(--component-tag-table-heading-font-size)',
-			fontWeight: 'var(--component-tag-table-heading-font-weight)',
+			fontSize: 'var(--stand-component-tag-table-heading-font-size)',
+			fontWeight: 'var(--stand-component-tag-table-heading-font-weight)',
 		},
 		row: {
-			backgroundColor: 'var(--component-tag-table-row-background-color)',
+			backgroundColor: 'var(--stand-component-tag-table-row-background-color)',
 			backgroundHoverColor:
-				'var(--component-tag-table-row-background-hover-color)',
+				'var(--stand-component-tag-table-row-background-hover-color)',
 			borderBottom: {
 				borderColor:
-					'var(--component-tag-table-row-border-bottom-border-color)',
+					'var(--stand-component-tag-table-row-border-bottom-border-color)',
 				borderStyle:
-					'var(--component-tag-table-row-border-bottom-border-style)',
+					'var(--stand-component-tag-table-row-border-bottom-border-style)',
 				borderWidth:
-					'var(--component-tag-table-row-border-bottom-border-width)',
+					'var(--stand-component-tag-table-row-border-bottom-border-width)',
 			},
 			firstRowBackgroundColor:
-				'var(--component-tag-table-row-first-row-background-color)',
+				'var(--stand-component-tag-table-row-first-row-background-color)',
 			firstRowBackgroundHoverColor:
-				'var(--component-tag-table-row-first-row-background-hover-color)',
-			height: 'var(--component-tag-table-row-height)',
+				'var(--stand-component-tag-table-row-first-row-background-hover-color)',
+			height: 'var(--stand-component-tag-table-row-height)',
 		},
 		subHeading: {
-			fontSize: 'var(--component-tag-table-sub-heading-font-size)',
-			fontWeight: 'var(--component-tag-table-sub-heading-font-weight)',
+			fontSize: 'var(--stand-component-tag-table-sub-heading-font-size)',
+			fontWeight: 'var(--stand-component-tag-table-sub-heading-font-weight)',
 		},
 		typeBadge: {
-			backgroundColor: 'var(--component-tag-table-type-badge-background-color)',
-			color: 'var(--component-tag-table-type-badge-color)',
-			fontSize: 'var(--component-tag-table-type-badge-font-size)',
-			fontWeight: 'var(--component-tag-table-type-badge-font-weight)',
-			paddingX: 'var(--component-tag-table-type-badge-padding-x)',
-			paddingY: 'var(--component-tag-table-type-badge-padding-y)',
+			backgroundColor:
+				'var(--stand-component-tag-table-type-badge-background-color)',
+			color: 'var(--stand-component-tag-table-type-badge-color)',
+			fontSize: 'var(--stand-component-tag-table-type-badge-font-size)',
+			fontWeight: 'var(--stand-component-tag-table-type-badge-font-weight)',
+			paddingX: 'var(--stand-component-tag-table-type-badge-padding-x)',
+			paddingY: 'var(--stand-component-tag-table-type-badge-padding-y)',
 		},
 	},
 	templateComponent: {
 		color: {
-			background: 'var(--component-template-component-color-background)',
-			text: 'var(--component-template-component-color-text)',
+			background: 'var(--stand-component-template-component-color-background)',
+			text: 'var(--stand-component-template-component-color-text)',
 		},
 	},
 	textArea: {
@@ -3484,592 +3629,613 @@ export const component = {
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-text-area-md-typography-font-font-family)',
-					fontSize: 'var(--component-text-area-md-typography-font-font-size)',
-					fontStyle: 'var(--component-text-area-md-typography-font-font-style)',
+						'var(--stand-component-text-area-md-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-text-area-md-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-text-area-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-text-area-md-typography-font-font-weight)',
+						'var(--stand-component-text-area-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-text-area-md-typography-font-letter-spacing)',
+						'var(--stand-component-text-area-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-text-area-md-typography-font-line-height)',
+						'var(--stand-component-text-area-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-text-area-md-typography-font-width)',
+				fontWidth: 'var(--stand-component-text-area-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-text-area-md-typography-letter-spacing)',
+					'var(--stand-component-text-area-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			backgroundColor: 'var(--component-text-area-shared-background-color)',
-			border: 'var(--component-text-area-shared-border)',
-			borderRadius: 'var(--component-text-area-shared-border-radius)',
-			color: 'var(--component-text-area-shared-color)',
+			backgroundColor:
+				'var(--stand-component-text-area-shared-background-color)',
+			border: 'var(--stand-component-text-area-shared-border)',
+			borderRadius: 'var(--stand-component-text-area-shared-border-radius)',
+			color: 'var(--stand-component-text-area-shared-color)',
 			disabled: {
 				backgroundColor:
-					'var(--component-text-area-shared-disabled-background-color)',
-				border: 'var(--component-text-area-shared-disabled-border)',
-				color: 'var(--component-text-area-shared-disabled-color)',
+					'var(--stand-component-text-area-shared-disabled-background-color)',
+				border: 'var(--stand-component-text-area-shared-disabled-border)',
+				color: 'var(--stand-component-text-area-shared-disabled-color)',
 			},
 			error: {
-				border: 'var(--component-text-area-shared-error-border)',
+				border: 'var(--stand-component-text-area-shared-error-border)',
 			},
 			focused: {
-				outline: 'var(--component-text-area-shared-focused-outline)',
+				outline: 'var(--stand-component-text-area-shared-focused-outline)',
 			},
-			height: 'var(--component-text-area-shared-height)',
-			marginTop: 'var(--component-text-area-shared-margin-top)',
+			height: 'var(--stand-component-text-area-shared-height)',
+			marginTop: 'var(--stand-component-text-area-shared-margin-top)',
 			padding: {
-				bottom: 'var(--component-text-area-shared-padding-bottom)',
-				left: 'var(--component-text-area-shared-padding-left)',
-				right: 'var(--component-text-area-shared-padding-right)',
-				top: 'var(--component-text-area-shared-padding-top)',
+				bottom: 'var(--stand-component-text-area-shared-padding-bottom)',
+				left: 'var(--stand-component-text-area-shared-padding-left)',
+				right: 'var(--stand-component-text-area-shared-padding-right)',
+				top: 'var(--stand-component-text-area-shared-padding-top)',
 			},
-			placeholderColor: 'var(--component-text-area-shared-placeholder-color)',
+			placeholderColor:
+				'var(--stand-component-text-area-shared-placeholder-color)',
 		},
 		sm: {
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-text-area-sm-typography-font-font-family)',
-					fontSize: 'var(--component-text-area-sm-typography-font-font-size)',
-					fontStyle: 'var(--component-text-area-sm-typography-font-font-style)',
+						'var(--stand-component-text-area-sm-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-text-area-sm-typography-font-font-size)',
+					fontStyle:
+						'var(--stand-component-text-area-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-text-area-sm-typography-font-font-weight)',
+						'var(--stand-component-text-area-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-text-area-sm-typography-font-letter-spacing)',
+						'var(--stand-component-text-area-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-text-area-sm-typography-font-line-height)',
+						'var(--stand-component-text-area-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-text-area-sm-typography-font-width)',
+				fontWidth: 'var(--stand-component-text-area-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-text-area-sm-typography-letter-spacing)',
+					'var(--stand-component-text-area-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	textInput: {
 		md: {
-			height: 'var(--component-text-input-md-height)',
+			height: 'var(--stand-component-text-input-md-height)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-text-input-md-typography-font-font-family)',
-					fontSize: 'var(--component-text-input-md-typography-font-font-size)',
+						'var(--stand-component-text-input-md-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-text-input-md-typography-font-font-size)',
 					fontStyle:
-						'var(--component-text-input-md-typography-font-font-style)',
+						'var(--stand-component-text-input-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-text-input-md-typography-font-font-weight)',
+						'var(--stand-component-text-input-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-text-input-md-typography-font-letter-spacing)',
+						'var(--stand-component-text-input-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-text-input-md-typography-font-line-height)',
+						'var(--stand-component-text-input-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-text-input-md-typography-font-width)',
+				fontWidth: 'var(--stand-component-text-input-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-text-input-md-typography-letter-spacing)',
+					'var(--stand-component-text-input-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			backgroundColor: 'var(--component-text-input-shared-background-color)',
-			border: 'var(--component-text-input-shared-border)',
-			borderRadius: 'var(--component-text-input-shared-border-radius)',
-			color: 'var(--component-text-input-shared-color)',
+			backgroundColor:
+				'var(--stand-component-text-input-shared-background-color)',
+			border: 'var(--stand-component-text-input-shared-border)',
+			borderRadius: 'var(--stand-component-text-input-shared-border-radius)',
+			color: 'var(--stand-component-text-input-shared-color)',
 			disabled: {
 				backgroundColor:
-					'var(--component-text-input-shared-disabled-background-color)',
-				border: 'var(--component-text-input-shared-disabled-border)',
-				color: 'var(--component-text-input-shared-disabled-color)',
+					'var(--stand-component-text-input-shared-disabled-background-color)',
+				border: 'var(--stand-component-text-input-shared-disabled-border)',
+				color: 'var(--stand-component-text-input-shared-disabled-color)',
 			},
 			error: {
-				border: 'var(--component-text-input-shared-error-border)',
+				border: 'var(--stand-component-text-input-shared-error-border)',
 			},
 			focused: {
-				outline: 'var(--component-text-input-shared-focused-outline)',
+				outline: 'var(--stand-component-text-input-shared-focused-outline)',
 			},
-			marginTop: 'var(--component-text-input-shared-margin-top)',
+			marginTop: 'var(--stand-component-text-input-shared-margin-top)',
 			padding: {
-				bottom: 'var(--component-text-input-shared-padding-bottom)',
-				left: 'var(--component-text-input-shared-padding-left)',
-				right: 'var(--component-text-input-shared-padding-right)',
-				top: 'var(--component-text-input-shared-padding-top)',
+				bottom: 'var(--stand-component-text-input-shared-padding-bottom)',
+				left: 'var(--stand-component-text-input-shared-padding-left)',
+				right: 'var(--stand-component-text-input-shared-padding-right)',
+				top: 'var(--stand-component-text-input-shared-padding-top)',
 			},
-			placeholderColor: 'var(--component-text-input-shared-placeholder-color)',
+			placeholderColor:
+				'var(--stand-component-text-input-shared-placeholder-color)',
 		},
 		sm: {
-			height: 'var(--component-text-input-sm-height)',
+			height: 'var(--stand-component-text-input-sm-height)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-text-input-sm-typography-font-font-family)',
-					fontSize: 'var(--component-text-input-sm-typography-font-font-size)',
+						'var(--stand-component-text-input-sm-typography-font-font-family)',
+					fontSize:
+						'var(--stand-component-text-input-sm-typography-font-font-size)',
 					fontStyle:
-						'var(--component-text-input-sm-typography-font-font-style)',
+						'var(--stand-component-text-input-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-text-input-sm-typography-font-font-weight)',
+						'var(--stand-component-text-input-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-text-input-sm-typography-font-letter-spacing)',
+						'var(--stand-component-text-input-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-text-input-sm-typography-font-line-height)',
+						'var(--stand-component-text-input-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-text-input-sm-typography-font-width)',
+				fontWidth: 'var(--stand-component-text-input-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-text-input-sm-typography-letter-spacing)',
+					'var(--stand-component-text-input-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	textListInput: {
 		column: {
-			gap: 'var(--component-text-list-input-column-gap)',
-			marginTop: 'var(--component-text-list-input-column-margin-top)',
+			gap: 'var(--stand-component-text-list-input-column-gap)',
+			marginTop: 'var(--stand-component-text-list-input-column-margin-top)',
 		},
 		label: {
-			color: 'var(--component-text-list-input-label-color)',
-			gap: 'var(--component-text-list-input-label-gap)',
+			color: 'var(--stand-component-text-list-input-label-color)',
+			gap: 'var(--stand-component-text-list-input-label-gap)',
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-text-list-input-label-typography-font-font-family)',
+						'var(--stand-component-text-list-input-label-typography-font-font-family)',
 					fontSize:
-						'var(--component-text-list-input-label-typography-font-font-size)',
+						'var(--stand-component-text-list-input-label-typography-font-font-size)',
 					fontStyle:
-						'var(--component-text-list-input-label-typography-font-font-style)',
+						'var(--stand-component-text-list-input-label-typography-font-font-style)',
 					fontWeight:
-						'var(--component-text-list-input-label-typography-font-font-weight)',
+						'var(--stand-component-text-list-input-label-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-text-list-input-label-typography-font-letter-spacing)',
+						'var(--stand-component-text-list-input-label-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-text-list-input-label-typography-font-line-height)',
+						'var(--stand-component-text-list-input-label-typography-font-line-height)',
 				},
 				fontWidth:
-					'var(--component-text-list-input-label-typography-font-width)',
+					'var(--stand-component-text-list-input-label-typography-font-width)',
 				letterSpacing:
-					'var(--component-text-list-input-label-typography-letter-spacing)',
+					'var(--stand-component-text-list-input-label-typography-letter-spacing)',
 			},
 		},
 		row: {
-			gap: 'var(--component-text-list-input-row-gap)',
+			gap: 'var(--stand-component-text-list-input-row-gap)',
 		},
 	},
 	tile: {
 		md: {
-			gap: 'var(--component-tile-md-gap)',
-			minHeight: 'var(--component-tile-md-min-height)',
-			paddingX: 'var(--component-tile-md-padding-x)',
-			paddingY: 'var(--component-tile-md-padding-y)',
-			width: 'var(--component-tile-md-width)',
+			gap: 'var(--stand-component-tile-md-gap)',
+			minHeight: 'var(--stand-component-tile-md-min-height)',
+			paddingX: 'var(--stand-component-tile-md-padding-x)',
+			paddingY: 'var(--stand-component-tile-md-padding-y)',
+			width: 'var(--stand-component-tile-md-width)',
 		},
 		shared: {
-			arrowColor: 'var(--component-tile-shared-arrow-color)',
-			backgroundColor: 'var(--component-tile-shared-background-color)',
-			borderColor: 'var(--component-tile-shared-border-color)',
-			borderRadius: 'var(--component-tile-shared-border-radius)',
-			borderStyle: 'var(--component-tile-shared-border-style)',
-			borderWidth: 'var(--component-tile-shared-border-width)',
-			color: 'var(--component-tile-shared-color)',
-			descriptionColor: 'var(--component-tile-shared-description-color)',
+			arrowColor: 'var(--stand-component-tile-shared-arrow-color)',
+			backgroundColor: 'var(--stand-component-tile-shared-background-color)',
+			borderColor: 'var(--stand-component-tile-shared-border-color)',
+			borderRadius: 'var(--stand-component-tile-shared-border-radius)',
+			borderStyle: 'var(--stand-component-tile-shared-border-style)',
+			borderWidth: 'var(--stand-component-tile-shared-border-width)',
+			color: 'var(--stand-component-tile-shared-color)',
+			descriptionColor: 'var(--stand-component-tile-shared-description-color)',
 			disabled: {
 				backgroundColor:
-					'var(--component-tile-shared-disabled-background-color)',
-				borderColor: 'var(--component-tile-shared-disabled-border-color)',
-				color: 'var(--component-tile-shared-disabled-color)',
+					'var(--stand-component-tile-shared-disabled-background-color)',
+				borderColor: 'var(--stand-component-tile-shared-disabled-border-color)',
+				color: 'var(--stand-component-tile-shared-disabled-color)',
 			},
 			focusVisible: {
-				outline: 'var(--component-tile-shared-focus-visible-outline)',
+				outline: 'var(--stand-component-tile-shared-focus-visible-outline)',
 				outlineOffset:
-					'var(--component-tile-shared-focus-visible-outline-offset)',
+					'var(--stand-component-tile-shared-focus-visible-outline-offset)',
 			},
-			gap: 'var(--component-tile-shared-gap)',
+			gap: 'var(--stand-component-tile-shared-gap)',
 			hover: {
-				backgroundColor: 'var(--component-tile-shared-hover-background-color)',
-				borderColor: 'var(--component-tile-shared-hover-border-color)',
+				backgroundColor:
+					'var(--stand-component-tile-shared-hover-background-color)',
+				borderColor: 'var(--stand-component-tile-shared-hover-border-color)',
 			},
-			maxWidth: 'var(--component-tile-shared-max-width)',
+			maxWidth: 'var(--stand-component-tile-shared-max-width)',
 			pressed: {
 				backgroundColor:
-					'var(--component-tile-shared-pressed-background-color)',
-				borderColor: 'var(--component-tile-shared-pressed-border-color)',
+					'var(--stand-component-tile-shared-pressed-background-color)',
+				borderColor: 'var(--stand-component-tile-shared-pressed-border-color)',
 			},
 			selectableTile: {
 				shared: {
 					backgroundColor:
-						'var(--component-tile-shared-selectable-tile-shared-background-color)',
+						'var(--stand-component-tile-shared-selectable-tile-shared-background-color)',
 					focusVisible: {
 						backgroundColor:
-							'var(--component-tile-shared-selectable-tile-shared-focus-visible-background-color)',
+							'var(--stand-component-tile-shared-selectable-tile-shared-focus-visible-background-color)',
 					},
 					hover: {
 						backgroundColor:
-							'var(--component-tile-shared-selectable-tile-shared-hover-background-color)',
+							'var(--stand-component-tile-shared-selectable-tile-shared-hover-background-color)',
 					},
 					pressed: {
 						backgroundColor:
-							'var(--component-tile-shared-selectable-tile-shared-pressed-background-color)',
+							'var(--stand-component-tile-shared-selectable-tile-shared-pressed-background-color)',
 					},
 					selected: {
 						backgroundColor:
-							'var(--component-tile-shared-selectable-tile-shared-selected-background-color)',
+							'var(--stand-component-tile-shared-selectable-tile-shared-selected-background-color)',
 						focusVisible: {
 							backgroundColor:
-								'var(--component-tile-shared-selectable-tile-shared-selected-focus-visible-background-color)',
+								'var(--stand-component-tile-shared-selectable-tile-shared-selected-focus-visible-background-color)',
 						},
 						hover: {
 							backgroundColor:
-								'var(--component-tile-shared-selectable-tile-shared-selected-hover-background-color)',
+								'var(--stand-component-tile-shared-selectable-tile-shared-selected-hover-background-color)',
 						},
 						pressed: {
 							backgroundColor:
-								'var(--component-tile-shared-selectable-tile-shared-selected-pressed-background-color)',
+								'var(--stand-component-tile-shared-selectable-tile-shared-selected-pressed-background-color)',
 						},
 					},
 				},
 			},
 			tileArrow: {
 				shared: {
-					color: 'var(--component-tile-shared-tile-arrow-shared-color)',
+					color: 'var(--stand-component-tile-shared-tile-arrow-shared-color)',
 					disabled: {
 						color:
-							'var(--component-tile-shared-tile-arrow-shared-disabled-color)',
+							'var(--stand-component-tile-shared-tile-arrow-shared-disabled-color)',
 					},
 					flexShrink:
-						'var(--component-tile-shared-tile-arrow-shared-flex-shrink)',
+						'var(--stand-component-tile-shared-tile-arrow-shared-flex-shrink)',
 				},
 			},
 			tileIcon: {
 				shared: {
-					color: 'var(--component-tile-shared-tile-icon-shared-color)',
+					color: 'var(--stand-component-tile-shared-tile-icon-shared-color)',
 					disabled: {
 						color:
-							'var(--component-tile-shared-tile-icon-shared-disabled-color)',
+							'var(--stand-component-tile-shared-tile-icon-shared-disabled-color)',
 					},
 					flexShrink:
-						'var(--component-tile-shared-tile-icon-shared-flex-shrink)',
+						'var(--stand-component-tile-shared-tile-icon-shared-flex-shrink)',
 					marginRight:
-						'var(--component-tile-shared-tile-icon-shared-margin-right)',
+						'var(--stand-component-tile-shared-tile-icon-shared-margin-right)',
 				},
 			},
 		},
 		sm: {
-			gap: 'var(--component-tile-sm-gap)',
-			minHeight: 'var(--component-tile-sm-min-height)',
-			paddingX: 'var(--component-tile-sm-padding-x)',
-			paddingY: 'var(--component-tile-sm-padding-y)',
-			width: 'var(--component-tile-sm-width)',
+			gap: 'var(--stand-component-tile-sm-gap)',
+			minHeight: 'var(--stand-component-tile-sm-min-height)',
+			paddingX: 'var(--stand-component-tile-sm-padding-x)',
+			paddingY: 'var(--stand-component-tile-sm-padding-y)',
+			width: 'var(--stand-component-tile-sm-width)',
 		},
 		xs: {
-			gap: 'var(--component-tile-xs-gap)',
-			minHeight: 'var(--component-tile-xs-min-height)',
-			paddingX: 'var(--component-tile-xs-padding-x)',
-			paddingY: 'var(--component-tile-xs-padding-y)',
-			width: 'var(--component-tile-xs-width)',
+			gap: 'var(--stand-component-tile-xs-gap)',
+			minHeight: 'var(--stand-component-tile-xs-min-height)',
+			paddingX: 'var(--stand-component-tile-xs-padding-x)',
+			paddingY: 'var(--stand-component-tile-xs-padding-y)',
+			width: 'var(--stand-component-tile-xs-width)',
 		},
 	},
 	toast: {
 		error: {
-			accentColor: 'var(--component-toast-error-accent-color)',
-			backgroundColor: 'var(--component-toast-error-background-color)',
+			accentColor: 'var(--stand-component-toast-error-accent-color)',
+			backgroundColor: 'var(--stand-component-toast-error-background-color)',
 		},
 		information: {
-			accentColor: 'var(--component-toast-information-accent-color)',
-			backgroundColor: 'var(--component-toast-information-background-color)',
+			accentColor: 'var(--stand-component-toast-information-accent-color)',
+			backgroundColor:
+				'var(--stand-component-toast-information-background-color)',
 		},
 		region: {
-			gap: 'var(--component-toast-region-gap)',
-			right: 'var(--component-toast-region-right)',
-			top: 'var(--component-toast-region-top)',
-			zIndex: 'var(--component-toast-region-z-index)',
+			gap: 'var(--stand-component-toast-region-gap)',
+			right: 'var(--stand-component-toast-region-right)',
+			top: 'var(--stand-component-toast-region-top)',
+			zIndex: 'var(--stand-component-toast-region-z-index)',
 		},
 		shared: {
-			accentBorderWidth: 'var(--component-toast-shared-accent-border-width)',
-			borderRadius: 'var(--component-toast-shared-border-radius)',
-			borderStyle: 'var(--component-toast-shared-border-style)',
-			borderWidth: 'var(--component-toast-shared-border-width)',
-			color: 'var(--component-toast-shared-color)',
+			accentBorderWidth:
+				'var(--stand-component-toast-shared-accent-border-width)',
+			borderRadius: 'var(--stand-component-toast-shared-border-radius)',
+			borderStyle: 'var(--stand-component-toast-shared-border-style)',
+			borderWidth: 'var(--stand-component-toast-shared-border-width)',
+			color: 'var(--stand-component-toast-shared-color)',
 			content: {
 				additionalInfoTypography: {
 					font: {
 						fontFamily:
-							'var(--component-toast-shared-content-additional-info-typography-font-font-family)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-font-family)',
 						fontSize:
-							'var(--component-toast-shared-content-additional-info-typography-font-font-size)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-font-size)',
 						fontStyle:
-							'var(--component-toast-shared-content-additional-info-typography-font-font-style)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-font-style)',
 						fontWeight:
-							'var(--component-toast-shared-content-additional-info-typography-font-font-weight)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-toast-shared-content-additional-info-typography-font-letter-spacing)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-toast-shared-content-additional-info-typography-font-line-height)',
+							'var(--stand-component-toast-shared-content-additional-info-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-toast-shared-content-additional-info-typography-font-width)',
+						'var(--stand-component-toast-shared-content-additional-info-typography-font-width)',
 					letterSpacing:
-						'var(--component-toast-shared-content-additional-info-typography-letter-spacing)',
+						'var(--stand-component-toast-shared-content-additional-info-typography-letter-spacing)',
 				},
-				gap: 'var(--component-toast-shared-content-gap)',
+				gap: 'var(--stand-component-toast-shared-content-gap)',
 				subjectTypography: {
 					font: {
 						fontFamily:
-							'var(--component-toast-shared-content-subject-typography-font-font-family)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-font-family)',
 						fontSize:
-							'var(--component-toast-shared-content-subject-typography-font-font-size)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-font-size)',
 						fontStyle:
-							'var(--component-toast-shared-content-subject-typography-font-font-style)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-font-style)',
 						fontWeight:
-							'var(--component-toast-shared-content-subject-typography-font-font-weight)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-toast-shared-content-subject-typography-font-letter-spacing)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-toast-shared-content-subject-typography-font-line-height)',
+							'var(--stand-component-toast-shared-content-subject-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-toast-shared-content-subject-typography-font-width)',
+						'var(--stand-component-toast-shared-content-subject-typography-font-width)',
 					letterSpacing:
-						'var(--component-toast-shared-content-subject-typography-letter-spacing)',
+						'var(--stand-component-toast-shared-content-subject-typography-letter-spacing)',
 				},
 				titleTypography: {
 					font: {
 						fontFamily:
-							'var(--component-toast-shared-content-title-typography-font-font-family)',
+							'var(--stand-component-toast-shared-content-title-typography-font-font-family)',
 						fontSize:
-							'var(--component-toast-shared-content-title-typography-font-font-size)',
+							'var(--stand-component-toast-shared-content-title-typography-font-font-size)',
 						fontStyle:
-							'var(--component-toast-shared-content-title-typography-font-font-style)',
+							'var(--stand-component-toast-shared-content-title-typography-font-font-style)',
 						fontWeight:
-							'var(--component-toast-shared-content-title-typography-font-font-weight)',
+							'var(--stand-component-toast-shared-content-title-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-toast-shared-content-title-typography-font-letter-spacing)',
+							'var(--stand-component-toast-shared-content-title-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-toast-shared-content-title-typography-font-line-height)',
+							'var(--stand-component-toast-shared-content-title-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-toast-shared-content-title-typography-font-width)',
+						'var(--stand-component-toast-shared-content-title-typography-font-width)',
 					letterSpacing:
-						'var(--component-toast-shared-content-title-typography-letter-spacing)',
+						'var(--stand-component-toast-shared-content-title-typography-letter-spacing)',
 				},
 			},
-			gap: 'var(--component-toast-shared-gap)',
-			maxWidth: 'var(--component-toast-shared-max-width)',
+			gap: 'var(--stand-component-toast-shared-gap)',
+			maxWidth: 'var(--stand-component-toast-shared-max-width)',
 			media: {
-				borderRadius: 'var(--component-toast-shared-media-border-radius)',
-				size: 'var(--component-toast-shared-media-size)',
+				borderRadius: 'var(--stand-component-toast-shared-media-border-radius)',
+				size: 'var(--stand-component-toast-shared-media-size)',
 			},
 			padding: {
-				bottom: 'var(--component-toast-shared-padding-bottom)',
-				left: 'var(--component-toast-shared-padding-left)',
-				right: 'var(--component-toast-shared-padding-right)',
-				top: 'var(--component-toast-shared-padding-top)',
+				bottom: 'var(--stand-component-toast-shared-padding-bottom)',
+				left: 'var(--stand-component-toast-shared-padding-left)',
+				right: 'var(--stand-component-toast-shared-padding-right)',
+				top: 'var(--stand-component-toast-shared-padding-top)',
 			},
-			shadow: 'var(--component-toast-shared-shadow)',
-			width: 'var(--component-toast-shared-width)',
+			shadow: 'var(--stand-component-toast-shared-shadow)',
+			width: 'var(--stand-component-toast-shared-width)',
 		},
 		success: {
-			accentColor: 'var(--component-toast-success-accent-color)',
-			backgroundColor: 'var(--component-toast-success-background-color)',
+			accentColor: 'var(--stand-component-toast-success-accent-color)',
+			backgroundColor: 'var(--stand-component-toast-success-background-color)',
 		},
 		warning: {
-			accentColor: 'var(--component-toast-warning-accent-color)',
-			backgroundColor: 'var(--component-toast-warning-background-color)',
+			accentColor: 'var(--stand-component-toast-warning-accent-color)',
+			backgroundColor: 'var(--stand-component-toast-warning-background-color)',
 		},
 	},
 	toggleSwitch: {
 		md: {
 			thumb: {
-				iconSize: 'var(--component-toggle-switch-md-thumb-icon-size)',
-				size: 'var(--component-toggle-switch-md-thumb-size)',
-				translateX: 'var(--component-toggle-switch-md-thumb-translate-x)',
+				iconSize: 'var(--stand-component-toggle-switch-md-thumb-icon-size)',
+				size: 'var(--stand-component-toggle-switch-md-thumb-size)',
+				translateX: 'var(--stand-component-toggle-switch-md-thumb-translate-x)',
 			},
 			track: {
-				height: 'var(--component-toggle-switch-md-track-height)',
-				width: 'var(--component-toggle-switch-md-track-width)',
+				height: 'var(--stand-component-toggle-switch-md-track-height)',
+				width: 'var(--stand-component-toggle-switch-md-track-width)',
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-toggle-switch-md-typography-font-font-family)',
+						'var(--stand-component-toggle-switch-md-typography-font-font-family)',
 					fontSize:
-						'var(--component-toggle-switch-md-typography-font-font-size)',
+						'var(--stand-component-toggle-switch-md-typography-font-font-size)',
 					fontStyle:
-						'var(--component-toggle-switch-md-typography-font-font-style)',
+						'var(--stand-component-toggle-switch-md-typography-font-font-style)',
 					fontWeight:
-						'var(--component-toggle-switch-md-typography-font-font-weight)',
+						'var(--stand-component-toggle-switch-md-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-toggle-switch-md-typography-font-letter-spacing)',
+						'var(--stand-component-toggle-switch-md-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-toggle-switch-md-typography-font-line-height)',
+						'var(--stand-component-toggle-switch-md-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-toggle-switch-md-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-toggle-switch-md-typography-font-width)',
 				letterSpacing:
-					'var(--component-toggle-switch-md-typography-letter-spacing)',
+					'var(--stand-component-toggle-switch-md-typography-letter-spacing)',
 			},
 		},
 		shared: {
-			color: 'var(--component-toggle-switch-shared-color)',
+			color: 'var(--stand-component-toggle-switch-shared-color)',
 			description: {
-				color: 'var(--component-toggle-switch-shared-description-color)',
+				color: 'var(--stand-component-toggle-switch-shared-description-color)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-toggle-switch-shared-description-typography-font-font-family)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-font-family)',
 						fontSize:
-							'var(--component-toggle-switch-shared-description-typography-font-font-size)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-font-size)',
 						fontStyle:
-							'var(--component-toggle-switch-shared-description-typography-font-font-style)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-font-style)',
 						fontWeight:
-							'var(--component-toggle-switch-shared-description-typography-font-font-weight)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-toggle-switch-shared-description-typography-font-letter-spacing)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-toggle-switch-shared-description-typography-font-line-height)',
+							'var(--stand-component-toggle-switch-shared-description-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-toggle-switch-shared-description-typography-font-width)',
+						'var(--stand-component-toggle-switch-shared-description-typography-font-width)',
 					letterSpacing:
-						'var(--component-toggle-switch-shared-description-typography-letter-spacing)',
+						'var(--stand-component-toggle-switch-shared-description-typography-letter-spacing)',
 				},
 			},
 			disabled: {
-				color: 'var(--component-toggle-switch-shared-disabled-color)',
+				color: 'var(--stand-component-toggle-switch-shared-disabled-color)',
 			},
-			gap: 'var(--component-toggle-switch-shared-gap)',
+			gap: 'var(--stand-component-toggle-switch-shared-gap)',
 			label: {
 				paddingBlock:
-					'var(--component-toggle-switch-shared-label-padding-block)',
+					'var(--stand-component-toggle-switch-shared-label-padding-block)',
 			},
 			thumb: {
 				backgroundColor:
-					'var(--component-toggle-switch-shared-thumb-background-color)',
+					'var(--stand-component-toggle-switch-shared-thumb-background-color)',
 				borderRadius:
-					'var(--component-toggle-switch-shared-thumb-border-radius)',
-				color: 'var(--component-toggle-switch-shared-thumb-color)',
+					'var(--stand-component-toggle-switch-shared-thumb-border-radius)',
+				color: 'var(--stand-component-toggle-switch-shared-thumb-color)',
 				disabled: {
-					color: 'var(--component-toggle-switch-shared-thumb-disabled-color)',
+					color:
+						'var(--stand-component-toggle-switch-shared-thumb-disabled-color)',
 				},
 			},
 			track: {
 				backgroundColor:
-					'var(--component-toggle-switch-shared-track-background-color)',
+					'var(--stand-component-toggle-switch-shared-track-background-color)',
 				borderRadius:
-					'var(--component-toggle-switch-shared-track-border-radius)',
+					'var(--stand-component-toggle-switch-shared-track-border-radius)',
 				disabled: {
 					backgroundColor:
-						'var(--component-toggle-switch-shared-track-disabled-background-color)',
+						'var(--stand-component-toggle-switch-shared-track-disabled-background-color)',
 				},
 				focusVisible: {
 					outline:
-						'var(--component-toggle-switch-shared-track-focus-visible-outline)',
+						'var(--stand-component-toggle-switch-shared-track-focus-visible-outline)',
 					outlineOffset:
-						'var(--component-toggle-switch-shared-track-focus-visible-outline-offset)',
+						'var(--stand-component-toggle-switch-shared-track-focus-visible-outline-offset)',
 				},
-				padding: 'var(--component-toggle-switch-shared-track-padding)',
+				padding: 'var(--stand-component-toggle-switch-shared-track-padding)',
 				selected: {
 					backgroundColor:
-						'var(--component-toggle-switch-shared-track-selected-background-color)',
+						'var(--stand-component-toggle-switch-shared-track-selected-background-color)',
 				},
 			},
 		},
 		sm: {
 			thumb: {
-				iconSize: 'var(--component-toggle-switch-sm-thumb-icon-size)',
-				size: 'var(--component-toggle-switch-sm-thumb-size)',
-				translateX: 'var(--component-toggle-switch-sm-thumb-translate-x)',
+				iconSize: 'var(--stand-component-toggle-switch-sm-thumb-icon-size)',
+				size: 'var(--stand-component-toggle-switch-sm-thumb-size)',
+				translateX: 'var(--stand-component-toggle-switch-sm-thumb-translate-x)',
 			},
 			track: {
-				height: 'var(--component-toggle-switch-sm-track-height)',
-				width: 'var(--component-toggle-switch-sm-track-width)',
+				height: 'var(--stand-component-toggle-switch-sm-track-height)',
+				width: 'var(--stand-component-toggle-switch-sm-track-width)',
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-toggle-switch-sm-typography-font-font-family)',
+						'var(--stand-component-toggle-switch-sm-typography-font-font-family)',
 					fontSize:
-						'var(--component-toggle-switch-sm-typography-font-font-size)',
+						'var(--stand-component-toggle-switch-sm-typography-font-font-size)',
 					fontStyle:
-						'var(--component-toggle-switch-sm-typography-font-font-style)',
+						'var(--stand-component-toggle-switch-sm-typography-font-font-style)',
 					fontWeight:
-						'var(--component-toggle-switch-sm-typography-font-font-weight)',
+						'var(--stand-component-toggle-switch-sm-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-toggle-switch-sm-typography-font-letter-spacing)',
+						'var(--stand-component-toggle-switch-sm-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-toggle-switch-sm-typography-font-line-height)',
+						'var(--stand-component-toggle-switch-sm-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-toggle-switch-sm-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-toggle-switch-sm-typography-font-width)',
 				letterSpacing:
-					'var(--component-toggle-switch-sm-typography-letter-spacing)',
+					'var(--stand-component-toggle-switch-sm-typography-letter-spacing)',
 			},
 		},
 	},
 	tooltip: {
 		shared: {
-			backgroundColor: 'var(--component-tooltip-shared-background-color)',
-			color: 'var(--component-tooltip-shared-color)',
+			backgroundColor: 'var(--stand-component-tooltip-shared-background-color)',
+			color: 'var(--stand-component-tooltip-shared-color)',
 		},
 		tooltip: {
-			borderRadius: 'var(--component-tooltip-tooltip-border-radius)',
-			maxWidth: 'var(--component-tooltip-tooltip-max-width)',
-			offset: 'var(--component-tooltip-tooltip-offset)',
-			padding: 'var(--component-tooltip-tooltip-padding)',
+			borderRadius: 'var(--stand-component-tooltip-tooltip-border-radius)',
+			maxWidth: 'var(--stand-component-tooltip-tooltip-max-width)',
+			offset: 'var(--stand-component-tooltip-tooltip-offset)',
+			padding: 'var(--stand-component-tooltip-tooltip-padding)',
 		},
 		trigger: {
-			size: 'var(--component-tooltip-trigger-size)',
+			size: 'var(--stand-component-tooltip-trigger-size)',
 		},
 	},
 	topBar: {
-		backgroundColor: 'var(--component-top-bar-background-color)',
-		borderBottom: 'var(--component-top-bar-border-bottom)',
-		borderLeft: 'var(--component-top-bar-border-left)',
-		borderRight: 'var(--component-top-bar-border-right)',
-		borderTop: 'var(--component-top-bar-border-top)',
+		backgroundColor: 'var(--stand-component-top-bar-background-color)',
+		borderBottom: 'var(--stand-component-top-bar-border-bottom)',
+		borderLeft: 'var(--stand-component-top-bar-border-left)',
+		borderRight: 'var(--stand-component-top-bar-border-right)',
+		borderTop: 'var(--stand-component-top-bar-border-top)',
 		collapsedNavMenu: {
 			button: {
 				active: {
 					backgroundColor:
-						'var(--component-top-bar-collapsed-nav-menu-button-active-background-color)',
+						'var(--stand-component-top-bar-collapsed-nav-menu-button-active-background-color)',
 				},
 				background:
-					'var(--component-top-bar-collapsed-nav-menu-button-background)',
-				border: 'var(--component-top-bar-collapsed-nav-menu-button-border)',
-				color: 'var(--component-top-bar-collapsed-nav-menu-button-color)',
+					'var(--stand-component-top-bar-collapsed-nav-menu-button-background)',
+				border:
+					'var(--stand-component-top-bar-collapsed-nav-menu-button-border)',
+				color: 'var(--stand-component-top-bar-collapsed-nav-menu-button-color)',
 				hovered: {
 					backgroundColor:
-						'var(--component-top-bar-collapsed-nav-menu-button-hovered-background-color)',
+						'var(--stand-component-top-bar-collapsed-nav-menu-button-hovered-background-color)',
 				},
-				margin: 'var(--component-top-bar-collapsed-nav-menu-button-margin)',
-				padding: 'var(--component-top-bar-collapsed-nav-menu-button-padding)',
+				margin:
+					'var(--stand-component-top-bar-collapsed-nav-menu-button-margin)',
+				padding:
+					'var(--stand-component-top-bar-collapsed-nav-menu-button-padding)',
 			},
 			popover: {
 				backgroundColor:
-					'var(--component-top-bar-collapsed-nav-menu-popover-background-color)',
-				border: 'var(--component-top-bar-collapsed-nav-menu-popover-border)',
+					'var(--stand-component-top-bar-collapsed-nav-menu-popover-background-color)',
+				border:
+					'var(--stand-component-top-bar-collapsed-nav-menu-popover-border)',
 				containerPadding:
-					'var(--component-top-bar-collapsed-nav-menu-popover-container-padding)',
-				offset: 'var(--component-top-bar-collapsed-nav-menu-popover-offset)',
+					'var(--stand-component-top-bar-collapsed-nav-menu-popover-container-padding)',
+				offset:
+					'var(--stand-component-top-bar-collapsed-nav-menu-popover-offset)',
 			},
 		},
-		height: 'var(--component-top-bar-height)',
+		height: 'var(--stand-component-top-bar-height)',
 		item: {
-			border: 'var(--component-top-bar-item-border)',
-			height: 'var(--component-top-bar-item-height)',
+			border: 'var(--stand-component-top-bar-item-border)',
+			height: 'var(--stand-component-top-bar-item-height)',
 			lg: {
 				padding: {
-					bottom: 'var(--component-top-bar-item-lg-padding-bottom)',
-					left: 'var(--component-top-bar-item-lg-padding-left)',
-					right: 'var(--component-top-bar-item-lg-padding-right)',
-					top: 'var(--component-top-bar-item-lg-padding-top)',
+					bottom: 'var(--stand-component-top-bar-item-lg-padding-bottom)',
+					left: 'var(--stand-component-top-bar-item-lg-padding-left)',
+					right: 'var(--stand-component-top-bar-item-lg-padding-right)',
+					top: 'var(--stand-component-top-bar-item-lg-padding-top)',
 				},
 			},
 			md: {
 				padding: {
-					bottom: 'var(--component-top-bar-item-md-padding-bottom)',
-					left: 'var(--component-top-bar-item-md-padding-left)',
-					right: 'var(--component-top-bar-item-md-padding-right)',
-					top: 'var(--component-top-bar-item-md-padding-top)',
+					bottom: 'var(--stand-component-top-bar-item-md-padding-bottom)',
+					left: 'var(--stand-component-top-bar-item-md-padding-left)',
+					right: 'var(--stand-component-top-bar-item-md-padding-right)',
+					top: 'var(--stand-component-top-bar-item-md-padding-top)',
 				},
 			},
 			sm: {
 				padding: {
-					bottom: 'var(--component-top-bar-item-sm-padding-bottom)',
-					left: 'var(--component-top-bar-item-sm-padding-left)',
-					right: 'var(--component-top-bar-item-sm-padding-right)',
-					top: 'var(--component-top-bar-item-sm-padding-top)',
+					bottom: 'var(--stand-component-top-bar-item-sm-padding-bottom)',
+					left: 'var(--stand-component-top-bar-item-sm-padding-left)',
+					right: 'var(--stand-component-top-bar-item-sm-padding-right)',
+					top: 'var(--stand-component-top-bar-item-sm-padding-top)',
 				},
 			},
 		},
@@ -4078,1179 +4244,1337 @@ export const component = {
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-top-bar-navigation-md-typography-font-font-family)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-font-family)',
 						fontSize:
-							'var(--component-top-bar-navigation-md-typography-font-font-size)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-font-size)',
 						fontStyle:
-							'var(--component-top-bar-navigation-md-typography-font-font-style)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-font-style)',
 						fontWeight:
-							'var(--component-top-bar-navigation-md-typography-font-font-weight)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-top-bar-navigation-md-typography-font-letter-spacing)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-top-bar-navigation-md-typography-font-line-height)',
+							'var(--stand-component-top-bar-navigation-md-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-top-bar-navigation-md-typography-font-width)',
+						'var(--stand-component-top-bar-navigation-md-typography-font-width)',
 					letterSpacing:
-						'var(--component-top-bar-navigation-md-typography-letter-spacing)',
+						'var(--stand-component-top-bar-navigation-md-typography-letter-spacing)',
 				},
 			},
 			menuIndicator: {
 				margin: {
-					left: 'var(--component-top-bar-navigation-menu-indicator-margin-left)',
-					top: 'var(--component-top-bar-navigation-menu-indicator-margin-top)',
+					left: 'var(--stand-component-top-bar-navigation-menu-indicator-margin-left)',
+					top: 'var(--stand-component-top-bar-navigation-menu-indicator-margin-top)',
 				},
 			},
 			selected: {
 				borderBottom:
-					'var(--component-top-bar-navigation-selected-border-bottom)',
-				color: 'var(--component-top-bar-navigation-selected-color)',
+					'var(--stand-component-top-bar-navigation-selected-border-bottom)',
+				color: 'var(--stand-component-top-bar-navigation-selected-color)',
 			},
 			shared: {
 				menuOpen: {
-					height: 'var(--component-top-bar-navigation-shared-menu-open-height)',
+					height:
+						'var(--stand-component-top-bar-navigation-shared-menu-open-height)',
 					selected: {
 						backgroundColor:
-							'var(--component-top-bar-navigation-shared-menu-open-selected-background-color)',
+							'var(--stand-component-top-bar-navigation-shared-menu-open-selected-background-color)',
 					},
-					width: 'var(--component-top-bar-navigation-shared-menu-open-width)',
+					width:
+						'var(--stand-component-top-bar-navigation-shared-menu-open-width)',
 				},
-				borderTop: 'var(--component-top-bar-navigation-shared-border-top)',
+				borderTop:
+					'var(--stand-component-top-bar-navigation-shared-border-top)',
 				disabled: {
-					color: 'var(--component-top-bar-navigation-shared-disabled-color)',
+					color:
+						'var(--stand-component-top-bar-navigation-shared-disabled-color)',
 				},
-				divider: 'var(--component-top-bar-navigation-shared-divider)',
+				divider: 'var(--stand-component-top-bar-navigation-shared-divider)',
 				focusVisible: {
 					outline:
-						'var(--component-top-bar-navigation-shared-focus-visible-outline)',
+						'var(--stand-component-top-bar-navigation-shared-focus-visible-outline)',
 					outlineOffset:
-						'var(--component-top-bar-navigation-shared-focus-visible-outline-offset)',
+						'var(--stand-component-top-bar-navigation-shared-focus-visible-outline-offset)',
 				},
-				height: 'var(--component-top-bar-navigation-shared-height)',
+				height: 'var(--stand-component-top-bar-navigation-shared-height)',
 				padding: {
-					bottom: 'var(--component-top-bar-navigation-shared-padding-bottom)',
-					left: 'var(--component-top-bar-navigation-shared-padding-left)',
-					right: 'var(--component-top-bar-navigation-shared-padding-right)',
-					top: 'var(--component-top-bar-navigation-shared-padding-top)',
+					bottom:
+						'var(--stand-component-top-bar-navigation-shared-padding-bottom)',
+					left: 'var(--stand-component-top-bar-navigation-shared-padding-left)',
+					right:
+						'var(--stand-component-top-bar-navigation-shared-padding-right)',
+					top: 'var(--stand-component-top-bar-navigation-shared-padding-top)',
 				},
 			},
 			sm: {
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-top-bar-navigation-sm-typography-font-font-family)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-font-family)',
 						fontSize:
-							'var(--component-top-bar-navigation-sm-typography-font-font-size)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-font-size)',
 						fontStyle:
-							'var(--component-top-bar-navigation-sm-typography-font-font-style)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-font-style)',
 						fontWeight:
-							'var(--component-top-bar-navigation-sm-typography-font-font-weight)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-top-bar-navigation-sm-typography-font-letter-spacing)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-top-bar-navigation-sm-typography-font-line-height)',
+							'var(--stand-component-top-bar-navigation-sm-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-top-bar-navigation-sm-typography-font-width)',
+						'var(--stand-component-top-bar-navigation-sm-typography-font-width)',
 					letterSpacing:
-						'var(--component-top-bar-navigation-sm-typography-letter-spacing)',
+						'var(--stand-component-top-bar-navigation-sm-typography-letter-spacing)',
 				},
 			},
 			text: {
 				margin: {
-					left: 'var(--component-top-bar-navigation-text-margin-left)',
+					left: 'var(--stand-component-top-bar-navigation-text-margin-left)',
 				},
 			},
 			unselected: {
 				borderBottom:
-					'var(--component-top-bar-navigation-unselected-border-bottom)',
-				color: 'var(--component-top-bar-navigation-unselected-color)',
+					'var(--stand-component-top-bar-navigation-unselected-border-bottom)',
+				color: 'var(--stand-component-top-bar-navigation-unselected-color)',
 			},
 		},
 		toolName: {
-			color: 'var(--component-top-bar-tool-name-color)',
+			color: 'var(--stand-component-top-bar-tool-name-color)',
 			divider: {
-				border: 'var(--component-top-bar-tool-name-divider-border)',
-				height: 'var(--component-top-bar-tool-name-divider-height)',
+				border: 'var(--stand-component-top-bar-tool-name-divider-border)',
+				height: 'var(--stand-component-top-bar-tool-name-divider-height)',
 			},
-			gap: 'var(--component-top-bar-tool-name-gap)',
+			gap: 'var(--stand-component-top-bar-tool-name-gap)',
 			hoverLink: {
 				backgroundColor:
-					'var(--component-top-bar-tool-name-hover-link-background-color)',
+					'var(--stand-component-top-bar-tool-name-hover-link-background-color)',
 				collapsed: {
 					paddingLeft:
-						'var(--component-top-bar-tool-name-hover-link-collapsed-padding-left)',
+						'var(--stand-component-top-bar-tool-name-hover-link-collapsed-padding-left)',
 					paddingRight:
-						'var(--component-top-bar-tool-name-hover-link-collapsed-padding-right)',
+						'var(--stand-component-top-bar-tool-name-hover-link-collapsed-padding-right)',
 				},
-				color: 'var(--component-top-bar-tool-name-hover-link-color)',
+				color: 'var(--stand-component-top-bar-tool-name-hover-link-color)',
 				focused: {
 					outline:
-						'var(--component-top-bar-tool-name-hover-link-focused-outline)',
+						'var(--stand-component-top-bar-tool-name-hover-link-focused-outline)',
 					outlineOffset:
-						'var(--component-top-bar-tool-name-hover-link-focused-outline-offset)',
+						'var(--stand-component-top-bar-tool-name-hover-link-focused-outline-offset)',
 				},
-				height: 'var(--component-top-bar-tool-name-hover-link-height)',
+				height: 'var(--stand-component-top-bar-tool-name-hover-link-height)',
 				hover: {
 					opacity:
-						'var(--component-top-bar-tool-name-hover-link-hover-opacity)',
+						'var(--stand-component-top-bar-tool-name-hover-link-hover-opacity)',
 				},
-				opacity: 'var(--component-top-bar-tool-name-hover-link-opacity)',
+				opacity: 'var(--stand-component-top-bar-tool-name-hover-link-opacity)',
 				paddingLeft:
-					'var(--component-top-bar-tool-name-hover-link-padding-left)',
+					'var(--stand-component-top-bar-tool-name-hover-link-padding-left)',
 				paddingRight:
-					'var(--component-top-bar-tool-name-hover-link-padding-right)',
+					'var(--stand-component-top-bar-tool-name-hover-link-padding-right)',
 				pressed: {
 					backgroundColor:
-						'var(--component-top-bar-tool-name-hover-link-pressed-background-color)',
+						'var(--stand-component-top-bar-tool-name-hover-link-pressed-background-color)',
 				},
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-font-family)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-font-family)',
 						fontSize:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-font-size)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-font-size)',
 						fontStyle:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-font-style)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-font-style)',
 						fontWeight:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-font-weight)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-letter-spacing)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-top-bar-tool-name-hover-link-typography-font-line-height)',
+							'var(--stand-component-top-bar-tool-name-hover-link-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-top-bar-tool-name-hover-link-typography-font-width)',
+						'var(--stand-component-top-bar-tool-name-hover-link-typography-font-width)',
 					letterSpacing:
-						'var(--component-top-bar-tool-name-hover-link-typography-letter-spacing)',
+						'var(--stand-component-top-bar-tool-name-hover-link-typography-letter-spacing)',
 				},
-				width: 'var(--component-top-bar-tool-name-hover-link-width)',
+				width: 'var(--stand-component-top-bar-tool-name-hover-link-width)',
 			},
 			link: {
-				color: 'var(--component-top-bar-tool-name-link-color)',
-				height: 'var(--component-top-bar-tool-name-link-height)',
-				width: 'var(--component-top-bar-tool-name-link-width)',
+				color: 'var(--stand-component-top-bar-tool-name-link-color)',
+				height: 'var(--stand-component-top-bar-tool-name-link-height)',
+				width: 'var(--stand-component-top-bar-tool-name-link-width)',
 			},
 			subsection: {
-				gap: 'var(--component-top-bar-tool-name-subsection-gap)',
+				gap: 'var(--stand-component-top-bar-tool-name-subsection-gap)',
 				typography: {
 					font: {
 						fontFamily:
-							'var(--component-top-bar-tool-name-subsection-typography-font-font-family)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-font-family)',
 						fontSize:
-							'var(--component-top-bar-tool-name-subsection-typography-font-font-size)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-font-size)',
 						fontStyle:
-							'var(--component-top-bar-tool-name-subsection-typography-font-font-style)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-font-style)',
 						fontWeight:
-							'var(--component-top-bar-tool-name-subsection-typography-font-font-weight)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-font-weight)',
 						letterSpacing:
-							'var(--component-top-bar-tool-name-subsection-typography-font-letter-spacing)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-letter-spacing)',
 						lineHeight:
-							'var(--component-top-bar-tool-name-subsection-typography-font-line-height)',
+							'var(--stand-component-top-bar-tool-name-subsection-typography-font-line-height)',
 					},
 					fontWidth:
-						'var(--component-top-bar-tool-name-subsection-typography-font-width)',
+						'var(--stand-component-top-bar-tool-name-subsection-typography-font-width)',
 					letterSpacing:
-						'var(--component-top-bar-tool-name-subsection-typography-letter-spacing)',
+						'var(--stand-component-top-bar-tool-name-subsection-typography-letter-spacing)',
 				},
 			},
 			typography: {
 				font: {
 					fontFamily:
-						'var(--component-top-bar-tool-name-typography-font-font-family)',
+						'var(--stand-component-top-bar-tool-name-typography-font-font-family)',
 					fontSize:
-						'var(--component-top-bar-tool-name-typography-font-font-size)',
+						'var(--stand-component-top-bar-tool-name-typography-font-font-size)',
 					fontStyle:
-						'var(--component-top-bar-tool-name-typography-font-font-style)',
+						'var(--stand-component-top-bar-tool-name-typography-font-font-style)',
 					fontWeight:
-						'var(--component-top-bar-tool-name-typography-font-font-weight)',
+						'var(--stand-component-top-bar-tool-name-typography-font-font-weight)',
 					letterSpacing:
-						'var(--component-top-bar-tool-name-typography-font-letter-spacing)',
+						'var(--stand-component-top-bar-tool-name-typography-font-letter-spacing)',
 					lineHeight:
-						'var(--component-top-bar-tool-name-typography-font-line-height)',
+						'var(--stand-component-top-bar-tool-name-typography-font-line-height)',
 				},
-				fontWidth: 'var(--component-top-bar-tool-name-typography-font-width)',
+				fontWidth:
+					'var(--stand-component-top-bar-tool-name-typography-font-width)',
 				letterSpacing:
-					'var(--component-top-bar-tool-name-typography-letter-spacing)',
+					'var(--stand-component-top-bar-tool-name-typography-letter-spacing)',
 			},
 		},
 	},
 	typography: {
-		color: 'var(--component-typography-color)',
+		color: 'var(--stand-component-typography-color)',
 	},
 	userFeedbackSummary: {
 		error: {
-			borderColor: 'var(--component-user-feedback-summary-error-border-color)',
-			color: 'var(--component-user-feedback-summary-error-color)',
+			borderColor:
+				'var(--stand-component-user-feedback-summary-error-border-color)',
+			color: 'var(--stand-component-user-feedback-summary-error-color)',
 		},
 		information: {
 			borderColor:
-				'var(--component-user-feedback-summary-information-border-color)',
-			color: 'var(--component-user-feedback-summary-information-color)',
+				'var(--stand-component-user-feedback-summary-information-border-color)',
+			color: 'var(--stand-component-user-feedback-summary-information-color)',
 		},
 		shared: {
-			borderStyle: 'var(--component-user-feedback-summary-shared-border-style)',
-			borderWidth: 'var(--component-user-feedback-summary-shared-border-width)',
-			color: 'var(--component-user-feedback-summary-shared-color)',
-			gap: 'var(--component-user-feedback-summary-shared-gap)',
-			maxWidth: 'var(--component-user-feedback-summary-shared-max-width)',
+			borderStyle:
+				'var(--stand-component-user-feedback-summary-shared-border-style)',
+			borderWidth:
+				'var(--stand-component-user-feedback-summary-shared-border-width)',
+			color: 'var(--stand-component-user-feedback-summary-shared-color)',
+			gap: 'var(--stand-component-user-feedback-summary-shared-gap)',
+			maxWidth: 'var(--stand-component-user-feedback-summary-shared-max-width)',
 			paddingBottom:
-				'var(--component-user-feedback-summary-shared-padding-bottom)',
-			paddingLeft: 'var(--component-user-feedback-summary-shared-padding-left)',
+				'var(--stand-component-user-feedback-summary-shared-padding-bottom)',
+			paddingLeft:
+				'var(--stand-component-user-feedback-summary-shared-padding-left)',
 			paddingRight:
-				'var(--component-user-feedback-summary-shared-padding-right)',
-			paddingTop: 'var(--component-user-feedback-summary-shared-padding-top)',
+				'var(--stand-component-user-feedback-summary-shared-padding-right)',
+			paddingTop:
+				'var(--stand-component-user-feedback-summary-shared-padding-top)',
 		},
 		success: {
 			borderColor:
-				'var(--component-user-feedback-summary-success-border-color)',
-			color: 'var(--component-user-feedback-summary-success-color)',
+				'var(--stand-component-user-feedback-summary-success-border-color)',
+			color: 'var(--stand-component-user-feedback-summary-success-color)',
 		},
 		warning: {
 			borderColor:
-				'var(--component-user-feedback-summary-warning-border-color)',
-			color: 'var(--component-user-feedback-summary-warning-color)',
+				'var(--stand-component-user-feedback-summary-warning-border-color)',
+			color: 'var(--stand-component-user-feedback-summary-warning-color)',
 		},
 	},
 	userMenu: {
 		container: {
-			backgroundColor: 'var(--component-user-menu-container-background-color)',
-			color: 'var(--component-user-menu-container-color)',
-			paddingX: 'var(--component-user-menu-container-padding-x)',
-			paddingY: 'var(--component-user-menu-container-padding-y)',
-			width: 'var(--component-user-menu-container-width)',
+			backgroundColor:
+				'var(--stand-component-user-menu-container-background-color)',
+			color: 'var(--stand-component-user-menu-container-color)',
+			paddingX: 'var(--stand-component-user-menu-container-padding-x)',
+			paddingY: 'var(--stand-component-user-menu-container-padding-y)',
+			width: 'var(--stand-component-user-menu-container-width)',
 		},
 		heading: {
-			fontSize: 'var(--component-user-menu-heading-font-size)',
-			fontWeight: 'var(--component-user-menu-heading-font-weight)',
-			paddingBottom: 'var(--component-user-menu-heading-padding-bottom)',
-			paddingLeft: 'var(--component-user-menu-heading-padding-left)',
-			paddingRight: 'var(--component-user-menu-heading-padding-right)',
-			paddingTop: 'var(--component-user-menu-heading-padding-top)',
-			textAlign: 'var(--component-user-menu-heading-text-align)',
+			fontSize: 'var(--stand-component-user-menu-heading-font-size)',
+			fontWeight: 'var(--stand-component-user-menu-heading-font-weight)',
+			paddingBottom: 'var(--stand-component-user-menu-heading-padding-bottom)',
+			paddingLeft: 'var(--stand-component-user-menu-heading-padding-left)',
+			paddingRight: 'var(--stand-component-user-menu-heading-padding-right)',
+			paddingTop: 'var(--stand-component-user-menu-heading-padding-top)',
+			textAlign: 'var(--stand-component-user-menu-heading-text-align)',
 		},
 		label: {
-			fontSize: 'var(--component-user-menu-label-font-size)',
-			fontWeight: 'var(--component-user-menu-label-font-weight)',
-			paddingBottom: 'var(--component-user-menu-label-padding-bottom)',
-			paddingLeft: 'var(--component-user-menu-label-padding-left)',
-			paddingRight: 'var(--component-user-menu-label-padding-right)',
-			paddingTop: 'var(--component-user-menu-label-padding-top)',
-			textAlign: 'var(--component-user-menu-label-text-align)',
+			fontSize: 'var(--stand-component-user-menu-label-font-size)',
+			fontWeight: 'var(--stand-component-user-menu-label-font-weight)',
+			paddingBottom: 'var(--stand-component-user-menu-label-padding-bottom)',
+			paddingLeft: 'var(--stand-component-user-menu-label-padding-left)',
+			paddingRight: 'var(--stand-component-user-menu-label-padding-right)',
+			paddingTop: 'var(--stand-component-user-menu-label-padding-top)',
+			textAlign: 'var(--stand-component-user-menu-label-text-align)',
 		},
 		toggleButton: {
 			baseBackgroundColor:
-				'var(--component-user-menu-toggle-button-base-background-color)',
+				'var(--stand-component-user-menu-toggle-button-base-background-color)',
 			baseBorderColor:
-				'var(--component-user-menu-toggle-button-base-border-color)',
+				'var(--stand-component-user-menu-toggle-button-base-border-color)',
 			disabledBackgroundColor:
-				'var(--component-user-menu-toggle-button-disabled-background-color)',
-			gap: 'var(--component-user-menu-toggle-button-gap)',
+				'var(--stand-component-user-menu-toggle-button-disabled-background-color)',
+			gap: 'var(--stand-component-user-menu-toggle-button-gap)',
 			selectedBorderColor:
-				'var(--component-user-menu-toggle-button-selected-border-color)',
+				'var(--stand-component-user-menu-toggle-button-selected-border-color)',
 		},
 	},
 };
 export const semantic = {
 	colors: {
 		bg: {
-			accentStrong: 'var(--semantic-colors-bg-accent-strong)',
-			base: 'var(--semantic-colors-bg-base)',
-			baseInverse: 'var(--semantic-colors-bg-base-inverse)',
-			none: 'var(--semantic-colors-bg-none)',
-			overlayOpaque: 'var(--semantic-colors-bg-overlay-opaque)',
-			raisedLevel1: 'var(--semantic-colors-bg-raised-level1)',
-			raisedLevel1Inverse: 'var(--semantic-colors-bg-raised-level1-inverse)',
-			raisedLevel2: 'var(--semantic-colors-bg-raised-level2)',
-			raisedLevel2Inverse: 'var(--semantic-colors-bg-raised-level2-inverse)',
-			raisedLevel3: 'var(--semantic-colors-bg-raised-level3)',
-			raisedLevel3Inverse: 'var(--semantic-colors-bg-raised-level3-inverse)',
+			accentStrong: 'var(--stand-semantic-colors-bg-accent-strong)',
+			base: 'var(--stand-semantic-colors-bg-base)',
+			baseInverse: 'var(--stand-semantic-colors-bg-base-inverse)',
+			none: 'var(--stand-semantic-colors-bg-none)',
+			overlayOpaque: 'var(--stand-semantic-colors-bg-overlay-opaque)',
+			raisedLevel1: 'var(--stand-semantic-colors-bg-raised-level1)',
+			raisedLevel1Inverse:
+				'var(--stand-semantic-colors-bg-raised-level1-inverse)',
+			raisedLevel2: 'var(--stand-semantic-colors-bg-raised-level2)',
+			raisedLevel2Inverse:
+				'var(--stand-semantic-colors-bg-raised-level2-inverse)',
+			raisedLevel3: 'var(--stand-semantic-colors-bg-raised-level3)',
+			raisedLevel3Inverse:
+				'var(--stand-semantic-colors-bg-raised-level3-inverse)',
 		},
 		border: {
-			accent: 'var(--semantic-colors-border-accent)',
-			disabled: 'var(--semantic-colors-border-disabled)',
-			error: 'var(--semantic-colors-border-error)',
-			focused: 'var(--semantic-colors-border-focused)',
-			information: 'var(--semantic-colors-border-information)',
-			none: 'var(--semantic-colors-border-none)',
-			selected: 'var(--semantic-colors-border-selected)',
-			selectedInverse: 'var(--semantic-colors-border-selected-inverse)',
-			strong: 'var(--semantic-colors-border-strong)',
-			stronger: 'var(--semantic-colors-border-stronger)',
-			strongInverse: 'var(--semantic-colors-border-strong-inverse)',
-			success: 'var(--semantic-colors-border-success)',
-			warning: 'var(--semantic-colors-border-warning)',
-			weak: 'var(--semantic-colors-border-weak)',
-			weaker: 'var(--semantic-colors-border-weaker)',
+			accent: 'var(--stand-semantic-colors-border-accent)',
+			disabled: 'var(--stand-semantic-colors-border-disabled)',
+			error: 'var(--stand-semantic-colors-border-error)',
+			focused: 'var(--stand-semantic-colors-border-focused)',
+			information: 'var(--stand-semantic-colors-border-information)',
+			none: 'var(--stand-semantic-colors-border-none)',
+			selected: 'var(--stand-semantic-colors-border-selected)',
+			selectedInverse: 'var(--stand-semantic-colors-border-selected-inverse)',
+			strong: 'var(--stand-semantic-colors-border-strong)',
+			stronger: 'var(--stand-semantic-colors-border-stronger)',
+			strongInverse: 'var(--stand-semantic-colors-border-strong-inverse)',
+			success: 'var(--stand-semantic-colors-border-success)',
+			warning: 'var(--stand-semantic-colors-border-warning)',
+			weak: 'var(--stand-semantic-colors-border-weak)',
+			weaker: 'var(--stand-semantic-colors-border-weaker)',
 		},
 		fill: {
-			accentProminent: 'var(--semantic-colors-fill-accent-prominent)',
-			accentStrong: 'var(--semantic-colors-fill-accent-strong)',
-			accentStrongHover: 'var(--semantic-colors-fill-accent-strong-hover)',
+			accentProminent: 'var(--stand-semantic-colors-fill-accent-prominent)',
+			accentStrong: 'var(--stand-semantic-colors-fill-accent-strong)',
+			accentStrongHover:
+				'var(--stand-semantic-colors-fill-accent-strong-hover)',
 			accentStrongHoverInverse:
-				'var(--semantic-colors-fill-accent-strong-hover-inverse)',
-			accentStrongInverse: 'var(--semantic-colors-fill-accent-strong-inverse)',
-			accentStrongPressed: 'var(--semantic-colors-fill-accent-strong-pressed)',
+				'var(--stand-semantic-colors-fill-accent-strong-hover-inverse)',
+			accentStrongInverse:
+				'var(--stand-semantic-colors-fill-accent-strong-inverse)',
+			accentStrongPressed:
+				'var(--stand-semantic-colors-fill-accent-strong-pressed)',
 			accentStrongPressedInverse:
-				'var(--semantic-colors-fill-accent-strong-pressed-inverse)',
-			blueWeak: 'var(--semantic-colors-fill-blue-weak)',
-			blueWeakHover: 'var(--semantic-colors-fill-blue-weak-hover)',
-			blueWeakPressed: 'var(--semantic-colors-fill-blue-weak-pressed)',
-			coolPurpleWeak: 'var(--semantic-colors-fill-cool-purple-weak)',
-			coolPurpleWeakHover: 'var(--semantic-colors-fill-cool-purple-weak-hover)',
+				'var(--stand-semantic-colors-fill-accent-strong-pressed-inverse)',
+			blueWeak: 'var(--stand-semantic-colors-fill-blue-weak)',
+			blueWeakHover: 'var(--stand-semantic-colors-fill-blue-weak-hover)',
+			blueWeakPressed: 'var(--stand-semantic-colors-fill-blue-weak-pressed)',
+			coolPurpleWeak: 'var(--stand-semantic-colors-fill-cool-purple-weak)',
+			coolPurpleWeakHover:
+				'var(--stand-semantic-colors-fill-cool-purple-weak-hover)',
 			coolPurpleWeakPressed:
-				'var(--semantic-colors-fill-cool-purple-weak-pressed)',
-			cyanWeak: 'var(--semantic-colors-fill-cyan-weak)',
-			cyanWeakHover: 'var(--semantic-colors-fill-cyan-weak-hover)',
-			cyanWeakPressed: 'var(--semantic-colors-fill-cyan-weak-pressed)',
-			disabled: 'var(--semantic-colors-fill-disabled)',
-			disabledInverse: 'var(--semantic-colors-fill-disabled-inverse)',
-			disabledInverseWeak: 'var(--semantic-colors-fill-disabled-inverse-weak)',
-			disabledWeak: 'var(--semantic-colors-fill-disabled-weak)',
-			draftStrong: 'var(--semantic-colors-fill-draft-strong)',
-			errorMedium: 'var(--semantic-colors-fill-error-medium)',
-			errorStrong: 'var(--semantic-colors-fill-error-strong)',
-			errorWeak: 'var(--semantic-colors-fill-error-weak)',
-			errorWeaker: 'var(--semantic-colors-fill-error-weaker)',
-			greenWeak: 'var(--semantic-colors-fill-green-weak)',
-			greenWeakHover: 'var(--semantic-colors-fill-green-weak-hover)',
-			greenWeakPressed: 'var(--semantic-colors-fill-green-weak-pressed)',
-			informationWeak: 'var(--semantic-colors-fill-information-weak)',
-			link: 'var(--semantic-colors-fill-link)',
-			linkHover: 'var(--semantic-colors-fill-link-hover)',
-			linkPressed: 'var(--semantic-colors-fill-link-pressed)',
-			liveWeak: 'var(--semantic-colors-fill-live-weak)',
-			magentaWeak: 'var(--semantic-colors-fill-magenta-weak)',
-			magentaWeakHover: 'var(--semantic-colors-fill-magenta-weak-hover)',
-			magentaWeakPressed: 'var(--semantic-colors-fill-magenta-weak-pressed)',
-			neutralMedium: 'var(--semantic-colors-fill-neutral-medium)',
-			neutralWeak: 'var(--semantic-colors-fill-neutral-weak)',
-			none: 'var(--semantic-colors-fill-none)',
-			orangeMedium: 'var(--semantic-colors-fill-orange-medium)',
-			orangeWeak: 'var(--semantic-colors-fill-orange-weak)',
-			orangeWeakHover: 'var(--semantic-colors-fill-orange-weak-hover)',
-			orangeWeakPressed: 'var(--semantic-colors-fill-orange-weak-pressed)',
-			redWeak: 'var(--semantic-colors-fill-red-weak)',
-			redWeakHover: 'var(--semantic-colors-fill-red-weak-hover)',
-			redWeakPressed: 'var(--semantic-colors-fill-red-weak-pressed)',
-			selectedHoverStrong: 'var(--semantic-colors-fill-selected-hover-strong)',
-			selectedHoverWeak: 'var(--semantic-colors-fill-selected-hover-weak)',
-			selectedHoverWeaker: 'var(--semantic-colors-fill-selected-hover-weaker)',
+				'var(--stand-semantic-colors-fill-cool-purple-weak-pressed)',
+			cyanWeak: 'var(--stand-semantic-colors-fill-cyan-weak)',
+			cyanWeakHover: 'var(--stand-semantic-colors-fill-cyan-weak-hover)',
+			cyanWeakPressed: 'var(--stand-semantic-colors-fill-cyan-weak-pressed)',
+			disabled: 'var(--stand-semantic-colors-fill-disabled)',
+			disabledInverse: 'var(--stand-semantic-colors-fill-disabled-inverse)',
+			disabledInverseWeak:
+				'var(--stand-semantic-colors-fill-disabled-inverse-weak)',
+			disabledWeak: 'var(--stand-semantic-colors-fill-disabled-weak)',
+			draftStrong: 'var(--stand-semantic-colors-fill-draft-strong)',
+			errorMedium: 'var(--stand-semantic-colors-fill-error-medium)',
+			errorStrong: 'var(--stand-semantic-colors-fill-error-strong)',
+			errorWeak: 'var(--stand-semantic-colors-fill-error-weak)',
+			errorWeaker: 'var(--stand-semantic-colors-fill-error-weaker)',
+			greenWeak: 'var(--stand-semantic-colors-fill-green-weak)',
+			greenWeakHover: 'var(--stand-semantic-colors-fill-green-weak-hover)',
+			greenWeakPressed: 'var(--stand-semantic-colors-fill-green-weak-pressed)',
+			informationWeak: 'var(--stand-semantic-colors-fill-information-weak)',
+			link: 'var(--stand-semantic-colors-fill-link)',
+			linkHover: 'var(--stand-semantic-colors-fill-link-hover)',
+			linkPressed: 'var(--stand-semantic-colors-fill-link-pressed)',
+			liveWeak: 'var(--stand-semantic-colors-fill-live-weak)',
+			magentaWeak: 'var(--stand-semantic-colors-fill-magenta-weak)',
+			magentaWeakHover: 'var(--stand-semantic-colors-fill-magenta-weak-hover)',
+			magentaWeakPressed:
+				'var(--stand-semantic-colors-fill-magenta-weak-pressed)',
+			neutralMedium: 'var(--stand-semantic-colors-fill-neutral-medium)',
+			neutralWeak: 'var(--stand-semantic-colors-fill-neutral-weak)',
+			none: 'var(--stand-semantic-colors-fill-none)',
+			orangeMedium: 'var(--stand-semantic-colors-fill-orange-medium)',
+			orangeWeak: 'var(--stand-semantic-colors-fill-orange-weak)',
+			orangeWeakHover: 'var(--stand-semantic-colors-fill-orange-weak-hover)',
+			orangeWeakPressed:
+				'var(--stand-semantic-colors-fill-orange-weak-pressed)',
+			redWeak: 'var(--stand-semantic-colors-fill-red-weak)',
+			redWeakHover: 'var(--stand-semantic-colors-fill-red-weak-hover)',
+			redWeakPressed: 'var(--stand-semantic-colors-fill-red-weak-pressed)',
+			selectedHoverStrong:
+				'var(--stand-semantic-colors-fill-selected-hover-strong)',
+			selectedHoverWeak:
+				'var(--stand-semantic-colors-fill-selected-hover-weak)',
+			selectedHoverWeaker:
+				'var(--stand-semantic-colors-fill-selected-hover-weaker)',
 			selectedPressedStrong:
-				'var(--semantic-colors-fill-selected-pressed-strong)',
-			selectedPressedWeak: 'var(--semantic-colors-fill-selected-pressed-weak)',
+				'var(--stand-semantic-colors-fill-selected-pressed-strong)',
+			selectedPressedWeak:
+				'var(--stand-semantic-colors-fill-selected-pressed-weak)',
 			selectedPressedWeaker:
-				'var(--semantic-colors-fill-selected-pressed-weaker)',
-			selectedStrong: 'var(--semantic-colors-fill-selected-strong)',
-			selectedWeak: 'var(--semantic-colors-fill-selected-weak)',
-			selectedWeaker: 'var(--semantic-colors-fill-selected-weaker)',
-			strong: 'var(--semantic-colors-fill-strong)',
-			strongHover: 'var(--semantic-colors-fill-strong-hover)',
-			strongPressed: 'var(--semantic-colors-fill-strong-pressed)',
-			successStrong: 'var(--semantic-colors-fill-success-strong)',
-			successWeak: 'var(--semantic-colors-fill-success-weak)',
-			tealWeak: 'var(--semantic-colors-fill-teal-weak)',
-			tealWeakHover: 'var(--semantic-colors-fill-teal-weak-hover)',
-			tealWeakPressed: 'var(--semantic-colors-fill-teal-weak-pressed)',
-			unselectedHoverWeak: 'var(--semantic-colors-fill-unselected-hover-weak)',
+				'var(--stand-semantic-colors-fill-selected-pressed-weaker)',
+			selectedStrong: 'var(--stand-semantic-colors-fill-selected-strong)',
+			selectedWeak: 'var(--stand-semantic-colors-fill-selected-weak)',
+			selectedWeaker: 'var(--stand-semantic-colors-fill-selected-weaker)',
+			strong: 'var(--stand-semantic-colors-fill-strong)',
+			strongHover: 'var(--stand-semantic-colors-fill-strong-hover)',
+			strongPressed: 'var(--stand-semantic-colors-fill-strong-pressed)',
+			successStrong: 'var(--stand-semantic-colors-fill-success-strong)',
+			successWeak: 'var(--stand-semantic-colors-fill-success-weak)',
+			tealWeak: 'var(--stand-semantic-colors-fill-teal-weak)',
+			tealWeakHover: 'var(--stand-semantic-colors-fill-teal-weak-hover)',
+			tealWeakPressed: 'var(--stand-semantic-colors-fill-teal-weak-pressed)',
+			unselectedHoverWeak:
+				'var(--stand-semantic-colors-fill-unselected-hover-weak)',
 			unselectedHoverWeaker:
-				'var(--semantic-colors-fill-unselected-hover-weaker)',
+				'var(--stand-semantic-colors-fill-unselected-hover-weaker)',
 			unselectedPressedWeak:
-				'var(--semantic-colors-fill-unselected-pressed-weak)',
+				'var(--stand-semantic-colors-fill-unselected-pressed-weak)',
 			unselectedPressedWeaker:
-				'var(--semantic-colors-fill-unselected-pressed-weaker)',
-			unselectedWeak: 'var(--semantic-colors-fill-unselected-weak)',
-			unselectedWeaker: 'var(--semantic-colors-fill-unselected-weaker)',
-			warmPurpleWeak: 'var(--semantic-colors-fill-warm-purple-weak)',
-			warmPurpleWeakHover: 'var(--semantic-colors-fill-warm-purple-weak-hover)',
+				'var(--stand-semantic-colors-fill-unselected-pressed-weaker)',
+			unselectedWeak: 'var(--stand-semantic-colors-fill-unselected-weak)',
+			unselectedWeaker: 'var(--stand-semantic-colors-fill-unselected-weaker)',
+			warmPurpleWeak: 'var(--stand-semantic-colors-fill-warm-purple-weak)',
+			warmPurpleWeakHover:
+				'var(--stand-semantic-colors-fill-warm-purple-weak-hover)',
 			warmPurpleWeakPressed:
-				'var(--semantic-colors-fill-warm-purple-weak-pressed)',
-			warningWeak: 'var(--semantic-colors-fill-warning-weak)',
-			weak: 'var(--semantic-colors-fill-weak)',
-			weakHover: 'var(--semantic-colors-fill-weak-hover)',
-			weakPressed: 'var(--semantic-colors-fill-weak-pressed)',
-			white: 'var(--semantic-colors-fill-white)',
-			yellowWeak: 'var(--semantic-colors-fill-yellow-weak)',
-			yellowWeakHover: 'var(--semantic-colors-fill-yellow-weak-hover)',
-			yellowWeakPressed: 'var(--semantic-colors-fill-yellow-weak-pressed)',
+				'var(--stand-semantic-colors-fill-warm-purple-weak-pressed)',
+			warningWeak: 'var(--stand-semantic-colors-fill-warning-weak)',
+			weak: 'var(--stand-semantic-colors-fill-weak)',
+			weakHover: 'var(--stand-semantic-colors-fill-weak-hover)',
+			weakPressed: 'var(--stand-semantic-colors-fill-weak-pressed)',
+			white: 'var(--stand-semantic-colors-fill-white)',
+			yellowWeak: 'var(--stand-semantic-colors-fill-yellow-weak)',
+			yellowWeakHover: 'var(--stand-semantic-colors-fill-yellow-weak-hover)',
+			yellowWeakPressed:
+				'var(--stand-semantic-colors-fill-yellow-weak-pressed)',
 		},
 		icon: {
-			accent: 'var(--semantic-colors-icon-accent)',
-			black: 'var(--semantic-colors-icon-black)',
-			blue: 'var(--semantic-colors-icon-blue)',
-			coolPurple: 'var(--semantic-colors-icon-cool-purple)',
-			cyan: 'var(--semantic-colors-icon-cyan)',
-			disabled: 'var(--semantic-colors-icon-disabled)',
-			disabledInverse: 'var(--semantic-colors-icon-disabled-inverse)',
-			disabledInverseWeak: 'var(--semantic-colors-icon-disabled-inverse-weak)',
-			error: 'var(--semantic-colors-icon-error)',
-			green: 'var(--semantic-colors-icon-green)',
-			information: 'var(--semantic-colors-icon-information)',
-			link: 'var(--semantic-colors-icon-link)',
-			magenta: 'var(--semantic-colors-icon-magenta)',
-			orange: 'var(--semantic-colors-icon-orange)',
-			red: 'var(--semantic-colors-icon-red)',
-			strong: 'var(--semantic-colors-icon-strong)',
-			strongerInverse: 'var(--semantic-colors-icon-stronger-inverse)',
-			strongInverse: 'var(--semantic-colors-icon-strong-inverse)',
-			success: 'var(--semantic-colors-icon-success)',
-			successInverse: 'var(--semantic-colors-icon-success-inverse)',
-			teal: 'var(--semantic-colors-icon-teal)',
-			warmPurple: 'var(--semantic-colors-icon-warm-purple)',
-			warning: 'var(--semantic-colors-icon-warning)',
-			weak: 'var(--semantic-colors-icon-weak)',
-			weakInverse: 'var(--semantic-colors-icon-weak-inverse)',
-			white: 'var(--semantic-colors-icon-white)',
-			yellow: 'var(--semantic-colors-icon-yellow)',
+			accent: 'var(--stand-semantic-colors-icon-accent)',
+			black: 'var(--stand-semantic-colors-icon-black)',
+			blue: 'var(--stand-semantic-colors-icon-blue)',
+			coolPurple: 'var(--stand-semantic-colors-icon-cool-purple)',
+			cyan: 'var(--stand-semantic-colors-icon-cyan)',
+			disabled: 'var(--stand-semantic-colors-icon-disabled)',
+			disabledInverse: 'var(--stand-semantic-colors-icon-disabled-inverse)',
+			disabledInverseWeak:
+				'var(--stand-semantic-colors-icon-disabled-inverse-weak)',
+			error: 'var(--stand-semantic-colors-icon-error)',
+			green: 'var(--stand-semantic-colors-icon-green)',
+			information: 'var(--stand-semantic-colors-icon-information)',
+			link: 'var(--stand-semantic-colors-icon-link)',
+			magenta: 'var(--stand-semantic-colors-icon-magenta)',
+			orange: 'var(--stand-semantic-colors-icon-orange)',
+			red: 'var(--stand-semantic-colors-icon-red)',
+			strong: 'var(--stand-semantic-colors-icon-strong)',
+			strongerInverse: 'var(--stand-semantic-colors-icon-stronger-inverse)',
+			strongInverse: 'var(--stand-semantic-colors-icon-strong-inverse)',
+			success: 'var(--stand-semantic-colors-icon-success)',
+			successInverse: 'var(--stand-semantic-colors-icon-success-inverse)',
+			teal: 'var(--stand-semantic-colors-icon-teal)',
+			warmPurple: 'var(--stand-semantic-colors-icon-warm-purple)',
+			warning: 'var(--stand-semantic-colors-icon-warning)',
+			weak: 'var(--stand-semantic-colors-icon-weak)',
+			weakInverse: 'var(--stand-semantic-colors-icon-weak-inverse)',
+			white: 'var(--stand-semantic-colors-icon-white)',
+			yellow: 'var(--stand-semantic-colors-icon-yellow)',
 		},
 		text: {
-			black: 'var(--semantic-colors-text-black)',
-			blue: 'var(--semantic-colors-text-blue)',
-			coolPurple: 'var(--semantic-colors-text-cool-purple)',
-			cyan: 'var(--semantic-colors-text-cyan)',
-			disabled: 'var(--semantic-colors-text-disabled)',
-			error: 'var(--semantic-colors-text-error)',
-			green: 'var(--semantic-colors-text-green)',
-			information: 'var(--semantic-colors-text-information)',
-			link: 'var(--semantic-colors-text-link)',
-			magenta: 'var(--semantic-colors-text-magenta)',
-			orange: 'var(--semantic-colors-text-orange)',
-			red: 'var(--semantic-colors-text-red)',
-			strong: 'var(--semantic-colors-text-strong)',
-			strongerInverse: 'var(--semantic-colors-text-stronger-inverse)',
-			strongInverse: 'var(--semantic-colors-text-strong-inverse)',
-			success: 'var(--semantic-colors-text-success)',
-			successInverse: 'var(--semantic-colors-text-success-inverse)',
-			teal: 'var(--semantic-colors-text-teal)',
-			warmPurple: 'var(--semantic-colors-text-warm-purple)',
-			warning: 'var(--semantic-colors-text-warning)',
-			weak: 'var(--semantic-colors-text-weak)',
-			weakInverse: 'var(--semantic-colors-text-weak-inverse)',
-			yellow: 'var(--semantic-colors-text-yellow)',
+			black: 'var(--stand-semantic-colors-text-black)',
+			blue: 'var(--stand-semantic-colors-text-blue)',
+			coolPurple: 'var(--stand-semantic-colors-text-cool-purple)',
+			cyan: 'var(--stand-semantic-colors-text-cyan)',
+			disabled: 'var(--stand-semantic-colors-text-disabled)',
+			error: 'var(--stand-semantic-colors-text-error)',
+			green: 'var(--stand-semantic-colors-text-green)',
+			information: 'var(--stand-semantic-colors-text-information)',
+			link: 'var(--stand-semantic-colors-text-link)',
+			magenta: 'var(--stand-semantic-colors-text-magenta)',
+			orange: 'var(--stand-semantic-colors-text-orange)',
+			red: 'var(--stand-semantic-colors-text-red)',
+			strong: 'var(--stand-semantic-colors-text-strong)',
+			strongerInverse: 'var(--stand-semantic-colors-text-stronger-inverse)',
+			strongInverse: 'var(--stand-semantic-colors-text-strong-inverse)',
+			success: 'var(--stand-semantic-colors-text-success)',
+			successInverse: 'var(--stand-semantic-colors-text-success-inverse)',
+			teal: 'var(--stand-semantic-colors-text-teal)',
+			warmPurple: 'var(--stand-semantic-colors-text-warm-purple)',
+			warning: 'var(--stand-semantic-colors-text-warning)',
+			weak: 'var(--stand-semantic-colors-text-weak)',
+			weakInverse: 'var(--stand-semantic-colors-text-weak-inverse)',
+			yellow: 'var(--stand-semantic-colors-text-yellow)',
 		},
 	},
 	grid: {
 		columns: {
-			lg: 'var(--semantic-grid-columns-lg)',
-			md: 'var(--semantic-grid-columns-md)',
-			sm: 'var(--semantic-grid-columns-sm)',
+			lg: 'var(--stand-semantic-grid-columns-lg)',
+			md: 'var(--stand-semantic-grid-columns-md)',
+			sm: 'var(--stand-semantic-grid-columns-sm)',
 		},
 		gutter: {
-			lgPx: 'var(--semantic-grid-gutter-lg-px)',
-			mdPx: 'var(--semantic-grid-gutter-md-px)',
-			smPx: 'var(--semantic-grid-gutter-sm-px)',
+			lgPx: 'var(--stand-semantic-grid-gutter-lg-px)',
+			mdPx: 'var(--stand-semantic-grid-gutter-md-px)',
+			smPx: 'var(--stand-semantic-grid-gutter-sm-px)',
 		},
 		margin: {
-			bottomLgPx: 'var(--semantic-grid-margin-bottom-lg-px)',
-			bottomMdPx: 'var(--semantic-grid-margin-bottom-md-px)',
-			bottomSmPx: 'var(--semantic-grid-margin-bottom-sm-px)',
-			lgPx: 'var(--semantic-grid-margin-lg-px)',
-			mdPx: 'var(--semantic-grid-margin-md-px)',
-			smPx: 'var(--semantic-grid-margin-sm-px)',
-			topLgPx: 'var(--semantic-grid-margin-top-lg-px)',
-			topMdPx: 'var(--semantic-grid-margin-top-md-px)',
-			topSmPx: 'var(--semantic-grid-margin-top-sm-px)',
+			bottomLgPx: 'var(--stand-semantic-grid-margin-bottom-lg-px)',
+			bottomMdPx: 'var(--stand-semantic-grid-margin-bottom-md-px)',
+			bottomSmPx: 'var(--stand-semantic-grid-margin-bottom-sm-px)',
+			lgPx: 'var(--stand-semantic-grid-margin-lg-px)',
+			mdPx: 'var(--stand-semantic-grid-margin-md-px)',
+			smPx: 'var(--stand-semantic-grid-margin-sm-px)',
+			topLgPx: 'var(--stand-semantic-grid-margin-top-lg-px)',
+			topMdPx: 'var(--stand-semantic-grid-margin-top-md-px)',
+			topSmPx: 'var(--stand-semantic-grid-margin-top-sm-px)',
 		},
 	},
 	radius: {
-		cornerMd: 'var(--semantic-radius-corner-md)',
-		cornerSm: 'var(--semantic-radius-corner-sm)',
-		cornerXs: 'var(--semantic-radius-corner-xs)',
+		cornerMd: 'var(--stand-semantic-radius-corner-md)',
+		cornerSm: 'var(--stand-semantic-radius-corner-sm)',
+		cornerXs: 'var(--stand-semantic-radius-corner-xs)',
 	},
 	shadow: {
-		raised: 'var(--semantic-shadow-raised)',
+		raised: 'var(--stand-semantic-shadow-raised)',
 	},
 	sizing: {
 		border: {
-			default: 'var(--semantic-sizing-border-default)',
-			extraWide: 'var(--semantic-sizing-border-extra-wide)',
-			md: 'var(--semantic-sizing-border-md)',
+			default: 'var(--stand-semantic-sizing-border-default)',
+			extraWide: 'var(--stand-semantic-sizing-border-extra-wide)',
+			md: 'var(--stand-semantic-sizing-border-md)',
 		},
 		floatingUi: {
-			maxWidthPx: 'var(--semantic-sizing-floating-ui-max-width-px)',
+			maxWidthPx: 'var(--stand-semantic-sizing-floating-ui-max-width-px)',
 		},
 		height: {
-			lg: 'var(--semantic-sizing-height-lg)',
-			md: 'var(--semantic-sizing-height-md)',
-			sm: 'var(--semantic-sizing-height-sm)',
-			xs: 'var(--semantic-sizing-height-xs)',
-			xxs: 'var(--semantic-sizing-height-xxs)',
-			xxxs: 'var(--semantic-sizing-height-xxxs)',
-			xxxxs: 'var(--semantic-sizing-height-xxxxs)',
+			lg: 'var(--stand-semantic-sizing-height-lg)',
+			md: 'var(--stand-semantic-sizing-height-md)',
+			sm: 'var(--stand-semantic-sizing-height-sm)',
+			xs: 'var(--stand-semantic-sizing-height-xs)',
+			xxs: 'var(--stand-semantic-sizing-height-xxs)',
+			xxxs: 'var(--stand-semantic-sizing-height-xxxs)',
+			xxxxs: 'var(--stand-semantic-sizing-height-xxxxs)',
 		},
 		icon: {
-			lg: 'var(--semantic-sizing-icon-lg)',
-			md: 'var(--semantic-sizing-icon-md)',
-			sm: 'var(--semantic-sizing-icon-sm)',
-			xs: 'var(--semantic-sizing-icon-xs)',
+			lg: 'var(--stand-semantic-sizing-icon-lg)',
+			md: 'var(--stand-semantic-sizing-icon-md)',
+			sm: 'var(--stand-semantic-sizing-icon-sm)',
+			xs: 'var(--stand-semantic-sizing-icon-xs)',
 		},
 		input: {
-			maxWidthPx: 'var(--semantic-sizing-input-max-width-px)',
+			maxWidthPx: 'var(--stand-semantic-sizing-input-max-width-px)',
 		},
 		layout: {
-			maxWidthPx: 'var(--semantic-sizing-layout-max-width-px)',
+			maxWidthPx: 'var(--stand-semantic-sizing-layout-max-width-px)',
 		},
 		sidebar: {
-			lgPx: 'var(--semantic-sizing-sidebar-lg-px)',
-			mdPx: 'var(--semantic-sizing-sidebar-md-px)',
+			lgPx: 'var(--stand-semantic-sizing-sidebar-lg-px)',
+			mdPx: 'var(--stand-semantic-sizing-sidebar-md-px)',
 		},
 	},
 	spacing: {
-		stackLg: 'var(--semantic-spacing-stack-lg)',
-		stackMd: 'var(--semantic-spacing-stack-md)',
-		stackSm: 'var(--semantic-spacing-stack-sm)',
-		stackXl: 'var(--semantic-spacing-stack-xl)',
-		stackXs: 'var(--semantic-spacing-stack-xs)',
-		stackXxs: 'var(--semantic-spacing-stack-xxs)',
+		stackLg: 'var(--stand-semantic-spacing-stack-lg)',
+		stackMd: 'var(--stand-semantic-spacing-stack-md)',
+		stackSm: 'var(--stand-semantic-spacing-stack-sm)',
+		stackXl: 'var(--stand-semantic-spacing-stack-xl)',
+		stackXs: 'var(--stand-semantic-spacing-stack-xs)',
+		stackXxs: 'var(--stand-semantic-spacing-stack-xxs)',
 	},
 	typography: {
 		articleBodyBoldItalicMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-article-body-bold-italic-md-font-font-family)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-article-body-bold-italic-md-font-font-size)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-article-body-bold-italic-md-font-font-style)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-article-body-bold-italic-md-font-font-weight)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-article-body-bold-italic-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-article-body-bold-italic-md-font-line-height)',
+					'var(--stand-semantic-typography-article-body-bold-italic-md-font-line-height)',
 			},
 			fontWidth:
-				'var(--semantic-typography-article-body-bold-italic-md-font-width)',
+				'var(--stand-semantic-typography-article-body-bold-italic-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-article-body-bold-italic-md-letter-spacing)',
+				'var(--stand-semantic-typography-article-body-bold-italic-md-letter-spacing)',
 		},
 		articleBodyBoldMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-article-body-bold-md-font-font-family)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-article-body-bold-md-font-font-size)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-article-body-bold-md-font-font-style)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-article-body-bold-md-font-font-weight)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-article-body-bold-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-article-body-bold-md-font-line-height)',
+					'var(--stand-semantic-typography-article-body-bold-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-article-body-bold-md-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-article-body-bold-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-article-body-bold-md-letter-spacing)',
+				'var(--stand-semantic-typography-article-body-bold-md-letter-spacing)',
 		},
 		articleBodyItalicMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-article-body-italic-md-font-font-family)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-article-body-italic-md-font-font-size)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-article-body-italic-md-font-font-style)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-article-body-italic-md-font-font-weight)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-article-body-italic-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-article-body-italic-md-font-line-height)',
+					'var(--stand-semantic-typography-article-body-italic-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-article-body-italic-md-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-article-body-italic-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-article-body-italic-md-letter-spacing)',
+				'var(--stand-semantic-typography-article-body-italic-md-letter-spacing)',
 		},
 		articleBodyMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-article-body-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-article-body-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-article-body-md-font-font-style)',
+					'var(--stand-semantic-typography-article-body-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-article-body-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-article-body-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-article-body-md-font-font-weight)',
+					'var(--stand-semantic-typography-article-body-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-article-body-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-article-body-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-article-body-md-font-line-height)',
+					'var(--stand-semantic-typography-article-body-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-article-body-md-font-width)',
+			fontWidth: 'var(--stand-semantic-typography-article-body-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-article-body-md-letter-spacing)',
+				'var(--stand-semantic-typography-article-body-md-letter-spacing)',
 		},
 		bodyBoldLg: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-bold-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-bold-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-bold-lg-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-bold-lg-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-body-bold-lg-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-bold-lg-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-bold-lg-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-body-bold-lg-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-bold-lg-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-bold-lg-font-line-height)',
+					'var(--stand-semantic-typography-body-bold-lg-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-body-bold-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-bold-lg-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-bold-lg-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-bold-lg-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-bold-lg-letter-spacing)',
 		},
 		bodyBoldMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-bold-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-bold-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-bold-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-bold-md-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-body-bold-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-bold-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-bold-md-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-body-bold-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-bold-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-bold-md-font-line-height)',
+					'var(--stand-semantic-typography-body-bold-md-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-body-bold-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-bold-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-bold-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-bold-md-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-bold-md-letter-spacing)',
 		},
 		bodyBoldSm: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-bold-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-bold-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-bold-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-bold-sm-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-body-bold-sm-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-bold-sm-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-bold-sm-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-body-bold-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-bold-sm-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-bold-sm-font-line-height)',
+					'var(--stand-semantic-typography-body-bold-sm-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-body-bold-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-bold-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-bold-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-bold-sm-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-bold-sm-letter-spacing)',
 		},
 		bodyBoldXl: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-bold-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-bold-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-bold-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-bold-xl-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-body-bold-xl-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-bold-xl-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-bold-xl-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-body-bold-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-bold-xl-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-bold-xl-font-line-height)',
+					'var(--stand-semantic-typography-body-bold-xl-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-body-bold-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-bold-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-bold-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-bold-xl-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-bold-xl-letter-spacing)',
 		},
 		bodyBoldXs: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-bold-xs-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-bold-xs-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-bold-xs-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-bold-xs-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-body-bold-xs-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-bold-xs-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-bold-xs-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-body-bold-xs-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-bold-xs-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-bold-xs-font-line-height)',
+					'var(--stand-semantic-typography-body-bold-xs-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-body-bold-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-bold-xs-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-bold-xs-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-bold-xs-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-bold-xs-letter-spacing)',
 		},
 		bodyItalicBoldLg: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-bold-lg-font-font-family)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-body-italic-bold-lg-font-font-size)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-body-italic-bold-lg-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-bold-lg-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-bold-lg-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-bold-lg-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-bold-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-bold-lg-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-body-italic-bold-lg-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-body-italic-bold-lg-letter-spacing)',
+				'var(--stand-semantic-typography-body-italic-bold-lg-letter-spacing)',
 		},
 		bodyItalicBoldMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-bold-md-font-font-family)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-body-italic-bold-md-font-font-size)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-body-italic-bold-md-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-bold-md-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-bold-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-bold-md-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-bold-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-bold-md-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-body-italic-bold-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-body-italic-bold-md-letter-spacing)',
+				'var(--stand-semantic-typography-body-italic-bold-md-letter-spacing)',
 		},
 		bodyItalicBoldSm: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-bold-sm-font-font-family)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-body-italic-bold-sm-font-font-size)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-body-italic-bold-sm-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-bold-sm-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-bold-sm-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-bold-sm-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-bold-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-bold-sm-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-body-italic-bold-sm-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-body-italic-bold-sm-letter-spacing)',
+				'var(--stand-semantic-typography-body-italic-bold-sm-letter-spacing)',
 		},
 		bodyItalicBoldXl: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-bold-xl-font-font-family)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-body-italic-bold-xl-font-font-size)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-body-italic-bold-xl-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-bold-xl-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-bold-xl-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-bold-xl-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-bold-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-bold-xl-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-body-italic-bold-xl-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-body-italic-bold-xl-letter-spacing)',
+				'var(--stand-semantic-typography-body-italic-bold-xl-letter-spacing)',
 		},
 		bodyItalicBoldXs: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-bold-xs-font-font-family)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-body-italic-bold-xs-font-font-size)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-body-italic-bold-xs-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-bold-xs-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-bold-xs-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-bold-xs-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-bold-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-bold-xs-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-body-italic-bold-xs-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-body-italic-bold-xs-letter-spacing)',
+				'var(--stand-semantic-typography-body-italic-bold-xs-letter-spacing)',
 		},
 		bodyItalicLg: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-lg-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-lg-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-lg-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-lg-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-lg-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-lg-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-lg-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-lg-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-lg-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-lg-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-italic-lg-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-italic-lg-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-italic-lg-letter-spacing)',
 		},
 		bodyItalicMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-md-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-md-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-md-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-italic-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-italic-md-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-italic-md-letter-spacing)',
 		},
 		bodyItalicSm: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-sm-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-sm-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-sm-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-sm-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-sm-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-sm-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-sm-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-sm-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-italic-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-italic-sm-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-italic-sm-letter-spacing)',
 		},
 		bodyItalicXl: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-xl-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-xl-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-xl-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-xl-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-xl-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-xl-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-xl-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-xl-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-italic-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-italic-xl-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-italic-xl-letter-spacing)',
 		},
 		bodyItalicXs: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-body-italic-xs-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-xs-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-xs-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-xs-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-xs-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-xs-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-xs-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-xs-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-xs-font-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-xs-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-xs-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-italic-xs-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-italic-xs-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-italic-xs-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-body-italic-xs-letter-spacing)',
 		},
 		bodyLg: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-lg-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-lg-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-body-lg-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-lg-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-body-lg-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-body-lg-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-body-lg-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-body-lg-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-body-lg-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-body-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-lg-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-lg-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-lg-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-body-lg-letter-spacing)',
 		},
 		bodyMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-md-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-body-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-md-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-body-md-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-body-md-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-body-md-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-body-md-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-body-md-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-body-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-md-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-body-md-letter-spacing)',
 		},
 		bodySm: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-sm-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-body-sm-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-sm-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-body-sm-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-body-sm-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-body-sm-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-body-sm-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-body-sm-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-body-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-sm-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-body-sm-letter-spacing)',
 		},
 		bodyXl: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-xl-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-body-xl-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-xl-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-body-xl-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-body-xl-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-body-xl-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-body-xl-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-body-xl-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-body-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-xl-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-body-xl-letter-spacing)',
 		},
 		bodyXs: {
 			font: {
-				fontFamily: 'var(--semantic-typography-body-xs-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-xs-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-xs-font-font-style)',
-				fontWeight: 'var(--semantic-typography-body-xs-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-body-xs-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-body-xs-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-body-xs-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-body-xs-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-body-xs-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-body-xs-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-body-xs-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-body-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-body-xs-font-width)',
-			letterSpacing: 'var(--semantic-typography-body-xs-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-body-xs-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-body-xs-letter-spacing)',
 		},
 		heading2Xl: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading2-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading2-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading2-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading2-xl-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading2-xl-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading2-xl-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading2-xl-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading2-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading2-xl-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading2-xl-font-line-height)',
+					'var(--stand-semantic-typography-heading2-xl-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading2-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading2-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading2-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading2-xl-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading2-xl-letter-spacing)',
 		},
 		headingLg: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-lg-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-lg-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-lg-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-lg-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-lg-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-lg-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading-lg-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading-lg-font-line-height)',
+					'var(--stand-semantic-typography-heading-lg-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading-lg-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading-lg-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading-lg-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading-lg-letter-spacing)',
 		},
 		headingMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-md-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-md-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-md-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading-md-font-line-height)',
+					'var(--stand-semantic-typography-heading-md-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading-md-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading-md-letter-spacing)',
 		},
 		headingSm: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-sm-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-sm-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-sm-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-sm-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading-sm-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading-sm-font-line-height)',
+					'var(--stand-semantic-typography-heading-sm-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading-sm-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading-sm-letter-spacing)',
 		},
 		headingXl: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-xl-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-xl-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-xl-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-xl-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading-xl-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading-xl-font-line-height)',
+					'var(--stand-semantic-typography-heading-xl-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading-xl-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading-xl-letter-spacing)',
 		},
 		headingXs: {
 			font: {
-				fontFamily: 'var(--semantic-typography-heading-xs-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-xs-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-xs-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-xs-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-xs-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-xs-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-xs-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-xs-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-heading-xs-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-heading-xs-font-line-height)',
+					'var(--stand-semantic-typography-heading-xs-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-heading-xs-font-width)',
-			letterSpacing: 'var(--semantic-typography-heading-xs-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-heading-xs-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-heading-xs-letter-spacing)',
 		},
 		helpTextFormMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-help-text-form-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-help-text-form-md-font-font-size)',
+					'var(--stand-semantic-typography-help-text-form-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-help-text-form-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-help-text-form-md-font-font-style)',
+					'var(--stand-semantic-typography-help-text-form-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-help-text-form-md-font-font-weight)',
+					'var(--stand-semantic-typography-help-text-form-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-help-text-form-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-help-text-form-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-help-text-form-md-font-line-height)',
+					'var(--stand-semantic-typography-help-text-form-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-help-text-form-md-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-help-text-form-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-help-text-form-md-letter-spacing)',
+				'var(--stand-semantic-typography-help-text-form-md-letter-spacing)',
 		},
 		interactiveMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-interactive-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-interactive-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-interactive-md-font-font-style)',
+					'var(--stand-semantic-typography-interactive-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-interactive-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-interactive-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-interactive-md-font-font-weight)',
+					'var(--stand-semantic-typography-interactive-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-interactive-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-interactive-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-interactive-md-font-line-height)',
+					'var(--stand-semantic-typography-interactive-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-interactive-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-interactive-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-interactive-md-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-interactive-md-letter-spacing)',
 		},
 		interactiveSm: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-interactive-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-interactive-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-interactive-sm-font-font-style)',
+					'var(--stand-semantic-typography-interactive-sm-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-interactive-sm-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-interactive-sm-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-interactive-sm-font-font-weight)',
+					'var(--stand-semantic-typography-interactive-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-interactive-sm-font-letter-spacing)',
+					'var(--stand-semantic-typography-interactive-sm-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-interactive-sm-font-line-height)',
+					'var(--stand-semantic-typography-interactive-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-interactive-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-interactive-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-interactive-sm-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-interactive-sm-letter-spacing)',
 		},
 		interactiveXs: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-interactive-xs-font-font-family)',
-				fontSize: 'var(--semantic-typography-interactive-xs-font-font-size)',
-				fontStyle: 'var(--semantic-typography-interactive-xs-font-font-style)',
+					'var(--stand-semantic-typography-interactive-xs-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-interactive-xs-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-interactive-xs-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-interactive-xs-font-font-weight)',
+					'var(--stand-semantic-typography-interactive-xs-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-interactive-xs-font-letter-spacing)',
+					'var(--stand-semantic-typography-interactive-xs-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-interactive-xs-font-line-height)',
+					'var(--stand-semantic-typography-interactive-xs-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-interactive-xs-font-width)',
-			letterSpacing: 'var(--semantic-typography-interactive-xs-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-interactive-xs-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-interactive-xs-letter-spacing)',
 		},
 		labelFormInlineMd: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-label-form-inline-md-font-font-family)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-label-form-inline-md-font-font-size)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-label-form-inline-md-font-font-style)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-label-form-inline-md-font-font-weight)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-label-form-inline-md-font-letter-spacing)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-label-form-inline-md-font-line-height)',
+					'var(--stand-semantic-typography-label-form-inline-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-label-form-inline-md-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-label-form-inline-md-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-label-form-inline-md-letter-spacing)',
+				'var(--stand-semantic-typography-label-form-inline-md-letter-spacing)',
 		},
 		labelFormInlineSm: {
 			font: {
 				fontFamily:
-					'var(--semantic-typography-label-form-inline-sm-font-font-family)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-font-family)',
 				fontSize:
-					'var(--semantic-typography-label-form-inline-sm-font-font-size)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-font-size)',
 				fontStyle:
-					'var(--semantic-typography-label-form-inline-sm-font-font-style)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-label-form-inline-sm-font-font-weight)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-label-form-inline-sm-font-letter-spacing)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-letter-spacing)',
 				lineHeight:
-					'var(--semantic-typography-label-form-inline-sm-font-line-height)',
+					'var(--stand-semantic-typography-label-form-inline-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-label-form-inline-sm-font-width)',
+			fontWidth:
+				'var(--stand-semantic-typography-label-form-inline-sm-font-width)',
 			letterSpacing:
-				'var(--semantic-typography-label-form-inline-sm-letter-spacing)',
+				'var(--stand-semantic-typography-label-form-inline-sm-letter-spacing)',
 		},
 		labelFormMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-label-form-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-label-form-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-label-form-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-label-form-md-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-label-form-md-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-label-form-md-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-label-form-md-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-label-form-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-label-form-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-label-form-md-font-line-height)',
+					'var(--stand-semantic-typography-label-form-md-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-label-form-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-label-form-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-label-form-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-label-form-md-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-label-form-md-letter-spacing)',
 		},
 		labelFormSm: {
 			font: {
-				fontFamily: 'var(--semantic-typography-label-form-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-label-form-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-label-form-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-label-form-sm-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-label-form-sm-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-label-form-sm-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-label-form-sm-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-label-form-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-label-form-sm-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-label-form-sm-font-line-height)',
+					'var(--stand-semantic-typography-label-form-sm-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-label-form-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-label-form-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-label-form-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-label-form-sm-font-width)',
+			letterSpacing:
+				'var(--stand-semantic-typography-label-form-sm-letter-spacing)',
 		},
 		metaMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-meta-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-meta-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-meta-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-meta-md-font-font-weight)',
-				letterSpacing: 'var(--semantic-typography-meta-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-meta-md-font-line-height)',
+				fontFamily: 'var(--stand-semantic-typography-meta-md-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-meta-md-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-meta-md-font-font-style)',
+				fontWeight: 'var(--stand-semantic-typography-meta-md-font-font-weight)',
+				letterSpacing:
+					'var(--stand-semantic-typography-meta-md-font-letter-spacing)',
+				lineHeight: 'var(--stand-semantic-typography-meta-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-meta-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-meta-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-meta-md-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-meta-md-letter-spacing)',
 		},
 		titleLg: {
 			font: {
-				fontFamily: 'var(--semantic-typography-title-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-title-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-title-lg-font-font-style)',
-				fontWeight: 'var(--semantic-typography-title-lg-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-title-lg-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-title-lg-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-title-lg-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-title-lg-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-title-lg-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-title-lg-font-line-height)',
+					'var(--stand-semantic-typography-title-lg-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-title-lg-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-title-lg-font-width)',
-			letterSpacing: 'var(--semantic-typography-title-lg-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-title-lg-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-title-lg-letter-spacing)',
 		},
 		titleMd: {
 			font: {
-				fontFamily: 'var(--semantic-typography-title-md-font-font-family)',
-				fontSize: 'var(--semantic-typography-title-md-font-font-size)',
-				fontStyle: 'var(--semantic-typography-title-md-font-font-style)',
-				fontWeight: 'var(--semantic-typography-title-md-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-title-md-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-title-md-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-title-md-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-title-md-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-title-md-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-title-md-font-line-height)',
+					'var(--stand-semantic-typography-title-md-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-title-md-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-title-md-font-width)',
-			letterSpacing: 'var(--semantic-typography-title-md-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-title-md-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-title-md-letter-spacing)',
 		},
 		titleSm: {
 			font: {
-				fontFamily: 'var(--semantic-typography-title-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-title-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-title-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-title-sm-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-title-sm-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-title-sm-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-title-sm-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-title-sm-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-title-sm-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-title-sm-font-line-height)',
+					'var(--stand-semantic-typography-title-sm-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-title-sm-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-title-sm-font-width)',
-			letterSpacing: 'var(--semantic-typography-title-sm-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-title-sm-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-title-sm-letter-spacing)',
 		},
 		titleXl: {
 			font: {
-				fontFamily: 'var(--semantic-typography-title-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-title-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-title-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-title-xl-font-font-weight)',
+				fontFamily:
+					'var(--stand-semantic-typography-title-xl-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-title-xl-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-title-xl-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-title-xl-font-font-weight)',
 				letterSpacing:
-					'var(--semantic-typography-title-xl-font-letter-spacing)',
-				lineHeight: 'var(--semantic-typography-title-xl-font-line-height)',
+					'var(--stand-semantic-typography-title-xl-font-letter-spacing)',
+				lineHeight:
+					'var(--stand-semantic-typography-title-xl-font-line-height)',
 			},
-			fontWidth: 'var(--semantic-typography-title-xl-font-width)',
-			letterSpacing: 'var(--semantic-typography-title-xl-letter-spacing)',
+			fontWidth: 'var(--stand-semantic-typography-title-xl-font-width)',
+			letterSpacing: 'var(--stand-semantic-typography-title-xl-letter-spacing)',
 		},
 	},
 };
