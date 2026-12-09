@@ -1182,7 +1182,8 @@
 	}
 }
 
-:root {
+:root,
+[data-stand-typography='normal'] {
 	--semantic-typography-article-body-bold-italic-md-font: var(
 			--semantic-typography-article-body-bold-italic-md-font-font-style
 		)
@@ -3908,7 +3909,8 @@
 	);
 }
 
-:root {
+:root,
+[data-stand-local-scope] {
 	--component-alert-banner-error-background-color: var(
 		--semantic-colors-fill-error-weak
 	);
