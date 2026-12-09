@@ -17,7 +17,7 @@ describe('Stand server rendering', () => {
 					<ThemeDetails />
 				</Stand>,
 			),
-		).toContain('blue:light');
+		).toContain('blue:system');
 		expect(
 			renderToString(
 				<Stand theme="teal" mode="dark">
@@ -25,5 +25,17 @@ describe('Stand server rendering', () => {
 				</Stand>,
 			),
 		).toContain('teal:dark');
+	});
+
+	test('includes the root background color in server-rendered global styles', () => {
+		const markup = renderToString(
+			<Stand>
+				<ThemeDetails />
+			</Stand>,
+		);
+
+		expect(markup).toMatch(
+			/:root\s*\{\s*background-color:\s*var\(--semantic-colors-bg-base\);?\s*\}/,
+		);
 	});
 });
