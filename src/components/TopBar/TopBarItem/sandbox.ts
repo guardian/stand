@@ -15,11 +15,11 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-top-bar-item {
-	display: var(--component-top-bar-item-display);
-	align-items: var(--component-top-bar-item-align-items);
-	height: var(--component-top-bar-item-height);
-	padding: var(--component-top-bar-item-sm-padding-top) var(--component-top-bar-item-sm-padding-right) var(--component-top-bar-item-sm-padding-bottom) var(--component-top-bar-item-sm-padding-left);
-	border-right: var(--component-top-bar-item-border);
+	display: var(--stand-component-top-bar-item-display);
+	align-items: var(--stand-component-top-bar-item-align-items);
+	height: var(--stand-component-top-bar-item-height);
+	padding: var(--stand-component-top-bar-item-sm-padding-top) var(--stand-component-top-bar-item-sm-padding-right) var(--stand-component-top-bar-item-sm-padding-bottom) var(--stand-component-top-bar-item-sm-padding-left);
+	border-right: var(--stand-component-top-bar-item-border);
 }
 `;
 

@@ -23,29 +23,29 @@ export const componentCss = /* css */ `
 
 /* example setup of templateComponent style */
 .stand-template-component {
-	background-color: var(--component-template-component-color-background);
-	display: var(--component-template-component-display);
-	align-items: var(--component-template-component-align-items);
-	justify-content: var(--component-template-component-justify-content);
-	width: var(--component-template-component-size);
-	height: var(--component-template-component-size);
-	user-select: var(--component-template-component-user-select);
-	color: var(--component-template-component-color-text);
-	font: var(--component-template-component-typography-font);
-	letter-spacing: var(--component-template-component-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-template-component-typography-font-width);
+	background-color: var(--stand-component-template-component-color-background);
+	display: var(--stand-component-template-component-display);
+	align-items: var(--stand-component-template-component-align-items);
+	justify-content: var(--stand-component-template-component-justify-content);
+	width: var(--stand-component-template-component-size);
+	height: var(--stand-component-template-component-size);
+	user-select: var(--stand-component-template-component-user-select);
+	color: var(--stand-component-template-component-color-text);
+	font: var(--stand-component-template-component-typography-font);
+	letter-spacing: var(--stand-component-template-component-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-template-component-typography-font-width);
 }
 
 .stand-template-component-icon {
-	display: var(--component-icon-shared-display);
-	user-select: var(--component-icon-shared-user-select);
-	font-size: var(--component-icon-md-size);
+	display: var(--stand-component-icon-shared-display);
+	user-select: var(--stand-component-icon-shared-user-select);
+	font-size: var(--stand-component-icon-md-size);
 }
 
 .stand-template-component-icon-color-svg > svg {
-	width: var(--component-icon-md-size);
-	height: var(--component-icon-md-size);
-	fill: var(--component-template-component-color-text);
+	width: var(--stand-component-icon-md-size);
+	height: var(--stand-component-icon-md-size);
+	fill: var(--stand-component-template-component-color-text);
 }
 
 /* example setup for templateComponent image */

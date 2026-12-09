@@ -25,23 +25,23 @@ export const Component = () => (
 export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
 .number-input-label {
-	color: var(--component-form-input-shared-label-color);
-	font: var(--component-form-input-md-label-typography-font);
+	color: var(--stand-component-form-input-shared-label-color);
+	font: var(--stand-component-form-input-md-label-typography-font);
 }
 .number-input {
 	box-sizing: border-box;
 	display: flex;
 	align-items: center;
-	max-width: var(--component-number-input-shared-max-width);
-	height: var(--component-number-input-md-height);
-	margin-top: var(--component-number-input-shared-margin-top);
-	background: var(--component-number-input-shared-background-color);
-	border: var(--component-number-input-shared-border);
-	border-radius: var(--component-number-input-shared-border-radius);
-	color: var(--component-number-input-shared-color);
+	max-width: var(--stand-component-number-input-shared-max-width);
+	height: var(--stand-component-number-input-md-height);
+	margin-top: var(--stand-component-number-input-shared-margin-top);
+	background: var(--stand-component-number-input-shared-background-color);
+	border: var(--stand-component-number-input-shared-border);
+	border-radius: var(--stand-component-number-input-shared-border-radius);
+	color: var(--stand-component-number-input-shared-color);
 }
 .number-input:focus-within {
-	outline: var(--component-number-input-shared-focused-outline);
+	outline: var(--stand-component-number-input-shared-focused-outline);
 }
 .number-input input {
 	box-sizing: border-box;
@@ -49,14 +49,14 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 	width: 100%;
 	min-width: 0;
 	height: 100%;
-	padding: 0 var(--component-number-input-shared-padding-inline);
+	padding: 0 var(--stand-component-number-input-shared-padding-inline);
 	background: transparent;
 	border: 0;
 	outline: none;
 	color: inherit;
-	font: var(--component-number-input-md-typography-font);
-	font-variation-settings: "wdth" var(--component-number-input-md-typography-font-width);
-	letter-spacing: var(--component-number-input-md-typography-letter-spacing);
+	font: var(--stand-component-number-input-md-typography-font);
+	font-variation-settings: "wdth" var(--stand-component-number-input-md-typography-font-width);
+	letter-spacing: var(--stand-component-number-input-md-typography-letter-spacing);
 	appearance: textfield;
 }
 .number-input input::-webkit-inner-spin-button,
@@ -69,26 +69,26 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 	align-items: center;
 	justify-content: center;
 	align-self: stretch;
-	flex: 0 0 var(--component-number-input-md-button-width);
+	flex: 0 0 var(--stand-component-number-input-md-button-width);
 	padding: 0;
 	background: transparent;
 	border: 0;
-	color: var(--component-number-input-shared-button-color);
+	color: var(--stand-component-number-input-shared-button-color);
 	cursor: pointer;
 }
 .number-input button:hover {
-	background: var(--component-number-input-shared-button-hovered-background-color);
+	background: var(--stand-component-number-input-shared-button-hovered-background-color);
 }
 .number-input button:active {
-	background: var(--component-number-input-shared-button-pressed-background-color);
+	background: var(--stand-component-number-input-shared-button-pressed-background-color);
 }
 .number-input button:focus-visible {
-	outline: var(--component-number-input-shared-focused-outline);
+	outline: var(--stand-component-number-input-shared-focused-outline);
 }
 .number-input-divider {
-	flex: 0 0 var(--component-number-input-shared-divider-width);
-	height: var(--component-number-input-md-divider-height);
-	background: var(--component-number-input-shared-divider-color);
+	flex: 0 0 var(--stand-component-number-input-shared-divider-width);
+	height: var(--stand-component-number-input-md-divider-height);
+	background: var(--stand-component-number-input-shared-divider-color);
 }
 `;
 

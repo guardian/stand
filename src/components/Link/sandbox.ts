@@ -15,33 +15,33 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-typography-body-sm {
-	font: var(--semantic-typography-body-sm-font);
-	letter-spacing: var(--semantic-typography-body-sm-letter-spacing);
-	font-variation-settings: "wdth" var(--semantic-typography-body-sm-font-width);
+	font: var(--stand-semantic-typography-body-sm-font);
+	letter-spacing: var(--stand-semantic-typography-body-sm-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-semantic-typography-body-sm-font-width);
 }
 .stand-link {
 	text-decoration: underline;
 	text-decoration-style: solid;
 	text-underline-offset: 8%;
 	text-decoration-thickness: 5%;
-	color: var(--component-link-shared-enabled-color);
+	color: var(--stand-component-link-shared-enabled-color);
 }
 
 .stand-link[data-hovered] {
-	color: var(--component-link-shared-hover-color);
-	cursor: var(--component-link-shared-hover-cursor);
+	color: var(--stand-component-link-shared-hover-color);
+	cursor: var(--stand-component-link-shared-hover-cursor);
 }
 
 .stand-link[data-pressed] {
-	color: var(--component-link-shared-pressed-color);
+	color: var(--stand-component-link-shared-pressed-color);
 }
 
 .stand-link[data-disabled] {
-	color: var(--component-link-shared-disabled-color);
+	color: var(--stand-component-link-shared-disabled-color);
 }
 
 .stand-link[data-focus-visible] {
-	outline: var(--component-link-shared-focus-outline);
+	outline: var(--stand-component-link-shared-focus-outline);
 }
 `;
 

@@ -35,54 +35,54 @@ export const componentCss = /* css */ `
 /* example setup of user feedback summary style */
 .stand-user-feedback-summary {
 	display: flex;
-	gap: var(--component-user-feedback-summary-shared-gap);
-	border-width: var(--component-user-feedback-summary-shared-border-width);
-	border-style: var(--component-user-feedback-summary-shared-border-style);
-	padding-top: var(--component-user-feedback-summary-shared-padding-top);
-	padding-right: var(--component-user-feedback-summary-shared-padding-right);
-	padding-bottom: var(--component-user-feedback-summary-shared-padding-bottom);
-	padding-left: var(--component-user-feedback-summary-shared-padding-left);
-	max-width: var(--component-user-feedback-summary-shared-max-width);
+	gap: var(--stand-component-user-feedback-summary-shared-gap);
+	border-width: var(--stand-component-user-feedback-summary-shared-border-width);
+	border-style: var(--stand-component-user-feedback-summary-shared-border-style);
+	padding-top: var(--stand-component-user-feedback-summary-shared-padding-top);
+	padding-right: var(--stand-component-user-feedback-summary-shared-padding-right);
+	padding-bottom: var(--stand-component-user-feedback-summary-shared-padding-bottom);
+	padding-left: var(--stand-component-user-feedback-summary-shared-padding-left);
+	max-width: var(--stand-component-user-feedback-summary-shared-max-width);
 }
 
 .stand-user-feedback-summary__icon {
-	display:  var(--component-icon-shared-display);
-	font-size: var(--component-icon-md-size);
+	display:  var(--stand-component-icon-shared-display);
+	font-size: var(--stand-component-icon-md-size);
 }
 
 .stand-user-feedback-summary__text {
 	display: flex;
 	flex-direction: column;
-	gap: var(--base-spacing-4-rem);
-	margin-top: var(--base-sizing-size1-rem);
+	gap: var(--stand-base-spacing-4-rem);
+	margin-top: var(--stand-base-sizing-size1-rem);
 }
 
 .stand-user-feedback-summary__title {
-	font: var(--semantic-typography-body-bold-sm-font);
-	letter-spacing: var(--semantic-typography-body-bold-sm-letter-spacing);
-	font-variation-settings: "wdth" var(--semantic-typography-body-bold-sm-font-width);
+	font: var(--stand-semantic-typography-body-bold-sm-font);
+	letter-spacing: var(--stand-semantic-typography-body-bold-sm-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-semantic-typography-body-bold-sm-font-width);
 }
 
 .stand-user-feedback-summary__help {
-	color: var(--component-user-feedback-summary-shared-color);
-	font: var(--semantic-typography-body-sm-font);
-	letter-spacing: var(--semantic-typography-body-sm-letter-spacing);
-	font-variation-settings: "wdth" var(--semantic-typography-body-sm-font-width);
+	color: var(--stand-component-user-feedback-summary-shared-color);
+	font: var(--stand-semantic-typography-body-sm-font);
+	letter-spacing: var(--stand-semantic-typography-body-sm-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-semantic-typography-body-sm-font-width);
 }
 
 .stand-user-feedback-summary--error {
-	border-color: var(--component-user-feedback-summary-error-border-color);
+	border-color: var(--stand-component-user-feedback-summary-error-border-color);
 	.stand-user-feedback-summary__icon,
 	.stand-user-feedback-summary__title {
-		color: var(--component-user-feedback-summary-error-color);
+		color: var(--stand-component-user-feedback-summary-error-color);
 	}
 }
 
 .stand-user-feedback-summary--success {
-	border-color: var(--component-user-feedback-summary-success-border-color);
+	border-color: var(--stand-component-user-feedback-summary-success-border-color);
 	.stand-user-feedback-summary__icon,
 	.stand-user-feedback-summary__title {
-		color: var(--component-user-feedback-summary-success-color);
+		color: var(--stand-component-user-feedback-summary-success-color);
 	}
 }
 `;

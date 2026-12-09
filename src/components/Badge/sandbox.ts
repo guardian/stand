@@ -26,18 +26,18 @@ export const componentCss = /* css */ `
 
 /* example setup of badge style */
 .stand-badge {
-	display: var(--component-badge-shared-display);
-	align-items: var(--component-badge-shared-align-items);
-	justify-content: var(--component-badge-shared-justify-content);
-	padding-top: var(--component-badge-size-md-padding-top);
-	padding-right: var(--component-badge-size-md-padding-right);
-	padding-bottom: var(--component-badge-size-md-padding-bottom);
-	padding-left: var(--component-badge-size-md-padding-left);
-	font: var(--component-badge-size-md-weight-strong-typography-font);
-	letter-spacing: var(--component-badge-size-md-weight-strong-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-badge-size-md-weight-strong-typography-font-width);
-	background: var(--component-badge-color-green-weight-strong-background);
-	color: var(--component-badge-color-green-weight-strong-color);
+	display: var(--stand-component-badge-shared-display);
+	align-items: var(--stand-component-badge-shared-align-items);
+	justify-content: var(--stand-component-badge-shared-justify-content);
+	padding-top: var(--stand-component-badge-size-md-padding-top);
+	padding-right: var(--stand-component-badge-size-md-padding-right);
+	padding-bottom: var(--stand-component-badge-size-md-padding-bottom);
+	padding-left: var(--stand-component-badge-size-md-padding-left);
+	font: var(--stand-component-badge-size-md-weight-strong-typography-font);
+	letter-spacing: var(--stand-component-badge-size-md-weight-strong-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-badge-size-md-weight-strong-typography-font-width);
+	background: var(--stand-component-badge-color-green-weight-strong-background);
+	color: var(--stand-component-badge-color-green-weight-strong-color);
 }
 `;
 

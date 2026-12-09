@@ -41,27 +41,27 @@ export const componentCss = /* css */ `
 
 .container {
   display: flex;
-  gap: var(--base-spacing-4-rem);
-  margin-top: var(--base-spacing-4-rem);
+  gap: var(--stand-base-spacing-4-rem);
+  margin-top: var(--stand-base-spacing-4-rem);
 }
 
 .stand-icon {
-  display: var(--component-icon-shared-display);
-  user-select: var(--component-icon-shared-user-select);
-  font-size: var(--component-icon-lg-size);
+  display: var(--stand-component-icon-shared-display);
+  user-select: var(--stand-component-icon-shared-user-select);
+  font-size: var(--stand-component-icon-lg-size);
 }
 
 .stand-icon-font-color {
-  color: var(--base-light-colors-warm-purple-400);
+  color: var(--stand-base-light-colors-warm-purple-400);
 }
 
 .stand-icon-svg > svg {
-  width: var(--component-icon-lg-size);
-  height: var(--component-icon-lg-size);
+  width: var(--stand-component-icon-lg-size);
+  height: var(--stand-component-icon-lg-size);
 }
 
 .stand-icon-svg-color > svg {
-  fill: var(--base-light-colors-warm-purple-400);
+  fill: var(--stand-base-light-colors-warm-purple-400);
 }
 
 `;

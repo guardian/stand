@@ -25,30 +25,30 @@ export const componentCss = /* css */ `
 @import "@guardian/stand/stand.css";
 
 .stand-checkbox {
-  display: var(--component-checkbox-input-shared-display);
-  position: var(--component-checkbox-input-shared-position);
-  align-items: var(--component-checkbox-input-shared-align-items);
-  gap: var(--component-checkbox-input-shared-gap);
-  cursor: var(--component-checkbox-input-shared-cursor);
-  color: var(--component-checkbox-input-shared-color);
+  display: var(--stand-component-checkbox-input-shared-display);
+  position: var(--stand-component-checkbox-input-shared-position);
+  align-items: var(--stand-component-checkbox-input-shared-align-items);
+  gap: var(--stand-component-checkbox-input-shared-gap);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  color: var(--stand-component-checkbox-input-shared-color);
 }
 
 .stand-checkbox.md {
-  font: var(--component-checkbox-input-md-typography-font);
-  letter-spacing: var(--component-checkbox-input-md-typography-letter-spacing);
+  font: var(--stand-component-checkbox-input-md-typography-font);
+  letter-spacing: var(--stand-component-checkbox-input-md-typography-letter-spacing);
   font-variation-settings: "wdth"
-    var(--component-checkbox-input-md-typography-font-width);
+    var(--stand-component-checkbox-input-md-typography-font-width);
 }
 
 .stand-checkbox.sm {
-  font: var(--component-checkbox-input-sm-typography-font);
-  letter-spacing: var(--component-checkbox-input-sm-typography-letter-spacing);
+  font: var(--stand-component-checkbox-input-sm-typography-font);
+  letter-spacing: var(--stand-component-checkbox-input-sm-typography-letter-spacing);
   font-variation-settings: "wdth"
-	var(--component-checkbox-input-sm-typography-font-width);
+	var(--stand-component-checkbox-input-sm-typography-font-width);
 }
 
 .stand-checkbox > label {
-  cursor: var(--component-checkbox-input-shared-cursor);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
 }
 
 .stand-checkbox-indicator {
@@ -58,26 +58,26 @@ export const componentCss = /* css */ `
   outline: none;
 
   /* component styles */
-  cursor: var(--component-checkbox-input-shared-cursor);
-  border: var(--component-checkbox-input-shared-indicator-border);
-  border-radius: var(--component-checkbox-input-shared-indicator-border-radius);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  border: var(--stand-component-checkbox-input-shared-indicator-border);
+  border-radius: var(--stand-component-checkbox-input-shared-indicator-border-radius);
   accent-color: var(
-    --component-checkbox-input-shared-indicator-selected-background-color
+    --stand-component-checkbox-input-shared-indicator-selected-background-color
   );
 }
 
 .stand-checkbox.md > .stand-checkbox-indicator {
-  width: var(--component-checkbox-input-md-indicator-size);
-  height: var(--component-checkbox-input-md-indicator-size);
+  width: var(--stand-component-checkbox-input-md-indicator-size);
+  height: var(--stand-component-checkbox-input-md-indicator-size);
 }
 
 .stand-checkbox-indicator:not(:checked):not(:indeterminate) {
-  background-color: var(--component-checkbox-input-shared-indicator-unselected-background-color);
+  background-color: var(--stand-component-checkbox-input-shared-indicator-unselected-background-color);
 }
 
 .stand-checkbox.sm > .stand-checkbox-indicator {
-  width: var(--component-checkbox-input-sm-indicator-size);
-  height: var(--component-checkbox-input-sm-indicator-size);
+  width: var(--stand-component-checkbox-input-sm-indicator-size);
+  height: var(--stand-component-checkbox-input-sm-indicator-size);
 }
 `;
 

@@ -32,61 +32,61 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-select-container {
-	display: var(--component-form-input-shared-container-display);
-	flex-direction: var(--component-form-input-shared-container-flex-direction);
-	gap: var(--component-form-input-shared-container-gap);
-	width: var(--component-form-input-shared-container-width);
+	display: var(--stand-component-form-input-shared-container-display);
+	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	gap: var(--stand-component-form-input-shared-container-gap);
+	width: var(--stand-component-form-input-shared-container-width);
 }
 
 .stand-select-container > label {
-	color: var(--component-form-input-shared-label-color);
-	font: var(--component-form-input-md-label-typography-font);
-	letter-spacing: var(--component-form-input-md-label-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-md-label-typography-font-width);
+	color: var(--stand-component-form-input-shared-label-color);
+	font: var(--stand-component-form-input-md-label-typography-font);
+	letter-spacing: var(--stand-component-form-input-md-label-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-md-label-typography-font-width);
 }
 
 .stand-select-container > span.description {
-	color: var(--component-form-input-shared-description-color);
-	font: var(--component-form-input-shared-description-typography-font);
-	letter-spacing: var(--component-form-input-shared-description-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-shared-description-typography-font-width);
+	color: var(--stand-component-form-input-shared-description-color);
+	font: var(--stand-component-form-input-shared-description-typography-font);
+	letter-spacing: var(--stand-component-form-input-shared-description-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-shared-description-typography-font-width);
 }
 
 .stand-select {
-		display: var(--component-select-shared-button-display);
-		justify-content: var(--component-select-shared-button-justify-content);
-		align-items: var(--component-select-shared-button-align-items);
-		background-color: var(--component-select-shared-button-background-color);
-		border: var(--component-select-shared-button-border);
-		border-radius: var(--component-select-shared-button-border-radius);
-		height: var(--component-select-md-height);
-		padding-left: var(--component-select-shared-button-padding-left);
-		padding-right: var(--component-select-shared-button-padding-right);
-		margin-top: var(--component-select-shared-button-margin-top);
-		color: var(--component-select-shared-button-color);
+		display: var(--stand-component-select-shared-button-display);
+		justify-content: var(--stand-component-select-shared-button-justify-content);
+		align-items: var(--stand-component-select-shared-button-align-items);
+		background-color: var(--stand-component-select-shared-button-background-color);
+		border: var(--stand-component-select-shared-button-border);
+		border-radius: var(--stand-component-select-shared-button-border-radius);
+		height: var(--stand-component-select-md-height);
+		padding-left: var(--stand-component-select-shared-button-padding-left);
+		padding-right: var(--stand-component-select-shared-button-padding-right);
+		margin-top: var(--stand-component-select-shared-button-margin-top);
+		color: var(--stand-component-select-shared-button-color);
 
-		font: var(--component-select-md-typography-font);
-		letter-spacing: var(--component-select-md-typography-letter-spacing);
-		font-variation-settings: "wdth" var(--component-select-md-typography-font-width);
+		font: var(--stand-component-select-md-typography-font);
+		letter-spacing: var(--stand-component-select-md-typography-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-component-select-md-typography-font-width);
 
 		&:hover {
-			background: var(--component-select-shared-hover-background-color);
+			background: var(--stand-component-select-shared-hover-background-color);
 		}
 
 		&:active {
-			background: var(--component-select-shared-active-background-color);
+			background: var(--stand-component-select-shared-active-background-color);
 		}
 
 		&:focus-visible {
-			outline: var(--component-select-button-focused-outline);
-			outline-offset: var(--component-select-button-focused-outline-offset);
+			outline: var(--stand-component-select-button-focused-outline);
+			outline-offset: var(--stand-component-select-button-focused-outline-offset);
 		}
 
 		&:disabled {
-			cursor: var(--component-select-button-disabled-cursor);
-			background-color: var(--component-select-button-disabled-background-color);
-			color: var(--component-select-button-disabled-color);
-			border: var(--component-select-button-disabled-border);
+			cursor: var(--stand-component-select-button-disabled-cursor);
+			background-color: var(--stand-component-select-button-disabled-background-color);
+			color: var(--stand-component-select-button-disabled-color);
+			border: var(--stand-component-select-button-disabled-border);
 		}
 }
 `;
