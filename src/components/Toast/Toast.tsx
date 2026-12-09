@@ -7,7 +7,6 @@ import {
 } from 'react-aria-components';
 import { Icon } from '../../Icon';
 import { IconButton } from '../../IconButton';
-import { useStandTheme } from '../../Stand';
 import { mergeDeep } from '../../util/mergeDeep';
 import {
 	defaultToastTheme,
@@ -49,15 +48,12 @@ export function ToastRegion({
 	...props
 }: ToastRegionProps) {
 	const mergedTheme = mergeToastTheme(toastProps?.theme);
-	const globalTheme = useStandTheme();
 
 	return (
 		<ReactAriaToastRegion
 			queue={queue}
 			css={toastRegionStyles(mergedTheme)}
 			className={className}
-			data-stand-theme={globalTheme.theme}
-			data-stand-mode={globalTheme.mode}
 			{...props}
 		>
 			{({ toast }) => <Toast toast={toast} {...toastProps} />}
