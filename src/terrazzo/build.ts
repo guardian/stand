@@ -48,7 +48,8 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 					{
 						input: { typography: 'normal' },
 						include: ['semantic.typography.**'],
-						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+						prepare: (contents: string) =>
+							`:root, [data-stand-typography="normal"] {\n  ${contents}\n}`,
 					},
 					{
 						input: { typography: 'compact' },
@@ -59,7 +60,8 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 					{
 						input: {},
 						include: ['component.**'],
-						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+						prepare: (contents: string) =>
+							`:root, [data-stand-local-scope] {\n  ${contents}\n}`,
 					},
 				],
 			}),
