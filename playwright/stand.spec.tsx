@@ -28,6 +28,46 @@ test.describe('Stand', () => {
 		await expect(page.getByText('Theme: blue, mode: light')).toHaveCount(2);
 	});
 
+	test('follows the system color scheme when mode is omitted', async ({
+		mount,
+		page,
+	}) => {
+		await page.emulateMedia({ colorScheme: 'light' });
+		await page.evaluate(() => {
+			document.documentElement.removeAttribute('data-stand-mode');
+		});
+		const component = await mount(<StandExample />);
+
+		const root = page.locator('html');
+		await expect(root).not.toHaveAttribute('data-stand-mode');
+		await expect(page.getByText('Theme: blue, mode: system')).toHaveCount(2);
+		const lightBackground = await root.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+		);
+
+		await page.emulateMedia({ colorScheme: 'dark' });
+		const darkBackground = await root.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+		);
+
+		expect(darkBackground).not.toBe(lightBackground);
+
+		await component.update(<StandExample mode="light" />);
+		await expect(root).toHaveAttribute('data-stand-mode', 'light');
+		const explicitLightBackground = await root.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+		);
+		expect(explicitLightBackground).toBe(lightBackground);
+
+		await page.emulateMedia({ colorScheme: 'light' });
+		await component.update(<StandExample mode="dark" />);
+		await expect(root).toHaveAttribute('data-stand-mode', 'dark');
+		const explicitDarkBackground = await root.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--semantic-colors-bg-base'),
+		);
+		expect(explicitDarkBackground).toBe(darkBackground);
+	});
+
 	test('rejects nested providers', async ({ mount, page }) => {
 		await mount(<StandExample nested />);
 
@@ -81,11 +121,8 @@ test.describe('Stand', () => {
 			'data-stand-theme',
 			'blue',
 		);
-		await expect(page.locator('html')).toHaveAttribute(
-			'data-stand-mode',
-			'light',
-		);
-		await expect(page.getByText('Theme: blue, mode: light')).toHaveCount(2);
+		await expect(page.locator('html')).not.toHaveAttribute('data-stand-mode');
+		await expect(page.getByText('Theme: blue, mode: system')).toHaveCount(2);
 		expect(warnings).toContain(
 			'Invalid data-stand-theme value "invalid"; ignoring it.',
 		);
