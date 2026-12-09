@@ -699,6 +699,7 @@
 		"@terrazzo/parser": "^2.10.0",
 		"@terrazzo/plugin-css": "^2.10.0",
 		"@terrazzo/plugin-css-in-js": "^2.10.0",
+		"@terrazzo/token-tools": "^2.11.0",
 		"@testing-library/dom": "^10.4.2",
 		"@testing-library/jest-dom": "8.0.0",
 		"@tsdown/css": "0.23.8",
