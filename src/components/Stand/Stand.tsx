@@ -18,7 +18,7 @@ export type StandTheme = {
 
 export const StandThemeContext = createContext<StandTheme>({
 	theme: 'blue',
-	mode: 'light',
+	mode: 'system',
 	isRoot: true,
 });
 
@@ -40,6 +40,8 @@ const readRootAttribute = <T extends string>(
 
 /**
  * Apply the document-wide theme and provide it to descendants, including portals.
+ * If mode is omitted and the HTML root has no mode attribute, follow the user's
+ * prefers-color-scheme setting, the same applies if mode is "system".
  * Use once at the top level. For SSR, pass the same values to this provider and
  * the HTML root to avoid a theme change after hydration.
  */
@@ -60,7 +62,7 @@ export const Stand = ({
 	} | null>(null);
 
 	const resolvedTheme = theme ?? rootTheme?.theme ?? 'blue';
-	const resolvedMode = mode ?? rootTheme?.mode ?? 'light';
+	const resolvedMode = mode ?? rootTheme?.mode ?? 'system';
 
 	// Capture attributes after hydration and before the provider writes to HTML.
 	// Server rendering and the first client render therefore use props or defaults.
@@ -82,7 +84,11 @@ export const Stand = ({
 		}
 		const rootElement = document.documentElement;
 		rootElement.setAttribute('data-stand-theme', resolvedTheme);
-		rootElement.setAttribute('data-stand-mode', resolvedMode);
+		if (resolvedMode === 'system') {
+			rootElement.removeAttribute('data-stand-mode');
+		} else {
+			rootElement.setAttribute('data-stand-mode', resolvedMode);
+		}
 		rootElement.style.backgroundColor = 'var(--semantic-colors-bg-base)';
 	}, [rootTheme, resolvedTheme, resolvedMode]);
 
@@ -102,7 +108,9 @@ export const Stand = ({
 				styles={[
 					standStyles,
 					css`
-						background-color: var(--semantic-colors-bg-base);
+						:root {
+							background-color: var(--semantic-colors-bg-base);
+						}
 					`,
 				]}
 			/>
