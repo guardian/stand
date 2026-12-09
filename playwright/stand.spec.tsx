@@ -5,6 +5,32 @@ import playwrightComponentTestReact from './playwrightImport';
 const { expect, test } = playwrightComponentTestReact;
 
 test.describe('Stand', () => {
+	test('provides normal typography variables without a typography attribute', async ({
+		page,
+	}) => {
+		const root = page.locator('html');
+		await root.evaluate((element) =>
+			element.removeAttribute('data-stand-typography'),
+		);
+		const normalFontWidth = await root.evaluate((element) =>
+			getComputedStyle(element)
+				.getPropertyValue('--semantic-typography-body-md-font-width')
+				.trim(),
+		);
+
+		await root.evaluate((element) =>
+			element.setAttribute('data-stand-typography', 'compact'),
+		);
+		const compactFontWidth = await root.evaluate((element) =>
+			getComputedStyle(element)
+				.getPropertyValue('--semantic-typography-body-md-font-width')
+				.trim(),
+		);
+
+		expect(normalFontWidth).not.toBe('');
+		expect(compactFontWidth).not.toBe(normalFontWidth);
+	});
+
 	test('applies and updates the root theme, including for portals', async ({
 		mount,
 		page,

@@ -1094,18 +1094,11 @@
 		--semantic-colors-fill-teal-weak: var(--base-dark-colors-teal-200);
 		--semantic-colors-fill-teal-weak-hover: var(--base-dark-colors-teal-100);
 		--semantic-colors-fill-teal-weak-pressed: var(--base-dark-colors-teal-50);
-		--semantic-colors-fill-unselected-hover-strong: var(--theme-dark-color-300);
 		--semantic-colors-fill-unselected-hover-weak: var(--theme-dark-color-800);
 		--semantic-colors-fill-unselected-hover-weaker: var(--theme-dark-color-50);
-		--semantic-colors-fill-unselected-pressed-strong: var(
-			--theme-dark-color-200
-		);
 		--semantic-colors-fill-unselected-pressed-weak: var(--theme-dark-color-700);
 		--semantic-colors-fill-unselected-pressed-weaker: var(
 			--theme-dark-color-100
-		);
-		--semantic-colors-fill-unselected-strong: var(
-			--base-dark-colors-neutral-50
 		);
 		--semantic-colors-fill-unselected-weak: var(--base-dark-colors-neutral-200);
 		--semantic-colors-fill-unselected-weaker: var(
@@ -1189,7 +1182,7 @@
 	}
 }
 
-[data-stand-typography='normal'] {
+:root {
 	--semantic-typography-article-body-bold-italic-md-font: var(
 			--semantic-typography-article-body-bold-italic-md-font-font-style
 		)

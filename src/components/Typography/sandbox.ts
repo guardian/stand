@@ -7,7 +7,7 @@ export const componentTsx = /* javascript */ `import { Typography } from '@guard
 export const Component = () => (
 	<>
 		{/* Paragraph element with default body-md preset and text children */}
-		<Typography element="h2" variant="heading-xl">Wow! A heading!</Typography>
+		<Typography element="h2" variant="headingXl">Wow! A heading!</Typography>
 
 		{/* Paragraph element with default body-md preset and text children */}
 		<Typography>Body text here</Typography>
