@@ -101,7 +101,7 @@ export const Stand = ({
 			rootElement.setAttribute('data-stand-mode', resolvedMode);
 		}
 		rootElement.setAttribute('data-stand-typography', resolvedTypography);
-		rootElement.style.backgroundColor = 'var(--semantic-colors-bg-base)';
+		rootElement.style.backgroundColor = 'var(--stand-semantic-colors-bg-base)';
 	}, [rootTheme, resolvedTheme, resolvedMode, resolvedTypography]);
 
 	if (!isRoot) {
@@ -122,7 +122,7 @@ export const Stand = ({
 					standStyles,
 					css`
 						:root {
-							background-color: var(--semantic-colors-bg-base);
+							background-color: var(--stand-semantic-colors-bg-base);
 						}
 					`,
 				]}
