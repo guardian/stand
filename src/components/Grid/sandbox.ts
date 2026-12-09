@@ -22,27 +22,27 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-grid-container {
-	--gap: var(--component-grid-sm-gap);
-	display: var(--component-grid-shared-display);
-	flex-direction: var(--component-grid-shared-direction);
-	flex-wrap: var(--component-grid-shared-wrap);
-	justify-content: var(--component-grid-shared-justify-content);
-	align-items: var(--component-grid-shared-align-items);
+	--gap: var(--stand-component-grid-sm-gap);
+	display: var(--stand-component-grid-shared-display);
+	flex-direction: var(--stand-component-grid-shared-direction);
+	flex-wrap: var(--stand-component-grid-shared-wrap);
+	justify-content: var(--stand-component-grid-shared-justify-content);
+	align-items: var(--stand-component-grid-shared-align-items);
 	gap: var(--gap);
-	padding: 0 var(--component-grid-sm-padding);
+	padding: 0 var(--stand-component-grid-sm-padding);
 }
 
 @media (min-width: 830px) {
 	.stand-grid-container {
-		--gap: var(--component-grid-md-gap);
-		padding: 0 var(--component-grid-md-padding);
+		--gap: var(--stand-component-grid-md-gap);
+		padding: 0 var(--stand-component-grid-md-padding);
 	}
 }
 
 @media (min-width: 1056px) {
 	.stand-grid-container {
-		--gap: var(--component-grid-lg-gap);
-		padding: 0 var(--component-grid-lg-padding);
+		--gap: var(--stand-component-grid-lg-gap);
+		padding: 0 var(--stand-component-grid-lg-padding);
 	}
 }
 

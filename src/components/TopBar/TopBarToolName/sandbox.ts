@@ -23,40 +23,40 @@ export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of tool name */
     .stand-topbar-toolname {
-		display: var(--component-top-bar-tool-name-display);
-		align-items: var(--component-top-bar-tool-name-align-items);
-		gap: var(--component-top-bar-tool-name-gap);
-		font: var(--component-top-bar-tool-name-typography-font);
-		letter-spacing: var(--component-top-bar-tool-name-typography-letter-spacing);
-		font-variation-settings: "wdth" var(--component-top-bar-tool-name-typography-font-width);
+		display: var(--stand-component-top-bar-tool-name-display);
+		align-items: var(--stand-component-top-bar-tool-name-align-items);
+		gap: var(--stand-component-top-bar-tool-name-gap);
+		font: var(--stand-component-top-bar-tool-name-typography-font);
+		letter-spacing: var(--stand-component-top-bar-tool-name-typography-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-component-top-bar-tool-name-typography-font-width);
     }
 
 	.stand-topbar-toolname-divider {
-		border-right: var(--component-top-bar-tool-name-divider-border);
-		height: var(--component-top-bar-tool-name-divider-height);
+		border-right: var(--stand-component-top-bar-tool-name-divider-border);
+		height: var(--stand-component-top-bar-tool-name-divider-height);
 	}
 
 	.stand-topbar-toolname-subsection {
-		display: var(--component-top-bar-tool-name-display);
-		align-items: var(--component-top-bar-tool-name-align-items);
-		gap: var(--component-top-bar-tool-name-subsection-gap);
-		font: var(--component-top-bar-tool-name-subsection-typography-font);
-		letter-spacing: var(--component-top-bar-tool-name-subsection-typography-letter-spacing);
-		font-variation-settings: "wdth" var(--component-top-bar-tool-name-subsection-typography-font-width)
+		display: var(--stand-component-top-bar-tool-name-display);
+		align-items: var(--stand-component-top-bar-tool-name-align-items);
+		gap: var(--stand-component-top-bar-tool-name-subsection-gap);
+		font: var(--stand-component-top-bar-tool-name-subsection-typography-font);
+		letter-spacing: var(--stand-component-top-bar-tool-name-subsection-typography-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-component-top-bar-tool-name-subsection-typography-font-width)
 	}
 
 	.stand-favicon {
-		background-color: var(--component-favicon-color-background);
-		display: var(--component-favicon-display);
-		align-items: var(--component-favicon-align-items);
-		justify-content: var(--component-favicon-justify-content);
-		width: var(--component-favicon-size);
-		height: var(--component-favicon-size);
-		user-select: var(--component-favicon-user-select);
-		color: var(--component-favicon-color-text);
-		font: var(--component-favicon-typography-font);
-		letter-spacing: var(--component-favicon-typography-letter-spacing);
-		font-variation-settings: "wdth" var(--component-favicon-typography-font-width);
+		background-color: var(--stand-component-favicon-color-background);
+		display: var(--stand-component-favicon-display);
+		align-items: var(--stand-component-favicon-align-items);
+		justify-content: var(--stand-component-favicon-justify-content);
+		width: var(--stand-component-favicon-size);
+		height: var(--stand-component-favicon-size);
+		user-select: var(--stand-component-favicon-user-select);
+		color: var(--stand-component-favicon-color-text);
+		font: var(--stand-component-favicon-typography-font);
+		letter-spacing: var(--stand-component-favicon-typography-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-component-favicon-typography-font-width);
 	}
 
 `;

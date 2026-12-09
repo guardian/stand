@@ -24,28 +24,28 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
     /* shared typography styles for all variants */
     .stand-typography {
-    	color: var(--component-typography-color);
+    	color: var(--stand-component-typography-color);
     }
 
     /* example setup of heading-xl */
     .stand-typography-heading-xl {
-		font: var(--semantic-typography-heading-xl-font);
-		letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);
-		font-variation-settings: "wdth" var(--semantic-typography-heading-xl-font-width);
+		font: var(--stand-semantic-typography-heading-xl-font);
+		letter-spacing: var(--stand-semantic-typography-heading-xl-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-semantic-typography-heading-xl-font-width);
 	}
 
     /* example setup of standard body text */
     .stand-typography-body-md {
-		font: var(--semantic-typography-body-md-font);
-		letter-spacing: var(--semantic-typography-body-md-letter-spacing);
-		font-variation-settings: "wdth" var(--semantic-typography-body-md-font-width);
+		font: var(--stand-semantic-typography-body-md-font);
+		letter-spacing: var(--stand-semantic-typography-body-md-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-semantic-typography-body-md-font-width);
 	}
 
 	/* example setup of italic body text */
 	.stand-typography-body-italic-md {
-		font: var(--semantic-typography-body-italic-md-font);
-		letter-spacing: var(--semantic-typography-body-italic-md-letter-spacing);
-		font-variation-settings: "wdth" var(--semantic-typography-body-italic-md-font-width);
+		font: var(--stand-semantic-typography-body-italic-md-font);
+		letter-spacing: var(--stand-semantic-typography-body-italic-md-letter-spacing);
+		font-variation-settings: "wdth" var(--stand-semantic-typography-body-italic-md-font-width);
 	}
 `;
 

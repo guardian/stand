@@ -32,89 +32,89 @@ export const componentCss = /* css */ `
 
 /* inline message styles - error */
 .stand-inline-message {
-  display: var(--component-inline-message-shared-display);
-  align-items: var(--component-inline-message-shared-align-items);
-  gap: var(--component-inline-message-shared-gap);
-  font: var(--component-inline-message-shared-typography-font);
+  display: var(--stand-component-inline-message-shared-display);
+  align-items: var(--stand-component-inline-message-shared-align-items);
+  gap: var(--stand-component-inline-message-shared-gap);
+  font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
-    --component-inline-message-shared-typography-letter-spacing
+    --stand-component-inline-message-shared-typography-letter-spacing
   );
   font-variation-settings: "wdth"
-    var(--component-inline-message-shared-typography-font-width);
+    var(--stand-component-inline-message-shared-typography-font-width);
 }
 
 .stand-inline-message > .material-symbols {
-  font-size: var(--component-inline-message-shared-icon-size);
+  font-size: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message > svg {
-  width: var(--component-inline-message-shared-icon-size);
-  height: var(--component-inline-message-shared-icon-size);
+  width: var(--stand-component-inline-message-shared-icon-size);
+  height: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message-error {
-  color: var(--component-inline-message-error-color);
-  fill: var(--component-inline-message-error-color);
+  color: var(--stand-component-inline-message-error-color);
+  fill: var(--stand-component-inline-message-error-color);
 }
 
 /* form input container styles */
 
 .stand-form-input-container {
-	display: var(--component-form-input-shared-container-display);
-	flex-direction: var(--component-form-input-shared-container-flex-direction);
-	gap: var(--component-form-input-shared-container-gap);
-	width: var(--component-form-input-shared-container-width);
+	display: var(--stand-component-form-input-shared-container-display);
+	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	gap: var(--stand-component-form-input-shared-container-gap);
+	width: var(--stand-component-form-input-shared-container-width);
 }
 
 .stand-form-input-container > label {
-	color: var(--component-form-input-shared-label-color);
-	font: var(--component-form-input-md-label-typography-font);
-	letter-spacing: var(--component-form-input-md-label-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-md-label-typography-font-width);
+	color: var(--stand-component-form-input-shared-label-color);
+	font: var(--stand-component-form-input-md-label-typography-font);
+	letter-spacing: var(--stand-component-form-input-md-label-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-md-label-typography-font-width);
 }
 
 .stand-form-input-container[data-disabled] > label {
-	color: var(--component-form-input-shared-label-disabled-color);
+	color: var(--stand-component-form-input-shared-label-disabled-color);
 }
 
 .stand-form-input-container > span.description {
-	color: var(--component-form-input-shared-description-color);
-	font: var(--component-form-input-shared-description-typography-font);
-	letter-spacing: var(--component-form-input-shared-description-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-shared-description-typography-font-width);
+	color: var(--stand-component-form-input-shared-description-color);
+	font: var(--stand-component-form-input-shared-description-typography-font);
+	letter-spacing: var(--stand-component-form-input-shared-description-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-shared-description-typography-font-width);
 }
 
 .stand-form-input-container[data-disabled] > span.description {
-	color: var(--component-form-input-shared-description-disabled-color);
+	color: var(--stand-component-form-input-shared-description-disabled-color);
 }
 
 /* checkbox styles */
 
 .stand-checkbox {
-  display: var(--component-checkbox-input-shared-display);
-  position: var(--component-checkbox-input-shared-position);
-  align-items: var(--component-checkbox-input-shared-align-items);
-  gap: var(--component-checkbox-input-shared-gap);
-  cursor: var(--component-checkbox-input-shared-cursor);
-  color: var(--component-checkbox-input-shared-color);
+  display: var(--stand-component-checkbox-input-shared-display);
+  position: var(--stand-component-checkbox-input-shared-position);
+  align-items: var(--stand-component-checkbox-input-shared-align-items);
+  gap: var(--stand-component-checkbox-input-shared-gap);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  color: var(--stand-component-checkbox-input-shared-color);
 }
 
 .stand-checkbox.md {
-  font: var(--component-checkbox-input-md-typography-font);
-  letter-spacing: var(--component-checkbox-input-md-typography-letter-spacing);
+  font: var(--stand-component-checkbox-input-md-typography-font);
+  letter-spacing: var(--stand-component-checkbox-input-md-typography-letter-spacing);
   font-variation-settings: "wdth"
-    var(--component-checkbox-input-md-typography-font-width);
+    var(--stand-component-checkbox-input-md-typography-font-width);
 }
 
 .stand-checkbox.sm {
-  font: var(--component-checkbox-input-sm-typography-font);
-  letter-spacing: var(--component-checkbox-input-sm-typography-letter-spacing);
+  font: var(--stand-component-checkbox-input-sm-typography-font);
+  letter-spacing: var(--stand-component-checkbox-input-sm-typography-letter-spacing);
   font-variation-settings: "wdth"
-	var(--component-checkbox-input-sm-typography-font-width);
+	var(--stand-component-checkbox-input-sm-typography-font-width);
 }
 
 .stand-checkbox > label {
-  cursor: var(--component-checkbox-input-shared-cursor);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
 }
 
 .stand-checkbox-indicator {
@@ -124,43 +124,43 @@ export const componentCss = /* css */ `
   outline: none;
 
   /* component styles */
-  cursor: var(--component-checkbox-input-shared-cursor);
-  border: var(--component-checkbox-input-shared-indicator-border);
-  border-radius: var(--component-checkbox-input-shared-indicator-border-radius);
+  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  border: var(--stand-component-checkbox-input-shared-indicator-border);
+  border-radius: var(--stand-component-checkbox-input-shared-indicator-border-radius);
   accent-color: var(
-    --component-checkbox-input-shared-indicator-selected-background-color
+    --stand-component-checkbox-input-shared-indicator-selected-background-color
   );
 }
 
 .stand-checkbox.md > .stand-checkbox-indicator {
-  width: var(--component-checkbox-input-md-indicator-size);
-  height: var(--component-checkbox-input-md-indicator-size);
+  width: var(--stand-component-checkbox-input-md-indicator-size);
+  height: var(--stand-component-checkbox-input-md-indicator-size);
 }
 
 .stand-checkbox-indicator:not(:checked):not(:indeterminate) {
-  background-color: var(--component-checkbox-input-shared-indicator-unselected-background-color);
+  background-color: var(--stand-component-checkbox-input-shared-indicator-unselected-background-color);
 }
 
 .stand-checkbox.sm > .stand-checkbox-indicator {
-  width: var(--component-checkbox-input-sm-indicator-size);
-  height: var(--component-checkbox-input-sm-indicator-size);
+  width: var(--stand-component-checkbox-input-sm-indicator-size);
+  height: var(--stand-component-checkbox-input-sm-indicator-size);
 }
 
 /* CheckboxGroup styles */
 
 .stand-checkbox-group {
-	display: var(--component-checkbox-group-shared-display);
-	flex-direction: var(--component-checkbox-group-shared-flex-direction);
+	display: var(--stand-component-checkbox-group-shared-display);
+	flex-direction: var(--stand-component-checkbox-group-shared-flex-direction);
 }
 
 .stand-checkbox-group.sm {
-	gap: var(--component-checkbox-group-sm-gap);
-	margin-top: var(--component-checkbox-group-sm-margin-top);
+	gap: var(--stand-component-checkbox-group-sm-gap);
+	margin-top: var(--stand-component-checkbox-group-sm-margin-top);
 }
 
 .stand-checkbox-group.md {
-	gap: var(--component-checkbox-group-md-gap);
-	margin-top: var(--component-checkbox-group-md-margin-top);
+	gap: var(--stand-component-checkbox-group-md-gap);
+	margin-top: var(--stand-component-checkbox-group-md-margin-top);
 }
 `;
 

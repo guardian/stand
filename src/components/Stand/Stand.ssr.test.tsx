@@ -35,7 +35,7 @@ describe('Stand server rendering', () => {
 		);
 
 		expect(markup).toMatch(
-			/:root\s*\{\s*background-color:\s*var\(--semantic-colors-bg-base\);?\s*\}/,
+			/:root\s*\{\s*background-color:\s*var\(--stand-semantic-colors-bg-base\);?\s*\}/,
 		);
 	});
 });

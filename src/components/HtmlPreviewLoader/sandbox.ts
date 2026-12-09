@@ -25,22 +25,22 @@ export const Component = () => (
 export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
 .stand-html-preview-loader {
-	padding-top: var(--component-html-preview-loader-padding-top);
-	padding-right: var(--component-html-preview-loader-padding-right);
-	padding-bottom: var(--component-html-preview-loader-padding-bottom);
-	padding-left: var(--component-html-preview-loader-padding-left);
+	padding-top: var(--stand-component-html-preview-loader-padding-top);
+	padding-right: var(--stand-component-html-preview-loader-padding-right);
+	padding-bottom: var(--stand-component-html-preview-loader-padding-bottom);
+	padding-left: var(--stand-component-html-preview-loader-padding-left);
 	display: flex;
 	justify-content: flex-start;
 	overflow-x: auto;
-	background: var(--component-html-preview-loader-shared-color-background);
-	color: var(--component-html-preview-loader-shared-color-text);
+	background: var(--stand-component-html-preview-loader-shared-color-background);
+	color: var(--stand-component-html-preview-loader-shared-color-text);
 }
 
 .stand-html-preview-loader__column {
 	display: flex;
 	flex-direction: column;
 	align-items: flex-end;
-	gap: var(--component-html-preview-loader-gap);
+	gap: var(--stand-component-html-preview-loader-gap);
 	flex: 1 0 auto;
 	width: 100%;
 	min-width: fit-content;
