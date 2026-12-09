@@ -8,7 +8,6 @@ import {
 	Select as ReactAriaSelect,
 	SelectValue,
 } from 'react-aria-components';
-import { useStandTheme } from '../../Stand';
 import { intersperse } from '../../util/intersperse';
 import { mergeDeep } from '../../util/mergeDeep';
 import { Checkbox } from '../Checkbox/Checkbox';
@@ -93,7 +92,6 @@ export function Select({
 	...props
 }: SelectProps) {
 	const mergedTheme = mergeDeep(defaultSelectTheme, theme);
-	const globalTheme = useStandTheme();
 
 	return (
 		<FormInputContainer
@@ -137,8 +135,6 @@ export function Select({
 				shouldFlip={shouldFlip}
 				offset={offset}
 				containerPadding={containerPadding}
-				data-stand-theme={globalTheme.theme}
-				data-stand-mode={globalTheme.mode}
 			>
 				<ListBox size={size} theme={mergedTheme}>
 					{children}
