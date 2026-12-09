@@ -1,9 +1,18 @@
 import type { PathLike } from 'node:fs';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { build, defineConfig, parse } from '@terrazzo/parser';
+import {
+	build,
+	defineConfig,
+	parse,
+	type TokenNormalized,
+} from '@terrazzo/parser';
 import css from '@terrazzo/plugin-css';
 import cssInJs from '@terrazzo/plugin-css-in-js';
+import { makeCSSVar } from '@terrazzo/token-tools/css';
 import { themes } from './themes';
+
+const cssVariableName = (token: TokenNormalized) =>
+	makeCSSVar(token.id, { prefix: 'stand' });
 
 const config: ReturnType<typeof defineConfig> = defineConfig(
 	{
@@ -12,6 +21,7 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 		plugins: [
 			css({
 				filename: 'stand.css',
+				variableName: cssVariableName,
 				permutations: [
 					{
 						input: {},
@@ -73,6 +83,7 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 			 */
 			css({
 				skipBuild: true,
+				variableName: cssVariableName,
 				exclude: ['theme.**'],
 			}),
 			cssInJs({
