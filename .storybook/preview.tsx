@@ -12,7 +12,7 @@ import { Stand } from '../src/Stand';
 import { semantic } from '../src/terrazzo/build/stand';
 import '../src/util/reset.css';
 import { convertTypographyToEmotionStringStyle } from '../src/utils';
-import { modes, themes } from '../src/terrazzo/themes';
+import { modes, themes, typographies } from '../src/terrazzo/themes';
 
 const Fonts = css`
 	@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
@@ -85,11 +85,21 @@ const preview: Preview = {
 				items: modes.map(mode => ({ value: mode, title: `Mode: ${mode}` })),
 				dynamicTitle: true,
 			}
+		},
+		typography: {
+			description: 'Typography for Stand',
+			toolbar: {
+				title: 'Typography',
+				icon: 'type',
+				items: typographies.map(typography => ({ value: typography, title: `Typography: ${typography}` })),
+				dynamicTitle: true,
+			}
 		}
 	},
 	initialGlobals: {
 		theme: themes[0],
 		mode: modes[0],
+		typography: typographies[0]
 	},
 	parameters: {
 		controls: {
@@ -106,7 +116,7 @@ const preview: Preview = {
 	decorators: [
 		// Apply default colour theme and mode to all stories
 		(Story, context) => (
-			<Stand theme={context.globals.theme} mode={context.globals.mode}>
+			<Stand theme={context.globals.theme} mode={context.globals.mode} typography={context.globals.typography}>
 				<Global styles={[Fonts, globalStyles]} />
 				<Story />
 			</Stand>
