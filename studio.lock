@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-07T09:05:32Z"
+generated_at = "2026-12-09T16:39:00Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -11,10 +11,10 @@ dependencies = []
   name = "stand"
   inline = true
   source_ref_type = "branch"
-  source_ref_name = "next-typography-theme"
+  source_ref_name = "next"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
   output_hash = "sha256:92a5cb40abc66c04d081cc73e5d94a8ca11fed8db0b5134f571b2d641059abe7"
-  updated_at = "2026-12-07T09:05:32Z"
+  updated_at = "2026-12-09T16:39:00Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -101,5 +101,5 @@ dependencies = []
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:4b85b6b443fef83baf6fd7d721049147d7308289396522c8d1cdb1fd18418d98"
+  lockfile_hash = "sha256:2b0dbdbf5f31d52a45cc38249932346e6009ba90c1f161980cb5c60d0276ce47"
   algorithm = "sha256"
