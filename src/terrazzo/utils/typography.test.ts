@@ -20,13 +20,13 @@ describe('Typography Tokens', () => {
 				convertTypographyToEmotionStringStyle(bodyItalicLgToken);
 
 			expect(replaceNewLines(titleSmStyles.styles)).toBe(
-				'font-family: var(--semantic-typography-title-sm-font-font-family);font-size: var(--semantic-typography-title-sm-font-font-size);font-style: var(--semantic-typography-title-sm-font-font-style);font-weight: var(--semantic-typography-title-sm-font-font-weight);line-height: var(--semantic-typography-title-sm-font-line-height);letter-spacing: var(--semantic-typography-title-sm-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-title-sm-font-width);',
+				'font-family: var(--stand-semantic-typography-title-sm-font-font-family);font-size: var(--stand-semantic-typography-title-sm-font-font-size);font-style: var(--stand-semantic-typography-title-sm-font-font-style);font-weight: var(--stand-semantic-typography-title-sm-font-font-weight);line-height: var(--stand-semantic-typography-title-sm-font-line-height);letter-spacing: var(--stand-semantic-typography-title-sm-letter-spacing);font-variation-settings: "wdth" var(--stand-semantic-typography-title-sm-font-width);',
 			);
 			expect(replaceNewLines(headingXlStyles.styles)).toBe(
-				'font-family: var(--semantic-typography-heading-xl-font-font-family);font-size: var(--semantic-typography-heading-xl-font-font-size);font-style: var(--semantic-typography-heading-xl-font-font-style);font-weight: var(--semantic-typography-heading-xl-font-font-weight);line-height: var(--semantic-typography-heading-xl-font-line-height);letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-heading-xl-font-width);',
+				'font-family: var(--stand-semantic-typography-heading-xl-font-font-family);font-size: var(--stand-semantic-typography-heading-xl-font-font-size);font-style: var(--stand-semantic-typography-heading-xl-font-font-style);font-weight: var(--stand-semantic-typography-heading-xl-font-font-weight);line-height: var(--stand-semantic-typography-heading-xl-font-line-height);letter-spacing: var(--stand-semantic-typography-heading-xl-letter-spacing);font-variation-settings: "wdth" var(--stand-semantic-typography-heading-xl-font-width);',
 			);
 			expect(replaceNewLines(bodyItalicLgStyles.styles)).toBe(
-				'font-family: var(--semantic-typography-body-italic-lg-font-font-family);font-size: var(--semantic-typography-body-italic-lg-font-font-size);font-style: var(--semantic-typography-body-italic-lg-font-font-style);font-weight: var(--semantic-typography-body-italic-lg-font-font-weight);line-height: var(--semantic-typography-body-italic-lg-font-line-height);letter-spacing: var(--semantic-typography-body-italic-lg-letter-spacing);font-variation-settings: "wdth" var(--semantic-typography-body-italic-lg-font-width);',
+				'font-family: var(--stand-semantic-typography-body-italic-lg-font-font-family);font-size: var(--stand-semantic-typography-body-italic-lg-font-font-size);font-style: var(--stand-semantic-typography-body-italic-lg-font-font-style);font-weight: var(--stand-semantic-typography-body-italic-lg-font-font-weight);line-height: var(--stand-semantic-typography-body-italic-lg-font-line-height);letter-spacing: var(--stand-semantic-typography-body-italic-lg-letter-spacing);font-variation-settings: "wdth" var(--stand-semantic-typography-body-italic-lg-font-width);',
 			);
 		});
 	});
@@ -44,38 +44,49 @@ describe('Typography Tokens', () => {
 				convertTypographyToEmotionObjectStyle(bodyItalicLgToken);
 
 			expect(titleSmStyles).toEqual({
-				fontFamily: 'var(--semantic-typography-title-sm-font-font-family)',
-				fontSize: 'var(--semantic-typography-title-sm-font-font-size)',
-				fontStyle: 'var(--semantic-typography-title-sm-font-font-style)',
-				fontWeight: 'var(--semantic-typography-title-sm-font-font-weight)',
-				lineHeight: 'var(--semantic-typography-title-sm-font-line-height)',
-				letterSpacing: 'var(--semantic-typography-title-sm-letter-spacing)',
+				fontFamily:
+					'var(--stand-semantic-typography-title-sm-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-title-sm-font-font-size)',
+				fontStyle: 'var(--stand-semantic-typography-title-sm-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-title-sm-font-font-weight)',
+				lineHeight:
+					'var(--stand-semantic-typography-title-sm-font-line-height)',
+				letterSpacing:
+					'var(--stand-semantic-typography-title-sm-letter-spacing)',
 				fontVariationSettings:
-					'"wdth" var(--semantic-typography-title-sm-font-width)',
+					'"wdth" var(--stand-semantic-typography-title-sm-font-width)',
 			});
 			expect(headingXlStyles).toEqual({
-				fontFamily: 'var(--semantic-typography-heading-xl-font-font-family)',
-				fontSize: 'var(--semantic-typography-heading-xl-font-font-size)',
-				fontStyle: 'var(--semantic-typography-heading-xl-font-font-style)',
-				fontWeight: 'var(--semantic-typography-heading-xl-font-font-weight)',
-				lineHeight: 'var(--semantic-typography-heading-xl-font-line-height)',
-				letterSpacing: 'var(--semantic-typography-heading-xl-letter-spacing)',
+				fontFamily:
+					'var(--stand-semantic-typography-heading-xl-font-font-family)',
+				fontSize: 'var(--stand-semantic-typography-heading-xl-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-heading-xl-font-font-style)',
+				fontWeight:
+					'var(--stand-semantic-typography-heading-xl-font-font-weight)',
+				lineHeight:
+					'var(--stand-semantic-typography-heading-xl-font-line-height)',
+				letterSpacing:
+					'var(--stand-semantic-typography-heading-xl-letter-spacing)',
 				fontVariationSettings:
-					'"wdth" var(--semantic-typography-heading-xl-font-width)',
+					'"wdth" var(--stand-semantic-typography-heading-xl-font-width)',
 			});
 			expect(bodyItalicLgStyles).toEqual({
 				fontFamily:
-					'var(--semantic-typography-body-italic-lg-font-font-family)',
-				fontSize: 'var(--semantic-typography-body-italic-lg-font-font-size)',
-				fontStyle: 'var(--semantic-typography-body-italic-lg-font-font-style)',
+					'var(--stand-semantic-typography-body-italic-lg-font-font-family)',
+				fontSize:
+					'var(--stand-semantic-typography-body-italic-lg-font-font-size)',
+				fontStyle:
+					'var(--stand-semantic-typography-body-italic-lg-font-font-style)',
 				fontWeight:
-					'var(--semantic-typography-body-italic-lg-font-font-weight)',
+					'var(--stand-semantic-typography-body-italic-lg-font-font-weight)',
 				lineHeight:
-					'var(--semantic-typography-body-italic-lg-font-line-height)',
+					'var(--stand-semantic-typography-body-italic-lg-font-line-height)',
 				letterSpacing:
-					'var(--semantic-typography-body-italic-lg-letter-spacing)',
+					'var(--stand-semantic-typography-body-italic-lg-letter-spacing)',
 				fontVariationSettings:
-					'"wdth" var(--semantic-typography-body-italic-lg-font-width)',
+					'"wdth" var(--stand-semantic-typography-body-italic-lg-font-width)',
 			});
 		});
 	});

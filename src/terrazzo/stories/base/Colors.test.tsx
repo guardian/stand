@@ -7,19 +7,21 @@ describe('colour palettes', () => {
 		const markup = renderToStaticMarkup(BasePalette.render());
 
 		expect(markup).toContain(
-			'background-color:var(--base-light-colors-blue-500)',
+			'background-color:var(--stand-base-light-colors-blue-500)',
 		);
 		expect(markup).toContain('<strong>500</strong>');
-		expect(markup).toContain('var(--base-light-colors-blue-500)');
-		expect(markup).not.toContain('var(--base-light-colors-transparent)');
+		expect(markup).toContain('var(--stand-base-light-colors-blue-500)');
+		expect(markup).not.toContain('var(--stand-base-light-colors-transparent)');
 	});
 
 	it('renders semantic colour variables as swatches with token names', () => {
 		const markup = renderToStaticMarkup(SemanticPalette.render());
 
-		expect(markup).toContain('background-color:var(--semantic-colors-bg-base)');
+		expect(markup).toContain(
+			'background-color:var(--stand-semantic-colors-bg-base)',
+		);
 		expect(markup).toContain('<strong>base</strong>');
-		expect(markup).toContain('var(--semantic-colors-bg-base)');
-		expect(markup).toContain('var(--semantic-colors-text-strong)');
+		expect(markup).toContain('var(--stand-semantic-colors-bg-base)');
+		expect(markup).toContain('var(--stand-semantic-colors-text-strong)');
 	});
 });
