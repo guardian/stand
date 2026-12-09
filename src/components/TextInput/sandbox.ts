@@ -37,100 +37,100 @@ export const componentCss = /* css */ `
 
 /* inline message styles - error */
 .stand-inline-message {
-  display: var(--component-inline-message-shared-display);
-  align-items: var(--component-inline-message-shared-align-items);
-  gap: var(--component-inline-message-shared-gap);
-  font: var(--component-inline-message-shared-typography-font);
+  display: var(--stand-component-inline-message-shared-display);
+  align-items: var(--stand-component-inline-message-shared-align-items);
+  gap: var(--stand-component-inline-message-shared-gap);
+  font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
-    --component-inline-message-shared-typography-letter-spacing
+    --stand-component-inline-message-shared-typography-letter-spacing
   );
   font-variation-settings: "wdth"
-    var(--component-inline-message-shared-typography-font-width);
+    var(--stand-component-inline-message-shared-typography-font-width);
 }
 
 .stand-inline-message > .material-symbols {
-  font-size: var(--component-inline-message-shared-icon-size);
+  font-size: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message > svg {
-  width: var(--component-inline-message-shared-icon-size);
-  height: var(--component-inline-message-shared-icon-size);
+  width: var(--stand-component-inline-message-shared-icon-size);
+  height: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message-error {
-  color: var(--component-inline-message-error-color);
-  fill: var(--component-inline-message-error-color);
+  color: var(--stand-component-inline-message-error-color);
+  fill: var(--stand-component-inline-message-error-color);
 }
 
 /* form input container styles */
 
 .stand-form-input-container {
-	display: var(--component-form-input-shared-container-display);
-	flex-direction: var(--component-form-input-shared-container-flex-direction);
-	gap: var(--component-form-input-shared-container-gap);
-	width: var(--component-form-input-shared-container-width);
+	display: var(--stand-component-form-input-shared-container-display);
+	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	gap: var(--stand-component-form-input-shared-container-gap);
+	width: var(--stand-component-form-input-shared-container-width);
 }
 
 .stand-form-input-container > label {
-	color: var(--component-form-input-shared-label-color);
-	font: var(--component-form-input-md-label-typography-font);
-	letter-spacing: var(--component-form-input-md-label-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-md-label-typography-font-width);
+	color: var(--stand-component-form-input-shared-label-color);
+	font: var(--stand-component-form-input-md-label-typography-font);
+	letter-spacing: var(--stand-component-form-input-md-label-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-md-label-typography-font-width);
 }
 
 .stand-form-input-container[data-disabled] > label {
-	color: var(--component-form-input-shared-label-disabled-color);
+	color: var(--stand-component-form-input-shared-label-disabled-color);
 }
 
 .stand-form-input-container > span.description {
-	color: var(--component-form-input-shared-description-color);
-	font: var(--component-form-input-shared-description-typography-font);
-	letter-spacing: var(--component-form-input-shared-description-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-form-input-shared-description-typography-font-width);
+	color: var(--stand-component-form-input-shared-description-color);
+	font: var(--stand-component-form-input-shared-description-typography-font);
+	letter-spacing: var(--stand-component-form-input-shared-description-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-form-input-shared-description-typography-font-width);
 }
 
 .stand-form-input-container[data-disabled] > span.description {
-	color: var(--component-form-input-shared-description-disabled-color);
+	color: var(--stand-component-form-input-shared-description-disabled-color);
 }
 
 /* text input styles */
 
 .stand-text-input {
-	background-color: var(--component-text-input-shared-background-color);
-	border-radius: var(--component-text-input-shared-border-radius);
-	border: var(--component-text-input-shared-border);
-	color: var(--component-text-input-shared-color);
-	cursor: var(--component-text-input-shared-cursor);
-	margin-top: var(--component-text-input-shared-margin-top);
-	padding-top: var(--component-text-input-shared-padding-top);
-	padding-right: var(--component-text-input-shared-padding-right);
-	padding-bottom: var(--component-text-input-shared-padding-bottom);
-	padding-left: var(--component-text-input-shared-padding-left);
+	background-color: var(--stand-component-text-input-shared-background-color);
+	border-radius: var(--stand-component-text-input-shared-border-radius);
+	border: var(--stand-component-text-input-shared-border);
+	color: var(--stand-component-text-input-shared-color);
+	cursor: var(--stand-component-text-input-shared-cursor);
+	margin-top: var(--stand-component-text-input-shared-margin-top);
+	padding-top: var(--stand-component-text-input-shared-padding-top);
+	padding-right: var(--stand-component-text-input-shared-padding-right);
+	padding-bottom: var(--stand-component-text-input-shared-padding-bottom);
+	padding-left: var(--stand-component-text-input-shared-padding-left);
 }
 
 .stand-text-input[disabled] {
-	background-color: var(--component-text-input-shared-disabled-background-color);
-	border: var(--component-text-input-shared-disabled-border);
-	color: var(--component-text-input-shared-disabled-color);
-	cursor: var(--component-text-input-shared-disabled-cursor);
+	background-color: var(--stand-component-text-input-shared-disabled-background-color);
+	border: var(--stand-component-text-input-shared-disabled-border);
+	color: var(--stand-component-text-input-shared-disabled-color);
+	cursor: var(--stand-component-text-input-shared-disabled-cursor);
 }
 
 .stand-text-input[data-invalid] {
-	border: var(--component-text-input-shared-error-border);
+	border: var(--stand-component-text-input-shared-error-border);
 }
 
 .stand-text-input.md {
-	height: var(--component-text-input-md-height);
-	font: var(--component-text-input-md-typography-font);
-	letter-spacing: var(--component-text-input-md-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-text-input-md-typography-font-width);
+	height: var(--stand-component-text-input-md-height);
+	font: var(--stand-component-text-input-md-typography-font);
+	letter-spacing: var(--stand-component-text-input-md-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-text-input-md-typography-font-width);
 }
 
 .stand-text-input.sm {
-	height: var(--component-text-input-sm-height);
-	font: var(--component-text-input-sm-typography-font);
-	letter-spacing: var(--component-text-input-sm-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-text-input-sm-typography-font-width);
+	height: var(--stand-component-text-input-sm-height);
+	font: var(--stand-component-text-input-sm-typography-font);
+	letter-spacing: var(--stand-component-text-input-sm-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-text-input-sm-typography-font-width);
 }
 `;
 

@@ -99,10 +99,10 @@ const GlobalCss = `
 }
 
 body {
-	font: var(--semantic-typography-body-md-font);
-	letter-spacing: var(--semantic-typography-body-md-letter-spacing);
-	font-variation-settings: 'wdth' var(--semantic-typography-body-md-font-width);
-	padding: var(--base-spacing-4-rem);
+	font: var(--stand-semantic-typography-body-md-font);
+	letter-spacing: var(--stand-semantic-typography-body-md-letter-spacing);
+	font-variation-settings: 'wdth' var(--stand-semantic-typography-body-md-font-width);
+	padding: var(--stand-base-spacing-4-rem);
 }
 
 code {
@@ -115,61 +115,61 @@ h3,
 h4,
 h5,
 h6 {
-	margin: var(--base-spacing-8-rem) 0;
+	margin: var(--stand-base-spacing-8-rem) 0;
 }
 
 h1 {
-	font: var(--semantic-typography-heading-2xl-font);
-	letter-spacing: var(--semantic-typography-heading-2xl-letter-spacing);
+	font: var(--stand-semantic-typography-heading-2xl-font);
+	letter-spacing: var(--stand-semantic-typography-heading-2xl-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-2xl-font-width);
+		var(--stand-semantic-typography-heading-2xl-font-width);
 }
 
 h2 {
-	font: var(--semantic-typography-heading-xl-font);
-	letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);
+	font: var(--stand-semantic-typography-heading-xl-font);
+	letter-spacing: var(--stand-semantic-typography-heading-xl-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-xl-font-width);
+		var(--stand-semantic-typography-heading-xl-font-width);
 }
 
 h3 {
-	font: var(--semantic-typography-heading-lg-font);
-	letter-spacing: var(--semantic-typography-heading-lg-letter-spacing);
+	font: var(--stand-semantic-typography-heading-lg-font);
+	letter-spacing: var(--stand-semantic-typography-heading-lg-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-lg-font-width);
+		var(--stand-semantic-typography-heading-lg-font-width);
 }
 
 h4 {
-	font: var(--semantic-typography-heading-md-font);
-	letter-spacing: var(--semantic-typography-heading-md-letter-spacing);
+	font: var(--stand-semantic-typography-heading-md-font);
+	letter-spacing: var(--stand-semantic-typography-heading-md-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-md-font-width);
+		var(--stand-semantic-typography-heading-md-font-width);
 }
 
 h5 {
-	font: var(--semantic-typography-heading-sm-font);
-	letter-spacing: var(--semantic-typography-heading-sm-letter-spacing);
+	font: var(--stand-semantic-typography-heading-sm-font);
+	letter-spacing: var(--stand-semantic-typography-heading-sm-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-sm-font-width);
+		var(--stand-semantic-typography-heading-sm-font-width);
 }
 
 h6 {
-	font: var(--semantic-typography-heading-xs-font);
-	letter-spacing: var(--semantic-typography-heading-xs-letter-spacing);
+	font: var(--stand-semantic-typography-heading-xs-font);
+	letter-spacing: var(--stand-semantic-typography-heading-xs-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-xs-font-width);
+		var(--stand-semantic-typography-heading-xs-font-width);
 }
 
 ul {
-	margin-top: var(--base-spacing-8-rem);
+	margin-top: var(--stand-base-spacing-8-rem);
 	list-style: square;
-	padding: 0 var(--base-spacing-24-rem);
+	padding: 0 var(--stand-base-spacing-24-rem);
 }
 
 .container {
   display: flex;
-  gap: var(--base-spacing-4-rem);
-  margin: var(--base-spacing-4-rem);
+  gap: var(--stand-base-spacing-4-rem);
+  margin: var(--stand-base-spacing-4-rem);
 }
 
 .flow-column {

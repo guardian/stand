@@ -33,27 +33,27 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-intended-audience-signifier {
-	color: var(--component-intended-audience-signifier-color);
-	font-weight: var(--component-intended-audience-signifier-typography-font-weight);
-	font-size: var(--component-intended-audience-signifier-typography-font-size);
-	line-height: var(--component-intended-audience-signifier-typography-line-height);
-	border-width: var(--component-intended-audience-signifier-border-width);
-	border-style: var(--component-intended-audience-signifier-border-style);
-	border-color: var(--component-intended-audience-signifier-border-color);
-	display: var(--component-intended-audience-signifier-display);
-	flex-direction: var(--component-intended-audience-signifier-flex-direction);
-	justify-content: var(--component-intended-audience-signifier-justify-content);
-	align-items: var(--component-intended-audience-signifier-align-items);
-	border-radius: var(--component-intended-audience-signifier-border-width);
-	padding: var(--component-intended-audience-signifier-padding-y) var(--component-intended-audience-signifier-padding-x);
-	box-sizing: var(--component-intended-audience-signifier-box-sizing);
-	width: var(--component-intended-audience-signifier-width);
-	gap: var(--component-intended-audience-signifier-gap);
+	color: var(--stand-component-intended-audience-signifier-color);
+	font-weight: var(--stand-component-intended-audience-signifier-typography-font-weight);
+	font-size: var(--stand-component-intended-audience-signifier-typography-font-size);
+	line-height: var(--stand-component-intended-audience-signifier-typography-line-height);
+	border-width: var(--stand-component-intended-audience-signifier-border-width);
+	border-style: var(--stand-component-intended-audience-signifier-border-style);
+	border-color: var(--stand-component-intended-audience-signifier-border-color);
+	display: var(--stand-component-intended-audience-signifier-display);
+	flex-direction: var(--stand-component-intended-audience-signifier-flex-direction);
+	justify-content: var(--stand-component-intended-audience-signifier-justify-content);
+	align-items: var(--stand-component-intended-audience-signifier-align-items);
+	border-radius: var(--stand-component-intended-audience-signifier-border-width);
+	padding: var(--stand-component-intended-audience-signifier-padding-y) var(--stand-component-intended-audience-signifier-padding-x);
+	box-sizing: var(--stand-component-intended-audience-signifier-box-sizing);
+	width: var(--stand-component-intended-audience-signifier-width);
+	gap: var(--stand-component-intended-audience-signifier-gap);
 }
 
 .stand-intended-audience-signifier svg {
-	width: var(--component-intended-audience-signifier-svg-width);
-	height: var(--component-intended-audience-signifier-svg-height);
+	width: var(--stand-component-intended-audience-signifier-svg-width);
+	height: var(--stand-component-intended-audience-signifier-svg-height);
 }
 
 .stand-intended-audience-signifier-flag {

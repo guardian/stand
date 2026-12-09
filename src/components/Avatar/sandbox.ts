@@ -25,21 +25,21 @@ export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of avatar style using md size and blue color */
     .stand-avatar {
-    	display: var(--component-avatar-shared-display);
-    	align-items: var(--component-avatar-shared-align-items);
-    	justify-content: var(--component-avatar-shared-justify-content);
-    	overflow: var(--component-avatar-shared-overflow);
-    	flex-shrink: var(--component-avatar-shared-flex-shrink);
-    	border-radius: var(--component-avatar-shared-border-radius);
-    	background-color: var(--component-avatar-shared-color-blue-background);
-    	width: var(--component-avatar-md-size);
-    	height: var(--component-avatar-md-size);
-    	border: var(--component-avatar-shared-color-blue-border);
-    	color: var(--component-avatar-shared-color-blue-text);
-    	font: var(--component-avatar-md-typography-font);
-    	letter-spacing: var(--component-avatar-md-typography-letter-spacing);
+    	display: var(--stand-component-avatar-shared-display);
+    	align-items: var(--stand-component-avatar-shared-align-items);
+    	justify-content: var(--stand-component-avatar-shared-justify-content);
+    	overflow: var(--stand-component-avatar-shared-overflow);
+    	flex-shrink: var(--stand-component-avatar-shared-flex-shrink);
+    	border-radius: var(--stand-component-avatar-shared-border-radius);
+    	background-color: var(--stand-component-avatar-shared-color-blue-background);
+    	width: var(--stand-component-avatar-md-size);
+    	height: var(--stand-component-avatar-md-size);
+    	border: var(--stand-component-avatar-shared-color-blue-border);
+    	color: var(--stand-component-avatar-shared-color-blue-text);
+    	font: var(--stand-component-avatar-md-typography-font);
+    	letter-spacing: var(--stand-component-avatar-md-typography-letter-spacing);
     	font-variation-settings: "wdth"
-    	var(--component-avatar-md-typography-font-width);
+    	var(--stand-component-avatar-md-typography-font-width);
     }
 
     /* example setup for avatar image */

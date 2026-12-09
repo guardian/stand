@@ -44,29 +44,29 @@ export const componentCss = /* css */ `
 
 /* example setup of favicon style */
 .stand-favicon {
-	background-color: var(--component-favicon-color-background);
-	display: var(--component-favicon-display);
-	align-items: var(--component-favicon-align-items);
-	justify-content: var(--component-favicon-justify-content);
-	width: var(--component-favicon-size);
-	height: var(--component-favicon-size);
-	user-select: var(--component-favicon-user-select);
-	color: var(--component-favicon-color-text);
-	font: var(--component-favicon-typography-font);
-	letter-spacing: var(--component-favicon-typography-letter-spacing);
-	font-variation-settings: "wdth" var(--component-favicon-typography-font-width);
+	background-color: var(--stand-component-favicon-color-background);
+	display: var(--stand-component-favicon-display);
+	align-items: var(--stand-component-favicon-align-items);
+	justify-content: var(--stand-component-favicon-justify-content);
+	width: var(--stand-component-favicon-size);
+	height: var(--stand-component-favicon-size);
+	user-select: var(--stand-component-favicon-user-select);
+	color: var(--stand-component-favicon-color-text);
+	font: var(--stand-component-favicon-typography-font);
+	letter-spacing: var(--stand-component-favicon-typography-letter-spacing);
+	font-variation-settings: "wdth" var(--stand-component-favicon-typography-font-width);
 }
 
 .stand-favicon-icon {
-	display: var(--component-icon-shared-display);
-	user-select: var(--component-icon-shared-user-select);
-	font-size: var(--component-icon-md-size);
+	display: var(--stand-component-icon-shared-display);
+	user-select: var(--stand-component-icon-shared-user-select);
+	font-size: var(--stand-component-icon-md-size);
 }
 
 .stand-favicon-icon-color-svg > svg {
-	width: var(--component-icon-md-size);
-	height: var(--component-icon-md-size);
-	fill: var(--component-favicon-color-text);
+	width: var(--stand-component-icon-md-size);
+	height: var(--stand-component-icon-md-size);
+	fill: var(--stand-component-favicon-color-text);
 }
 
 /* example setup for favicon image */

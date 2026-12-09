@@ -38,39 +38,39 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-inline-message {
-  display: var(--component-inline-message-shared-display);
-  align-items: var(--component-inline-message-shared-align-items);
-  gap: var(--component-inline-message-shared-gap);
-  font: var(--component-inline-message-shared-typography-font);
+  display: var(--stand-component-inline-message-shared-display);
+  align-items: var(--stand-component-inline-message-shared-align-items);
+  gap: var(--stand-component-inline-message-shared-gap);
+  font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
-    --component-inline-message-shared-typography-letter-spacing
+    --stand-component-inline-message-shared-typography-letter-spacing
   );
   font-variation-settings: "wdth"
-    var(--component-inline-message-shared-typography-font-width);
+    var(--stand-component-inline-message-shared-typography-font-width);
 }
 
 .stand-inline-message > .material-symbols {
-  font-size: var(--component-inline-message-shared-icon-size);
+  font-size: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message > svg {
-  width: var(--component-inline-message-shared-icon-size);
-  height: var(--component-inline-message-shared-icon-size);
+  width: var(--stand-component-inline-message-shared-icon-size);
+  height: var(--stand-component-inline-message-shared-icon-size);
 }
 
 .stand-inline-message-error {
-  color: var(--component-inline-message-error-color);
-  fill: var(--component-inline-message-error-color);
+  color: var(--stand-component-inline-message-error-color);
+  fill: var(--stand-component-inline-message-error-color);
 }
 
 .stand-inline-message-success {
-  color: var(--component-inline-message-success-color);
-  fill: var(--component-inline-message-success-color);
+  color: var(--stand-component-inline-message-success-color);
+  fill: var(--stand-component-inline-message-success-color);
 }
 
 .stand-inline-message-information {
-  color: var(--component-inline-message-information-color);
-  fill: var(--component-inline-message-information-color);
+  color: var(--stand-component-inline-message-information-color);
+  fill: var(--stand-component-inline-message-information-color);
 }
 `;
 

@@ -15,50 +15,50 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-top-bar-navigation {
-	display: var(--component-top-bar-navigation-shared-display);
-	align-items: var(--component-top-bar-navigation-shared-align-items);
-	color: var(--component-top-bar-navigation-unselected-color);
-	height: var(--component-top-bar-navigation-shared-height);
-	padding-top: var(--component-top-bar-navigation-shared-padding-top);
-	padding-right: var(--component-top-bar-navigation-shared-padding-right);
-	padding-bottom: var(--component-top-bar-navigation-shared-padding-bottom);
-	padding-left: var(--component-top-bar-navigation-shared-padding-left);
-	text-decoration: var(--component-top-bar-navigation-shared-text-decoration);
+	display: var(--stand-component-top-bar-navigation-shared-display);
+	align-items: var(--stand-component-top-bar-navigation-shared-align-items);
+	color: var(--stand-component-top-bar-navigation-unselected-color);
+	height: var(--stand-component-top-bar-navigation-shared-height);
+	padding-top: var(--stand-component-top-bar-navigation-shared-padding-top);
+	padding-right: var(--stand-component-top-bar-navigation-shared-padding-right);
+	padding-bottom: var(--stand-component-top-bar-navigation-shared-padding-bottom);
+	padding-left: var(--stand-component-top-bar-navigation-shared-padding-left);
+	text-decoration: var(--stand-component-top-bar-navigation-shared-text-decoration);
 
-	border-top: var(--component-top-bar-navigation-shared-border-top);
-	border-bottom: var(--component-top-bar-navigation-unselected-border-bottom);
+	border-top: var(--stand-component-top-bar-navigation-shared-border-top);
+	border-bottom: var(--stand-component-top-bar-navigation-unselected-border-bottom);
 
 	&[data-hovered],
 	&:hover {
-		border-bottom: var(--component-top-bar-navigation-selected-border-bottom);
-		cursor: var(--component-top-bar-navigation-shared-cursor);
+		border-bottom: var(--stand-component-top-bar-navigation-selected-border-bottom);
+		cursor: var(--stand-component-top-bar-navigation-shared-cursor);
 	}
 
 	&[data-focus-visible],
 	&:focus-visible {
-		outline: var(--component-top-bar-navigation-shared-focus-visible-outline);
-		border-bottom: var(--component-top-bar-navigation-selected-border-bottom);
-		outline-offset: var(--component-top-bar-navigation-shared-focus-visible-outline-offset);
+		outline: var(--stand-component-top-bar-navigation-shared-focus-visible-outline);
+		border-bottom: var(--stand-component-top-bar-navigation-selected-border-bottom);
+		outline-offset: var(--stand-component-top-bar-navigation-shared-focus-visible-outline-offset);
 	}
 
 	&[data-disabled] {
-		cursor: var(--component-top-bar-navigation-shared-disabled-cursor);
-		color: var(--component-top-bar-navigation-shared-disabled-color);
+		cursor: var(--stand-component-top-bar-navigation-shared-disabled-cursor);
+		color: var(--stand-component-top-bar-navigation-shared-disabled-color);
 	}
 
-	font: var(--component-top-bar-navigation-md-typography-font);
-	letter-spacing: var(--component-top-bar-navigation-md-typography-letter-spacing);
+	font: var(--stand-component-top-bar-navigation-md-typography-font);
+	letter-spacing: var(--stand-component-top-bar-navigation-md-typography-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--component-top-bar-navigation-md-typography-font-width);
+		var(--stand-component-top-bar-navigation-md-typography-font-width);
 }
 
 .stand-navigation-text {
-	margin-left: var(--component-top-bar-navigation-text-margin-left);
+	margin-left: var(--stand-component-top-bar-navigation-text-margin-left);
 }
 
 .stand-expand-more {
-	margin-top: var(--component-top-bar-navigation-expand-more-padding-top);
-	margin-left: var(--component-top-bar-navigation-expand-more-padding-left);
+	margin-top: var(--stand-component-top-bar-navigation-expand-more-padding-top);
+	margin-left: var(--stand-component-top-bar-navigation-expand-more-padding-left);
 }
 `;
 

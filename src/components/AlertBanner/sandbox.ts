@@ -29,29 +29,29 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-alert-banner {
-	display: var(--component-alert-banner-shared-display);
-	align-items: var(--component-alert-banner-shared-align-items);
-	justify-content: var(--component-alert-banner-shared-justify-content);
-	padding: var(--component-alert-banner-shared-padding-top)
-		var(--component-alert-banner-shared-padding-right)
-		var(--component-alert-banner-shared-padding-bottom)
-		var(--component-alert-banner-shared-padding-left);
-	width: var(--component-alert-banner-shared-width);
-	height: var(--component-alert-banner-shared-height);
+	display: var(--stand-component-alert-banner-shared-display);
+	align-items: var(--stand-component-alert-banner-shared-align-items);
+	justify-content: var(--stand-component-alert-banner-shared-justify-content);
+	padding: var(--stand-component-alert-banner-shared-padding-top)
+		var(--stand-component-alert-banner-shared-padding-right)
+		var(--stand-component-alert-banner-shared-padding-bottom)
+		var(--stand-component-alert-banner-shared-padding-left);
+	width: var(--stand-component-alert-banner-shared-width);
+	height: var(--stand-component-alert-banner-shared-height);
 }
 
 .stand-alert-banner-content {
-	display: var(--component-alert-banner-shared-content-display);
-	justify-content: var(--component-alert-banner-shared-content-justify-content);
-	gap: var(--component-alert-banner-shared-content-gap);
-	flex: var(--component-alert-banner-shared-content-flex);
-	height: var(--component-alert-banner-shared-content-height);
-	align-items: var(--component-alert-banner-shared-content-align-items);
-	color: var(--component-alert-banner-shared-content-color);
-	font: var(--component-alert-banner-shared-content-typography-font);
-	letter-spacing: var(--component-alert-banner-shared-content-typography-letter-spacing);
+	display: var(--stand-component-alert-banner-shared-content-display);
+	justify-content: var(--stand-component-alert-banner-shared-content-justify-content);
+	gap: var(--stand-component-alert-banner-shared-content-gap);
+	flex: var(--stand-component-alert-banner-shared-content-flex);
+	height: var(--stand-component-alert-banner-shared-content-height);
+	align-items: var(--stand-component-alert-banner-shared-content-align-items);
+	color: var(--stand-component-alert-banner-shared-content-color);
+	font: var(--stand-component-alert-banner-shared-content-typography-font);
+	letter-spacing: var(--stand-component-alert-banner-shared-content-typography-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--component-alert-banner-shared-content-typography-font-width);
+		var(--stand-component-alert-banner-shared-content-typography-font-width);
 }
 
 .stand-alert-banner-content > .material-symbols {
@@ -59,35 +59,35 @@ export const componentCss = /* css */ `
 }
 
 .stand-alert-banner-information .material-symbols {
-	color: var(--component-alert-banner-information-icon-color);
+	color: var(--stand-component-alert-banner-information-icon-color);
 }
 
 .stand-alert-banner-success .material-symbols {
-	color: var(--component-alert-banner-success-icon-color);
+	color: var(--stand-component-alert-banner-success-icon-color);
 }
 
 .stand-alert-banner-warning .material-symbols {
-	color: var(--component-alert-banner-warning-icon-color);
+	color: var(--stand-component-alert-banner-warning-icon-color);
 }
 
 .stand-alert-banner-error .material-symbols {
-	color: var(--component-alert-banner-error-icon-color);
+	color: var(--stand-component-alert-banner-error-icon-color);
 }
 
 .stand-alert-banner-information {
-	background-color: var(--component-alert-banner-information-background-color);
+	background-color: var(--stand-component-alert-banner-information-background-color);
 }
 
 .stand-alert-banner-success {
-	background-color: var(--component-alert-banner-success-background-color);
+	background-color: var(--stand-component-alert-banner-success-background-color);
 }
 
 .stand-alert-banner-warning {
-	background-color: var(--component-alert-banner-warning-background-color);
+	background-color: var(--stand-component-alert-banner-warning-background-color);
 }
 
 .stand-alert-banner-error {
-	background-color: var(--component-alert-banner-error-background-color);
+	background-color: var(--stand-component-alert-banner-error-background-color);
 }
 
 /* see IconButton for example of styling close button */
