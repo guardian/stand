@@ -1,4 +1,4 @@
-import { css, Global } from '@emotion/react';
+import { Global } from '@emotion/react';
 import {
 	createContext,
 	type ReactNode,
@@ -6,14 +6,18 @@ import {
 	useEffect,
 	useState,
 } from 'react';
-import materialSymbolsOutlined from '../../fonts/MaterialSymbolsOutlined.css?inline';
-import materialSymbolsRound from '../../fonts/MaterialSymbolsRound.css?inline';
-import materialSymbolsSharp from '../../fonts/MaterialSymbolsSharp.css?inline';
 import openSans from '../../fonts/OpenSans.css?inline';
 import standStyles from '../../terrazzo/build/stand.css?inline';
 import { modes, themes, typographies } from '../../terrazzo/themes';
 import type { Mode, Theme, Typography } from '../../terrazzo/themes';
 import { GlobalResetStyles } from '../../util/reset';
+import {
+	guardianHeadline,
+	guardianTextEgyptian,
+	iconFonts,
+	rootBackgroundColor,
+	rootTextColor,
+} from './styles';
 
 export type StandTheme = {
 	theme: Theme;
@@ -30,58 +34,6 @@ const StandThemeContext = createContext<StandTheme>({
 });
 
 export const useStandTheme = () => useContext(StandThemeContext);
-
-const iconFonts = {
-	outlined: materialSymbolsOutlined,
-	rounded: materialSymbolsRound,
-	sharp: materialSymbolsSharp,
-};
-
-const guardianHeadline = css`
-	@font-face {
-		font-family: 'GH Guardian Headline';
-		src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/full-not-hinted/GHGuardianHeadline-Bold.woff2')
-			format('woff2');
-		font-weight: 700;
-		font-style: normal;
-		font-display: swap;
-	}
-`;
-
-const guardianTextEgyptian = css`
-	@font-face {
-		font-family: 'GuardianTextEgyptian';
-		src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/full-not-hinted/GuardianTextEgyptian-Regular.woff2')
-			format('woff2');
-		font-weight: 400;
-		font-style: normal;
-		font-display: swap;
-	}
-	@font-face {
-		font-family: 'GuardianTextEgyptian';
-		src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/full-not-hinted/GuardianTextEgyptian-RegularItalic.woff2')
-			format('woff2');
-		font-weight: 400;
-		font-style: italic;
-		font-display: swap;
-	}
-	@font-face {
-		font-family: 'GuardianTextEgyptian';
-		src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/full-not-hinted/GuardianTextEgyptian-Bold.woff2')
-			format('woff2');
-		font-weight: 700;
-		font-style: normal;
-		font-display: swap;
-	}
-	@font-face {
-		font-family: 'GuardianTextEgyptian';
-		src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-textegyptian/full-not-hinted/GuardianTextEgyptian-BoldItalic.woff2')
-			format('woff2');
-		font-weight: 700;
-		font-style: italic;
-		font-display: swap;
-	}
-`;
 
 // Read and validate HTML attributes for the root element.
 const readRootAttribute = <T extends string>(
@@ -250,18 +202,8 @@ export const Stand = ({
 					includeGuardianTextEgyptianFont && guardianTextEgyptian,
 					includeIconsFont && iconFonts[includeIconsFont],
 					includeStandCss && standStyles,
-					setRootBackgroundColor &&
-						css`
-							:root {
-								background-color: var(--semantic-colors-bg-base);
-							}
-						`,
-					setRootTextColor &&
-						css`
-							:root {
-								color: var(--semantic-colors-text-strong);
-							}
-						`,
+					setRootBackgroundColor && rootBackgroundColor,
+					setRootTextColor && rootTextColor,
 				]}
 			/>
 			{children}

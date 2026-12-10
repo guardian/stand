@@ -46,7 +46,7 @@ test.describe('Stand', () => {
 							(rule) =>
 								rule instanceof CSSStyleRule &&
 								rule.selectorText === ':root' &&
-								rule.style.backgroundColor === 'var(--semantic-colors-bg-base)',
+								rule.style.backgroundColor === 'var(--stand-semantic-colors-bg-base)',
 						),
 					),
 			);
@@ -58,7 +58,7 @@ test.describe('Stand', () => {
 							(rule) =>
 								rule instanceof CSSStyleRule &&
 								rule.selectorText === ':root' &&
-								rule.style.color === 'var(--semantic-colors-text-strong)',
+								rule.style.color === 'var(--stand-semantic-colors-text-strong)',
 						),
 					),
 			);
@@ -157,7 +157,7 @@ test.describe('Stand', () => {
 				Array.from(document.querySelectorAll('style[data-emotion^="css-global"]'))
 					.some((element) =>
 						Array.from((element as HTMLStyleElement).sheet?.cssRules ?? []).some(
-							(rule) => rule.cssText.includes('--base-dark-colors-blue-50'),
+							(rule) => rule.cssText.includes('--stand-base-dark-colors-blue-50'),
 						),
 					),
 			);
@@ -238,13 +238,16 @@ test.describe('Stand', () => {
 		const lightBackground = await root.evaluate((element) =>
 			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
+		const lightTextColor = await root.evaluate((element) => getComputedStyle(element).color);
 
 		await page.emulateMedia({ colorScheme: 'dark' });
 		const darkBackground = await root.evaluate((element) =>
 			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
+		const darkTextColor = await root.evaluate((element) => getComputedStyle(element).color);
 
 		expect(darkBackground).not.toBe(lightBackground);
+		expect(darkTextColor).not.toBe(lightTextColor);
 
 		await component.update(<StandExample mode="light" />);
 		await expect(root).toHaveAttribute('data-stand-mode', 'light');
@@ -252,6 +255,7 @@ test.describe('Stand', () => {
 			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 		expect(explicitLightBackground).toBe(lightBackground);
+		await expect(root).toHaveCSS('color', lightTextColor);
 
 		await page.emulateMedia({ colorScheme: 'light' });
 		await component.update(<StandExample mode="dark" />);
@@ -260,6 +264,7 @@ test.describe('Stand', () => {
 			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base'),
 		);
 		expect(explicitDarkBackground).toBe(darkBackground);
+		await expect(root).toHaveCSS('color', darkTextColor);
 	});
 
 	test('rejects nested providers', async ({ mount, page }) => {
