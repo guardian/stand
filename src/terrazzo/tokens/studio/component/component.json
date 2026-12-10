@@ -969,9 +969,16 @@
 						"$value": "{semantic.colors.fill.accentStrong}"
 					},
 					"border": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": []
+							}
+						},
 						"$type": "border",
 						"$value": {
-							"color": "{semantic.colors.border.accent}",
+							"color": "{semantic.colors.fill.accentStrong}",
 							"style": "solid",
 							"width": "{semantic.sizing.border.default}"
 						}

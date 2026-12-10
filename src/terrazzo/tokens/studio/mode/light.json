@@ -54,7 +54,7 @@
 				},
 				"disabled": {
 					"$type": "color",
-					"$value": "{base.light.colors.neutral.300}"
+					"$value": "{base.light.colors.neutral.700}"
 				},
 				"error": {
 					"$type": "color",
@@ -74,7 +74,7 @@
 				},
 				"selected": {
 					"$type": "color",
-					"$value": "{theme.light.color.500}"
+					"$value": "{theme.light.color.400}"
 				},
 				"selectedInverse": {
 					"$type": "color",
