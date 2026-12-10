@@ -1,5 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { IntendedAudienceSignifier } from './IntendedAudienceSignifier';
 
 const meta = {
@@ -60,12 +61,12 @@ export const UKAndGlobalStoryWithCustomTheme = {
 		theme: {
 			borderRadius: '20%',
 			borderStyle: 'inset',
-			borderColor: 'blue',
+			borderColor: semantic.colors.border.information,
 			borderWidth: '4px',
 			gap: '12px',
 			paddingY: '.2em',
 			chevron: {
-				fill: 'blue',
+				fill: semantic.colors.icon.blue,
 			},
 		},
 	},
@@ -77,8 +78,8 @@ export const AUSAndGlobalWithDangerouslyOverrideCss = {
 		source: 'au',
 		target: 'global',
 		dangerouslyOverrideCss: css`
-			border-color: #0000ffff;
-			background-color: pink;
+			border-color: ${semantic.colors.border.information};
+			background-color: ${semantic.colors.fill.magentaWeak};
 		`,
 	},
 } satisfies Story;

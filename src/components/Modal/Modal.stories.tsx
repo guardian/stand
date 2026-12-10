@@ -150,7 +150,7 @@ export const CustomTheme = {
 	render: (args) => {
 		const modalTheme: ModalTheme = {
 			overlay: {
-				backgroundColor: 'rgba(150, 50, 150, 0.5)',
+				backgroundColor: semantic.colors.bg.overlayOpaque,
 			},
 			modal: {
 				backgroundColor: semantic.colors.bg.raisedLevel1,
@@ -219,7 +219,7 @@ export const DangerouslyOverrideCss = {
 			<Modal
 				{...args}
 				dangerouslyOverrideCss={css`
-					border: 2px solid red;
+					border: 2px solid ${semantic.colors.border.error};
 				`}
 			>
 				<Dialog

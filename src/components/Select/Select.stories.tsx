@@ -2,7 +2,7 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import type { Key } from 'react-aria-components';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { Option, Select } from './Select';
 
 const meta: Meta<typeof Select> = {
@@ -93,8 +93,8 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				button: {
-					color: base.light.colors.coolPurple[200],
-					backgroundColor: base.light.colors.coolPurple[800],
+					color: semantic.colors.text.coolPurple,
+					backgroundColor: semantic.colors.fill.coolPurpleWeak,
 				},
 				option: {
 					paddingLeft: '3rem',
@@ -120,8 +120,8 @@ export const DangerouslyOverrideCss = {
 	args: {
 		dangerouslyOverrideCss: css`
 			button {
-				color: ${base.light.colors.red[300]};
-				border: 3px solid ${base.light.colors.red[800]};
+				color: ${semantic.colors.text.red};
+				border: 3px solid ${semantic.colors.border.strong};
 			}
 		`,
 	},
@@ -129,7 +129,8 @@ export const DangerouslyOverrideCss = {
 
 const LabelWithAsterisk = ({ label }: { label: string }) => (
 	<span>
-		{label} <span style={{ color: 'red', marginLeft: 4 }}>*</span>
+		{label}{' '}
+		<span style={{ color: semantic.colors.text.error, marginLeft: 4 }}>*</span>
 	</span>
 );
 

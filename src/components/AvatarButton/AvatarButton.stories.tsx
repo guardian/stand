@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { base, semantic } from '../../terrazzo/build/stand';
 import type { AvatarColors } from '../Avatar/types';
 import { avatarColors } from '../Avatar/types';
 import { AvatarButton } from './AvatarButton';
@@ -96,8 +96,8 @@ export const CustomTheme = {
 			shared: {
 				color: {
 					blue: {
-						background: base.light.colors.blue[100],
-						text: base.light.colors.neutral[900],
+						background: semantic.colors.fill.blueWeak,
+						text: semantic.colors.text.strong,
 					},
 				},
 			},
@@ -115,7 +115,7 @@ export const DangerouslyOverrideCss = {
 		size: 'md',
 		color: 'red',
 		dangerouslyOverrideCss: css`
-			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+			border: ${base.sizing.size2Rem} solid ${semantic.colors.border.strong};
 			margin: ${base.spacing['8Rem']};
 		`,
 	},

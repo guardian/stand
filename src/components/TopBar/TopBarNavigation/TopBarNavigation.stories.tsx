@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base, semantic } from '../../../terrazzo/build/stand';
+import { semantic } from '../../../terrazzo/build/stand';
 import { tableStyles } from '../../../util/storybook/styles';
 import { MenuItem, MenuSection } from '../../Menu/Menu';
 import { TopBarNavigation } from './TopBarNavigation';
@@ -139,8 +139,8 @@ export const CustomTheme = {
 		isSelected: true,
 		theme: {
 			selected: {
-				color: base.light.colors.blue[200],
-				borderBottom: `1px solid ${base.light.colors.coolPurple[700]}`,
+				color: semantic.colors.text.blue,
+				borderBottom: `1px solid ${semantic.colors.border.strong}`,
 			},
 		},
 	},

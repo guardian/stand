@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { Checkbox } from './Checkbox';
 
 const meta = {
@@ -178,8 +178,8 @@ export const CustomTheme = {
 				shared: {
 					indicator: {
 						selected: {
-							backgroundColor: base.light.colors.coolPurple[500],
-							border: `0.0625rem solid ${base.light.colors.coolPurple[700]}`,
+							backgroundColor: semantic.colors.fill.coolPurpleWeak,
+							border: `0.0625rem solid ${semantic.colors.border.strong}`,
 						},
 					},
 				},
@@ -195,7 +195,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Checkbox with CSS overrides',
 		dangerouslyOverrideCss: css`
 			svg {
-				fill: ${base.light.colors.neutral[800]};
+				fill: ${semantic.colors.text.strong};
 			}
 		`,
 	},

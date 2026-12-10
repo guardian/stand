@@ -1,6 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { base } from '../..';
+import { semantic } from '../../terrazzo/build/stand';
 import { tableStyles } from '../../util/storybook/styles';
 import { LinkButton } from './LinkButton';
 
@@ -89,16 +90,16 @@ export const CustomTheme = {
 		theme: {
 			primary: {
 				shared: {
-					backgroundColor: base.light.colors.coolPurple[200],
-					color: base.light.colors.coolPurple[900],
-					border: `2px solid ${base.light.colors.coolPurple[700]}`,
+					backgroundColor: semantic.colors.fill.coolPurpleWeak,
+					color: semantic.colors.text.coolPurple,
+					border: `2px solid ${semantic.colors.border.strong}`,
 					hover: {
-						backgroundColor: base.light.colors.coolPurple[300],
-						border: `2px solid ${base.light.colors.coolPurple[700]}`,
+						backgroundColor: semantic.colors.fill.coolPurpleWeakHover,
+						border: `2px solid ${semantic.colors.border.strong}`,
 					},
 					active: {
-						backgroundColor: base.light.colors.coolPurple[400],
-						border: `2px solid ${base.light.colors.coolPurple[700]}`,
+						backgroundColor: semantic.colors.fill.coolPurpleWeakPressed,
+						border: `2px solid ${semantic.colors.border.strong}`,
 					},
 				},
 			},

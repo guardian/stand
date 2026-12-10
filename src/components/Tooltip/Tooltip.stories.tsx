@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base, semantic } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { Tooltip } from './Tooltip';
 
 const meta = {
@@ -64,8 +64,8 @@ export const CustomTheme = {
 	args: {
 		theme: {
 			shared: {
-				color: base.light.colors.orange[900],
-				backgroundColor: base.light.colors.orange[50],
+				color: semantic.colors.text.orange,
+				backgroundColor: semantic.colors.fill.orangeWeak,
 			},
 			tooltip: {
 				borderRadius: semantic.radius.cornerMd,

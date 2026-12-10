@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { Link } from './Link';
 
 const meta = {
@@ -52,7 +52,7 @@ export const DangerouslyOverrideCss = {
 		href: 'https://www.theguardian.com',
 		dangerouslyOverrideCss: css`
 			text-decoration: none;
-			color: ${base.light.colors.orange[400]};
+			color: ${semantic.colors.text.orange};
 		`,
 	},
 } satisfies Story;
@@ -65,7 +65,7 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				hover: {
-					color: 'hotpink',
+					color: semantic.colors.text.magenta,
 				},
 			},
 		},

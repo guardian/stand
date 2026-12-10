@@ -1,4 +1,6 @@
 import { Sandpack } from '@codesandbox/sandpack-react';
+import { useStandTheme } from '../../../components/Stand/Stand';
+import type { Mode } from '../../../terrazzo/themes';
 
 const TsConfig = `
 {
@@ -53,6 +55,7 @@ const PackageJson = `
 
 type IndexHtmlProps = {
 	componentName: string;
+	mode: Mode;
 } & (
 	| {
 			isReact: true;
@@ -68,8 +71,9 @@ const IndexHtml = ({
 	isReact,
 	componentHtml,
 	componentName,
+	mode,
 }: IndexHtmlProps) => `
-<html>
+<html${mode === 'system' ? '' : ` data-stand-mode="${mode}"`}>
 	<head>
 		<title>@guardian/stand</title>
 		<meta charset="UTF-8" />
@@ -99,6 +103,8 @@ const GlobalCss = `
 }
 
 body {
+	background-color: var(--stand-semantic-colors-bg-base);
+	color: var(--stand-semantic-colors-text-strong);
 	font: var(--stand-semantic-typography-body-md-font);
 	letter-spacing: var(--stand-semantic-typography-body-md-letter-spacing);
 	font-variation-settings: 'wdth' var(--stand-semantic-typography-body-md-font-width);
@@ -213,8 +219,10 @@ export const SandboxReact = ({
 	componentName: string;
 	flowColumn?: boolean;
 }) => {
+	const { mode } = useStandTheme();
 	return (
 		<Sandpack
+			theme={mode === 'system' ? 'auto' : mode}
 			files={{
 				'/tsconfig.json': {
 					code: TsConfig,
@@ -225,7 +233,7 @@ export const SandboxReact = ({
 					hidden: true,
 				},
 				'/index.html': {
-					code: IndexHtml({ isReact: true, componentName }),
+					code: IndexHtml({ isReact: true, componentName, mode }),
 					hidden: true,
 				},
 				'/global.css': {
@@ -254,8 +262,10 @@ export const SandboxCss = ({
 	componentHtml: string;
 	componentName: string;
 }) => {
+	const { mode } = useStandTheme();
 	return (
 		<Sandpack
+			theme={mode === 'system' ? 'auto' : mode}
 			files={{
 				'/tsconfig.json': {
 					code: TsConfig,
@@ -266,7 +276,7 @@ export const SandboxCss = ({
 					hidden: true,
 				},
 				'/index.html': {
-					code: IndexHtml({ componentHtml, componentName }),
+					code: IndexHtml({ componentHtml, componentName, mode }),
 				},
 				'/global.css': {
 					code: GlobalCss,

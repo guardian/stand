@@ -233,7 +233,7 @@ const GridExample = (
 
 const sidebarExampleStyles = css`
 	padding: 4px 8px;
-	background-color: #f0f0f0;
+	background-color: ${semantic.colors.bg.raisedLevel1};
 	height: ${semantic.sizing.height.md};
 
 	${from.md} {
@@ -243,7 +243,7 @@ const sidebarExampleStyles = css`
 
 const nonGridMainContentStyles = css`
 	padding: 16px;
-	background-color: #f8f8f8;
+	background-color: ${semantic.colors.bg.raisedLevel2};
 	min-height: 30svh;
 `;
 
@@ -519,7 +519,7 @@ export const DangerouslyOverrideCss = {
 		<Layout
 			{...args}
 			dangerouslyOverrideCss={css`
-				border: 2px dashed #9aa0a6;
+				border: 2px dashed ${semantic.colors.border.strong};
 				border-radius: 8px;
 				overflow: hidden;
 			`}

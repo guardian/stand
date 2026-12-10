@@ -53,7 +53,7 @@ export const IconTable = {
 						<Icon size="xs" symbol="home"></Icon>
 						<Icon
 							size="xs"
-							fill={base.light.colors.magenta[400]}
+							fill={semantic.colors.icon.magenta}
 							symbol="home"
 						></Icon>
 					</td>
@@ -61,7 +61,7 @@ export const IconTable = {
 						<Icon size="sm" symbol="home"></Icon>
 						<Icon
 							size="sm"
-							fill={base.light.colors.magenta[400]}
+							fill={semantic.colors.icon.magenta}
 							symbol="home"
 						></Icon>
 					</td>
@@ -69,7 +69,7 @@ export const IconTable = {
 						<Icon size="md" symbol="home"></Icon>
 						<Icon
 							size="md"
-							fill={base.light.colors.magenta[400]}
+							fill={semantic.colors.icon.magenta}
 							symbol="home"
 						></Icon>
 					</td>
@@ -77,7 +77,7 @@ export const IconTable = {
 						<Icon size="lg" symbol="home"></Icon>
 						<Icon
 							size="lg"
-							fill={base.light.colors.magenta[400]}
+							fill={semantic.colors.icon.magenta}
 							symbol="home"
 						></Icon>
 					</td>
@@ -88,7 +88,7 @@ export const IconTable = {
 						<Icon size="xs">
 							<HomeIcon />
 						</Icon>
-						<Icon size="xs" fill={base.light.colors.magenta[400]}>
+						<Icon size="xs" fill={semantic.colors.icon.magenta}>
 							<HomeIcon />
 						</Icon>
 					</td>
@@ -96,7 +96,7 @@ export const IconTable = {
 						<Icon size="sm">
 							<HomeIcon />
 						</Icon>
-						<Icon size="sm" fill={base.light.colors.magenta[400]}>
+						<Icon size="sm" fill={semantic.colors.icon.magenta}>
 							<HomeIcon />
 						</Icon>
 					</td>
@@ -104,7 +104,7 @@ export const IconTable = {
 						<Icon size="md">
 							<HomeIcon />
 						</Icon>
-						<Icon size="md" fill={base.light.colors.magenta[400]}>
+						<Icon size="md" fill={semantic.colors.icon.magenta}>
 							<HomeIcon />
 						</Icon>
 					</td>
@@ -112,7 +112,7 @@ export const IconTable = {
 						<Icon size="lg">
 							<HomeIcon />
 						</Icon>
-						<Icon size="lg" fill={base.light.colors.magenta[400]}>
+						<Icon size="lg" fill={semantic.colors.icon.magenta}>
 							<HomeIcon />
 						</Icon>
 					</td>
@@ -123,7 +123,7 @@ export const IconTable = {
 						<Icon size="xs">
 							<HomeSvg />
 						</Icon>
-						<Icon size="xs" fill={base.light.colors.magenta[400]}>
+						<Icon size="xs" fill={semantic.colors.icon.magenta}>
 							<HomeSvg />
 						</Icon>
 					</td>
@@ -131,7 +131,7 @@ export const IconTable = {
 						<Icon size="sm">
 							<HomeSvg />
 						</Icon>
-						<Icon size="sm" fill={base.light.colors.magenta[400]}>
+						<Icon size="sm" fill={semantic.colors.icon.magenta}>
 							<HomeSvg />
 						</Icon>
 					</td>
@@ -139,7 +139,7 @@ export const IconTable = {
 						<Icon size="md">
 							<HomeSvg />
 						</Icon>
-						<Icon size="md" fill={base.light.colors.magenta[400]}>
+						<Icon size="md" fill={semantic.colors.icon.magenta}>
 							<HomeSvg />
 						</Icon>
 					</td>
@@ -147,7 +147,7 @@ export const IconTable = {
 						<Icon size="lg">
 							<HomeSvg />
 						</Icon>
-						<Icon size="lg" fill={base.light.colors.magenta[400]}>
+						<Icon size="lg" fill={semantic.colors.icon.magenta}>
 							<HomeSvg />
 						</Icon>
 					</td>
@@ -175,10 +175,10 @@ export const DangerouslyOverrideCss = {
 	args: {
 		children: 'home',
 		size: 'lg',
-		fill: base.light.colors.neutral[900],
+		fill: semantic.colors.text.strong,
 		dangerouslyOverrideCss: css`
 			padding: ${base.spacing['4Rem']};
-			background-color: ${base.light.colors.yellow[400]};
+			background-color: ${semantic.colors.fill.yellowWeak};
 			border-radius: ${semantic.sizing.border.extraWide};
 		`,
 	},

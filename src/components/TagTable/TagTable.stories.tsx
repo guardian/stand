@@ -1,6 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
+import { semantic } from '../../terrazzo/build/stand';
 import { Button } from '../Button/Button';
 import { Icon } from '../Icon/Icon';
 import { exampleTags } from '../TagPicker/exampleTags';
@@ -60,7 +61,7 @@ export const WithCustomHeader: Story = {
 				Some Tags
 				<Icon
 					dangerouslyOverrideCss={css({
-						backgroundColor: 'skyblue',
+						backgroundColor: semantic.colors.fill.blueWeak,
 						borderRadius: '50%',
 					})}
 					symbol="info_i"
@@ -193,8 +194,8 @@ export const KeywordSuggesterEmpty: Story = {
 				<span
 					css={{
 						display: 'inline-flex',
-						backgroundColor: 'black',
-						color: 'white',
+						backgroundColor: semantic.colors.fill.strong,
+						color: semantic.colors.text.strongerInverse,
 						padding: 3,
 						borderRadius: '50%',
 						alignSelf: 'flex-start',
