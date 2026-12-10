@@ -1,17 +1,14 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Keyboard } from 'react-aria-components';
-import { baseColors, baseSizing, baseSpacing } from '../..';
 import { IconButton } from '../../IconButton';
-import type { ComponentMenu } from '../../Menu';
+import { base, type component, semantic } from '../../terrazzo/build/stand';
 import type { DeepPartial } from '../../util/types';
 import { Menu, MenuItem, MenuSection, MenuSeparator, MenuToggle } from './Menu';
 
 const meta = {
 	title: 'Stand/Tools Design System/Components/Menu',
 	component: Menu,
-	parameters: {},
-	args: {},
 } satisfies Meta<typeof Menu>;
 
 type Story = StoryObj<typeof Menu>;
@@ -183,48 +180,48 @@ export const SizeSmOpened = {
 export const CustomTheme = {
 	name: 'custom theme',
 	render: () => {
-		const theme: DeepPartial<ComponentMenu> = {
+		const theme: DeepPartial<typeof component.menu> = {
 			menu: {
 				shared: {
-					border: `${baseSizing.size8Px} solid ${baseColors.orange[900]}`,
-					backgroundColor: baseColors.orange[50],
+					border: `${base.sizing.size8Px} solid ${semantic.colors.border.strong}`,
+					backgroundColor: semantic.colors.fill.orangeWeak,
 				},
 			},
 			menuItem: {
 				shared: {
 					hover: {
-						backgroundColor: baseColors.orange[100],
+						backgroundColor: semantic.colors.fill.orangeWeakHover,
 					},
 					label: {
-						color: baseColors.orange[900],
+						color: semantic.colors.text.orange,
 					},
 					aside: {
-						color: baseColors.orange[700],
+						color: semantic.colors.text.orange,
 					},
 					icon: {
-						color: baseColors.orange[900],
+						color: semantic.colors.text.orange,
 					},
 					description: {
-						color: baseColors.orange[700],
+						color: semantic.colors.text.orange,
 					},
 				},
 			},
 			menuSection: {
 				header: {
 					shared: {
-						backgroundColor: baseColors.orange[50],
-						color: baseColors.orange[900],
+						backgroundColor: semantic.colors.fill.orangeWeak,
+						color: semantic.colors.text.orange,
 					},
 				},
 			},
 			menuSeparator: {
 				shared: {
-					backgroundColor: baseColors.orange[200],
+					backgroundColor: semantic.colors.border.strong,
 				},
 			},
 			menuPopover: {
 				shared: {
-					shadow: `0 ${baseSizing.size2Px} ${baseSizing.size16Px} 0 rgb(255 165 0 / 0.3)`,
+					shadow: semantic.shadow.raised,
 				},
 			},
 		};
@@ -281,11 +278,11 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
-	name: 'css overrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	render: () => {
 		const menuStyles = css`
-			padding: ${baseSpacing['16Px']};
+			padding: ${base.spacing['16Px']};
 		`;
 
 		const menuPopoverStyles = css`
@@ -293,18 +290,18 @@ export const CssOverrides = {
 		`;
 
 		const menuItemStyles = css`
-			padding: ${baseSpacing['8Px']} ${baseSpacing['16Px']};
+			padding: ${base.spacing['8Px']} ${base.spacing['16Px']};
 		`;
 
 		const menuSeparatorStyles = css`
-			filter: drop-shadow(0 1px 0 ${baseColors.blue[500]});
+			filter: drop-shadow(0 1px 0 ${semantic.colors.icon.blue});
 		`;
 
 		return (
 			<>
 				<Menu
-					cssOverrides={menuStyles}
-					popoverProps={{ cssOverrides: menuPopoverStyles }}
+					dangerouslyOverrideCss={menuStyles}
+					popoverProps={{ dangerouslyOverrideCss: menuPopoverStyles }}
 				>
 					<MenuToggle>
 						<IconButton symbol="settings" ariaLabel="Open menu" />
@@ -316,7 +313,7 @@ export const CssOverrides = {
 							label="Long menu label which wraps in multiple lines"
 							description="Another quite lengthy description that spans multiple lines too"
 							aside={<Keyboard>⌘O</Keyboard>}
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 						/>
 						{/* rename */}
 						<MenuItem
@@ -324,33 +321,33 @@ export const CssOverrides = {
 							icon="edit"
 							label="Rename"
 							description="Rename the file"
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 						/>
 						{/* duplicate */}
 						<MenuItem
 							onAction={() => alert('duplicate')}
 							label="	Duplicate"
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 							aside={<Keyboard>⌘D</Keyboard>}
 						/>
 						{/* delete */}
 						<MenuItem
 							onAction={() => alert('delete')}
 							label="Delete"
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 						/>
 					</MenuSection>
-					<MenuSeparator cssOverrides={menuSeparatorStyles} />
+					<MenuSeparator dangerouslyOverrideCss={menuSeparatorStyles} />
 					<MenuSection>
 						<MenuItem
 							id="files"
 							label="Show files"
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 						/>
 						<MenuItem
 							id="folders"
 							label="Show folders"
-							cssOverrides={menuItemStyles}
+							dangerouslyOverrideCss={menuItemStyles}
 						/>
 					</MenuSection>
 				</Menu>

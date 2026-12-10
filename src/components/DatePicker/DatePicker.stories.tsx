@@ -1,7 +1,7 @@
 import { css } from '@emotion/react';
 import { CalendarDate } from '@internationalized/date';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { DatePicker } from './DatePicker';
 
 const meta = {
@@ -107,7 +107,7 @@ export const CustomTheme = {
 		theme: {
 			picker: {
 				shared: {
-					border: `0.0625rem solid ${baseColors.coolPurple[500]}`,
+					border: `0.0625rem solid ${semantic.colors.border.strong}`,
 					borderRadius: '0.5rem',
 				},
 			},
@@ -115,13 +115,13 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
-	name: 'CSS Overrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
-		cssOverrides: css`
-			border: 0.125rem solid ${baseColors.red[500]};
+		dangerouslyOverrideCss: css`
+			border: 0.125rem solid ${semantic.colors.border.strong};
 			border-radius: 0.5rem;
 		`,
 	},
@@ -129,7 +129,8 @@ export const CssOverrides = {
 
 const LabelWithAsterisk = ({ label }: { label: string }) => (
 	<span>
-		{label} <span style={{ color: 'red', marginLeft: 4 }}>*</span>
+		{label}{' '}
+		<span style={{ color: semantic.colors.text.error, marginLeft: 4 }}>*</span>
 	</span>
 );
 

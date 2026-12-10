@@ -1,4 +1,6 @@
 import { Sandpack } from '@codesandbox/sandpack-react';
+import { useStandTheme } from '../../../components/Stand/Stand';
+import type { Mode } from '../../../terrazzo/themes';
 
 const TsConfig = `
 {
@@ -53,31 +55,25 @@ const PackageJson = `
 
 type IndexHtmlProps = {
 	componentName: string;
+	mode: Mode;
 } & (
 	| {
-			isVanillaJs: true;
-			isReact?: never;
-			componentHtml?: never;
-	  }
-	| {
 			isReact: true;
-			isVanillaJs?: never;
 			componentHtml?: never;
 	  }
 	| {
 			componentHtml: string;
-			isVanillaJs?: never;
 			isReact?: never;
 	  }
 );
 
 const IndexHtml = ({
-	isVanillaJs,
 	isReact,
 	componentHtml,
 	componentName,
+	mode,
 }: IndexHtmlProps) => `
-<html>
+<html${mode === 'system' ? '' : ` data-stand-mode="${mode}"`}>
 	<head>
 		<title>@guardian/stand</title>
 		<meta charset="UTF-8" />
@@ -87,7 +83,6 @@ const IndexHtml = ({
 
 	<body>
 		${isReact ? `<div id="react"></div><script type="module" src="./react.tsx"></script>` : ''}
-		${isVanillaJs ? `<h2>Custom ${componentName} Component | Vanilla JS</h2><div id="app"></div><script type="module" src="./component.js"></script>` : ''}
 		${componentHtml ? `<h2>Custom ${componentName} Component | Vanilla CSS</h2>${componentHtml}` : ''}
 	</body>
 </html>
@@ -97,8 +92,7 @@ const GlobalCss = `
 @import '@guardian/stand/util/reset.css';
 @import url('https://assets.guim.co.uk/fonts/open-sans/OpenSans.css');
 @import "@guardian/stand/fonts/MaterialSymbolsOutlined.css";
-@import '@guardian/stand/semantic/typography.css';
-@import '@guardian/stand/base/spacing.css';
+@import '@guardian/stand/stand.css';
 @font-face {
 	font-family: 'GH Guardian Headline';
 	src: url('https://assets.guim.co.uk/static/frontend/fonts/guardian-headline/full-not-hinted/GHGuardianHeadline-Bold.woff2')
@@ -109,10 +103,12 @@ const GlobalCss = `
 }
 
 body {
-	font: var(--semantic-typography-body-md-font);
-	letter-spacing: var(--semantic-typography-body-md-letter-spacing);
-	font-variation-settings: 'wdth' var(--semantic-typography-body-md-font-width);
-	padding: var(--base-spacing-4-rem);
+	background-color: var(--stand-semantic-colors-bg-base);
+	color: var(--stand-semantic-colors-text-strong);
+	font: var(--stand-semantic-typography-body-md-font);
+	letter-spacing: var(--stand-semantic-typography-body-md-letter-spacing);
+	font-variation-settings: 'wdth' var(--stand-semantic-typography-body-md-font-width);
+	padding: var(--stand-base-spacing-4-rem);
 }
 
 code {
@@ -125,61 +121,61 @@ h3,
 h4,
 h5,
 h6 {
-	margin: var(--base-spacing-8-rem) 0;
+	margin: var(--stand-base-spacing-8-rem) 0;
 }
 
 h1 {
-	font: var(--semantic-typography-heading-2xl-font);
-	letter-spacing: var(--semantic-typography-heading-2xl-letter-spacing);
+	font: var(--stand-semantic-typography-heading-2xl-font);
+	letter-spacing: var(--stand-semantic-typography-heading-2xl-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-2xl-font-width);
+		var(--stand-semantic-typography-heading-2xl-font-width);
 }
 
 h2 {
-	font: var(--semantic-typography-heading-xl-font);
-	letter-spacing: var(--semantic-typography-heading-xl-letter-spacing);
+	font: var(--stand-semantic-typography-heading-xl-font);
+	letter-spacing: var(--stand-semantic-typography-heading-xl-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-xl-font-width);
+		var(--stand-semantic-typography-heading-xl-font-width);
 }
 
 h3 {
-	font: var(--semantic-typography-heading-lg-font);
-	letter-spacing: var(--semantic-typography-heading-lg-letter-spacing);
+	font: var(--stand-semantic-typography-heading-lg-font);
+	letter-spacing: var(--stand-semantic-typography-heading-lg-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-lg-font-width);
+		var(--stand-semantic-typography-heading-lg-font-width);
 }
 
 h4 {
-	font: var(--semantic-typography-heading-md-font);
-	letter-spacing: var(--semantic-typography-heading-md-letter-spacing);
+	font: var(--stand-semantic-typography-heading-md-font);
+	letter-spacing: var(--stand-semantic-typography-heading-md-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-md-font-width);
+		var(--stand-semantic-typography-heading-md-font-width);
 }
 
 h5 {
-	font: var(--semantic-typography-heading-sm-font);
-	letter-spacing: var(--semantic-typography-heading-sm-letter-spacing);
+	font: var(--stand-semantic-typography-heading-sm-font);
+	letter-spacing: var(--stand-semantic-typography-heading-sm-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-sm-font-width);
+		var(--stand-semantic-typography-heading-sm-font-width);
 }
 
 h6 {
-	font: var(--semantic-typography-heading-xs-font);
-	letter-spacing: var(--semantic-typography-heading-xs-letter-spacing);
+	font: var(--stand-semantic-typography-heading-xs-font);
+	letter-spacing: var(--stand-semantic-typography-heading-xs-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--semantic-typography-heading-xs-font-width);
+		var(--stand-semantic-typography-heading-xs-font-width);
 }
 
 ul {
-	margin-top: var(--base-spacing-8-rem);
+	margin-top: var(--stand-base-spacing-8-rem);
 	list-style: square;
-	padding: 0 var(--base-spacing-24-rem);
+	padding: 0 var(--stand-base-spacing-24-rem);
 }
 
 .container {
   display: flex;
-  gap: var(--base-spacing-4-rem);
-  margin: var(--base-spacing-4-rem);
+  gap: var(--stand-base-spacing-4-rem);
+  margin: var(--stand-base-spacing-4-rem);
 }
 
 .flow-column {
@@ -223,8 +219,10 @@ export const SandboxReact = ({
 	componentName: string;
 	flowColumn?: boolean;
 }) => {
+	const { mode } = useStandTheme();
 	return (
 		<Sandpack
+			theme={mode === 'system' ? 'auto' : mode}
 			files={{
 				'/tsconfig.json': {
 					code: TsConfig,
@@ -235,7 +233,7 @@ export const SandboxReact = ({
 					hidden: true,
 				},
 				'/index.html': {
-					code: IndexHtml({ isReact: true, componentName }),
+					code: IndexHtml({ isReact: true, componentName, mode }),
 					hidden: true,
 				},
 				'/global.css': {
@@ -264,8 +262,10 @@ export const SandboxCss = ({
 	componentHtml: string;
 	componentName: string;
 }) => {
+	const { mode } = useStandTheme();
 	return (
 		<Sandpack
+			theme={mode === 'system' ? 'auto' : mode}
 			files={{
 				'/tsconfig.json': {
 					code: TsConfig,
@@ -276,7 +276,7 @@ export const SandboxCss = ({
 					hidden: true,
 				},
 				'/index.html': {
-					code: IndexHtml({ componentHtml, componentName }),
+					code: IndexHtml({ componentHtml, componentName, mode }),
 				},
 				'/global.css': {
 					code: GlobalCss,
@@ -284,41 +284,6 @@ export const SandboxCss = ({
 				},
 				'/component.css': {
 					code: componentCss,
-					active: true,
-				},
-			}}
-		/>
-	);
-};
-
-export const SandboxJs = ({
-	componentJs,
-	componentName,
-}: {
-	componentJs: string;
-	componentName: string;
-}) => {
-	return (
-		<Sandpack
-			files={{
-				'/tsconfig.json': {
-					code: TsConfig,
-					hidden: true,
-				},
-				'/package.json': {
-					code: PackageJson,
-					hidden: true,
-				},
-				'/index.html': {
-					code: IndexHtml({ isVanillaJs: true, componentName }),
-					hidden: true,
-				},
-				'/global.css': {
-					code: GlobalCss,
-					hidden: true,
-				},
-				'/component.js': {
-					code: componentJs,
 					active: true,
 				},
 			}}

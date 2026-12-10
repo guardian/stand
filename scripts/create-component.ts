@@ -10,7 +10,7 @@ type NameSet = {
 };
 
 const SRC_COMPONENTS_PATH = './src/components';
-const TOKENS_PATH = './src/styleD/tokens/component';
+const TOKENS_PATH = './src/terrazzo/tokens/component';
 const SRC_COMPONENT_TEMPLATE_PATH = './src/templates/component';
 const TOKEN_TEMPATE_PATH = './src/templates/design-tokens';
 const execFileAsync = promisify(execFile);
@@ -105,9 +105,9 @@ const writeFile = async (
 	});
 };
 
-const runStyleDictionary = async (): Promise<void> => {
-	console.log('running Style Dictionary...');
-	await execFileAsync('pnpm', ['run', 'build-styled']);
+const runTerrazzo = async (): Promise<void> => {
+	console.log('running Terrazzo...');
+	await execFileAsync('pnpm', ['run', 'build-terrazzo']);
 };
 
 const printPublishChecklist = (names: NameSet): void => {
@@ -121,7 +121,7 @@ const printPublishChecklist = (names: NameSet): void => {
 		' - Use a matching React Aria Components primitive when this component represents a valid React Aria pattern',
 	);
 	console.log(
-		` - Define component tokens in src/styleD/tokens/component/${names.camelCase}.json; keep these local for Shareable or unverified components`,
+		` - Define component tokens in src/terrazzo/tokens/component/${names.camelCase}.json; keep these local for Shareable or unverified components`,
 	);
 	console.log(
 		' - Build UI with semantic tokens; component tokens should reference semantic tokens, not base tokens or hard-coded design values',
@@ -136,7 +136,7 @@ const printPublishChecklist = (names: NameSet): void => {
 		' - When a Tools Design System component is verified, the design systems team moves its tokens to Tokens Studio (https://tokens.studio/) and removes its local component token file',
 	);
 	console.log(
-		' - Confirm the generated CSS and TypeScript token outputs are correct after running Style Dictionary',
+		' - Confirm the generated CSS and TypeScript token outputs are correct after running Terrazzo',
 	);
 	console.log(
 		` - Review src/${names.pascalCase}.ts and add it to package.json exports and typesVersions`,
@@ -235,7 +235,7 @@ const run = async () => {
 	await writeFile(tokenFilePath, tokenContents);
 	console.log('wrote:', tokenFilePath);
 
-	await runStyleDictionary();
+	await runTerrazzo();
 	printPublishChecklist(names);
 };
 

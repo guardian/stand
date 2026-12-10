@@ -21,27 +21,27 @@ export const Component = () => {
 `;
 
 // AvatarLink - Custom component - CSS example
-export const componentCss = /* css */ `@import "@guardian/stand/component/avatar.css";
+export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of AvatarLink style using md size and blue color */
     .stand-AvatarLink {
-    	display: var(--component-avatar-shared-display);
-    	align-items: var(--component-avatar-shared-align-items);
-    	justify-content: var(--component-avatar-shared-justify-content);
-    	overflow: var(--component-avatar-shared-overflow);
-    	flex-shrink: var(--component-avatar-shared-flex-shrink);
-    	border-radius: var(--component-avatar-shared-border-radius);
-    	background-color: var(--component-avatar-shared-color-blue-background);
-    	width: var(--component-avatar-md-size);
-    	height: var(--component-avatar-md-size);
-    	border: var(--component-avatar-shared-color-blue-border);
-    	color: var(--component-avatar-shared-color-blue-text);
-    	font: var(--component-avatar-md-typography-font);
-    	letter-spacing: var(--component-avatar-md-typography-letter-spacing);
+    	display: var(--stand-component-avatar-shared-display);
+    	align-items: var(--stand-component-avatar-shared-align-items);
+    	justify-content: var(--stand-component-avatar-shared-justify-content);
+    	overflow: var(--stand-component-avatar-shared-overflow);
+    	flex-shrink: var(--stand-component-avatar-shared-flex-shrink);
+    	border-radius: var(--stand-component-avatar-shared-border-radius);
+    	background-color: var(--stand-component-avatar-shared-color-blue-background);
+    	width: var(--stand-component-avatar-md-size);
+    	height: var(--stand-component-avatar-md-size);
+    	border: var(--stand-component-avatar-shared-color-blue-border);
+    	color: var(--stand-component-avatar-shared-color-blue-text);
+    	font: var(--stand-component-avatar-md-typography-font);
+    	letter-spacing: var(--stand-component-avatar-md-typography-letter-spacing);
     	font-variation-settings: "wdth"
-    	var(--component-avatar-md-typography-font-width);
+    	var(--stand-component-avatar-md-typography-font-width);
 
-		text-decoration: var(--component-avatar-shared-link-text-decoration);
+		text-decoration: var(--stand-component-avatar-shared-link-text-decoration);
     }
 
     /* example setup for AvatarLink image */
@@ -60,49 +60,3 @@ export const componentHtml = /* html */ `<div class="container">
 		/>
 	</a>
 </div>`;
-
-// AvatarLink - Custom component - JS example
-export const componentJs = /* javascript */ `
-	// for ts/js
-	import { componentAvatar } from "@guardian/stand";
-
-	const style = \`
-	display: \${componentAvatar.shared.display};
-	align-items: \${componentAvatar.shared.alignItems};
-	justify-content: \${componentAvatar.shared.justifyContent};
-	overflow: \${componentAvatar.shared.overflow};
-	flex-shrink: \${componentAvatar.shared.flexShrink};
-	border-radius: \${componentAvatar.shared.borderRadius};
-	background-color: \${componentAvatar.shared.color.blue.background};
-	width: \${componentAvatar.md.size};
-	height: \${componentAvatar.md.size};
-	border: \${componentAvatar.shared.color.blue.border};
-	color: \${componentAvatar.shared.color.blue.text};
-	font: \${componentAvatar.md.typography.font};
-	letter-spacing: \${componentAvatar.md.typography.letterSpacing};
-	font-variation-settings: 'wdth' \${componentAvatar.md.typography.fontWidth};
-
-	text-decoration: \${componentAvatar.shared.link.textDecoration};
-	\`;
-
-	const imgStyle = \`
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	\`;
-
-	// e.g. adding to DOM using vanilla JS styles
-	document.getElementById("app").innerHTML = \`
-
-	<div class="container">
-		<a href="#" style="\${style}">AB</a>
-		<a href="#" style="\${style}">
-			<img
-				style="\${imgStyle}"
-				src="https://uploads.guimcode.co.uk/2026/01/27/f85e2e477ce54f4c3b671faa5cd21673aa9f8072fddb5d70a73e6038dc812eec.jpg"
-				alt="Mahesh Makani"
-			/>
-		</a>
-	</div>
-\`;
-`;

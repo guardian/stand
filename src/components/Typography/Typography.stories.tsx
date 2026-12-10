@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { Typography } from './Typography';
 
 const meta = {
@@ -25,16 +26,8 @@ export const Body = {
 export const CustomTheme = {
 	args: {
 		theme: {
-			color: 'red',
+			color: semantic.colors.text.error,
 		},
-	},
-} satisfies Story;
-
-export const HeadingCompact = {
-	args: {
-		element: 'h1',
-		variant: 'headingCompact2Xl',
-		children: 'Heading Compact',
 	},
 } satisfies Story;
 

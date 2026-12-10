@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../..';
+import { semantic } from '../../terrazzo/build/stand';
 import { Radio, RadioGroup } from './RadioGroup';
 
 const meta = {
@@ -130,11 +130,11 @@ export const CustomTheme = {
 				theme={{
 					shared: {
 						radio: {
-							color: baseColors.warmPurple[300],
+							color: semantic.colors.text.warmPurple,
 						},
 
 						indicator: {
-							border: `2px dashed ${baseColors.warmPurple[100]}`,
+							border: `2px dashed ${semantic.colors.border.strong}`,
 						},
 					},
 				}}
@@ -149,16 +149,16 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	render: () => {
 		return (
 			<RadioGroup
 				label="Label"
 				description="Optional contextual help text"
 				size="sm"
-				cssOverrides={css`
-					border: 2px solid ${baseColors.coolPurple[700]};
-					background-color: ${baseColors.coolPurple[900]};
+				dangerouslyOverrideCss={css`
+					border: 2px solid ${semantic.colors.border.strong};
+					background-color: ${semantic.colors.fill.coolPurpleWeak};
 				`}
 			>
 				<Radio value="Test">Option 1</Radio>
@@ -170,7 +170,8 @@ export const CssOverrides = {
 
 const LabelWithAsterisk = ({ label }: { label: string }) => (
 	<span>
-		{label} <span style={{ color: 'red', marginLeft: 4 }}>*</span>
+		{label}{' '}
+		<span style={{ color: semantic.colors.text.error, marginLeft: 4 }}>*</span>
 	</span>
 );
 

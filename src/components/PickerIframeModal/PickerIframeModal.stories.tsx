@@ -1,9 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
-import { semanticSizing } from '../../styleD/build/typescript/semantic/sizing';
-import { semanticSpacing } from '../../styleD/build/typescript/semantic/spacing';
+import { semantic } from '../../terrazzo/build/stand';
 import { Button } from '../Button/Button';
 import { Typography } from '../Typography/Typography';
 import { PickerIframeModal } from './PickerIframeModal';
@@ -11,7 +9,6 @@ import { PickerIframeModal } from './PickerIframeModal';
 const meta = {
 	title: 'Stand/Shareable non-Design System Components/PickerIframeModal',
 	component: PickerIframeModal,
-	parameters: {},
 	args: {
 		handleData(data: unknown) {
 			console.log('data', data);
@@ -52,18 +49,16 @@ export const CustomModalTheme = {
 		title: 'CustomModalTheme',
 		modalTheme: {
 			modal: {
-				position: 'absolute',
 				width: '600px',
 				maxWidth: '60vw',
-				backgroundColor: semanticColors.fill.tealWeak,
-				boxShadow: '16px 8px 6px 6px rgba(0, 0, 0, 0.50)',
+				backgroundColor: semantic.colors.fill.tealWeak,
+				boxShadow: semantic.shadow.raised,
 				padding: {
-					bottom: semanticSpacing.stackSm,
+					bottom: semantic.spacing.stackSm,
 				},
 			},
 			overlay: {
-				position: 'fixed',
-				backgroundColor: 'rgba(0, 255, 0, 0.10)',
+				backgroundColor: semantic.colors.bg.overlayOpaque,
 			},
 		},
 	},
@@ -74,17 +69,16 @@ export const CustomDialogTheme = {
 		title: 'Custom Dialog Theme Story',
 		dialogTheme: {
 			title: {
-				gridArea: 'ctas',
-				marginBottom: semanticSpacing.stackXl,
+				marginBottom: semantic.spacing.stackXl,
 			},
 			children: {
-				marginBottom: semanticSpacing.stackXl,
+				marginBottom: semantic.spacing.stackXl,
 			},
 			dismiss: {
-				border: `${semanticSizing.border.extraWide} solid ${semanticColors.border.weak}`,
-				height: semanticSpacing.stackXl,
+				border: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.weak}`,
+				height: semantic.spacing.stackXl,
 				hovered: {
-					border: `${semanticSizing.border.extraWide} solid ${semanticColors.border.selected}`,
+					border: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.selected}`,
 				},
 			},
 		},
@@ -98,7 +92,7 @@ export const CustomTheme = {
 			iframe: {
 				width: '50%',
 				height: '800px',
-				backgroundColor: semanticColors.fill.tealWeak,
+				backgroundColor: semantic.colors.fill.tealWeak,
 				margin: {
 					left: 'auto',
 					right: 'auto',
@@ -106,19 +100,19 @@ export const CustomTheme = {
 			},
 			iframeContainer: {
 				padding: {
-					bottom: semanticSpacing.stackMd,
+					bottom: semantic.spacing.stackMd,
 				},
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
-		title: 'CssOverrides',
-		cssOverrides: css({
-			border: '8px dotted black',
-			background: 'repeating-linear-gradient(45deg, yellow, skyblue 100px)',
+		title: 'DangerouslyOverrideCss',
+		dangerouslyOverrideCss: css({
+			border: `8px dotted ${semantic.colors.border.strong}`,
+			background: `repeating-linear-gradient(45deg, ${semantic.colors.fill.yellowWeak}, ${semantic.colors.fill.blueWeak} 100px)`,
 			borderTopLeftRadius: 50,
 			borderBottomRightRadius: 50,
 		}),
@@ -137,7 +131,7 @@ export const InteractiveExample = {
 					<Typography variant="heading2Xl" element="h2">
 						Pick food
 					</Typography>
-					<div css={{ display: 'flex', gap: semanticSpacing.stackXl }}>
+					<div css={{ display: 'flex', gap: semantic.spacing.stackXl }}>
 						<Button onPress={() => setHref(absoluteHref)}>Open modal</Button>
 						<div>
 							<Typography variant="bodyBoldXl">

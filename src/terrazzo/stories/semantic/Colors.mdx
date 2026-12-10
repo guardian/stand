@@ -1,0 +1,30 @@
+import { Meta, Canvas } from '@storybook/addon-docs/blocks';
+import PaletteStories, { SemanticPalette } from './Colors.stories.tsx';
+
+<Meta of={PaletteStories} />
+
+# Semantic - Color
+
+This palette shows the semantic colour tokens and their CSS-variable references. Load the stylesheet to resolve the variables.
+
+## Example usage
+
+```ts
+import { css } from '@emotion/react';
+import { semantic } from '@guardian/stand'; // JS/TS usage
+import '@guardian/stand/stand.css'; // CSS usage
+
+const stringStyle = css`
+	color: ${semantic.colors.text.strong}; /* JS/TS usage */
+	background-color: var(--stand-semantic-colors-bg-base); /* CSS usage */
+`;
+
+const objectStyle = {
+	color: semantic.colors.text.strong /* JS/TS usage */,
+	backgroundColor: 'var(--stand-semantic-colors-bg-base)' /* CSS usage */,
+};
+```
+
+## Colour tokens
+
+<Canvas layout="padded" of={SemanticPalette} />

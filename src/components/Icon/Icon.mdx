@@ -2,21 +2,17 @@ import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import IconStories, {
 	IconTable,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './Icon.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={IconStories} />
 
@@ -51,7 +47,7 @@ See [custom component build](#custom-component-build) for usage without React/Em
 
 We recommend using the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font for most icons, as it provides a wide range of icons in a single variable font file. To use Material Symbols, you need to load the font in your project.
 
-We are self hosting this font under a Guardian specific domain, so you can load the Open Sans variable font CSS file from our CDN.
+The `Stand` provider includes Outlined by default. Use `includeIconsFont="rounded"` or `includeIconsFont="sharp"` to select another style, or `includeIconsFont={false}` to load the font yourself. The font files are hosted on the Guardian CDN.
 
 You can load the Outlined (recommended), Rounded, or Sharp styles of Material Symbols by changing the URL to the relevant CSS file:
 
@@ -62,7 +58,7 @@ Via CSS `@import`:
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
 
 /* Rounded */
-@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRounded.css');
+@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRound.css');
 
 /* Sharp */
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsSharp.css');
@@ -80,7 +76,7 @@ Via HTML `<link>`:
 <!-- Rounded -->
 <link
 	rel="stylesheet"
-	href="https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRounded.css"
+	href="https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRound.css"
 />
 
 <!-- Sharp -->
@@ -97,7 +93,7 @@ We also publish the same CSS files in the `@guardian/stand` package if you prefe
 import '@guardian/stand/fonts/MaterialSymbolsOutlined.css';
 
 /* Rounded */
-import '@guardian/stand/fonts/MaterialSymbolsRounded.css';
+import '@guardian/stand/fonts/MaterialSymbolsRound.css';
 
 /* Sharp */
 import '@guardian/stand/fonts/MaterialSymbolsSharp.css';
@@ -117,7 +113,7 @@ For SVG icons, you can either use the Material Icons SVGs from [`@material-desig
 
 ```tsx
 import { Icon } from '@guardian/stand/Icon';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 /* types, if required */
 import type { IconProps, IconTheme } from '@guardian/stand/Icon';
@@ -126,7 +122,7 @@ import type { IconProps, IconTheme } from '@guardian/stand/Icon';
 <Icon size="md" symbol="home"></Icon>
 
 /* Material Symbols with custom color */
-<Icon size="md" fill={baseColors.red[500]} symbol="home"></Icon>
+<Icon size="md" fill={base.light.colors.red[500]} symbol="home"></Icon>
 
 /* Standalone meaningful icon (use alt prop) */
 <Icon alt="Warning: High priority" symbol="warning"></Icon>
@@ -144,23 +140,23 @@ const CustomIcon = () => (
 	</svg>
 );
 
-<Icon size="lg" fill={baseColors.blue[500]} alt="Shield protection">
+<Icon size="lg" fill={base.light.colors.blue[500]} alt="Shield protection">
 	<CustomIcon />
 </Icon>
 ```
 
 ## Props
 
-| Name           | Type                                | Required    | Default | Description                                                                                                                                                 |
-| -------------- | ----------------------------------- | ----------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `symbol`       | `MaterialSymbol`                    | Conditional | N/A     | Name of the Material Symbol to display (e.g., "home", "add"). Uses the `MaterialSymbol` type for type safety. Alternative to providing the icon as a child. |
-| `children`     | `ReactNode` \| `MaterialSymbol`     | Conditional | N/A     | Icon content - either a Material Symbol name (typed as `MaterialSymbol`), an SVG component (ReactNode), or left empty if using `symbol`.                    |
-| `size`         | `'xs'` \|`'sm'` \| `'md'` \| `'lg'` | No          | `'md'`  | Controls the icon dimensions.                                                                                                                               |
-| `fill`         | `string`                            | No          | N/A     | Fill/color of the icon. Default is to inherit from text color or icon defaults.                                                                             |
-| `alt`          | `string`                            | Conditional | N/A     | Alternative text for screen readers. Required if the icon conveys meaning on its own. Omit for decorative icons alongside text.                             |
-| `theme`        | `IconTheme` (partial)               | No          | N/A     | Override Stand tokens for this instance; merged over the default theme.                                                                                     |
-| `cssOverrides` | `SerializedStyles`                  | No          | N/A     | Low-level escape hatch for Emotion overrides when theming is insufficient.                                                                                  |
-| `className`    | `string`                            | No          | N/A     | Additional class name(s) for the icon. For Material Symbols, combines with `material-symbols`.                                                              |
+| Name                     | Type                                | Required    | Default | Description                                                                                                                                                 |
+| ------------------------ | ----------------------------------- | ----------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `symbol`                 | `MaterialSymbol`                    | Conditional | N/A     | Name of the Material Symbol to display (e.g., "home", "add"). Uses the `MaterialSymbol` type for type safety. Alternative to providing the icon as a child. |
+| `children`               | `ReactNode` \| `MaterialSymbol`     | Conditional | N/A     | Icon content - either a Material Symbol name (typed as `MaterialSymbol`), an SVG component (ReactNode), or left empty if using `symbol`.                    |
+| `size`                   | `'xs'` \|`'sm'` \| `'md'` \| `'lg'` | No          | `'md'`  | Controls the icon dimensions.                                                                                                                               |
+| `fill`                   | `string`                            | No          | N/A     | Fill/color of the icon. Default is to inherit from text color or icon defaults.                                                                             |
+| `alt`                    | `string`                            | Conditional | N/A     | Alternative text for screen readers. Required if the icon conveys meaning on its own. Omit for decorative icons alongside text.                             |
+| `theme`                  | `IconTheme` (partial)               | No          | N/A     | Override Stand tokens for this instance; merged over the default theme.                                                                                     |
+| `dangerouslyOverrideCss` | `SerializedStyles`                  | No          | N/A     | Escape hatch for custom CSS; see warning below.                                                                                                             |
+| `className`              | `string`                            | No          | N/A     | Additional class name(s) for the icon. For Material Symbols, combines with `material-symbols`.                                                              |
 
 **`size`**
 
@@ -195,7 +191,7 @@ Provide alternative text to describe the icon's meaning for screen readers:
 
 ## Customisation
 
-We recommend using the default theme. When needed, use the `theme` or `cssOverrides` props.
+We recommend using the default theme. When needed, use the `theme` prop.
 
 ### Custom theme
 
@@ -204,7 +200,7 @@ We recommend using the default theme. When needed, use the `theme` or `cssOverri
 ```tsx
 import type { IconTheme } from '@guardian/stand/Icon';
 import { Icon } from '@guardian/stand/Icon';
-import { baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<IconTheme> = {
 	shared: {
@@ -212,7 +208,7 @@ const customTheme: Partial<IconTheme> = {
 		userSelect: 'all',
 	},
 	md: {
-		size: baseSizing.size48Rem,
+		size: base.sizing.size48Rem,
 	},
 };
 
@@ -223,23 +219,29 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-<Canvas layout="padded" of={CssOverrides} />
+<DangerouslyOverrideCssWarning />
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { Icon } from '@guardian/stand/Icon';
-import { baseColors, baseSpacing, semanticSizing } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	padding: ${baseSpacing['4Rem']};
-	background-color: ${baseColors.yellow[400]};
-	border-radius: ${semanticSizing.border.extraWide};
+	padding: ${base.spacing['4Rem']};
+	background-color: ${base.light.colors.yellow[400]};
+	border-radius: ${semantic.sizing.border.extraWide};
 `;
 
 const Component = () => (
-	<Icon size="lg" fill={baseColors.neutral[900]} cssOverrides={customStyles}>
+	<Icon
+		size="lg"
+		fill={base.light.colors.neutral[900]}
+		dangerouslyOverrideCss={customStyles}
+	>
 		home
 	</Icon>
 );
@@ -253,8 +255,6 @@ You will however be responsible for any additional functionality on top of the s
 
 See "Custom Component" heading under the `Icon` component on [codesandbox.io](See "Emotion/React" heading under the `Icon` component on [codesandbox.io](https://codesandbox.io/p/sandbox/mrzkrw).) for an example of a custom component build without React/Emotion.
 
-**`css`**
-
 You can import the Icon styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -262,9 +262,3 @@ You can import the Icon styles as CSS from the package, make sure that your buil
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentIcon` variable and the `ComponentIcon` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

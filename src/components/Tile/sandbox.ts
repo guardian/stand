@@ -20,7 +20,8 @@ export const Component = () => (
 // Custom component - CSS example
 export const componentCss = /* css */ `
 /* import tile styles */
-@import '@guardian/stand/component/tile.css';
+@import '@guardian/stand/stand.css';
+
 .stand-clickable-tile {
 	display: inline-flex;
 	align-items: center;
@@ -82,40 +83,4 @@ export const componentHtml = /* html */ `<div class="container flow-column">
 		<span aria-hidden="true">-&gt;</span>
 	</a>
 </div>
-`;
-
-// Custom component - JS example
-export const componentJs = /* javascript */ `import { componentTile } from '@guardian/stand';
-
-const tile = componentTile;
-
-const clickableTileStyles = [
-	'display: ' + tile.shared.display + ';',
-	'align-items: ' + tile.shared.alignItems + ';',
-	'justify-content: ' + tile.shared.justifyContent + ';',
-	'min-height: ' + tile.md.minHeight + ';',
-	'width: ' + tile.md.width + ';',
-	'padding: ' + tile.md.paddingY + ' ' + tile.md.paddingX + ';',
-	'border: ' +
-		tile.shared.borderWidth +
-		' ' +
-		tile.shared.borderStyle +
-		' ' +
-		tile.shared.borderColor +
-		';',
-	'border-radius: ' + tile.shared.borderRadius + ';',
-	'background: ' + tile.shared.backgroundColor + ';',
-	'color: ' + tile.shared.color + ';',
-	'text-decoration: ' + tile.shared.textDecoration + ';',
-	'box-sizing: border-box;',
-].join('');
-
-document.getElementById('app').innerHTML =
-	'<a href="#" style="' +
-	clickableTileStyles +
-	'">' +
-	'<span style="margin-right: 0.625rem;">[icon]</span>' +
-	'<span style="flex: 1;">Title text</span>' +
-	'<span aria-hidden="true">-&gt;</span>' +
-	'</a>';
 `;

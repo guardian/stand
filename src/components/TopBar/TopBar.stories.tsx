@@ -1,8 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
-import { semanticSizing } from '../../styleD/build/typescript/semantic/sizing';
+import { semantic } from '../../terrazzo/build/stand';
 import { TextInput } from '../../TextInput';
 import { Avatar } from '../Avatar/Avatar';
 import { Button } from '../Button/Button';
@@ -116,7 +114,7 @@ export const WithButtonsMenuNavigation = {
 								marginTop: '0',
 							},
 						}}
-						cssOverrides={css`
+						dangerouslyOverrideCss={css`
 							width: 100px;
 						`}
 						placeholder="Search"
@@ -139,39 +137,39 @@ export const CustomTheme = {
 	render: () => (
 		<TopBar
 			theme={{
-				backgroundColor: baseColors.cyan[200],
-				borderTop: `${semanticSizing.border.default} solid ${semanticColors.border.strong}`,
-				borderRight: `${semanticSizing.border.default} solid ${semanticColors.border.strong}`,
-				borderBottom: `${semanticSizing.border.default} solid ${semanticColors.border.weak}`,
-				borderLeft: `${semanticSizing.border.default} solid ${semanticColors.border.strong}`,
+				backgroundColor: semantic.colors.fill.cyanWeak,
+				borderTop: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
+				borderRight: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
+				borderBottom: `${semantic.sizing.border.default} solid ${semantic.colors.border.weak}`,
+				borderLeft: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
 
 				collapsedNavMenu: {
 					button: {
-						color: semanticColors.text.strongerInverse,
-						active: { backgroundColor: baseColors.cyan[100] },
-						hovered: { backgroundColor: baseColors.cyan[100] },
+						color: semantic.colors.text.strong,
+						active: { backgroundColor: semantic.colors.fill.cyanWeakHover },
+						hovered: { backgroundColor: semantic.colors.fill.cyanWeakHover },
 					},
 					popover: {
-						backgroundColor: baseColors.cyan[200],
+						backgroundColor: semantic.colors.fill.cyanWeak,
 					},
 				},
 				toolName: {
-					color: semanticColors.text.strongerInverse,
+					color: semantic.colors.text.strong,
 				},
 				navigation: {
 					shared: {
-						_menuOpen: {
+						menuOpen: {
 							selected: {
-								backgroundColor: baseColors.cyan[100],
+								backgroundColor: semantic.colors.fill.cyanWeakHover,
 							},
 						},
 					},
 					selected: {
-						color: semanticColors.text.strongerInverse,
-						borderBottom: `${semanticSizing.border.extraWide} solid ${semanticColors.border.selectedInverse}`,
+						color: semantic.colors.text.strong,
+						borderBottom: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.selected}`,
 					},
 					unselected: {
-						color: semanticColors.text.strongerInverse,
+						color: semantic.colors.text.strong,
 					},
 				},
 			}}
@@ -182,8 +180,8 @@ export const CustomTheme = {
 					letter: 'D',
 					theme: {
 						color: {
-							background: baseColors.cyan[100],
-							text: baseColors.cyan[900],
+							background: semantic.colors.fill.cyanWeakHover,
+							text: semantic.colors.text.cyan,
 						},
 					},
 				}}
@@ -205,14 +203,14 @@ export const CustomTheme = {
 	),
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	render: () => (
 		<TopBar
-			cssOverrides={css`
-				border: 4px solid ${baseColors.cyan['300']};
+			dangerouslyOverrideCss={css`
+				border: 4px solid ${semantic.colors.border.strong};
 			`}
 		>
-			<TopBarToolName name="CssOverrides" favicon={{ letter: 'C' }} />
+			<TopBarToolName name="DangerouslyOverrideCss" favicon={{ letter: 'C' }} />
 			<TopBarContainerLeft>
 				<TopBarItem>Top Bar</TopBarItem>
 			</TopBarContainerLeft>

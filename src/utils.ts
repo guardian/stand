@@ -7,8 +7,8 @@
 export {
 	convertTypographyToEmotionObjectStyle,
 	convertTypographyToEmotionStringStyle,
-} from './styleD/utils/semantic/typography';
+} from './terrazzo/utils/typography';
 
 export { GlobalResetStyles } from './util/reset';
 
-export { from, until, between } from './styleD/utils/semantic/mq';
+export { from, until, between } from './terrazzo/utils/mq';

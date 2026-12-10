@@ -4,21 +4,20 @@ import ToolNameStories, {
 	WithSubsection,
 	WithLink,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './TopBarToolName.stories';
 import {
 	SandboxReact,
 	SandboxCss,
-	SandboxJs,
 } from '../../../util/storybook/sandbox/Sandbox';
 import {
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentName,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={ToolNameStories} />
 
@@ -75,18 +74,18 @@ import type {
 
 ## Props
 
-| Name             | Type                                                              | Required | Default | Description                                                                                               |
-| ---------------- | ----------------------------------------------------------------- | -------- | ------- | --------------------------------------------------------------------------------------------------------- |
-| `name`           | `string`                                                          | Yes      | N/A     | Name of the tool.                                                                                         |
-| `favicon`        | `FaviconProps`                                                    | Yes      | N/A     | Favicon of the tool                                                                                       |
-| `subsection`     | `string`                                                          | No       | N/A     | The subsection or content type of the current page.                                                       |
-| `subsectionIcon` | `IconProps['symbol']` \| `Exclude<IconProps['children'], string>` | No       | N/A     | Icon that represents the content type.                                                                    |
-| `href`           | `string`                                                          | No       | N/A     | Optional destination URL for the link.                                                                    |
-| `hoverText`      | `string`                                                          | No       | N/A     | Optional label for the link shown on hover. Must be provided if a link is.                                |
-| `theme`          | `TopBarToolNameTheme` (partial)                                   | No       | N/A     | Override Stand tokens for this instance; merged over the default theme.                                   |
-| `cssOverrides`   | `SerializedStyles`                                                | No       | N/A     | Low-level escape hatch for Emotion overrides when theming is insufficient.                                |
-| `className`      | `string`                                                          | No       | N/A     | Additional class name(s) for the tool name.                                                               |
-| `...props`       | `ReactAria Link` props                                            | No       | N/A     | All other props from `react-aria-components` `Link` (e.g. `target`, `rel`, `aria-label`, event handlers). |
+| Name                     | Type                                                              | Required | Default | Description                                                                                               |
+| ------------------------ | ----------------------------------------------------------------- | -------- | ------- | --------------------------------------------------------------------------------------------------------- |
+| `name`                   | `string`                                                          | Yes      | N/A     | Name of the tool.                                                                                         |
+| `favicon`                | `FaviconProps`                                                    | Yes      | N/A     | Favicon of the tool                                                                                       |
+| `subsection`             | `string`                                                          | No       | N/A     | The subsection or content type of the current page.                                                       |
+| `subsectionIcon`         | `IconProps['symbol']` \| `Exclude<IconProps['children'], string>` | No       | N/A     | Icon that represents the content type.                                                                    |
+| `href`                   | `string`                                                          | No       | N/A     | Optional destination URL for the link.                                                                    |
+| `hoverText`              | `string`                                                          | No       | N/A     | Optional label for the link shown on hover. Must be provided if a link is.                                |
+| `theme`                  | `TopBarToolNameTheme` (partial)                                   | No       | N/A     | Override Stand tokens for this instance; merged over the default theme.                                   |
+| `dangerouslyOverrideCss` | `SerializedStyles`                                                | No       | N/A     | Escape hatch for custom CSS; see warning below.                                                           |
+| `className`              | `string`                                                          | No       | N/A     | Additional class name(s) for the tool name.                                                               |
+| `...props`               | `ReactAria Link` props                                            | No       | N/A     | All other props from `react-aria-components` `Link` (e.g. `target`, `rel`, `aria-label`, event handlers). |
 
 ## Stories
 
@@ -104,7 +103,7 @@ import type {
 
 ## Customisation
 
-We recommend using the default theme. When needed, use the `theme` or `cssOverrides` props.
+We recommend using the default theme. When needed, use the `theme` prop.
 
 ### Custom theme
 
@@ -113,21 +112,21 @@ We recommend using the default theme. When needed, use the `theme` or `cssOverri
 ```tsx
 import type { TopBarToolNameTheme } from '@guardian/stand/TopBarToolName';
 import { TopBarToolName } from '@guardian/stand/TopBarToolName';
-import { baseSizing, semanticTypography } from '@guardian/stand';
+import { base, semantic } from '@guardian/stand';
 
 const customTheme: Partial<TopBarToolNameTheme> = {
-	typography: semanticTypography.articleBodyBoldItalicMd,
+	typography: semantic.typography.articleBodyBoldItalicMd,
 	subsection: {
-		typography: semanticTypography.metaCompactMd,
+		typography: semantic.typography.metaMd,
 	},
 };
 
 const faviconCustomTheme = {
 	color: {
-		background: baseColors.coolPurple[700],
-		text: baseColors.orange[300],
+		background: base.light.colors.coolPurple[700],
+		text: base.light.colors.orange[300],
 	},
-	typography: semanticTypography.bodyItalicLg,
+	typography: semantic.typography.bodyItalicLg,
 };
 
 const Component = () => (
@@ -144,27 +143,29 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-<Canvas layout="padded" of={CssOverrides} />
+<DangerouslyOverrideCssWarning />
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { TopBarToolName } from '@guardian/stand/TopBarToolName';
-import { baseColors, baseRadius, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	background-color: ${baseColors.orange[700]};
-	color: ${baseColors.warmPurple[300]};
-	border-radius: ${baseRadius.corner4Px};
+	border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+	background-color: ${base.light.colors.orange[700]};
+	color: ${base.light.colors.warmPurple[300]};
+	border-radius: ${base.radius.corner4Px};
 `;
 
 const Component = () => (
 	<TopBarToolName
 		name="Songwriter"
 		subsection="Article"
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 	/>
 );
 ```
@@ -175,19 +176,10 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will however be responsible for any additional functionality on top of the styles, for example icon loading, accessibility, etc.
 
-**`css`**
-
 You can import the TopBarToolName styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
 	componentName={componentName}
-  	componentHtml={componentHtml}
-    componentCss={componentCss}
-
+	componentHtml={componentHtml}
+	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTopBar` variable and the `componentTopBar` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

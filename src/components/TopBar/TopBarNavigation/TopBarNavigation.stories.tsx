@@ -1,7 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../../styleD/build/typescript/base/colors';
-import { semanticColors } from '../../../styleD/build/typescript/semantic/colors';
+import { semantic } from '../../../terrazzo/build/stand';
 import { tableStyles } from '../../../util/storybook/styles';
 import { MenuItem, MenuSection } from '../../Menu/Menu';
 import { TopBarNavigation } from './TopBarNavigation';
@@ -140,21 +139,21 @@ export const CustomTheme = {
 		isSelected: true,
 		theme: {
 			selected: {
-				color: baseColors.blue[200],
-				borderBottom: `1px solid ${baseColors.coolPurple[700]}`,
+				color: semantic.colors.text.blue,
+				borderBottom: `1px solid ${semantic.colors.border.strong}`,
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
 		text: 'Navigation',
 		icon: 'file_upload',
 		isSelected: true,
-		cssOverrides: css`
-			background-color: ${semanticColors.fill.strongHover};
-			color: ${semanticColors.text.strongInverse};
+		dangerouslyOverrideCss: css`
+			background-color: ${semantic.colors.fill.strongHover};
+			color: ${semantic.colors.text.strongInverse};
 		`,
 	},
 } satisfies Story;

@@ -2,13 +2,12 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import type { Key } from 'react-aria-components';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { Option, Select } from './Select';
 
 const meta: Meta<typeof Select> = {
 	title: 'Stand/Tools Design System/Components/Select',
 	component: Select,
-	parameters: {},
 	args: {
 		label: 'Select',
 		children: [
@@ -94,8 +93,8 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				button: {
-					color: baseColors.coolPurple[200],
-					backgroundColor: baseColors.coolPurple[800],
+					color: semantic.colors.text.coolPurple,
+					backgroundColor: semantic.colors.fill.coolPurpleWeak,
 				},
 				option: {
 					paddingLeft: '3rem',
@@ -103,19 +102,26 @@ export const CustomTheme = {
 			},
 			md: {
 				typography: {
-					font: 'normal 700 1rem/1.3 monospace',
+					font: {
+						fontFamily: 'monospace',
+						fontWeight: '700',
+						fontSize: '1rem',
+						lineHeight: '1.3',
+						fontStyle: 'normal',
+						letterSpacing: 'normal',
+					},
 				},
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			button {
-				color: ${baseColors.red[300]};
-				border: 3px solid ${baseColors.red[800]};
+				color: ${semantic.colors.text.red};
+				border: 3px solid ${semantic.colors.border.strong};
 			}
 		`,
 	},
@@ -123,7 +129,8 @@ export const CssOverrides = {
 
 const LabelWithAsterisk = ({ label }: { label: string }) => (
 	<span>
-		{label} <span style={{ color: 'red', marginLeft: 4 }}>*</span>
+		{label}{' '}
+		<span style={{ color: semantic.colors.text.error, marginLeft: 4 }}>*</span>
 	</span>
 );
 

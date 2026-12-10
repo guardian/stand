@@ -19,30 +19,30 @@ export const Component = () => (
 // Grid - Custom component - CSS example
 export const componentCss = /* css */ `
 /* import the grid styles */
-@import '@guardian/stand/component/grid.css';
+@import '@guardian/stand/stand.css';
 
 .stand-grid-container {
-	--gap: var(--component-grid-sm-gap);
-	display: var(--component-grid-shared-display);
-	flex-direction: var(--component-grid-shared-direction);
-	flex-wrap: var(--component-grid-shared-wrap);
-	justify-content: var(--component-grid-shared-justify-content);
-	align-items: var(--component-grid-shared-align-items);
+	--gap: var(--stand-component-grid-sm-gap);
+	display: var(--stand-component-grid-shared-display);
+	flex-direction: var(--stand-component-grid-shared-direction);
+	flex-wrap: var(--stand-component-grid-shared-wrap);
+	justify-content: var(--stand-component-grid-shared-justify-content);
+	align-items: var(--stand-component-grid-shared-align-items);
 	gap: var(--gap);
-	padding: 0 var(--component-grid-sm-padding);
+	padding: 0 var(--stand-component-grid-sm-padding);
 }
 
 @media (min-width: 830px) {
 	.stand-grid-container {
-		--gap: var(--component-grid-md-gap);
-		padding: 0 var(--component-grid-md-padding);
+		--gap: var(--stand-component-grid-md-gap);
+		padding: 0 var(--stand-component-grid-md-padding);
 	}
 }
 
 @media (min-width: 1056px) {
 	.stand-grid-container {
-		--gap: var(--component-grid-lg-gap);
-		padding: 0 var(--component-grid-lg-padding);
+		--gap: var(--stand-component-grid-lg-gap);
+		padding: 0 var(--stand-component-grid-lg-padding);
 	}
 }
 
@@ -88,45 +88,4 @@ export const componentHtml = /* html */ `<div class="container">
 		<div class="stand-grid-item stand-grid-item--grow">Grows to fill</div>
 	</div>
 </div>
-`;
-
-// Grid - Custom component - JS example
-export const componentJs = /* javascript */ `
-import { componentGrid } from "@guardian/stand";
-
-const { shared, sm } = componentGrid;
-
-const containerStyle = \`
-	display: \${shared.display};
-	flex-direction: \${shared.direction};
-	flex-wrap: \${shared.wrap};
-	justify-content: \${shared.justifyContent};
-	align-items: \${shared.alignItems};
-	gap: \${sm.gap};
-	padding: 0 \${sm.padding};
-\`;
-
-const itemStyle = \`
-	box-sizing: border-box;
-	padding: 16px;
-	background: #eff3ff;
-	border: 1px solid #b8c9ff;
-	border-radius: 6px;
-	text-align: center;
-\`;
-
-// 6-column span: ((100% - (columns - 1) * gap) * size / columns) + (size - 1) * gap
-const mainWidth = \`calc(((100% - (\${sm.columns} - 1) * \${sm.gap}) * 6 / \${sm.columns}) + 5 * \${sm.gap})\`;
-// 3-column span with 1-column offset
-const sidebarWidth = \`calc(((100% - (\${sm.columns} - 1) * \${sm.gap}) * 3 / \${sm.columns}) + 2 * \${sm.gap})\`;
-const sidebarOffset = \`calc(((100% - (\${sm.columns} - 1) * \${sm.gap}) * 1 / \${sm.columns}) + 1 * \${sm.gap})\`;
-
-document.getElementById("app").innerHTML = \`
-	<div style="\${containerStyle}">
-		<div style="\${itemStyle}; flex: 0 0 \${mainWidth};">Main content</div>
-		<div style="\${itemStyle}; flex: 0 0 \${sidebarWidth}; margin-left: \${sidebarOffset};">Sidebar</div>
-		<div style="\${itemStyle}; flex: 0 0 auto; width: auto; max-width: none; white-space: nowrap;">Auto width</div>
-		<div style="\${itemStyle}; flex-basis: 0; flex-grow: 1; max-width: 100%;">Grows to fill</div>
-	</div>
-\`;
 `;

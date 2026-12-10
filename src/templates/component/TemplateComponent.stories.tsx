@@ -1,5 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { TemplateComponent } from './TemplateComponent';
 
 const meta = {
@@ -24,18 +25,18 @@ export const CustomTheme = {
 	args: {
 		theme: {
 			color: {
-				background: 'blue',
-				text: 'lime',
+				background: semantic.colors.fill.blueWeak,
+				text: semantic.colors.text.strong,
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
-		cssOverrides: css({
-			color: 'red',
-			border: '4px dotted black',
+		dangerouslyOverrideCss: css({
+			color: semantic.colors.text.error,
+			border: `4px dotted ${semantic.colors.border.strong}`,
 			padding: 5,
 		}),
 	},

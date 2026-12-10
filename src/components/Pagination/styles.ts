@@ -1,15 +1,12 @@
 import { css, type SerializedStyles } from '@emotion/react';
-import {
-	componentPagination,
-	type ComponentPagination,
-} from '../../styleD/build/typescript/component/pagination';
-import { type Breakpoint, until } from '../../styleD/utils/semantic/mq';
-import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
+import { component } from '../../terrazzo/build/stand';
+import { type Breakpoint, until } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 
-export type PaginationTheme = Prettify<ComponentPagination>;
+export type PaginationTheme = Prettify<typeof component.pagination>;
 export type PartialPaginationTheme = Prettify<DeepPartial<PaginationTheme>>;
-export const defaultPaginationTheme: PaginationTheme = componentPagination;
+export const defaultPaginationTheme: PaginationTheme = component.pagination;
 
 export const paginationStyles = (
 	theme: PaginationTheme,

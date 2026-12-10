@@ -1,15 +1,20 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentSelect } from '../../styleD/build/typescript/component/select';
-import { componentSelect } from '../../styleD/build/typescript/component/select';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { ListBoxProps, SelectProps } from './types';
 
-export type SelectTheme = Prettify<ComponentSelect>;
+type TerrazzoSelectTheme = typeof component.select;
+
+export type SelectTheme = Prettify<
+	Omit<TerrazzoSelectTheme, 'shared'> & {
+		shared: Omit<TerrazzoSelectTheme['shared'], 'offset' | 'containerPadding'>;
+	}
+>;
 export type PartialSelectTheme = Prettify<DeepPartial<SelectTheme>>;
 
-export const defaultSelectTheme: SelectTheme = componentSelect;
+export const defaultSelectTheme: SelectTheme = component.select;
 
 export const popoverStyles = (): SerializedStyles => {
 	return css`
@@ -24,6 +29,7 @@ export const listBoxItemStyles = (theme: SelectTheme): SerializedStyles => {
 		padding-right: ${theme.shared.option.paddingRight};
 		padding-top: ${theme.shared.option.paddingTop};
 		padding-bottom: ${theme.shared.option.paddingBottom};
+		color: ${theme.shared.option.color};
 
 		&[data-hovered] {
 			outline: ${theme.shared.hover.outline};
@@ -71,9 +77,9 @@ export const buttonStyles = (
 	{ size, isInvalid }: Required<Pick<SelectProps, 'size' | 'isInvalid'>>,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.shared.button.display};
-		justify-content: ${theme.shared.button.justifyContent};
-		align-items: ${theme.shared.button.alignItems};
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
 		background-color: ${theme.shared.button.backgroundColor};
 		border: ${theme.shared.button.border};
 		border-radius: ${theme.shared.button.borderRadius};
@@ -98,7 +104,7 @@ export const buttonStyles = (
 		}
 
 		&[data-disabled] {
-			cursor: ${theme.shared.button.disabled.cursor};
+			cursor: not-allowed;
 			background-color: ${theme.shared.button.disabled.backgroundColor};
 			color: ${theme.shared.button.disabled.color};
 			border: ${theme.shared.button.disabled.border};

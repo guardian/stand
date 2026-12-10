@@ -2,6 +2,7 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import type { ComponentProps } from 'react';
 import { useCallback, useState } from 'react';
+import { semantic } from '../../terrazzo/build/stand';
 import { Icon } from '../Icon/Icon';
 import type { TagManagerObjectRow } from './storybookUtils';
 import {
@@ -285,7 +286,7 @@ export const ComposerContentTagPicker: Story = {
 				role="presentation"
 			>
 				<path
-					fill="#DCDCDC"
+					fill={semantic.colors.icon.weak}
 					d="M 6.5,0 A 6.5,6.5 0 0 0 0,6.5 6.5,6.5 0 0 0 6.5,13 6.5,6.5 0 0 0 9.90625,12.027344 L 15.878906,18 18,15.878906 12.027344,9.90625 A 6.5,6.5 0 0 0 13,6.5 6.5,6.5 0 0 0 6.5,0 Z m 0,2 A 4.5,4.5 0 0 1 11,6.5 4.5,4.5 0 0 1 6.5,11 4.5,4.5 0 0 1 2,6.5 4.5,4.5 0 0 1 6.5,2 Z"
 				></path>
 			</svg>
@@ -297,7 +298,7 @@ export const ComposerContentTagPicker: Story = {
 				height="18"
 				viewBox="0 0 18 18"
 			>
-				<g fill="#666666">
+				<g fill={semantic.colors.icon.strong}>
 					<polygon points="14.38,0.668 11.149,0.668 11.149,0 9.001,0 8.992,0 7.228,0 7.228,0.668 3.629,0.668 2.734,1.544 2.734,3.026 15.448,3.026 15.448,1.544 15.452,1.544"></polygon>
 					<polygon points="9.001,4.125 2.548,4.125 3.623,16.941 3.641,16.941 4.699,18 8.992,18 13.29,18 14.353,16.941 14.362,16.941 14.362,16.933 14.37,16.924 14.362,16.924 15.448,4.125"></polygon>
 				</g>
@@ -358,8 +359,8 @@ export const WithTheme: Story = {
 
 		autoCompleteTheme: {
 			input: {
-				backgroundColor: 'pink',
-				borderColor: 'crimson',
+				backgroundColor: semantic.colors.fill.magentaWeak,
+				borderColor: semantic.colors.border.error,
 				borderWidth: '3px',
 			},
 		},
@@ -367,25 +368,29 @@ export const WithTheme: Story = {
 		selectTheme: {
 			shared: {
 				button: {
-					backgroundColor: 'pink',
-					border: '3px solid crimson',
+					backgroundColor: semantic.colors.fill.magentaWeak,
+					border: `3px solid ${semantic.colors.border.error}`,
 				},
 			},
 			md: {
 				typography: {
-					font: 'italic 1rem fantasy',
+					font: {
+						fontStyle: 'italic',
+						fontSize: '1rem',
+						fontFamily: 'fantasy',
+					},
 				},
 			},
 		},
 
 		tagTableTheme: {
 			row: {
-				backgroundColor: 'pink',
-				backgroundHoverColor: 'red',
+				backgroundColor: semantic.colors.fill.magentaWeak,
+				backgroundHoverColor: semantic.colors.fill.magentaWeakHover,
 			},
 			cell: {
 				borderBetweenCells: {
-					borderColor: 'crimson',
+					borderColor: semantic.colors.border.error,
 					borderStyle: 'groove',
 					borderWidth: '4px',
 				},
@@ -394,29 +399,29 @@ export const WithTheme: Story = {
 
 		proposedTagTableTheme: {
 			header: {
-				backgroundColor: 'pink',
+				backgroundColor: semantic.colors.fill.magentaWeak,
 			},
 			heading: {
-				fontWeight: 100,
+				fontWeight: '100',
 				fontSize: '1.5rem',
 			},
 			subHeading: {
-				fontWeight: 600,
+				fontWeight: '600',
 				fontSize: '1.25rem',
 			},
 			row: {
-				backgroundColor: 'lightblue',
-				backgroundHoverColor: 'lightblue',
+				backgroundColor: semantic.colors.fill.blueWeak,
+				backgroundHoverColor: semantic.colors.fill.blueWeakHover,
 			},
 		},
 	},
 };
 
-export const WithCssOverrides: Story = {
+export const WithDangerouslyOverrideCss: Story = {
 	args: {
-		cssOverrides: css({
-			borderTop: '4px dashed lavender',
-			borderBottom: '4px dashed lavender',
+		dangerouslyOverrideCss: css({
+			borderTop: `4px dashed ${semantic.colors.border.strong}`,
+			borderBottom: `4px dashed ${semantic.colors.border.strong}`,
 			padding: 5,
 			fontFamily: 'cursive',
 			'button, input': {
@@ -424,8 +429,8 @@ export const WithCssOverrides: Story = {
 			},
 
 			td: {
-				backgroundColor: 'lavenderblush',
-				border: '2px solid lavender',
+				backgroundColor: semantic.colors.fill.coolPurpleWeak,
+				border: `2px solid ${semantic.colors.border.strong}`,
 			},
 		}),
 	},

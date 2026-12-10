@@ -1,23 +1,22 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentForm } from '../../styleD/build/typescript/component/form';
-import { componentForm } from '../../styleD/build/typescript/component/form';
+import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { FormInputContainerDefaultProps } from './types';
 
-export type FormInputContainerTheme = Prettify<ComponentForm['input']>;
+export type FormInputContainerTheme = Prettify<typeof component.form.input>;
 
 export const defaultFormInputContainerTheme: FormInputContainerTheme =
-	componentForm.input;
+	component.form.input;
 
 export const formInputContainerStyles = (
 	theme: FormInputContainerTheme,
 	{ fluid }: FormInputContainerDefaultProps<{ className?: unknown }, unknown>,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.shared.container.display};
-		flex-direction: ${theme.shared.container.flexDirection};
+		display: flex;
+		flex-direction: column;
 		gap: ${theme.shared.container.gap};
 		width: ${theme.shared.container.width};
 		${
@@ -62,9 +61,7 @@ export const formInputDescriptionStyles = (
 ): SerializedStyles => {
 	return css`
 		color: ${theme.shared.description.color};
-		${convertTypographyToEmotionStringStyle(
-			theme.shared.description.typography,
-		)}
+		${convertTypographyToEmotionStringStyle(theme.shared.description.typography)}
 		${
 			isDisabled &&
 			css`

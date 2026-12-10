@@ -1,5 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
+import { semantic } from '../../terrazzo/build/stand';
 import type { UserMenuProps } from './UserMenu';
 import { UserMenu } from './UserMenu';
 
@@ -75,24 +76,24 @@ export const CustomOptions: Story = {
 				id: 'red',
 				label: 'Bright Red',
 				buttonStyle: {
-					backgroundColor: 'red',
-					color: 'white',
+					backgroundColor: semantic.colors.fill.redWeak,
+					color: semantic.colors.text.strong,
 				},
 			},
 			{
 				id: 'aqua',
 				label: 'Aqua',
 				buttonStyle: {
-					backgroundColor: 'aqua',
-					color: 'black',
+					backgroundColor: semantic.colors.fill.cyanWeak,
+					color: semantic.colors.text.strong,
 				},
 			},
 			{
 				id: 'goldenrod',
 				label: 'Gold',
 				buttonStyle: {
-					backgroundColor: 'goldenrod',
-					color: 'black',
+					backgroundColor: semantic.colors.fill.yellowWeak,
+					color: semantic.colors.text.strong,
 				},
 			},
 		],
@@ -103,7 +104,7 @@ export const Themed: Story = {
 	args: {
 		theme: {
 			container: {
-				backgroundColor: 'skyblue',
+				backgroundColor: semantic.colors.fill.blueWeak,
 				width: '500px',
 				paddingX: '10px',
 				paddingY: '20px',
@@ -119,7 +120,7 @@ export const Themed: Story = {
 				fontSize: '1.4em',
 			},
 			toggleButton: {
-				selectedBorderColor: 'crimson',
+				selectedBorderColor: semantic.colors.border.error,
 				gap: '10px',
 			},
 		},

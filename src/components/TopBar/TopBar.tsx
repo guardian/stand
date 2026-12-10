@@ -102,9 +102,11 @@ export function TopBar({
 		containerLeft: 'lg',
 	},
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	className,
 	navAriaLabel = 'Top bar',
+	offset = 1,
+	containerPadding = 0,
 	...props
 }: TopBarProps) {
 	const [menuOpen, setMenuOpen] = React.useState(false);
@@ -208,7 +210,7 @@ export function TopBar({
 
 	return (
 		<div
-			css={[topBarStyles(mergedTheme), cssOverrides]}
+			css={[topBarStyles(mergedTheme), dangerouslyOverrideCss]}
 			className={className}
 			{...props}
 		>
@@ -216,7 +218,7 @@ export function TopBar({
 			{leftSideMenuItems.length > 0 && (
 				<nav
 					aria-label={navAriaLabel}
-					css={topBarContainerStyles(mergedTheme, {
+					css={topBarContainerStyles({
 						showUntil: collapseBelow.containerLeft,
 					})}
 				>
@@ -247,10 +249,8 @@ export function TopBar({
 						</ReactAriaButton>
 						<ReactAriaPopover
 							css={topBarCollapsedNavMenuPopoverStyles(mergedTheme)}
-							offset={mergedTheme.collapsedNavMenu.popover.offset}
-							containerPadding={
-								mergedTheme.collapsedNavMenu.popover.containerPadding
-							}
+							offset={offset}
+							containerPadding={containerPadding}
 							shouldFlip={false}
 						>
 							{leftSideMenuItems}
@@ -258,25 +258,20 @@ export function TopBar({
 					</ReactAriaDialogTrigger>
 				</nav>
 			)}
-			<div css={topBarContainerStyles(mergedTheme)}>{toolName}</div>
+			<div css={topBarContainerStyles()}>{toolName}</div>
 			<nav
 				aria-label={navAriaLabel}
-				css={topBarContainerStyles(mergedTheme, {
+				css={topBarContainerStyles({
 					collapseBelow: collapseBelow.containerLeft,
 				})}
 			>
 				{leftSide}
 			</nav>
 			{/* RHS - topBarSpacerStyles pushes content to the right */}
-			<div
-				css={[
-					topBarSpacerStyles(mergedTheme),
-					topBarContainerStyles(mergedTheme),
-				]}
-			>
+			<div css={[topBarSpacerStyles(), topBarContainerStyles()]}>
 				{rightSide}
 			</div>
-			<div css={topBarContainerStyles(mergedTheme)}>{avatar}</div>
+			<div css={topBarContainerStyles()}>{avatar}</div>
 		</div>
 	);
 }

@@ -2,6 +2,7 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useEffect, useState } from 'react';
 import { expect, userEvent, waitFor, within } from 'storybook/test';
+import { semantic } from '../../terrazzo/build/stand';
 import { Button } from '../Button/Button';
 import { ToastQueue, ToastRegion } from './Toast';
 import type { ToastContent, ToastLevel, ToastProps } from './types';
@@ -89,11 +90,11 @@ const ThemeIsolationExample = () => {
 						? {
 								theme: {
 									information: {
-										backgroundColor: '#e8f0fb',
-										accentColor: '#1054af',
+										backgroundColor: semantic.colors.fill.blueWeak,
+										accentColor: semantic.colors.icon.red,
 									},
 								},
-								cssOverrides: css`
+								dangerouslyOverrideCss: css`
 									border-left-width: 0.5rem;
 								`,
 							}
