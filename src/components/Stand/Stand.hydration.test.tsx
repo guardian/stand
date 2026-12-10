@@ -9,6 +9,32 @@ const ThemeDetails = () => {
 	return <p>{`${theme}:${mode}`}</p>;
 };
 
+const renderForHydration = (app: ReactElement) => {
+	const originalError = console.error.bind(console);
+	// Emotion takes its browser path in jsdom even during renderToString.
+	const error = jest
+		.spyOn(console, 'error')
+		.mockImplementation((message, ...args: unknown[]) => {
+			if (
+				typeof message === 'string' &&
+				message.startsWith(
+					'Warning: useLayoutEffect does nothing on the server',
+				) &&
+				args.some(
+					(arg) => typeof arg === 'string' && arg.includes('@emotion/react'),
+				)
+			) {
+				return;
+			}
+			originalError(message, ...args);
+		});
+	try {
+		return renderToString(app);
+	} finally {
+		error.mockRestore();
+	}
+};
+
 const hydrate = (app: ReactElement, container: Element) => {
 	let unmount = () => {};
 	act(() => {
@@ -49,7 +75,7 @@ describe('Stand hydration', () => {
 				<ThemeDetails />
 			</Stand>
 		);
-		container.innerHTML = renderToString(app);
+		container.innerHTML = renderForHydration(app);
 		expect(container.textContent).toBe('blue:system');
 		const error = jest.spyOn(console, 'error').mockImplementation(() => {});
 
@@ -86,7 +112,7 @@ describe('Stand hydration', () => {
 				<ThemeDetails />
 			</Stand>
 		);
-		container.innerHTML = renderToString(app);
+		container.innerHTML = renderForHydration(app);
 		expect(container.textContent).toBe('blue:system');
 		const error = jest.spyOn(console, 'error').mockImplementation(() => {});
 
