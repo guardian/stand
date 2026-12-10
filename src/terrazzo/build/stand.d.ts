@@ -1668,6 +1668,7 @@ export const component: {
 			shared: {
 				backgroundColor: string;
 				boxShadow: string;
+				color: string;
 				containerPadding: string;
 				offset: string;
 				padding: {
@@ -2126,6 +2127,7 @@ export const component: {
 			backgroundColor: string;
 			borderRadius: string;
 			boxShadow: string;
+			color: string;
 			maxHeight: string;
 			maxWidth: string;
 			padding: {
@@ -2575,6 +2577,7 @@ export const component: {
 			};
 			offset: string;
 			option: {
+				color: string;
 				focused: {
 					backgroundColor: string;
 					outline: string;

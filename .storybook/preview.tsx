@@ -15,7 +15,6 @@ import { modes, themes, typographies } from '../src/terrazzo/themes';
 
 const globalStyles = css`
 	body {
-		color: #292929;
 		${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)};
 	}
 `;

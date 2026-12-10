@@ -2446,6 +2446,17 @@
 						"$type": "text",
 						"$value": "0 2px 6px 0 rgba(0, 0, 0, 0.3)"
 					},
+					"color": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					},
 					"containerPadding": {
 						"$type": "number",
 						"$value": 0
@@ -3306,6 +3317,17 @@
 					"$type": "text",
 					"$value": "0 2px 6px 0 rgba(0, 0, 0, 0.30)"
 				},
+				"color": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{semantic.colors.text.strong}"
+				},
 				"maxHeight": {
 					"$type": "dimension",
 					"$value": {
@@ -3881,6 +3903,17 @@
 					"$value": 8
 				},
 				"option": {
+					"color": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					},
 					"focused": {
 						"backgroundColor": {
 							"$type": "text",
