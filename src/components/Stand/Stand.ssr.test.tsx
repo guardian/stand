@@ -36,7 +36,7 @@ describe('Stand server rendering', () => {
 		).toContain('teal:dark');
 	});
 
-	test('includes the root background color in server-rendered global styles', () => {
+	test('includes the root background and text colors in server-rendered global styles', () => {
 		const markup = renderToString(
 			<Stand>
 				<ThemeDetails />
@@ -45,6 +45,9 @@ describe('Stand server rendering', () => {
 
 		expect(markup).toMatch(
 			/:root\s*\{\s*background-color:\s*var\(--stand-semantic-colors-bg-base\);?\s*\}/,
+		);
+		expect(markup).toMatch(
+			/:root\s*\{\s*color:\s*var\(--stand-semantic-colors-text-strong\);?\s*\}/,
 		);
 	});
 
@@ -60,10 +63,34 @@ describe('Stand server rendering', () => {
 		);
 
 		expect(markup).not.toContain(
-			'background-color:var(--semantic-colors-bg-base)',
+			'background-color:var(--stand-semantic-colors-bg-base)',
 		);
-		expect(markup).not.toContain('color:var(--semantic-colors-text-strong)');
+		expect(markup).not.toContain(
+			'color:var(--stand-semantic-colors-text-strong)',
+		);
 		expect(markup).toContain('teal:system');
+	});
+
+	test('can disable the root background and text colors independently', () => {
+		const withoutBackground = renderToString(
+			<Stand setRootBackgroundColor={false}>Content</Stand>,
+		);
+		expect(withoutBackground).not.toContain(
+			'background-color:var(--stand-semantic-colors-bg-base)',
+		);
+		expect(withoutBackground).toContain(
+			'color:var(--stand-semantic-colors-text-strong)',
+		);
+
+		const withoutTextColor = renderToString(
+			<Stand setRootTextColor={false}>Content</Stand>,
+		);
+		expect(withoutTextColor).toContain(
+			'background-color:var(--stand-semantic-colors-bg-base)',
+		);
+		expect(withoutTextColor).not.toContain(
+			'color:var(--stand-semantic-colors-text-strong)',
+		);
 	});
 
 	test('optionally omits token styles without removing the root background or theme', () => {
@@ -83,7 +110,9 @@ describe('Stand server rendering', () => {
 		expect(render(true)).toContain('--stand-test-token:123');
 		const markup = render(false);
 		expect(markup).not.toContain('--stand-test-token');
-		expect(markup).toContain('background-color:var(--semantic-colors-bg-base)');
+		expect(markup).toContain(
+			'background-color:var(--stand-semantic-colors-bg-base)',
+		);
 		expect(markup).toContain('teal:system');
 	});
 
