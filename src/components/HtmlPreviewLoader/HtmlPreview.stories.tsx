@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { articleEmail } from './fixtures/article';
 import { HtmlPreview } from './HtmlPreview';
 
@@ -67,7 +68,7 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				color: {
-					background: 'skyblue',
+					background: semantic.colors.fill.blueWeak,
 				},
 			},
 			paddingBottom: '20px',

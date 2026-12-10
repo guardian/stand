@@ -2,7 +2,7 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Keyboard } from 'react-aria-components';
 import { IconButton } from '../../IconButton';
-import { base, type component } from '../../terrazzo/build/stand';
+import { base, type component, semantic } from '../../terrazzo/build/stand';
 import type { DeepPartial } from '../../util/types';
 import { Menu, MenuItem, MenuSection, MenuSeparator, MenuToggle } from './Menu';
 
@@ -183,45 +183,45 @@ export const CustomTheme = {
 		const theme: DeepPartial<typeof component.menu> = {
 			menu: {
 				shared: {
-					border: `${base.sizing.size8Px} solid ${base.light.colors.orange[900]}`,
-					backgroundColor: base.light.colors.orange[50],
+					border: `${base.sizing.size8Px} solid ${semantic.colors.border.strong}`,
+					backgroundColor: semantic.colors.fill.orangeWeak,
 				},
 			},
 			menuItem: {
 				shared: {
 					hover: {
-						backgroundColor: base.light.colors.orange[100],
+						backgroundColor: semantic.colors.fill.orangeWeakHover,
 					},
 					label: {
-						color: base.light.colors.orange[900],
+						color: semantic.colors.text.orange,
 					},
 					aside: {
-						color: base.light.colors.orange[700],
+						color: semantic.colors.text.orange,
 					},
 					icon: {
-						color: base.light.colors.orange[900],
+						color: semantic.colors.text.orange,
 					},
 					description: {
-						color: base.light.colors.orange[700],
+						color: semantic.colors.text.orange,
 					},
 				},
 			},
 			menuSection: {
 				header: {
 					shared: {
-						backgroundColor: base.light.colors.orange[50],
-						color: base.light.colors.orange[900],
+						backgroundColor: semantic.colors.fill.orangeWeak,
+						color: semantic.colors.text.orange,
 					},
 				},
 			},
 			menuSeparator: {
 				shared: {
-					backgroundColor: base.light.colors.orange[200],
+					backgroundColor: semantic.colors.border.strong,
 				},
 			},
 			menuPopover: {
 				shared: {
-					shadow: `0 ${base.sizing.size2Px} ${base.sizing.size16Px} 0 rgb(255 165 0 / 0.3)`,
+					shadow: semantic.shadow.raised,
 				},
 			},
 		};
@@ -294,7 +294,7 @@ export const DangerouslyOverrideCss = {
 		`;
 
 		const menuSeparatorStyles = css`
-			filter: drop-shadow(0 1px 0 ${base.light.colors.blue[500]});
+			filter: drop-shadow(0 1px 0 ${semantic.colors.icon.blue});
 		`;
 
 		return (

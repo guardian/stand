@@ -52,13 +52,13 @@ export const CustomModalTheme = {
 				width: '600px',
 				maxWidth: '60vw',
 				backgroundColor: semantic.colors.fill.tealWeak,
-				boxShadow: '16px 8px 6px 6px rgba(0, 0, 0, 0.50)',
+				boxShadow: semantic.shadow.raised,
 				padding: {
 					bottom: semantic.spacing.stackSm,
 				},
 			},
 			overlay: {
-				backgroundColor: 'rgba(0, 255, 0, 0.10)',
+				backgroundColor: semantic.colors.bg.overlayOpaque,
 			},
 		},
 	},
@@ -111,8 +111,8 @@ export const DangerouslyOverrideCss = {
 	args: {
 		title: 'DangerouslyOverrideCss',
 		dangerouslyOverrideCss: css({
-			border: '8px dotted black',
-			background: 'repeating-linear-gradient(45deg, yellow, skyblue 100px)',
+			border: `8px dotted ${semantic.colors.border.strong}`,
+			background: `repeating-linear-gradient(45deg, ${semantic.colors.fill.yellowWeak}, ${semantic.colors.fill.blueWeak} 100px)`,
 			borderTopLeftRadius: 50,
 			borderBottomRightRadius: 50,
 		}),

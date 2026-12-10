@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { base, semantic } from '../../terrazzo/build/stand';
 import { tableStyles } from '../../util/storybook/styles';
 import { Badge } from './Badge';
 import { badgeColors, badgeSizes } from './types';
@@ -115,8 +115,8 @@ const customThemeParams = {
 		green: {
 			weight: {
 				strong: {
-					background: base.light.colors.coolPurple[200],
-					color: base.light.colors.coolPurple[900],
+					background: semantic.colors.fill.coolPurpleWeak,
+					color: semantic.colors.text.coolPurple,
 				},
 			},
 		},

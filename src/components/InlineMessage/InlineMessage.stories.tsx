@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { InlineMessage } from './InlineMessage';
 
 const meta = {
@@ -70,7 +70,7 @@ export const CustomTheme = {
 		level: 'error',
 		theme: {
 			error: {
-				color: base.light.colors.orange[400],
+				color: semantic.colors.text.orange,
 			},
 		},
 	},
@@ -81,7 +81,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Message with CSS overrides',
 		level: 'success',
 		dangerouslyOverrideCss: css`
-			background-color: ${base.light.colors.green[50]};
+			background-color: ${semantic.colors.fill.greenWeak};
 			padding: 16px;
 			border-radius: 4px;
 		`,

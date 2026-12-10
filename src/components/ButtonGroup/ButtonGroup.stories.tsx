@@ -38,7 +38,7 @@ export const CustomTheme = {
 export const DangerouslyOverrideCss = {
 	args: {
 		dangerouslyOverrideCss: css`
-			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+			border: ${base.sizing.size2Rem} solid ${semantic.colors.border.strong};
 			margin: ${base.spacing['8Rem']};
 			padding: ${base.spacing['8Rem']};
 		`,

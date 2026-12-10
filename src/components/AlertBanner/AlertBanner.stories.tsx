@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { AlertBanner } from './AlertBanner';
 
 const meta = {
@@ -181,11 +181,11 @@ export const CustomTheme = {
 		children: 'Unable to save changes.',
 		theme: {
 			error: {
-				backgroundColor: base.light.colors.red[100],
+				backgroundColor: semantic.colors.fill.redWeak,
 			},
 			shared: {
 				content: {
-					color: base.light.colors.red[700],
+					color: semantic.colors.text.red,
 				},
 			},
 		},

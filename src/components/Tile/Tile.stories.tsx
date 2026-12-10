@@ -1,7 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { base } from '../../terrazzo/build/stand';
+import { semantic } from '../../terrazzo/build/stand';
 import { until } from '../../terrazzo/utils/mq';
 import { Tile } from './Tile';
 
@@ -102,7 +102,7 @@ export const WithDifferentBackgroundColor = {
 		size: 'md',
 		theme: {
 			shared: {
-				backgroundColor: base.light.colors.magenta[900],
+				backgroundColor: semantic.colors.fill.magentaWeak,
 			},
 		},
 	},
@@ -223,10 +223,10 @@ export const SelectableWithColor = {
 		description: 'Unavailable',
 		dangerouslyOverrideCss: css`
 			&[data-selected] {
-				background-color: ${base.light.colors.magenta[900]};
+				background-color: ${semantic.colors.fill.magentaWeak};
 			}
 			&[data-hovered][data-selected] {
-				background-color: ${base.light.colors.magenta[700]};
+				background-color: ${semantic.colors.fill.magentaWeakHover};
 			}
 		`,
 	},
@@ -310,10 +310,10 @@ export const MultiSelectTileSelectedWithColor = {
 		description: 'Selected with a custom background',
 		dangerouslyOverrideCss: css`
 			&[data-selected] {
-				background-color: ${base.light.colors.magenta[900]};
+				background-color: ${semantic.colors.fill.magentaWeak};
 			}
 			&[data-hovered][data-selected] {
-				background-color: ${base.light.colors.magenta[700]};
+				background-color: ${semantic.colors.fill.magentaWeakHover};
 			}
 		`,
 	},

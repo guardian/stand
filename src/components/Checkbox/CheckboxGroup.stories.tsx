@@ -1,5 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { Checkbox } from './Checkbox';
 import { CheckboxGroup } from './CheckboxGroup';
 
@@ -231,7 +232,7 @@ export const DangerouslyOverrideCss = {
 		description: 'This is a description for the checkbox group.',
 		dangerouslyOverrideCss: css`
 			& > div:not(:last-child) {
-				border-bottom: 1px solid #e0e0e0;
+				border-bottom: 1px solid ${semantic.colors.border.weak};
 			}
 		`,
 	},
@@ -246,7 +247,8 @@ export const DangerouslyOverrideCss = {
 
 const LabelWithAsterisk = ({ label }: { label: string }) => (
 	<span>
-		{label} <span style={{ color: 'red', marginLeft: 4 }}>*</span>
+		{label}{' '}
+		<span style={{ color: semantic.colors.text.error, marginLeft: 4 }}>*</span>
 	</span>
 );
 

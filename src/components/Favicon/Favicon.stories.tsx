@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { base, semantic } from '../../terrazzo/build/stand';
 import { Favicon } from './Favicon';
 
 // from source: https://github.com/guardian/csnx/blob/main/libs/%40guardian/source/src/react-components/__generated__/icons/SvgHomeHouseOutlined.tsx
@@ -60,8 +60,8 @@ export const CustomTheme = {
 		letter: 'C',
 		theme: {
 			color: {
-				background: base.light.colors.coolPurple[700],
-				text: base.light.colors.orange[300],
+				background: semantic.colors.fill.coolPurpleWeak,
+				text: semantic.colors.text.orange,
 			},
 		},
 	},
@@ -72,9 +72,9 @@ export const DangerouslyOverrideCss = {
 	args: {
 		letter: 'O',
 		dangerouslyOverrideCss: css`
-			border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
-			background-color: ${base.light.colors.orange[700]};
-			color: ${base.light.colors.warmPurple[300]};
+			border: ${base.sizing.size2Rem} solid ${semantic.colors.border.strong};
+			background-color: ${semantic.colors.fill.orangeWeak};
+			color: ${semantic.colors.text.warmPurple};
 			border-radius: ${base.radius.corner4Px};
 		`,
 	},

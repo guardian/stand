@@ -1,12 +1,13 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { Grid, Item } from './Grid';
 
 const demoItemStyles = css`
-	background: #eff3ff;
-	border: 1px solid #b8c9ff;
+	background: ${semantic.colors.fill.blueWeak};
+	border: 1px solid ${semantic.colors.border.information};
 	border-radius: 6px;
-	color: #0f1f4d;
+	color: ${semantic.colors.text.strong};
 	padding: 16px;
 	text-align: center;
 `;

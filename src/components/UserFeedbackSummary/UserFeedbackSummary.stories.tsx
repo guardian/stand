@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { base } from '../../terrazzo/build/stand';
+import { base, semantic } from '../../terrazzo/build/stand';
 import { UserFeedbackSummary } from './UserFeedbackSummary';
 
 const meta = {
@@ -83,8 +83,8 @@ export const CustomTheme = {
 		children: 'Additional help text can be provided here',
 		theme: {
 			information: {
-				color: base.light.colors.orange[400],
-				borderColor: base.light.colors.orange[500],
+				color: semantic.colors.text.orange,
+				borderColor: semantic.colors.border.strong,
 			},
 		},
 	},
@@ -97,7 +97,7 @@ export const DangerouslyOverrideCss = {
 		children: 'Additional help text can be provided here',
 		dangerouslyOverrideCss: css`
 			padding: ${base.spacing['6Rem']};
-			background-color: ${base.light.colors.red[900]};
+			background-color: ${semantic.colors.fill.redWeak};
 		`,
 	},
 };
