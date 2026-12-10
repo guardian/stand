@@ -47,7 +47,7 @@ See [custom component build](#custom-component-build) for usage without React/Em
 
 We recommend using the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font for most icons, as it provides a wide range of icons in a single variable font file. To use Material Symbols, you need to load the font in your project.
 
-We are self hosting this font under a Guardian specific domain, so you can load the Open Sans variable font CSS file from our CDN.
+The `Stand` provider includes Outlined by default. Use `includeIconsFont="rounded"` or `includeIconsFont="sharp"` to select another style, or `includeIconsFont={false}` to load the font yourself. The font files are hosted on the Guardian CDN.
 
 You can load the Outlined (recommended), Rounded, or Sharp styles of Material Symbols by changing the URL to the relevant CSS file:
 
@@ -58,7 +58,7 @@ Via CSS `@import`:
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
 
 /* Rounded */
-@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRounded.css');
+@import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRound.css');
 
 /* Sharp */
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsSharp.css');
@@ -76,7 +76,7 @@ Via HTML `<link>`:
 <!-- Rounded -->
 <link
 	rel="stylesheet"
-	href="https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRounded.css"
+	href="https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsRound.css"
 />
 
 <!-- Sharp -->
@@ -93,7 +93,7 @@ We also publish the same CSS files in the `@guardian/stand` package if you prefe
 import '@guardian/stand/fonts/MaterialSymbolsOutlined.css';
 
 /* Rounded */
-import '@guardian/stand/fonts/MaterialSymbolsRounded.css';
+import '@guardian/stand/fonts/MaterialSymbolsRound.css';
 
 /* Sharp */
 import '@guardian/stand/fonts/MaterialSymbolsSharp.css';

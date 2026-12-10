@@ -72,6 +72,96 @@ A few components need extra dependencies:
 
 Compatible version ranges are listed under [`peerDependencies`](package.json) in `package.json`.
 
+## Usage
+
+See the [Tools Design System](https://guardian.github.io/stand/?path=/docs/stand-tools-design-system-introduction--docs) and [Shareable non-Design System Components](https://guardian.github.io/stand/?path=/docs/stand-shareable-non-design-system-components-introduction--docs) documentation for details.
+
+### Stand provider
+
+For React applications, we recommend wrapping your application once at the top level with `Stand`. It applies the theme to the HTML root and provides it to descendants, including portals. Do not nest `Stand` providers.
+
+```tsx
+import { Stand } from '@guardian/stand/Stand';
+
+<Stand>
+	<App />
+</Stand>;
+```
+
+| Prop                              | Values                                                                  | Default    | Description                                                         |
+| --------------------------------- | ----------------------------------------------------------------------- | ---------- | ------------------------------------------------------------------- |
+| `theme`                           | `blue`, `coolPurple`, `cyan`, `magenta`, `orange`, `teal`, `warmPurple` | `blue`     | Colour theme.                                                       |
+| `mode`                            | `system`, `light`, `dark`                                               | `system`   | Colour mode; `system` follows the user's preferred colour scheme.   |
+| `typography`                      | `normal`, `compact`                                                     | `normal`   | Typography density.                                                 |
+| `includeStandCss`                 | boolean                                                                 | `true`     | Inject the design-token stylesheet.                                 |
+| `includeResetCss`                 | boolean                                                                 | `true`     | Inject the global CSS reset.                                        |
+| `includeOpenSansFont`             | boolean                                                                 | `true`     | Include Open Sans font faces.                                       |
+| `includeGuardianHeadlineFont`     | boolean                                                                 | `false`    | Include Guardian Headline bold.                                     |
+| `includeGuardianTextEgyptianFont` | boolean                                                                 | `false`    | Include Guardian Text Egyptian regular and bold, including italics. |
+| `includeIconsFont`                | `outlined`, `rounded`, `sharp`, `false`                                 | `outlined` | Select a Material Symbols font style, or disable it.                |
+| `setRootBackgroundColor`          | boolean                                                                 | `true`     | Apply the theme's base background colour to the HTML root.          |
+| `setRootTextColor`                | boolean                                                                 | `true`     | Apply the theme's base text colour to the HTML root.                |
+| `children`                        | React nodes                                                             | Required   | Application content.                                                |
+
+For `theme`, `mode`, and `typography`, an explicit prop takes precedence over the corresponding initial HTML root attribute (`data-stand-theme`, `data-stand-mode`, or `data-stand-typography`), followed by the defaults in the table. Invalid attribute values are ignored with a warning. The initial attributes are read after hydration and are not watched for later changes. The provider updates the root attributes when its props change; for `system` mode it removes `data-stand-mode` so the stylesheet follows the system setting.
+
+For example, to customise the theme, mode, and typography:
+
+```tsx
+<Stand theme="teal" mode="dark" typography="compact">
+	<App />
+</Stand>
+```
+
+For server rendering, use the same theme values on the HTML root and the provider on both the server and client. Otherwise the theme can change after hydration when the provider reads the root attributes. For example:
+
+```html
+<html
+	data-stand-theme="teal"
+	data-stand-mode="dark"
+	data-stand-typography="compact"
+></html>
+```
+
+Use the matching `<Stand theme="teal" mode="dark" typography="compact">` configuration from the example above. For `mode="system"`, omit `data-stand-mode` from the HTML root.
+
+`Stand` injects the `stand.css` design tokens by default. If your application already loads them separately, disable that injection:
+
+```tsx
+import '@guardian/stand/stand.css';
+import { Stand } from '@guardian/stand/Stand';
+
+<Stand includeStandCss={false}>{/* Your application */}</Stand>;
+```
+
+The theme provider and root background styling remain active. This option does not remove the stylesheet from the JavaScript bundle.
+
+`Stand` also injects the global CSS reset by default. Set `includeResetCss={false}` if you load `@guardian/stand/util/reset.css` separately or manage resets yourself. This option is independent of `includeStandCss` and does not remove the reset from the JavaScript bundle.
+
+Set `setRootBackgroundColor={false}` and `setRootTextColor={false}` to manage the HTML root background and text colour yourself. The theme and token styles remain active. `Stand` sets the background with a CSS rule, so an existing inline background style can take precedence.
+
+Font options are independent of `includeStandCss`:
+
+```tsx
+<Stand
+	includeGuardianHeadlineFont
+	includeGuardianTextEgyptianFont
+	includeIconsFont="rounded"
+>
+	{/* Your application */}
+</Stand>
+```
+
+Set `includeOpenSansFont={false}` and `includeIconsFont={false}` to manage those fonts yourself.
+
+### Customisation
+
+We recommend using one of the colour schemes included with the `Stand` provider. If you need further component customisation, prefer the component's `theme` prop over `dangerouslyOverrideCss`. See the [CSS override decision record](docs/decision-records/2026-10-dangerously-override-css.md) for the trade-offs of CSS overrides.
+
+If you need a new colour scheme, reach out to the [P&E Design Systems team](https://chat.google.com/room/AAAAmwSkXk8).
+
+### Non-React usage
+
 **My project doesn't (or can't) use React, Emotion, or TypeScript:**
 
 You can still use design tokens and styles from the Tools Design System. Import [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) and/or JS design tokens directly from the package. Every component has a "Custom Component Build" section in its documentation showing how to do this.
@@ -92,9 +182,9 @@ You can import CSS variables from the package, provided your build process suppo
 
 ### Fonts
 
-Most applications only need **Open Sans** and **Guardian Headline**. Load **Guardian Text Egyptian** too if you use the `article-body-*` typography tokens.
+The `Stand` provider includes **Open Sans** by default. Most applications also need **Guardian Headline**; enable it with `includeGuardianHeadlineFont`. Enable **Guardian Text Egyptian** with `includeGuardianTextEgyptianFont` if you use the `article-body-*` typography tokens. Font files are hosted on the Guardian CDN.
 
-Open Sans is hosted on the Guardian CDN. You can load it with CSS `@import`, an HTML `<link>`, or from the package if your bundler supports CSS imports:
+If you don't use the `Stand` provider, or set `includeOpenSansFont={false}`, you can load Open Sans with CSS `@import`, an HTML `<link>`, or from the package if your bundler supports CSS imports:
 
 ```css
 @import url('https://assets.guim.co.uk/fonts/open-sans/OpenSans.css');
@@ -128,7 +218,7 @@ For the Guardian Text Egyptian `@font-face` declarations and other options, see 
 
 ### Icons
 
-Components that take a `symbol` or string `icon` prop use the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font, which is hosted on the Guardian CDN. We recommend the Outlined style:
+Components that take a `symbol` or string `icon` prop use the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font, which is hosted on the Guardian CDN. The `Stand` provider includes the Outlined style by default; use `includeIconsFont="rounded"` or `includeIconsFont="sharp"` for another style, or `includeIconsFont={false}` to provide it yourself. Without `Stand`, you can load the recommended Outlined style:
 
 ```css
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');
@@ -146,14 +236,6 @@ import '@guardian/stand/fonts/MaterialSymbolsOutlined.css';
 ```
 
 Rounded and Sharp styles are also available. For those, and for using SVG icons instead, see the [Icon](https://guardian.github.io/stand/?path=/docs/stand-tools-design-system-components-icon--docs) documentation.
-
-## Usage
-
-See the [Tools Design System](https://guardian.github.io/stand/?path=/docs/stand-tools-design-system-introduction--docs) and [Shareable non-Design System Components](https://guardian.github.io/stand/?path=/docs/stand-shareable-non-design-system-components-introduction--docs) documentation for details.
-
-### Customisation
-
-Prefer the `theme` prop to customise components using their typed design tokens. See the [CSS override decision record](docs/decision-records/2026-10-dangerously-override-css.md) for the trade-offs of `dangerouslyOverrideCss`.
 
 ## Contributing
 
