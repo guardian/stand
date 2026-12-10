@@ -94,6 +94,7 @@ export const datePickerPopoverStyles = (
 			${theme.popover.shared.padding.bottom}
 			${theme.popover.shared.padding.left};
 		box-shadow: ${theme.popover.shared.boxShadow};
+		color: ${theme.popover.shared.color};
 	`;
 };
 

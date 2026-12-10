@@ -40,6 +40,7 @@ export const modalStyles = (theme: ModalTheme): SerializedStyles => {
 		width: ${theme.modal.width};
 		max-width: ${theme.modal.maxWidth};
 		background-color: ${theme.modal.backgroundColor};
+		color: ${theme.modal.color};
 		padding-top: ${theme.modal.padding.top};
 		padding-bottom: ${theme.modal.padding.bottom};
 		padding-left: ${theme.modal.padding.left};

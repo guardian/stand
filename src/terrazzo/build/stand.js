@@ -2026,6 +2026,7 @@ export const component = {
 					'var(--stand-component-date-picker-popover-shared-background-color)',
 				boxShadow:
 					'var(--stand-component-date-picker-popover-shared-box-shadow)',
+				color: 'var(--stand-component-date-picker-popover-shared-color)',
 				containerPadding:
 					'var(--stand-component-date-picker-popover-shared-container-padding)',
 				offset: 'var(--stand-component-date-picker-popover-shared-offset)',
@@ -2597,6 +2598,7 @@ export const component = {
 			backgroundColor: 'var(--stand-component-modal-modal-background-color)',
 			borderRadius: 'var(--stand-component-modal-modal-border-radius)',
 			boxShadow: 'var(--stand-component-modal-modal-box-shadow)',
+			color: 'var(--stand-component-modal-modal-color)',
 			maxHeight: 'var(--stand-component-modal-modal-max-height)',
 			maxWidth: 'var(--stand-component-modal-modal-max-width)',
 			padding: {
@@ -3201,6 +3203,7 @@ export const component = {
 			},
 			offset: 'var(--stand-component-select-shared-offset)',
 			option: {
+				color: 'var(--stand-component-select-shared-option-color)',
 				focused: {
 					backgroundColor:
 						'var(--stand-component-select-shared-option-focused-background-color)',

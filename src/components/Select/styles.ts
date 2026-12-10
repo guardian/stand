@@ -29,6 +29,7 @@ export const listBoxItemStyles = (theme: SelectTheme): SerializedStyles => {
 		padding-right: ${theme.shared.option.paddingRight};
 		padding-top: ${theme.shared.option.paddingTop};
 		padding-bottom: ${theme.shared.option.paddingBottom};
+		color: ${theme.shared.option.color};
 
 		&[data-hovered] {
 			outline: ${theme.shared.hover.outline};
