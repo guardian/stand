@@ -6469,6 +6469,9 @@
 	);
 	--stand-component-date-picker-popover-shared-box-shadow: 0 2px 6px 0
 		rgba(0, 0, 0, 0.3);
+	--stand-component-date-picker-popover-shared-color: var(
+		--stand-semantic-colors-text-strong
+	);
 	--stand-component-date-picker-popover-shared-container-padding: 0;
 	--stand-component-date-picker-popover-shared-offset: 8;
 	--stand-component-date-picker-popover-shared-padding-bottom: var(
@@ -7137,6 +7140,7 @@
 		--stand-semantic-radius-corner-md
 	);
 	--stand-component-modal-modal-box-shadow: 0 2px 6px 0 rgba(0, 0, 0, 0.3);
+	--stand-component-modal-modal-color: var(--stand-semantic-colors-text-strong);
 	--stand-component-modal-modal-max-height: 90%;
 	--stand-component-modal-modal-max-width: min(484px, 90svw);
 	--stand-component-modal-modal-padding-bottom: var(
@@ -7926,6 +7930,9 @@
 		--stand-semantic-shadow-raised
 	);
 	--stand-component-select-shared-offset: 8;
+	--stand-component-select-shared-option-color: var(
+		--stand-semantic-colors-text-strong
+	);
 	--stand-component-select-shared-option-focused-background-color: inherit;
 	--stand-component-select-shared-option-focused-outline: var(
 			--stand-semantic-sizing-border-md
