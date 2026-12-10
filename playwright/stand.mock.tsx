@@ -1,6 +1,6 @@
 import { Component, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { Stand, useStandTheme } from '../src/Stand';
+import { Stand, useStandTheme } from '../src/components/Stand/Stand';
 import type { Mode, Theme } from '../src/terrazzo/themes';
 
 const ThemeDetails = () => {
