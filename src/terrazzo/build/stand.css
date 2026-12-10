@@ -608,12 +608,12 @@
 		--base-light-colors-neutral-300
 	);
 	--semantic-colors-border-accent: var(--theme-light-color-800);
-	--semantic-colors-border-disabled: var(--base-light-colors-neutral-300);
+	--semantic-colors-border-disabled: var(--base-light-colors-neutral-700);
 	--semantic-colors-border-error: var(--base-light-colors-red-300);
 	--semantic-colors-border-focused: var(--base-light-colors-cyan-600);
 	--semantic-colors-border-information: var(--base-light-colors-blue-700);
 	--semantic-colors-border-none: var(--base-light-colors-transparent-00);
-	--semantic-colors-border-selected: var(--theme-light-color-500);
+	--semantic-colors-border-selected: var(--theme-light-color-400);
 	--semantic-colors-border-selected-inverse: var(--theme-light-color-600);
 	--semantic-colors-border-strong: var(--base-light-colors-neutral-400);
 	--semantic-colors-border-strong-inverse: var(--base-light-colors-neutral-900);
@@ -4637,7 +4637,7 @@
 	--component-button-primary-shared-border: var(
 			--semantic-sizing-border-default
 		)
-		solid var(--semantic-colors-border-accent);
+		solid var(--semantic-colors-fill-accent-strong);
 	--component-button-primary-shared-border-radius: var(
 		--base-radius-corner4-rem
 	);

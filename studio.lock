@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-09T16:39:00Z"
+generated_at = "2026-12-10T11:43:17Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -13,8 +13,8 @@ dependencies = []
   source_ref_type = "branch"
   source_ref_name = "next"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:92a5cb40abc66c04d081cc73e5d94a8ca11fed8db0b5134f571b2d641059abe7"
-  updated_at = "2026-12-09T16:39:00Z"
+  output_hash = "sha256:f4696611752fee47002be587f8d322e6e7661735b8cf5be9c84acc37c187c808"
+  updated_at = "2026-12-10T11:43:17Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -66,8 +66,8 @@ dependencies = []
 
   [[exports.files]]
     path = "component/component.json"
-    hash = "sha256:f5c49a79f8e14b6644d13d05a0a11bba791c73d71016e6206729d7550e885b9e"
-    size = 162411
+    hash = "sha256:af8c829059ed87a5702929bce725cd529e6d824cf872fbd5dac8f0c93d5060c3"
+    size = 162614
     tokens = 0
 
   [[exports.files]]
@@ -78,7 +78,7 @@ dependencies = []
 
   [[exports.files]]
     path = "mode/light.json"
-    hash = "sha256:fee8e72873a5349668f82cd1749defab298ce30a9cb6b769fe560574994a80ca"
+    hash = "sha256:b75bb29d7389bbb9625d4e488670d9ea4a3ca8069bd9165ed6c629aadf0db771"
     size = 20085
     tokens = 0
 
@@ -101,5 +101,5 @@ dependencies = []
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:2b0dbdbf5f31d52a45cc38249932346e6009ba90c1f161980cb5c60d0276ce47"
+  lockfile_hash = "sha256:fe1da93875fa598700cc638768021e9e1663290ed75e3d963681668aa972b058"
   algorithm = "sha256"
