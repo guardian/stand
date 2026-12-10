@@ -17,7 +17,7 @@ export type StandTheme = {
 	isRoot: boolean;
 };
 
-export const StandThemeContext = createContext<StandTheme>({
+const StandThemeContext = createContext<StandTheme>({
 	theme: 'blue',
 	mode: 'system',
 	typography: 'normal',
