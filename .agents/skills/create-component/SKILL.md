@@ -42,7 +42,7 @@ Routine work within the new component's generated files, its documented tokens, 
    pnpm run create-component
    ```
 
-   Enter the component name as separate words, such as `alert banner`. The generator creates the component folder, implementation templates, stories, MDX, sandbox, token source, and `src/<PascalName>.ts` entrypoint. It also runs `pnpm run build-terrazzo` and prints a follow-up checklist.
+   Enter the component name as separate words, such as `alert banner`. The generator creates the component folder, implementation templates, stories, MDX, sandbox, token source, and `src/<PascalName>.ts` entrypoint. It prints a follow-up checklist but does not update the resolver or build tokens.
 
 3. Read the generated files and compare them with a nearby component of similar behavior. Do not assume the template's behavior, props, peer dependencies, or accessibility are sufficient.
    - The scaffold defaults to a Tools Design System story title; this is not approval or verification. Confirm the collection and update the story title and MDX metadata to match before publishing.
@@ -57,7 +57,7 @@ When a component request names a React Aria primitive or includes a design refer
 - Use existing Stand icon and typography patterns. For icon requirements such as Material Symbols, use the project's existing icon/font exports rather than adding a one-off icon implementation.
 - Verify the design in Storybook at every documented size and state, including the React, CSS, and JavaScript sandbox examples where those examples are meaningful.
 
-For example, a request for a ToggleSwitch based on the React Aria Switch component should include the React Aria Switch link, DTCG tokens under `src/terrazzo/tokens/component`, a component under `src/components`, complete types and styling, Storybook states for small/medium and on/off, and design validation against the supplied Figma reference.
+For example, a request for a ToggleSwitch based on the React Aria Switch component should include the React Aria Switch link, DTCG tokens under `src/terrazzo/tokens/local/component`, a component under `src/components`, complete types and styling, Storybook states for small/medium and on/off, and design validation against the supplied Figma reference.
 
 4. Complete the component implementation:
    - Implement the real behavior, states, and keyboard interactions.
@@ -73,7 +73,8 @@ For example, a request for a ToggleSwitch based on the React Aria Switch compone
    - Keep CSS-only consumers documented as not requiring React peers when applicable.
 
 6. Define and build design tokens:
-   - New components start with local tokens in `src/terrazzo/tokens/component/<camelName>.json`. Keep tokens local for Shareable non-Design System Components and unverified Tools Design System components.
+   - New components start with local tokens in `src/terrazzo/tokens/local/component/<camelName>.json`. Keep tokens local for Shareable non-Design System Components and unverified Tools Design System components.
+   - Add `{ "$ref": "./tokens/local/component/<camelName>.json" }` to `sets.component.sources` in `src/terrazzo/stand.resolver.json`, then run `pnpm run build-terrazzo`. The generated component theme will not type-check until its tokens are built.
    - Use semantic tokens to build Tools Design System UI. Do not use base tokens or hard-coded design values directly in UI; base tokens are the foundation for semantic tokens. Component tokens should reference semantic tokens.
    - If no semantic token fits the need, coordinate with the design systems team about adding one rather than using a base token or hard-coded value.
    - The shared files `base/base.json`, `semantic/semantic.json`, and `component/component.json` are managed in [Tokens Studio](https://tokens.studio/); do not edit them directly. Coordinate changes with the design systems team.
@@ -84,8 +85,8 @@ For example, a request for a ToggleSwitch based on the React Aria Switch compone
 7. Complete the public entrypoint and package exports:
    - Use the existing uppercase subpath convention, such as `@guardian/stand/Button`.
    - Add the generated `src/<PascalName>.ts` entrypoint to `package.json` `exports` and `typesVersions`.
-   - Add the component CSS export when a CSS build exists.
-   - Export the component token object from `src/index.ts` when it belongs in the root token API.
+   - Verify the component's CSS variables are present in the combined `stand.css` output.
+   - Verify its tokens are available through the root `component` object.
    - Do not expose internal implementation files as package entrypoints.
 
 8. Complete documentation and examples:
