@@ -40,6 +40,8 @@ Stand is built with [React](https://reactjs.org/), [Emotion](https://emotion.sh/
 
 All documentation is available on [Github Pages Storybook](https://guardian.github.io/stand/), which is updated with the latest changes to the library.
 
+The npm package also includes versioned documentation sources in `dist/docs/` and `dist/src/`, including component MDX, stories, and sandbox examples. These are source references for LLM/AI/humans rather than a standalone Storybook instance.
+
 ## Install
 
 The library is published to npm:

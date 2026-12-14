@@ -659,7 +659,10 @@
 		}
 	},
 	"files": [
-		"dist"
+		"dist",
+		"CHANGELOG.md",
+		"CONTRIBUTING.md",
+		"VISION.md"
 	],
 	"scripts": {
 		"build": "tsdown",
