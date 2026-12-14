@@ -5,7 +5,6 @@
  * - `@emotion/react`
  * - `react`
  * - `react-dom`
- * - `react-aria-components`
  * - `typescript`
  * TODO: Verify these peer dependencies before release, then remove this line.
  *

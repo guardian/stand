@@ -11,4 +11,4 @@ export {
 
 export { GlobalResetStyles } from './util/reset';
 
-export { from, until, between } from './terrazzo/utils/mq';
+export { breakpoints, from, until, between } from './terrazzo/utils/mq';

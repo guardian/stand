@@ -6,14 +6,14 @@ export const componentTsx = /* javascript */ `import { Typography } from '@guard
 
 export const Component = () => (
 	<>
-		{/* Paragraph element with default body-md preset and text children */}
+		{/* Heading example */}
 		<Typography element="h2" variant="headingXl">Wow! A heading!</Typography>
 
-		{/* Paragraph element with default body-md preset and text children */}
+		{/* Default bodyMd preset */}
 		<Typography>Body text here</Typography>
 
 		{/* Div with an italic text wrapped inside */}
-		<Typography element="div" variant="body-md">Some text, with <Typography element="i" variant="body-italic-md">even more text</Typography></Typography>
+		<Typography element="div" variant="bodyMd">Some text, with <Typography element="i" variant="bodyItalicMd">even more text</Typography></Typography>
 	</>
 );
 
