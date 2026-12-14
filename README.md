@@ -125,6 +125,8 @@ For server rendering, use the same theme values on the HTML root and the provide
 
 Use the matching `<Stand theme="teal" mode="dark" typography="compact">` configuration from the example above. For `mode="system"`, omit `data-stand-mode` from the HTML root.
 
+On the server and first client render, the provider uses its props or defaults; it reads existing root attributes after hydration. Ensure the provider's Emotion global styles, or a separately loaded `stand.css`, are present in the server-rendered page using your framework's CSS/Emotion SSR setup.
+
 `Stand` injects the `stand.css` design tokens by default. If your application already loads them separately, disable that injection:
 
 ```tsx
@@ -166,6 +168,18 @@ If you need a new colour scheme, reach out to the [P&E Design Systems team](http
 
 You can still use design tokens and styles from the Tools Design System. Import [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) and/or JS design tokens directly from the package. Every component has a "Custom Component Build" section in its documentation showing how to do this.
 
+Without the `Stand` provider, load the token stylesheet and set a theme on the HTML root. Loading the stylesheet alone does not define the theme's accent variables:
+
+```css
+@import '@guardian/stand/stand.css';
+```
+
+```html
+<html data-stand-theme="blue" data-stand-mode="light"></html>
+```
+
+Omit `data-stand-mode` to follow the system colour scheme, or set it to `dark`. Set `data-stand-typography="compact"` for compact typography; the default is `normal`. Without the provider, configure any reset, fonts, and root colours your application needs.
+
 Import Terrazzo tokens from the package root:
 
 ```ts
@@ -174,7 +188,7 @@ import { base, component, semantic } from '@guardian/stand';
 const buttonTokens = component.button;
 ```
 
-These token objects replace the individual `componentX`, `baseX` and `semanticX` exports and use CSS-variable references.
+These token objects replace the individual `componentX`, `baseX` and `semanticX` exports and use CSS-variable references rather than resolved values. CSS custom properties use the `--stand-` prefix. See the [Design Tokens documentation](https://guardian.github.io/stand/?path=/docs/design-tokens--docs) for local overrides.
 
 **My project doesn't use JavaScript at all:**
 
@@ -300,9 +314,9 @@ The [Design Tokens](https://www.w3.org/community/design-tokens/) specification p
 
 The project uses [Terrazzo](https://terrazzo.app/) to generate CSS and TypeScript token outputs from `src/terrazzo/tokens/`.
 
-The shared Tools Design System tokens in `src/terrazzo/tokens/base/base.json`, `src/terrazzo/tokens/semantic/semantic.json`, and `src/terrazzo/tokens/component/component.json` are managed in [Tokens Studio](https://tokens.studio/). All other token JSON files are maintained locally in this project. Shareable components and unverified Tools Design System components keep their component tokens local; after a component is verified, the design systems team moves its tokens to [Tokens Studio](https://tokens.studio/) and removes the local token file.
+The shared Tools Design System tokens under `src/terrazzo/tokens/studio/`, including base, semantic, component, theme, mode, and typography tokens, are managed in [Tokens Studio](https://tokens.studio/). Local component tokens are maintained in `src/terrazzo/tokens/local/component/`; after a component is verified, the design systems team moves its tokens to Tokens Studio and removes the local token file.
 
-To change [Tokens Studio](https://tokens.studio/) managed tokens (verified Design System Components), liaise with the design systems team. To sync them, run the **Sync Design Tokens** workflow from the Actions tab. Select the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Terrazzo outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
+To change Tokens Studio-managed tokens, liaise with the design systems team. The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root, then regenerate the Terrazzo outputs:
 

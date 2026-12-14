@@ -87,31 +87,31 @@ All new components must:
 
 ### Scaffold a component
 
-Use the component generator to create the initial source files and component token file:
+Run the component generator from the project root:
 
 ```sh
 pnpm run create-component
 ```
 
-When prompted, enter the component name in words, for example `alert banner`. The generator creates the component folder, React component templates, Storybook documentation and stories, sandbox, design-token file, and the public `src/AlertBanner.ts` entrypoint. It also runs Terrazzo and prints the remaining publication checklist.
+Enter the component name as separate words, for example `alert banner`. The generator creates component templates, stories, documentation, a sandbox, an entry point, and local tokens. It does not update the resolver or rebuild the generated tokens.
 
-**Note:** Separate words in the component name with spaces rather than camel or Pascal casing as this conversion happens automatically when the files are created. eg. 'alert banner'. If you supply a pre-cased name the created files will not be properly cased.
+Add the generated token file to `sets.component.sources` in `src/terrazzo/stand.resolver.json`. For example:
 
-The script does not add the component to the package exports or root token exports. Follow the steps in the [Exports](#exports) section and complete the checklist printed by the generator.
+```json
+{ "$ref": "./tokens/local/component/alertBanner.json" }
+```
 
-The scaffold uses the Tools Design System story title by default; this does not imply approval or verification. Before publishing, follow [Choosing a collection](#choosing-a-collection), update the story title if needed, and set the matching collection and verification status in the generated MDX metadata.
+Then run `pnpm run build-terrazzo`. The scaffold's component theme cannot type-check until its tokens are registered and built.
+
+Complete the implementation and the printed checklist, including adding the component entry point to `package.json` exports and `typesVersions`. Follow [Choosing a collection](#choosing-a-collection), update the story title if needed, and set the matching collection and verification status in the MDX metadata.
 
 ## Terrazzo - Design Tokens
 
 ### Token ownership
 
-These files are managed in [Tokens Studio](https://tokens.studio/) and are the source of truth for shared Tools Design System tokens:
+Files under `src/terrazzo/tokens/studio/`, including base, semantic, component, colour theme, mode, and typography tokens, are managed in [Tokens Studio](https://tokens.studio/). Do not edit them directly; coordinate changes with the design systems team.
 
-- `src/terrazzo/tokens/base/base.json`
-- `src/terrazzo/tokens/semantic/semantic.json`
-- `src/terrazzo/tokens/component/component.json`
-
-Do not edit these files directly. Coordinate any changes with the design systems team. To sync agreed changes, run the **Sync Design Tokens** workflow from the Actions tab. Choose the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Terrazzo outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
+The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root:
 
@@ -122,7 +122,7 @@ pnpm run build-terrazzo
 
 Review both the pulled token files and generated output before committing. Pulling from Figma variables is no longer supported.
 
-All other token JSON files under `src/terrazzo/tokens/` are local to this project. Contributors should create or edit local component token files only when adding a new component, or changing an unverified Tools Design System component or a Shareable non-Design System Component. Use existing semantic tokens in component tokens wherever possible. Edit the relevant JSON file using `$type` and `$value` in the [W3C Design Token Community Group format](https://design-tokens.github.io/community-group/format/), then run:
+Contributors should create or edit local component token files only when adding a new component, or changing an unverified Tools Design System component or a Shareable non-Design System Component. Use existing semantic tokens in component tokens wherever possible. Edit the relevant JSON file in `src/terrazzo/tokens/local/component/` using `$type` and `$value` in the [W3C Design Token Community Group format](https://design-tokens.github.io/community-group/format/). Add new files to the component sources in `src/terrazzo/stand.resolver.json`, then run:
 
 ```sh
 pnpm run build-terrazzo
@@ -130,9 +130,9 @@ pnpm run build-terrazzo
 
 Commit the source JSON and generated files in `src/terrazzo/build/` together.
 
-Shareable non-Design System Components and unverified Tools Design System components keep their component token files local under `src/terrazzo/tokens/component/`. When an unverified Tools Design System component is verified, the design systems team moves its tokens to [Tokens Studio](https://tokens.studio/) and removes its local token file. Changes to base or semantic tokens should go through the design systems team; contributors should not edit those token files themselves.
+Shareable non-Design System Components and unverified Tools Design System components keep their component token files local. When an unverified Tools Design System component is verified, the design systems team moves its tokens to Tokens Studio and removes its local token file. Changes to base or semantic tokens should go through the design systems team; contributors should not edit those token files themselves.
 
-The generated outputs include CSS custom properties under `src/terrazzo/build/css/` and typed JS/TS token objects under `src/terrazzo/build/typescript/`.
+The generated outputs are `src/terrazzo/build/stand.css`, `stand.js`, and `stand.d.ts`. The package exposes `base`, `semantic`, and `component` from the root entry point, rather than individual component token exports.
 
 ### Choosing token levels
 
@@ -181,7 +181,7 @@ export type { PartialAvatarTheme as AvatarTheme } from './components/Avatar/styl
 "Avatar": ["./dist/Avatar.d.ts"]
 ```
 
-3. **Check the build**: Run `pnpm run build` and verify that the new component's JS and CSS files are generated in `dist/` and that the exports are correct.
+3. **Check the build**: Run `pnpm run build` and verify that the component's JS entry points and declarations are generated in `dist/`, that its tokens are in the combined `stand.css` output, and that the exports are correct.
 
 ## Testing
 
