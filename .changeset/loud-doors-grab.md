@@ -19,6 +19,7 @@ Configure them with the new `Stand` provider for React or CSS attributes for non
 - Replaced individual token CSS entry points with `stand.css` and prefixed generated CSS custom properties with `--stand-`.
 - Replaced individual `componentX`, `baseX`, and `semanticX` token exports and their generated types with the `component`, `base`, and `semantic` objects at the package root.
 - Added the `Stand` provider for global styles and theme configuration. Colour mode follows the system preference by default.
+- Replaced separate compact typography variants with a `compact` typography setting applied to the standard variants.
 - Changed the typography helpers to accept Terrazzo's structured font tokens instead of the previous font shorthand.
 - Moved popover `offset` and `containerPadding` configuration from themes to numeric props on `Select`, `DatePicker`, and `TopBar`.
 - Removed semantic breakpoint tokens; the media-query helpers use fixed `sm`, `md`, and `lg` breakpoints.
@@ -133,6 +134,39 @@ Component variables are defined at the root. When overriding a semantic variable
 ```
 
 This redeclares all component variables in the scope; content rendered outside it, such as a portal, does not inherit the local override.
+
+## Typography variants
+
+The separate `*Compact*` typography variants and tokens have been removed. Use the equivalent standard variant and select compact typography with `Stand typography="compact"` or `data-stand-typography="compact"` on the HTML root. The default is `normal`. This setting applies to the whole application, so review other typography when switching modes.
+
+Most consumers should just require the "normal" typography variant and only switch to "compact" for specific applications which need to match the style of Guardian Agate Sans for the default font.
+
+| Before                                  | After                            |
+| --------------------------------------- | -------------------------------- |
+| `headingCompact{Xs,Sm,Md,Lg,Xl,2Xl}`    | `heading{Xs,Sm,Md,Lg,Xl,2Xl}`    |
+| `bodyCompact{Xs,Sm,Md,Lg,Xl}`           | `body{Xs,Sm,Md,Lg,Xl}`           |
+| `bodyCompactBold{Xs,Sm,Md,Lg,Xl}`       | `bodyBold{Xs,Sm,Md,Lg,Xl}`       |
+| `bodyCompactItalic{Xs,Sm,Md,Lg,Xl}`     | `bodyItalic{Xs,Sm,Md,Lg,Xl}`     |
+| `bodyCompactItalicBold{Xs,Sm,Md,Lg,Xl}` | `bodyItalicBold{Xs,Sm,Md,Lg,Xl}` |
+| `helpTextFormCompactMd`                 | `helpTextFormMd`                 |
+| `labelFormCompact{Sm,Md}`               | `labelForm{Sm,Md}`               |
+| `labelFormInlineCompact{Sm,Md}`         | `labelFormInline{Sm,Md}`         |
+| `metaCompactMd`                         | `metaMd`                         |
+
+For example, replace `<Typography variant="bodyCompactMd">` with `<Typography variant="bodyMd">`, and replace `semanticTypography.bodyCompactMd` with `semantic.typography.bodyMd`. To keep the compact treatment, configure the application:
+
+```tsx
+import { Stand } from '@guardian/stand/Stand';
+import { Typography } from '@guardian/stand/Typography';
+
+<Stand typography="compact">
+	<Typography element="p" variant="bodyMd">
+		Compact body text
+	</Typography>
+</Stand>;
+```
+
+For CSS consumers, replace variables such as `--semantic-typography-body-compact-md-font` with `--stand-semantic-typography-body-md-font` and set `data-stand-typography="compact"` on the root. Review the rendered result: the mapping selects the corresponding preset, not a guarantee of identical values to the previous release.
 
 ## Typography helpers
 

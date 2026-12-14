@@ -48,29 +48,29 @@ See the `peerDependencies` section of `package.json` for compatible versions.
 import { Typography } from '@guardian/stand/Typography';
 
 /* types, if required */
-import type { Typography, TypographyTheme } from '@guardian/stand/Typography';
+import type { TypographyProps, TypographyTheme } from '@guardian/stand/Typography';
 
-/* Paragraph element with body-md preset and text children */
-<Typography element="p" variant="body-md">Body text here</Typography>
+/* Paragraph element with bodyMd preset and text children */
+<Typography element="p" variant="bodyMd">Body text here</Typography>
 
 /* Div with an italic text wrapped inside */
-<Typography element="div" variant="body-md">Some text, with <Typography element="i" variant="body-italic-md">even more text</Typography></Typography>
+<Typography element="div" variant="bodyMd">Some text, with <Typography element="i" variant="bodyItalicMd">even more text</Typography></Typography>
 ```
 
 ## Props
 
-| Name                     | Type               | Required | Default | Description                                                                                                                                                                                 |
-| ------------------------ | ------------------ | -------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `element`                | Various            | Yes      | N/A     | HTML element to render with font applied to.                                                                                                                                                |
-| `variant`                | Various            | Yes      | N/A     | Font variant to apply as a CSS style to the element. See the list of variants from [typography tokens presets](/docs/stand-tools-design-system-semantic-typography--docs#typography-tokens) |
-| `children`               | `ReactNode`        | No       | N/A     | Content to render inside the supplied HTML element.                                                                                                                                         |
-| `theme`                  | `TypographyTheme`  | No       | N/A     | Custom theme overrides for the typography.                                                                                                                                                  |
-| `dangerouslyOverrideCss` | `SerializedStyles` | No       | N/A     | Escape hatch for custom CSS; see warning below.                                                                                                                                             |
-| `className`              | `string`           | No       | N/A     | Additional class name(s) for the typography.                                                                                                                                                |
+| Name                     | Type                                       | Required | Default    | Description                                                                                                                             |
+| ------------------------ | ------------------------------------------ | -------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| `element`                | `TypographyElement`                        | No       | `'span'`   | HTML element to render with the font applied.                                                                                           |
+| `variant`                | `TypographyVariant`                        | No       | `'bodyMd'` | Font variant to apply. See the [typography token presets](/docs/stand-tools-design-system-semantic-typography--docs#typography-tokens). |
+| `children`               | `ReactNode`                                | No       | N/A        | Content to render inside the supplied HTML element.                                                                                     |
+| `theme`                  | `TypographyTheme`                          | No       | N/A        | Custom theme overrides for the typography.                                                                                              |
+| `dangerouslyOverrideCss` | `SerializedStyles` \| `SerializedStyles[]` | No       | N/A        | Escape hatch for custom CSS; see warning below.                                                                                         |
+| `className`              | `string`                                   | No       | N/A        | Additional class name(s) for the typography.                                                                                            |
 
 ## Stories
 
-### body-md
+### bodyMd
 
 <Canvas layout="padded" of={Body} />
 
@@ -81,6 +81,23 @@ import type { Typography, TypographyTheme } from '@guardian/stand/Typography';
 For a full list of preset variants, see the semantic Typography docs.
 
 ## Customisation
+
+### Typography density
+
+The same variant names work in both typography modes. Set `typography="compact"` on the top-level `Stand` provider for compact typography throughout the application; `normal` is the default.
+
+```tsx
+import { Stand } from '@guardian/stand/Stand';
+import { Typography } from '@guardian/stand/Typography';
+
+<Stand typography="compact">
+	<Typography element="p" variant="bodyMd">
+		Compact body text
+	</Typography>
+</Stand>;
+```
+
+Without the provider, load `@guardian/stand/stand.css` and set `data-stand-typography="compact"` on the HTML root. The old `bodyCompact*` and `headingCompact*` variants have been removed; use `body*` and `heading*` with compact mode instead.
 
 ### Custom theme
 
@@ -96,7 +113,7 @@ const customTheme: TypographyTheme = {
 	color: 'red',
 };
 const Component = () => (
-	<Typography element="p" variant="body-md" theme={customTheme}>
+	<Typography element="p" variant="bodyMd" theme={customTheme}>
 		Text
 	</Typography>
 );
