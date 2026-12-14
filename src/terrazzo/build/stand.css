@@ -9146,6 +9146,9 @@
 	--stand-component-top-bar-background-color: var(
 		--stand-semantic-colors-bg-raised-level1
 	);
+	--stand-component-top-bar-background-color-inverse: var(
+		--stand-semantic-colors-bg-accent-strong
+	);
 	--stand-component-top-bar-border-bottom: var(
 			--stand-semantic-sizing-border-default
 		)
@@ -9260,8 +9263,15 @@
 			--stand-semantic-sizing-border-extra-wide
 		)
 		solid var(--stand-semantic-colors-border-selected);
+	--stand-component-top-bar-navigation-selected-border-bottom-inverse: var(
+			--stand-semantic-sizing-border-extra-wide
+		)
+		solid var(--stand-semantic-colors-border-selected-inverse);
 	--stand-component-top-bar-navigation-selected-color: var(
 		--stand-semantic-colors-text-strong
+	);
+	--stand-component-top-bar-navigation-selected-color-inverse: var(
+		--stand-semantic-colors-text-stronger-inverse
 	);
 	--stand-component-top-bar-navigation-shared-border-top: var(
 			--stand-semantic-sizing-border-extra-wide
@@ -9335,8 +9345,14 @@
 	--stand-component-top-bar-navigation-unselected-color: var(
 		--stand-semantic-colors-text-weak
 	);
+	--stand-component-top-bar-navigation-unselected-color-inverse: var(
+		--stand-semantic-colors-text-stronger-inverse
+	);
 	--stand-component-top-bar-tool-name-color: var(
 		--stand-semantic-colors-text-strong
+	);
+	--stand-component-top-bar-tool-name-color-inverse: var(
+		--stand-semantic-colors-text-stronger-inverse
 	);
 	--stand-component-top-bar-tool-name-divider-border: var(
 			--stand-semantic-sizing-border-default

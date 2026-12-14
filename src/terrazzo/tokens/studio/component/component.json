@@ -5114,6 +5114,17 @@
 				"$type": "color",
 				"$value": "{semantic.colors.bg.raisedLevel1}"
 			},
+			"backgroundColorInverse": {
+				"$extensions": {
+					"com.figma": {
+						"codeSyntax": {},
+						"hiddenFromPublishing": false,
+						"scopes": ["ALL_SCOPES"]
+					}
+				},
+				"$type": "color",
+				"$value": "{semantic.colors.bg.accentStrong}"
+			},
 			"borderBottom": {
 				"$type": "border",
 				"$value": {
@@ -5356,9 +5367,28 @@
 							"width": "{semantic.sizing.border.extraWide}"
 						}
 					},
+					"borderBottomInverse": {
+						"$type": "border",
+						"$value": {
+							"color": "{semantic.colors.border.selectedInverse}",
+							"style": "solid",
+							"width": "{semantic.sizing.border.extraWide}"
+						}
+					},
 					"color": {
 						"$type": "color",
 						"$value": "{semantic.colors.text.strong}"
+					},
+					"colorInverse": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.strongerInverse}"
 					}
 				},
 				"shared": {
@@ -5498,6 +5528,17 @@
 					"color": {
 						"$type": "color",
 						"$value": "{semantic.colors.text.weak}"
+					},
+					"colorInverse": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.strongerInverse}"
 					}
 				}
 			},
@@ -5505,6 +5546,17 @@
 				"color": {
 					"$type": "color",
 					"$value": "{semantic.colors.text.strong}"
+				},
+				"colorInverse": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{semantic.colors.text.strongerInverse}"
 				},
 				"divider": {
 					"border": {
