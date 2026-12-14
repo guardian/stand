@@ -4,33 +4,86 @@
 
 # Summary
 
-TODO: Next major update branch. Update this with the relevant summary of changes for the next major release.
+Stand now supports application-wide colour themes, light and dark modes (including system preference), and normal or compact typography variants.
 
-Stand now uses Terrazzo-generated CSS variables for design tokens, CSS variables now correctly use references. Layout and reset styles are no longer exposed as design tokens; component CSS owns these implementation defaults.
+Configure them with the new `Stand` provider for React or CSS attributes for non-React applications.
 
 # Changes
-
-TODO: List all the changes included in this major update and PRs.
 
 - Rename the CSS override prop to `dangerouslyOverrideCss` across all components. Prefer `theme` for customisation; CSS overrides make components harder to maintain and update, and may break design system conventions.
 - Removed layout and reset properties from component tokens and updated generated CSS and TypeScript token outputs.
 - Moved the affected layout and reset styles into component styles across the component library.
 - Removed theme customization and theme types from `Tabs.TabList`, `Tabs.TabPanels`, and `Tabs.TabPanel`. `Tabs` and `Tabs.Tab` retain their theme props.
+- Removed the container `theme` prop from `Dialog`; its subcomponents retain their supported theme props.
 - Migrated component themes and styles from Style Dictionary values to Terrazzo CSS-variable references.
+- Replaced individual token CSS entry points with `stand.css` and prefixed generated CSS custom properties with `--stand-`.
 - Replaced individual `componentX`, `baseX`, and `semanticX` token exports and their generated types with the `component`, `base`, and `semantic` objects at the package root.
+- Added the `Stand` provider for global styles and theme configuration. Colour mode follows the system preference by default.
 - Changed the typography helpers to accept Terrazzo's structured font tokens instead of the previous font shorthand.
 - Moved popover `offset` and `containerPadding` configuration from themes to numeric props on `Select`, `DatePicker`, and `TopBar`.
 - Removed semantic breakpoint tokens; the media-query helpers use fixed `sm`, `md`, and `lg` breakpoints.
 
 # Migration Guide
 
-> TODO: List all the steps required to migrate from the previous major version to this one.
-> TODO: Review this section for accuracy and completeness, ensuring all breaking changes and migration steps are covered before publishing.
-
-- Replace existing `cssOverrides` prop name with `dangerouslyOverrideCss`, including nested component props. The previous prop name is no longer supported. Where possible, move custom styling into the component's `theme` prop instead.
-- Remove references to deleted layout and reset properties from custom component themes and direct token imports; those properties are no longer part of the generated token API.
+- Replace existing `cssOverrides` prop name with `dangerouslyOverrideCss`, including nested component props. The previous prop name is no longer supported. Where possible, move custom styling into the component's `theme` prop instead where possible.
+- Remove references to deleted layout and reset properties from custom component themes and direct token imports; those properties are no longer part of the generated token API, if needed wrap your component in a container element and apply the layout or reset styles there, or use `dangerouslyOverrideCss` for one-off overrides (not recommended).
 - Remove references to layout and reset values from token overrides; these implementation defaults are no longer part of the token customization API.
 - Remove `theme` props and `TabListTheme`, `TabPanelsTheme`, and `TabPanelTheme` type imports from Tabs sub-components. Use `theme` on `Tabs` or `Tabs.Tab` for supported design-token customization.
+- Remove the container `theme` prop from `Dialog`. Its supported subcomponent themes remain available; use `dangerouslyOverrideCss` on `Dialog` if container layout overrides are still needed.
+
+## Set up the theme
+
+For React applications, wrap the application once at the top level with `Stand`:
+
+```tsx
+import { Stand } from '@guardian/stand/Stand';
+
+<Stand mode="light">
+	<App />
+</Stand>;
+```
+
+The provider defaults to the `blue` theme, `system` mode, and `normal` typography. System mode follows the user's preferred colour scheme; set `mode="light"` to keep a light appearance, or choose `mode="dark"`. Do not nest providers.
+
+`Stand` injects the token stylesheet and CSS reset, Open Sans and Material Symbols Outlined font faces, and root background and text colours by default. If you already manage these, use `includeStandCss={false}`, `includeResetCss={false}`, `includeOpenSansFont={false}`, `includeIconsFont={false}`, `setRootBackgroundColor={false}`, or `setRootTextColor={false}` as appropriate. Guardian Headline and Guardian Text Egyptian fonts are opt-in. See the [provider documentation](https://github.com/guardian/stand#stand-provider) for the available options. Disabling token or reset injection does not remove those styles from the JavaScript bundle.
+
+For example, customise the provider with a teal colour theme, dark mode, compact typography, and Guardian Headline:
+
+```tsx
+<Stand
+	theme="teal"
+	mode="dark"
+	typography="compact"
+	includeGuardianHeadlineFont
+	includeResetCss={false}
+>
+	<App />
+</Stand>
+```
+
+This example disables the provider's reset because the application manages its own.
+
+### Server side rendering (SSR)
+
+The provider reads initial HTML root attributes after hydration; on the server and first client render it uses props or defaults. Set matching attributes on the HTML root and pass the same values to `Stand` on both server and client to avoid a theme change after hydration. For the customised provider above, render:
+
+```html
+<html
+	data-stand-theme="teal"
+	data-stand-mode="dark"
+	data-stand-typography="compact"
+></html>
+```
+
+Explicit provider props take precedence over initial root attributes. For `mode="system"`, omit `data-stand-mode` so the stylesheet follows the system preference. Ensure the provider's Emotion global styles, or a separately loaded `stand.css`, are present in the server-rendered page using your framework's CSS/Emotion SSR setup. The provider updates root attributes when its props change.
+
+If you do not use the provider, load `@guardian/stand/stand.css` globally and set a theme on the HTML root; loading the stylesheet alone does not define the theme's accent variables:
+
+```html
+<html data-stand-theme="blue" data-stand-mode="light"></html>
+```
+
+Omit `data-stand-mode` to follow the system preference, or set it to `dark`. You are also responsible for any reset, fonts, and root colours your application needs.
 
 ## Design tokens and themes
 
@@ -44,20 +97,42 @@ import { componentButton } from '@guardian/stand/Button';
 // After
 import { base, component, semantic } from '@guardian/stand';
 
-const color = base.colors.blue['500'];
+const color = base.light.colors.blue['500'];
 const textColor = semantic.colors.text.strong;
 const buttonTokens = component.button;
 ```
 
 Replace removed generated token types such as `ComponentButton`, `BaseColors`, and `SemanticColors` with types derived from these objects, for example `typeof component.button`. For component `theme` props, continue to use the component's exported theme type, such as `ButtonTheme` from `@guardian/stand/Button`.
 
-Token values are now CSS-variable references rather than resolved values. Ensure the `stand.css` stylesheet is loaded globally, including when using React components, and update any code that parses, compares, or performs arithmetic on token values. Review custom theme overrides for changed token shapes and types; for example, numeric token values may now be CSS strings.
+Token values are now CSS-variable references rather than resolved values. Update any code that parses, compares, or performs arithmetic on token values. Review custom theme overrides for changed token shapes and types. For example, Grid column counts are now strings:
 
-Import the stylesheet once in your application entry point:
+```tsx
+// Before: <Grid theme={{ sm: { columns: 12 } }} />
+<Grid theme={{ sm: { columns: '12' } }} />
+```
+
+Grid's `shared.direction`, `wrap`, `justifyContent`, and `alignItems` are no longer theme tokens. If those layout customizations are still needed, use `dangerouslyOverrideCss`.
+
+Remove individual imports such as `@guardian/stand/semantic/colors.css` or `@guardian/stand/component/button.css`; these entry points are no longer available. If you do not use the provider's stylesheet injection, replace them with a single import in your application entry point:
 
 ```ts
 import '@guardian/stand/stand.css';
 ```
+
+Existing CSS custom-property references and overrides also need updating to their new names, for example `--semantic-colors-bg-base` becomes `--stand-semantic-colors-bg-base`. Review token paths as well as the prefix because some token shapes and names have changed.
+
+Component variables are defined at the root. When overriding a semantic variable locally and expecting component variables to reference it, add `data-stand-local-scope` to the same container to redeclare component variables in that scope:
+
+```html
+<div
+	data-stand-local-scope
+	style="--stand-semantic-colors-fill-accent-strong: rebeccapurple"
+>
+	<!-- Components in this scope use the local semantic value. -->
+</div>
+```
+
+This redeclares all component variables in the scope; content rendered outside it, such as a portal, does not inherit the local override.
 
 ## Typography helpers
 
