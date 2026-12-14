@@ -10,27 +10,34 @@ Configure them with the new `Stand` provider for React or CSS attributes for non
 
 # Changes
 
-- Rename the CSS override prop to `dangerouslyOverrideCss` across all components. Prefer `theme` for customisation; CSS overrides make components harder to maintain and update, and may break design system conventions.
+- Rename the CSS override prop to `dangerouslyOverrideCss` across all components. Use `theme` for component customisation where applicable, and apply layout changes to a container. Only use `dangerouslyOverrideCss` when layout changes cannot be applied to a container; overrides can break design system conventions and make components harder to maintain and update.
 - Removed layout and reset properties from component tokens and updated generated CSS and TypeScript token outputs.
 - Moved the affected layout and reset styles into component styles across the component library.
 - Removed theme customization and theme types from `Tabs.TabList`, `Tabs.TabPanels`, and `Tabs.TabPanel`. `Tabs` and `Tabs.Tab` retain their theme props.
 - Removed the container `theme` prop from `Dialog`; its subcomponents retain their supported theme props.
 - Migrated component themes and styles from Style Dictionary values to Terrazzo CSS-variable references.
+- Renamed the TopBar navigation theme key `_menuOpen` to `menuOpen`.
 - Replaced individual token CSS entry points with `stand.css` and prefixed generated CSS custom properties with `--stand-`.
 - Replaced individual `componentX`, `baseX`, and `semanticX` token exports and their generated types with the `component`, `base`, and `semantic` objects at the package root.
 - Added the `Stand` provider for global styles and theme configuration. Colour mode follows the system preference by default.
 - Replaced separate compact typography variants with a `compact` typography setting applied to the standard variants.
 - Changed the typography helpers to accept Terrazzo's structured font tokens instead of the previous font shorthand.
 - Moved popover `offset` and `containerPadding` configuration from themes to numeric props on `Select`, `DatePicker`, and `TopBar`.
-- Removed semantic breakpoint tokens; the media-query helpers use fixed `sm`, `md`, and `lg` breakpoints.
+- Removed semantic breakpoint tokens; import `breakpoints` from `@guardian/stand/utils` for the fixed numeric minimum widths (`sm: 0`, `md: 830`, `lg: 1056`, in pixels), or use the media-query helpers.
 
 # Migration Guide
 
-- Replace existing `cssOverrides` prop name with `dangerouslyOverrideCss`, including nested component props. The previous prop name is no longer supported. Where possible, move custom styling into the component's `theme` prop instead where possible.
-- Remove references to deleted layout and reset properties from custom component themes and direct token imports; those properties are no longer part of the generated token API, if needed wrap your component in a container element and apply the layout or reset styles there, or use `dangerouslyOverrideCss` for one-off overrides (not recommended).
+- [Set up the theme and provider](#set-up-the-theme), including [server-side rendering](#server-side-rendering-ssr) if applicable.
+- Update [design tokens and themes](#design-tokens-and-themes).
+- Replace `cssOverrides` with `dangerouslyOverrideCss`, including in nested component props; the previous name is no longer supported. Where applicable, use the component's `theme` prop for customisation instead. Apply layout changes to a container, and only use `dangerouslyOverrideCss` when that is not possible.
+- Remove references to deleted layout and reset properties from custom component themes and direct token imports; those properties are no longer part of the generated token API. Apply layout and reset styles to a container where possible, using `dangerouslyOverrideCss` only when layout changes cannot be applied there.
 - Remove references to layout and reset values from token overrides; these implementation defaults are no longer part of the token customization API.
+- Migrate [typography variants](#typography-variants) and [typography helpers](#typography-helpers).
+- Replace `semanticBreakpoints` from `@guardian/stand` with `breakpoints` from `@guardian/stand/utils`. Values are now numbers in pixels rather than strings with a `px` suffix (`sm: 0`, `md: 830`, `lg: 1056`); add the suffix when needed for CSS. Replace the removed `SemanticBreakpoints` type with `typeof breakpoints`.
 - Remove `theme` props and `TabListTheme`, `TabPanelsTheme`, and `TabPanelTheme` type imports from Tabs sub-components. Use `theme` on `Tabs` or `Tabs.Tab` for supported design-token customization.
-- Remove the container `theme` prop from `Dialog`. Its supported subcomponent themes remain available; use `dangerouslyOverrideCss` on `Dialog` if container layout overrides are still needed.
+- Remove the container `theme` prop from `Dialog`. Its supported subcomponent themes remain available; apply layout changes to a surrounding container where possible, using `dangerouslyOverrideCss` on `Dialog` only when they cannot be applied there.
+- Rename `theme.navigation.shared._menuOpen` to `theme.navigation.shared.menuOpen` in `TopBar` overrides, and `theme.shared._menuOpen` to `theme.shared.menuOpen` in `TopBarNavigation` overrides. For direct token access, use `component.topBar.navigation.shared.menuOpen` instead of `componentTopBar.navigation.shared._menuOpen`. The internal `_menuOpen` component props have not been renamed.
+- Update [popover positioning](#popover-positioning).
 
 ## Set up the theme
 
@@ -112,7 +119,7 @@ Token values are now CSS-variable references rather than resolved values. Update
 <Grid theme={{ sm: { columns: '12' } }} />
 ```
 
-Grid's `shared.direction`, `wrap`, `justifyContent`, and `alignItems` are no longer theme tokens. If those layout customizations are still needed, use `dangerouslyOverrideCss`.
+Grid's `shared.direction`, `wrap`, `justifyContent`, and `alignItems` are no longer theme tokens. Apply layout changes to a container where possible, using `dangerouslyOverrideCss` only when they cannot be applied there.
 
 Remove individual imports such as `@guardian/stand/semantic/colors.css` or `@guardian/stand/component/button.css`; these entry points are no longer available. If you do not use the provider's stylesheet injection, replace them with a single import in your application entry point:
 

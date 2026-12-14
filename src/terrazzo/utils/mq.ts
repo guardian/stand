@@ -1,3 +1,4 @@
+/** Minimum viewport widths in pixels, shared by the media-query helpers. */
 export const breakpoints = {
 	lg: 1056,
 	md: 830,

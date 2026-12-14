@@ -160,9 +160,32 @@ Set `includeOpenSansFont={false}` and `includeIconsFont={false}` to manage those
 
 ### Customisation
 
-We recommend using one of the colour schemes included with the `Stand` provider. If you need further component customisation, prefer the component's `theme` prop over `dangerouslyOverrideCss`. See the [CSS override decision record](docs/decision-records/2026-10-dangerously-override-css.md) for the trade-offs of CSS overrides.
+We recommend using one of the colour schemes included with the `Stand` provider. To customise an individual component, use its `theme` prop where available. Pass a partial theme containing only the tokens you want to change; the component merges it with its default theme. For example:
 
-If you need a new colour scheme, reach out to the [P&E Design Systems team](https://chat.google.com/room/AAAAmwSkXk8).
+```tsx
+import { semantic } from '@guardian/stand';
+import { Button } from '@guardian/stand/Button';
+import type { ButtonTheme } from '@guardian/stand/Button';
+
+const buttonTheme: ButtonTheme = {
+	primary: {
+		shared: {
+			backgroundColor: semantic.colors.fill.coolPurpleWeak,
+			color: semantic.colors.text.coolPurple,
+			hover: { backgroundColor: semantic.colors.fill.coolPurpleWeakHover },
+			active: { backgroundColor: semantic.colors.fill.coolPurpleWeakPressed },
+		},
+	},
+};
+
+<Button theme={buttonTheme}>Save</Button>;
+```
+
+See each component's documentation and type definitions for its supported theme tokens and examples. For layout, prefer wrapping the component in a container and styling that container.
+
+Use `dangerouslyOverrideCss` only when the `theme` prop cannot meet your needs and a wrapping the component in a container element cannot be used to manage the layout. CSS overrides can break design system conventions and make components harder to maintain; raise their use with the [P&E Design Systems team](https://chat.google.com/room/AAAAmwSkXk8). See the [CSS override decision record](./?path=/docs/architecture-decision-records--docs#make-arbitrary-css-overrides-an-explicit-escape-hatch) for more detail.
+
+If you need a new colour scheme, reach out to the Design Systems team.
 
 ### Non-React usage
 

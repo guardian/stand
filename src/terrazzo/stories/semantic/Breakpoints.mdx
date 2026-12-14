@@ -104,7 +104,15 @@ One box highlights at a time as you move through each range:
 
 ## Breakpoint values
 
-The fixed minimum widths are `sm: 0px`, `md: 830px`, and `lg: 1056px`. They are not exported as design tokens or CSS custom properties.
+The fixed minimum widths are `sm: 0px`, `md: 830px`, and `lg: 1056px`. Import them as numbers (in pixels) when working outside CSS:
+
+```ts
+import { breakpoints } from '@guardian/stand/utils';
+
+const mediumWidth = breakpoints.md; // 830
+```
+
+These are not exported as design tokens or CSS custom properties.
 
 ---
 
