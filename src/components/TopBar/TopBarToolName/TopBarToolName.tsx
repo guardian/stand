@@ -34,7 +34,7 @@ function ToolName({
 			<div
 				css={[toolNameStyles(mergedTheme, { inverse }), dangerouslyOverrideCss]}
 			>
-				<Favicon {...favicon} />
+				<Favicon {...favicon} inverse={inverse} />
 				<div css={[toolNameTypography(mergedTheme, { collapseBelow })]}>
 					{name}
 				</div>

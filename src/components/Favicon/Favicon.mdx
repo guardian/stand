@@ -1,6 +1,7 @@
 import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import FaviconStories, {
 	Letter,
+	LetterInverse,
 	IconSymbol,
 	IconSvg,
 	Image,
@@ -78,6 +79,7 @@ import type { FaviconProps, FaviconTheme } from '@guardian/stand/Favicon';
 | `icon`                   | `IconProps['symbol']` \| `Exclude<IconProps['children'], string>` | Conditional | N/A     | Icon rendered inside the favicon. Accepts a `MaterialSymbol` name or a non-string `ReactNode` (e.g. an SVG element). Size is default. |
 | `src`                    | `string`                                                          | Conditional | N/A     | URL of the favicon image.                                                                                                             |
 | `alt`                    | `string`                                                          | Conditional | N/A     | Alt text for the image for accessibility.                                                                                             |
+| `inverse`                | `boolean`                                                         | No          | `false` | Applies inverse colour scheme.                                                                                                        |
 | `theme`                  | `FaviconTheme`                                                    | No          | N/A     | Custom theme overrides for the favicon.                                                                                               |
 | `dangerouslyOverrideCss` | `SerializedStyles`                                                | No          | N/A     | Escape hatch for custom CSS; see warning below.                                                                                       |
 | `className`              | `string`                                                          | No          | N/A     | Additional class name(s) for the favicon.                                                                                             |
@@ -89,6 +91,10 @@ One of `letter`, `icon` and `src` must be supplied. When using `src`, the `alt` 
 ### Letter
 
 <Canvas layout="padded" of={Letter} />
+
+### Letter Inverse
+
+<Canvas layout="padded" of={LetterInverse} />
 
 ### Icon Symbol
 
