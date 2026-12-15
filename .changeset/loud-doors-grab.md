@@ -6,7 +6,7 @@
 
 Stand now supports application-wide colour themes, light and dark modes (including system preference), and normal or compact typography variants.
 
-Configure them with the new `Stand` provider for React or CSS attributes for non-React applications.
+Configure them with the new `StandProvider` for React or CSS attributes for non-React applications.
 
 # Changes
 
@@ -19,7 +19,7 @@ Configure them with the new `Stand` provider for React or CSS attributes for non
 - Renamed the TopBar navigation theme key `_menuOpen` to `menuOpen`.
 - Replaced individual token CSS entry points with `stand.css` and prefixed generated CSS custom properties with `--stand-`.
 - Replaced individual `componentX`, `baseX`, and `semanticX` token exports and their generated types with the `component`, `base`, and `semantic` objects at the package root.
-- Added the `Stand` provider for global styles and theme configuration. Colour mode follows the system preference by default.
+- Added the `StandProvider` for global styles and theme configuration. Colour mode follows the system preference by default.
 - Replaced separate compact typography variants with a `compact` typography setting applied to the standard variants.
 - Changed the typography helpers to accept Terrazzo's structured font tokens instead of the previous font shorthand.
 - Moved popover `offset` and `containerPadding` configuration from themes to numeric props on `Select`, `DatePicker`, and `TopBar`.
@@ -41,24 +41,24 @@ Configure them with the new `Stand` provider for React or CSS attributes for non
 
 ## Set up the theme
 
-For React applications, wrap the application once at the top level with `Stand`:
+For React applications, wrap the application once at the top level with `StandProvider`:
 
 ```tsx
-import { Stand } from '@guardian/stand/Stand';
+import { StandProvider } from '@guardian/stand/StandProvider';
 
-<Stand mode="light">
+<StandProvider mode="light">
 	<App />
-</Stand>;
+</StandProvider>;
 ```
 
 The provider defaults to the `blue` theme, `system` mode, and `normal` typography. System mode follows the user's preferred colour scheme; set `mode="light"` to keep a light appearance, or choose `mode="dark"`. Do not nest providers.
 
-`Stand` injects the token stylesheet and CSS reset, Open Sans and Material Symbols Outlined font faces, and root background and text colours by default. If you already manage these, use `includeStandCss={false}`, `includeResetCss={false}`, `includeOpenSansFont={false}`, `includeIconsFont={false}`, `setRootBackgroundColor={false}`, or `setRootTextColor={false}` as appropriate. Guardian Headline and Guardian Text Egyptian fonts are opt-in. See the [provider documentation](https://github.com/guardian/stand#stand-provider) for the available options. Disabling token or reset injection does not remove those styles from the JavaScript bundle.
+`StandProvider` injects the token stylesheet and CSS reset, Open Sans and Material Symbols Outlined font faces, and root background and text colours by default. If you already manage these, use `includeStandCss={false}`, `includeResetCss={false}`, `includeOpenSansFont={false}`, `includeIconsFont={false}`, `setRootBackgroundColor={false}`, or `setRootTextColor={false}` as appropriate. Guardian Headline and Guardian Text Egyptian fonts are opt-in. See the [provider documentation](https://github.com/guardian/stand#stand-provider) for the available options. Disabling token or reset injection does not remove those styles from the JavaScript bundle.
 
 For example, customise the provider with a teal colour theme, dark mode, compact typography, and Guardian Headline:
 
 ```tsx
-<Stand
+<StandProvider
 	theme="teal"
 	mode="dark"
 	typography="compact"
@@ -66,14 +66,14 @@ For example, customise the provider with a teal colour theme, dark mode, compact
 	includeResetCss={false}
 >
 	<App />
-</Stand>
+</StandProvider>
 ```
 
 This example disables the provider's reset because the application manages its own.
 
 ### Server side rendering (SSR)
 
-The provider reads initial HTML root attributes after hydration; on the server and first client render it uses props or defaults. Set matching attributes on the HTML root and pass the same values to `Stand` on both server and client to avoid a theme change after hydration. For the customised provider above, render:
+The provider reads initial HTML root attributes after hydration; on the server and first client render it uses props or defaults. Set matching attributes on the HTML root and pass the same values to `StandProvider` on both server and client to avoid a theme change after hydration. For the customised provider above, render:
 
 ```html
 <html
@@ -144,7 +144,7 @@ This redeclares all component variables in the scope; content rendered outside i
 
 ## Typography variants
 
-The separate `*Compact*` typography variants and tokens have been removed. Use the equivalent standard variant and select compact typography with `Stand typography="compact"` or `data-stand-typography="compact"` on the HTML root. The default is `normal`. This setting applies to the whole application, so review other typography when switching modes.
+The separate `*Compact*` typography variants and tokens have been removed. Use the equivalent standard variant and select compact typography with `StandProvider typography="compact"` or `data-stand-typography="compact"` on the HTML root. The default is `normal`. This setting applies to the whole application, so review other typography when switching modes.
 
 Most consumers should just require the "normal" typography variant and only switch to "compact" for specific applications which need to match the style of Guardian Agate Sans for the default font.
 
@@ -163,14 +163,14 @@ Most consumers should just require the "normal" typography variant and only swit
 For example, replace `<Typography variant="bodyCompactMd">` with `<Typography variant="bodyMd">`, and replace `semanticTypography.bodyCompactMd` with `semantic.typography.bodyMd`. To keep the compact treatment, configure the application:
 
 ```tsx
-import { Stand } from '@guardian/stand/Stand';
+import { StandProvider } from '@guardian/stand/StandProvider';
 import { Typography } from '@guardian/stand/Typography';
 
-<Stand typography="compact">
+<StandProvider typography="compact">
 	<Typography element="p" variant="bodyMd">
 		Compact body text
 	</Typography>
-</Stand>;
+</StandProvider>;
 ```
 
 For CSS consumers, replace variables such as `--semantic-typography-body-compact-md-font` with `--stand-semantic-typography-body-md-font` and set `data-stand-typography="compact"` on the root. Review the rendered result: the mapping selects the corresponding preset, not a guarantee of identical values to the previous release.

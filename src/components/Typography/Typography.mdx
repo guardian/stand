@@ -84,17 +84,17 @@ For a full list of preset variants, see the semantic Typography docs.
 
 ### Typography density
 
-The same variant names work in both typography modes. Set `typography="compact"` on the top-level `Stand` provider for compact typography throughout the application; `normal` is the default.
+The same variant names work in both typography modes. Set `typography="compact"` on the top-level `StandProvider` for compact typography throughout the application; `normal` is the default.
 
 ```tsx
-import { Stand } from '@guardian/stand/Stand';
+import { StandProvider } from '@guardian/stand/StandProvider';
 import { Typography } from '@guardian/stand/Typography';
 
-<Stand typography="compact">
+<StandProvider typography="compact">
 	<Typography element="p" variant="bodyMd">
 		Compact body text
 	</Typography>
-</Stand>;
+</StandProvider>;
 ```
 
 Without the provider, load `@guardian/stand/stand.css` and set `data-stand-typography="compact"` on the HTML root. The old `bodyCompact*` and `headingCompact*` variants have been removed; use `body*` and `heading*` with compact mode instead.

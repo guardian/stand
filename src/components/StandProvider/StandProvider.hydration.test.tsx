@@ -2,7 +2,7 @@ import type { ReactElement } from 'react';
 import * as ReactDOM from 'react-dom';
 import { renderToString } from 'react-dom/server';
 import { act } from 'react-dom/test-utils';
-import { Stand, useStandTheme } from './Stand';
+import { StandProvider, useStandTheme } from './StandProvider';
 
 const ThemeDetails = () => {
 	const { theme, mode } = useStandTheme();
@@ -63,7 +63,7 @@ const hydrate = (app: ReactElement, container: Element) => {
 	return unmount;
 };
 
-describe('Stand hydration', () => {
+describe('StandProvider hydration', () => {
 	test('hydrates with defaults before adopting existing root attributes', () => {
 		const root = document.documentElement;
 		root.setAttribute('data-stand-theme', 'teal');
@@ -71,9 +71,9 @@ describe('Stand hydration', () => {
 		const container = document.createElement('div');
 		document.body.appendChild(container);
 		const app = (
-			<Stand>
+			<StandProvider>
 				<ThemeDetails />
-			</Stand>
+			</StandProvider>
 		);
 		container.innerHTML = renderForHydration(app);
 		expect(container.textContent).toBe('blue:system');
@@ -108,9 +108,9 @@ describe('Stand hydration', () => {
 		const container = document.createElement('div');
 		document.body.appendChild(container);
 		const app = (
-			<Stand>
+			<StandProvider>
 				<ThemeDetails />
-			</Stand>
+			</StandProvider>
 		);
 		container.innerHTML = renderForHydration(app);
 		expect(container.textContent).toBe('blue:system');

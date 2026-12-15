@@ -58,7 +58,7 @@ const readRootAttribute = <T extends string>(
  * this provider and the HTML root to avoid a theme change after hydration.
  * Font settings are independent of `includeStandCss`.
  */
-export const Stand = ({
+export const StandProvider = ({
 	theme,
 	mode,
 	typography,
@@ -182,7 +182,9 @@ export const Stand = ({
 	}, [rootTheme, resolvedTheme, resolvedMode, resolvedTypography]);
 
 	if (!isRoot) {
-		throw new Error('Stand must be used once at the root of your application.');
+		throw new Error(
+			'StandProvider must be used once at the root of your application.',
+		);
 	}
 
 	return (

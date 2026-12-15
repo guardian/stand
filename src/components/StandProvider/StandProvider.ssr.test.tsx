@@ -2,7 +2,7 @@
  * @jest-environment node
  */
 import { renderToString } from 'react-dom/server';
-import { Stand, useStandTheme } from './Stand';
+import { StandProvider, useStandTheme } from './StandProvider';
 
 jest.mock(
 	'../../terrazzo/build/stand.css?inline',
@@ -18,29 +18,29 @@ const ThemeDetails = () => {
 	return <p>{`${theme}:${mode}`}</p>;
 };
 
-describe('Stand server rendering', () => {
+describe('StandProvider server rendering', () => {
 	test('renders on the server using props or defaults without a document', () => {
 		expect(
 			renderToString(
-				<Stand>
+				<StandProvider>
 					<ThemeDetails />
-				</Stand>,
+				</StandProvider>,
 			),
 		).toContain('blue:system');
 		expect(
 			renderToString(
-				<Stand theme="teal" mode="dark">
+				<StandProvider theme="teal" mode="dark">
 					<ThemeDetails />
-				</Stand>,
+				</StandProvider>,
 			),
 		).toContain('teal:dark');
 	});
 
 	test('includes the root background and text colors in server-rendered global styles', () => {
 		const markup = renderToString(
-			<Stand>
+			<StandProvider>
 				<ThemeDetails />
-			</Stand>,
+			</StandProvider>,
 		);
 
 		expect(markup).toMatch(
@@ -53,13 +53,13 @@ describe('Stand server rendering', () => {
 
 	test('omits the root background color and text color when disabled', () => {
 		const markup = renderToString(
-			<Stand
+			<StandProvider
 				setRootBackgroundColor={false}
 				setRootTextColor={false}
 				theme="teal"
 			>
 				<ThemeDetails />
-			</Stand>,
+			</StandProvider>,
 		);
 
 		expect(markup).not.toContain(
@@ -73,7 +73,7 @@ describe('Stand server rendering', () => {
 
 	test('can disable the root background and text colors independently', () => {
 		const withoutBackground = renderToString(
-			<Stand setRootBackgroundColor={false}>Content</Stand>,
+			<StandProvider setRootBackgroundColor={false}>Content</StandProvider>,
 		);
 		expect(withoutBackground).not.toContain(
 			'background-color:var(--stand-semantic-colors-bg-base)',
@@ -83,7 +83,7 @@ describe('Stand server rendering', () => {
 		);
 
 		const withoutTextColor = renderToString(
-			<Stand setRootTextColor={false}>Content</Stand>,
+			<StandProvider setRootTextColor={false}>Content</StandProvider>,
 		);
 		expect(withoutTextColor).toContain(
 			'background-color:var(--stand-semantic-colors-bg-base)',
@@ -96,14 +96,14 @@ describe('Stand server rendering', () => {
 	test('optionally omits token styles without removing the root background or theme', () => {
 		const render = (includeStandCss?: boolean) =>
 			renderToString(
-				<Stand
+				<StandProvider
 					includeStandCss={includeStandCss}
 					includeOpenSansFont={false}
 					includeIconsFont={false}
 					theme="teal"
 				>
 					<ThemeDetails />
-				</Stand>,
+				</StandProvider>,
 			);
 
 		expect(render()).toContain('--stand-test-token:123');
@@ -118,7 +118,11 @@ describe('Stand server rendering', () => {
 
 	test('includes the reset by default and can disable it independently of tokens', () => {
 		const render = (includeResetCss?: boolean) =>
-			renderToString(<Stand includeResetCss={includeResetCss}>Content</Stand>);
+			renderToString(
+				<StandProvider includeResetCss={includeResetCss}>
+					Content
+				</StandProvider>,
+			);
 
 		expect(render()).toContain('p{margin:0;}');
 		expect(render(true)).toContain('p{margin:0;}');
@@ -128,14 +132,17 @@ describe('Stand server rendering', () => {
 	});
 
 	test('renders optional Guardian font faces on the server', () => {
-		const defaults = renderToString(<Stand>Content</Stand>);
+		const defaults = renderToString(<StandProvider>Content</StandProvider>);
 		expect(defaults).not.toContain('GH Guardian Headline');
 		expect(defaults).not.toContain('GuardianTextEgyptian');
 
 		const markup = renderToString(
-			<Stand includeGuardianHeadlineFont includeGuardianTextEgyptianFont>
+			<StandProvider
+				includeGuardianHeadlineFont
+				includeGuardianTextEgyptianFont
+			>
 				Content
-			</Stand>,
+			</StandProvider>,
 		);
 		expect(markup).toContain('GHGuardianHeadline-Bold.woff2');
 		expect(markup).toContain('GuardianTextEgyptian-Regular.woff2');

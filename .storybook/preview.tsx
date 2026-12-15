@@ -16,7 +16,7 @@ import { useEffect, useState, type PropsWithChildren } from 'react';
 import { GLOBALS_UPDATED } from 'storybook/internal/core-events';
 import { addons } from 'storybook/preview-api';
 import { themes as storybookThemes } from 'storybook/theming';
-import { Stand } from '../src/Stand';
+import { StandProvider } from '../src/StandProvider';
 import { semantic } from '../src/terrazzo/build/stand';
 import { convertTypographyToEmotionStringStyle } from '../src/utils';
 import { modes, themes, typographies } from '../src/terrazzo/themes';
@@ -76,7 +76,7 @@ const ThemedDocsContainer = ({
 	const dark = mode === 'dark' || (mode === 'system' && systemDark);
 
 	return (
-		<Stand theme={theme} mode={mode} typography={typography}>
+		<StandProvider theme={theme} mode={mode} typography={typography}>
 			<Global styles={globalStyles} />
 			<DocsContainer
 				context={context}
@@ -84,7 +84,7 @@ const ThemedDocsContainer = ({
 			>
 				{children}
 			</DocsContainer>
-		</Stand>
+		</StandProvider>
 	);
 };
 
@@ -139,10 +139,10 @@ const preview: Preview = {
 	decorators: [
 		// Apply default colour theme and mode to all stories
 		(Story, context) =>
-			<Stand theme={context.globals.theme} mode={context.globals.mode} typography={context.globals.typography} includeResetCss={context.parameters.includeResetCss !== false} includeGuardianHeadlineFont includeGuardianTextEgyptianFont>
+			<StandProvider theme={context.globals.theme} mode={context.globals.mode} typography={context.globals.typography} includeResetCss={context.parameters.includeResetCss !== false} includeGuardianHeadlineFont includeGuardianTextEgyptianFont>
 				<Global styles={globalStyles} />
 				<Story />
-			</Stand>
+			</StandProvider>
 		,
 	],
 };

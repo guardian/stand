@@ -1,6 +1,9 @@
 import { Component, type ComponentProps, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import { Stand, useStandTheme } from '../src/components/Stand/Stand';
+import {
+	StandProvider,
+	useStandTheme,
+} from '../src/components/StandProvider/StandProvider';
 import type { Mode, Theme } from '../src/terrazzo/themes';
 
 const ThemeDetails = () => {
@@ -48,11 +51,11 @@ export const StandExample = ({
 	setRootTextColor?: boolean;
 	nested?: boolean;
 } & Pick<
-	ComponentProps<typeof Stand>,
+	ComponentProps<typeof StandProvider>,
 	'includeOpenSansFont' | 'includeGuardianHeadlineFont' | 'includeGuardianTextEgyptianFont' | 'includeIconsFont'
 >) => (
 	<ErrorBoundary>
-		<Stand
+		<StandProvider
 			theme={theme}
 			mode={mode}
 			includeStandCss={includeStandCss}
@@ -67,10 +70,10 @@ export const StandExample = ({
 			<ThemeDetails />
 			{createPortal(<ThemeDetails />, document.body)}
 			{nested && (
-				<Stand theme="magenta" mode="dark">
+				<StandProvider theme="magenta" mode="dark">
 					Nested provider
-				</Stand>
+				</StandProvider>
 			)}
-		</Stand>
+		</StandProvider>
 	</ErrorBoundary>
 );

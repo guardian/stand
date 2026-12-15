@@ -1,10 +1,10 @@
 /* eslint-disable @typescript-eslint/unbound-method -- playwright mount */
-import { StandExample } from './stand.mock';
+import { StandExample } from './standProvider.mock';
 import playwrightComponentTestReact from './playwrightImport';
 
 const { expect, test } = playwrightComponentTestReact;
 
-test.describe('Stand', () => {
+test.describe('StandProvider', () => {
 	test('applies the reset by default and can toggle it independently of tokens', async ({
 		mount,
 		page,
@@ -17,7 +17,9 @@ test.describe('Stand', () => {
 			<StandExample includeStandCss={false} includeResetCss={false} />,
 		);
 		await expect(paragraph).not.toHaveCSS('margin-top', '0px');
-		await component.update(<StandExample includeStandCss={false} includeResetCss />);
+		await component.update(
+			<StandExample includeStandCss={false} includeResetCss />,
+		);
 		await expect(paragraph).toHaveCSS('margin-top', '0px');
 		await expect(page.locator('html')).toHaveAttribute('data-stand-theme', 'blue');
 	});
@@ -271,7 +273,7 @@ test.describe('Stand', () => {
 		await mount(<StandExample nested />);
 
 		await expect(page.getByRole('alert')).toHaveText(
-			'Stand must be used once at the root of your application.',
+			'StandProvider must be used once at the root of your application.',
 		);
 	});
 
