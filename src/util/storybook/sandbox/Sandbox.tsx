@@ -1,5 +1,5 @@
 import { Sandpack } from '@codesandbox/sandpack-react';
-import { useStandTheme } from '../../../components/Stand/Stand';
+import { useStandTheme } from '../../../components/StandProvider/StandProvider';
 import type { Mode } from '../../../terrazzo/themes';
 
 const TsConfig = `

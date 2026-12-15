@@ -80,14 +80,14 @@ See the [Tools Design System](https://guardian.github.io/stand/?path=/docs/stand
 
 ### Stand provider
 
-For React applications, we recommend wrapping your application once at the top level with `Stand`. It applies the theme to the HTML root and provides it to descendants, including portals. Do not nest `Stand` providers.
+For React applications, we recommend wrapping your application once at the top level with `StandProvider`. It applies the theme to the HTML root and provides it to descendants, including portals. Do not nest providers.
 
 ```tsx
-import { Stand } from '@guardian/stand/Stand';
+import { StandProvider } from '@guardian/stand/StandProvider';
 
-<Stand>
+<StandProvider>
 	<App />
-</Stand>;
+</StandProvider>;
 ```
 
 | Prop                              | Values                                                                  | Default    | Description                                                         |
@@ -110,9 +110,9 @@ For `theme`, `mode`, and `typography`, an explicit prop takes precedence over th
 For example, to customise the theme, mode, and typography:
 
 ```tsx
-<Stand theme="teal" mode="dark" typography="compact">
+<StandProvider theme="teal" mode="dark" typography="compact">
 	<App />
-</Stand>
+</StandProvider>
 ```
 
 For server rendering, use the same theme values on the HTML root and the provider on both the server and client. Otherwise the theme can change after hydration when the provider reads the root attributes. For example:
@@ -125,42 +125,42 @@ For server rendering, use the same theme values on the HTML root and the provide
 ></html>
 ```
 
-Use the matching `<Stand theme="teal" mode="dark" typography="compact">` configuration from the example above. For `mode="system"`, omit `data-stand-mode` from the HTML root.
+Use the matching `<StandProvider theme="teal" mode="dark" typography="compact">` configuration from the example above. For `mode="system"`, omit `data-stand-mode` from the HTML root.
 
 On the server and first client render, the provider uses its props or defaults; it reads existing root attributes after hydration. Ensure the provider's Emotion global styles, or a separately loaded `stand.css`, are present in the server-rendered page using your framework's CSS/Emotion SSR setup.
 
-`Stand` injects the `stand.css` design tokens by default. If your application already loads them separately, disable that injection:
+`StandProvider` injects the `stand.css` design tokens by default. If your application already loads them separately, disable that injection:
 
 ```tsx
 import '@guardian/stand/stand.css';
-import { Stand } from '@guardian/stand/Stand';
+import { StandProvider } from '@guardian/stand/StandProvider';
 
-<Stand includeStandCss={false}>{/* Your application */}</Stand>;
+<StandProvider includeStandCss={false}>{/* Your application */}</StandProvider>;
 ```
 
 The theme provider and root background styling remain active. This option does not remove the stylesheet from the JavaScript bundle.
 
-`Stand` also injects the global CSS reset by default. Set `includeResetCss={false}` if you load `@guardian/stand/util/reset.css` separately or manage resets yourself. This option is independent of `includeStandCss` and does not remove the reset from the JavaScript bundle.
+`StandProvider` also injects the global CSS reset by default. Set `includeResetCss={false}` if you load `@guardian/stand/util/reset.css` separately or manage resets yourself. This option is independent of `includeStandCss` and does not remove the reset from the JavaScript bundle.
 
-Set `setRootBackgroundColor={false}` and `setRootTextColor={false}` to manage the HTML root background and text colour yourself. The theme and token styles remain active. `Stand` sets the background with a CSS rule, so an existing inline background style can take precedence.
+Set `setRootBackgroundColor={false}` and `setRootTextColor={false}` to manage the HTML root background and text colour yourself. The theme and token styles remain active. `StandProvider` sets the background with a CSS rule, so an existing inline background style can take precedence.
 
 Font options are independent of `includeStandCss`:
 
 ```tsx
-<Stand
+<StandProvider
 	includeGuardianHeadlineFont
 	includeGuardianTextEgyptianFont
 	includeIconsFont="rounded"
 >
 	{/* Your application */}
-</Stand>
+</StandProvider>
 ```
 
 Set `includeOpenSansFont={false}` and `includeIconsFont={false}` to manage those fonts yourself.
 
 ### Customisation
 
-We recommend using one of the colour schemes included with the `Stand` provider. To customise an individual component, use its `theme` prop where available. Pass a partial theme containing only the tokens you want to change; the component merges it with its default theme. For example:
+We recommend using one of the colour schemes included with the `StandProvider`. To customise an individual component, use its `theme` prop where available. Pass a partial theme containing only the tokens you want to change; the component merges it with its default theme. For example:
 
 ```tsx
 import { semantic } from '@guardian/stand';
@@ -193,7 +193,7 @@ If you need a new colour scheme, reach out to the Design Systems team.
 
 You can still use design tokens and styles from the Tools Design System. Import [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) and/or JS design tokens directly from the package. Every component has a "Custom Component Build" section in its documentation showing how to do this.
 
-Without the `Stand` provider, load the token stylesheet and set a theme on the HTML root. Loading the stylesheet alone does not define the theme's accent variables:
+Without the `StandProvider`, load the token stylesheet and set a theme on the HTML root. Loading the stylesheet alone does not define the theme's accent variables:
 
 ```css
 @import '@guardian/stand/stand.css';
@@ -221,9 +221,9 @@ You can import CSS variables from the package, provided your build process suppo
 
 ### Fonts
 
-The `Stand` provider includes **Open Sans** by default. Most applications also need **Guardian Headline**; enable it with `includeGuardianHeadlineFont`. Enable **Guardian Text Egyptian** with `includeGuardianTextEgyptianFont` if you use the `article-body-*` typography tokens. Font files are hosted on the Guardian CDN.
+The `StandProvider` includes **Open Sans** by default. Most applications also need **Guardian Headline**; enable it with `includeGuardianHeadlineFont`. Enable **Guardian Text Egyptian** with `includeGuardianTextEgyptianFont` if you use the `article-body-*` typography tokens. Font files are hosted on the Guardian CDN.
 
-If you don't use the `Stand` provider, or set `includeOpenSansFont={false}`, you can load Open Sans with CSS `@import`, an HTML `<link>`, or from the package if your bundler supports CSS imports:
+If you don't use the `StandProvider`, or set `includeOpenSansFont={false}`, you can load Open Sans with CSS `@import`, an HTML `<link>`, or from the package if your bundler supports CSS imports:
 
 ```css
 @import url('https://assets.guim.co.uk/fonts/open-sans/OpenSans.css');
@@ -257,7 +257,7 @@ For the Guardian Text Egyptian `@font-face` declarations and other options, see 
 
 ### Icons
 
-Components that take a `symbol` or string `icon` prop use the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font, which is hosted on the Guardian CDN. The `Stand` provider includes the Outlined style by default; use `includeIconsFont="rounded"` or `includeIconsFont="sharp"` for another style, or `includeIconsFont={false}` to provide it yourself. Without `Stand`, you can load the recommended Outlined style:
+Components that take a `symbol` or string `icon` prop use the [Material Symbols](https://developers.google.com/fonts/docs/material_symbols) font, which is hosted on the Guardian CDN. The `StandProvider` includes the Outlined style by default; use `includeIconsFont="rounded"` or `includeIconsFont="sharp"` for another style, or `includeIconsFont={false}` to provide it yourself. Without the `StandProvider`, you can load the recommended Outlined style:
 
 ```css
 @import url('https://assets.guim.co.uk/fonts/material-symbols/MaterialSymbolsOutlined.css');

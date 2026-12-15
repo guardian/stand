@@ -480,14 +480,14 @@
 				"default": "./dist/PickerIframeModal.cjs"
 			}
 		},
-		"./Stand": {
+		"./StandProvider": {
 			"import": {
-				"types": "./dist/Stand.d.ts",
-				"default": "./dist/Stand.js"
+				"types": "./dist/StandProvider.d.ts",
+				"default": "./dist/StandProvider.js"
 			},
 			"require": {
-				"types": "./dist/Stand.d.cts",
-				"default": "./dist/Stand.cjs"
+				"types": "./dist/StandProvider.d.cts",
+				"default": "./dist/StandProvider.cjs"
 			}
 		},
 		"./utils": {
@@ -653,8 +653,8 @@
 			"PickerIframeModal": [
 				"./dist/PickerIframeModal.d.ts"
 			],
-			"Stand": [
-				"./dist/Stand.d.ts"
+			"StandProvider": [
+				"./dist/StandProvider.d.ts"
 			]
 		}
 	},
