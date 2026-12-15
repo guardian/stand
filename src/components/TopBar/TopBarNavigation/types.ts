@@ -14,6 +14,10 @@ export interface TopBarNavigationProps extends DefaultProps<TopBarNavigationThem
 	 */
 	size?: 'md' | 'sm';
 	/**
+	 * Apply inverse colour scheme using accent colour as background.
+	 */
+	inverse?: boolean;
+	/**
 	 * Whether the component is the currently selected navigation
 	 */
 	isSelected?: boolean;

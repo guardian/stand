@@ -11,6 +11,10 @@ export type TopBarProps = DefaultPropsWithChildren<TopBarTheme> & {
 		containerLeft?: Breakpoint;
 	};
 	/**
+	 * Apply inverse colour scheme using accent colour as background.
+	 */
+	inverse?: boolean;
+	/**
 	 * Distance in pixels between the collapsed navigation popover and its trigger.
 	 * Default: 1
 	 */

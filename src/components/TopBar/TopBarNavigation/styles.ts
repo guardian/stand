@@ -17,6 +17,7 @@ export const defaultTopBarNavigationTheme: TopBarNavigationTheme =
 
 export const topBarNavigationStyles = (
 	theme: TopBarNavigationTheme,
+	inverse: boolean,
 	selected: boolean,
 	_menuOpen?: boolean,
 ): SerializedStyles => {
@@ -28,7 +29,13 @@ export const topBarNavigationStyles = (
 		padding: ${theme.shared.padding.top} ${theme.shared.padding.right}
 			${theme.shared.padding.bottom} ${theme.shared.padding.left};
 		color: ${
-			selected ? `${theme.selected.color}` : `${theme.unselected.color}`
+			selected
+				? inverse
+					? `${theme.selected.colorInverse}`
+					: `${theme.selected.color}`
+				: inverse
+					? `${theme.unselected.colorInverse}`
+					: `${theme.unselected.color}`
 		};
 
 		&[data-hovered],
@@ -78,18 +85,18 @@ export const topBarNavigationStyles = (
 
 						&[data-hovered],
 						&:hover {
-							border-bottom: ${theme.selected.borderBottom};
+							border-bottom: ${theme.selected.borderBottomInverse};
 						}
 
 						&[data-focus-visible],
 						&:focus-visible {
-							border-bottom: ${theme.selected.borderBottom};
+							border-bottom: ${theme.selected.borderBottomInverse};
 						}
 
 						${
 							selected &&
 							`
-						border-bottom: ${theme.selected.borderBottom};
+						border-bottom: ${theme.selected.borderBottomInverse};
 					`
 						}
 					`

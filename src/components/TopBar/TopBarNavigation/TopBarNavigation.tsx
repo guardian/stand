@@ -18,6 +18,7 @@ const menuIndicator: MaterialSymbol = 'keyboard_arrow_down';
 export function TopBarNavigation({
 	text,
 	size = 'md',
+	inverse = false,
 	isSelected = false,
 	icon,
 	menuChildren,
@@ -51,7 +52,12 @@ export function TopBarNavigation({
 								role="button"
 								data-disabled={isDisabled ? true : undefined}
 								css={[
-									topBarNavigationStyles(mergedTheme, isSelected, _menuOpen),
+									topBarNavigationStyles(
+										mergedTheme,
+										inverse,
+										isSelected,
+										_menuOpen,
+									),
 									topBarNavigationTypographyStyles(mergedTheme, size),
 									dangerouslyOverrideCss,
 								]}
@@ -77,7 +83,7 @@ export function TopBarNavigation({
 			) : (
 				<Link
 					css={[
-						topBarNavigationStyles(mergedTheme, isSelected, _menuOpen),
+						topBarNavigationStyles(mergedTheme, inverse, isSelected, _menuOpen),
 						topBarNavigationTypographyStyles(mergedTheme, size),
 						dangerouslyOverrideCss,
 					]}

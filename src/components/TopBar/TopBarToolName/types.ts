@@ -22,6 +22,10 @@ export interface TopBarToolNameProps
 	 */
 	collapseBelow?: Breakpoint;
 	/**
+	 * Apply inverse colour scheme using accent colour as background.
+	 */
+	inverse?: boolean;
+	/**
 	 * The subsection or type of content that is represented on the page (optional)
 	 * */
 	subsection?: string;

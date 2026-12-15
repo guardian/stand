@@ -23,6 +23,7 @@ function ToolName({
 	subsection,
 	subsectionIcon,
 	collapseBelow = 'lg',
+	inverse = false,
 	theme = {},
 	dangerouslyOverrideCss,
 }: TopBarToolNameProps) {
@@ -30,7 +31,9 @@ function ToolName({
 
 	return (
 		<TopBarItem alignment="left" size="sm">
-			<div css={[toolNameStyles(mergedTheme), dangerouslyOverrideCss]}>
+			<div
+				css={[toolNameStyles(mergedTheme, { inverse }), dangerouslyOverrideCss]}
+			>
 				<Favicon {...favicon} />
 				<div css={[toolNameTypography(mergedTheme, { collapseBelow })]}>
 					{name}
