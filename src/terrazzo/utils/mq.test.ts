@@ -1,6 +1,16 @@
+import { breakpoints } from '../../utils';
 import { between, from, until } from './mq';
 
 describe('mq', () => {
+	it('exports numeric breakpoint minimums consistent with the media queries', () => {
+		expect(breakpoints).toEqual({ sm: 0, md: 830, lg: 1056 });
+		for (const name of Object.keys(breakpoints) as Array<
+			keyof typeof breakpoints
+		>) {
+			expect(from[name]).toBe(`@media (min-width: ${breakpoints[name]}px)`);
+		}
+	});
+
 	describe('from', () => {
 		it('produces a min-width query for each breakpoint', () => {
 			expect(from.sm).toBe('@media (min-width: 0px)');

@@ -659,13 +659,16 @@
 		}
 	},
 	"files": [
-		"dist"
+		"dist",
+		"CHANGELOG.md",
+		"CONTRIBUTING.md",
+		"VISION.md"
 	],
 	"scripts": {
 		"build": "tsdown",
 		"build-storybook": "storybook build",
 		"build-terrazzo": "rimraf ./src/terrazzo/build && tsx ./src/terrazzo/build.ts && pnpm run format:fix",
-		"create-component": "npx ts-node ./scripts/create-component.ts",
+		"create-component": "tsx ./scripts/create-component.ts",
 		"format:check": "prettier --check .",
 		"format:fix": "prettier --write .",
 		"knip": "knip",

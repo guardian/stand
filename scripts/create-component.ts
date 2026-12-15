@@ -1,7 +1,5 @@
-import { execFile } from 'node:child_process';
 import fs from 'node:fs';
 import readline from 'node:readline';
-import { promisify } from 'node:util';
 
 type NameSet = {
 	kebabCase: string;
@@ -10,10 +8,10 @@ type NameSet = {
 };
 
 const SRC_COMPONENTS_PATH = './src/components';
-const TOKENS_PATH = './src/terrazzo/tokens/component';
+const TOKENS_PATH = './src/terrazzo/tokens/local/component';
+const RESOLVER_PATH = './src/terrazzo/stand.resolver.json';
 const SRC_COMPONENT_TEMPLATE_PATH = './src/templates/component';
 const TOKEN_TEMPATE_PATH = './src/templates/design-tokens';
-const execFileAsync = promisify(execFile);
 
 const componentFolder = (pascalCasedName: string) =>
 	`${SRC_COMPONENTS_PATH}/${pascalCasedName}`;
@@ -93,9 +91,10 @@ const readFile = (path: fs.PathLike): Promise<string> => {
 const writeFile = async (
 	path: fs.PathLike,
 	contents: string,
+	options?: fs.WriteFileOptions,
 ): Promise<void> => {
 	return new Promise((resolve, reject) => {
-		fs.writeFile(path, contents, { encoding: 'utf8' }, (err) => {
+		fs.writeFile(path, contents, options ?? { encoding: 'utf8' }, (err) => {
 			if (err) {
 				reject(err);
 			} else {
@@ -103,11 +102,6 @@ const writeFile = async (
 			}
 		});
 	});
-};
-
-const runTerrazzo = async (): Promise<void> => {
-	console.log('running Terrazzo...');
-	await execFileAsync('pnpm', ['run', 'build-terrazzo']);
 };
 
 const printPublishChecklist = (names: NameSet): void => {
@@ -121,7 +115,13 @@ const printPublishChecklist = (names: NameSet): void => {
 		' - Use a matching React Aria Components primitive when this component represents a valid React Aria pattern',
 	);
 	console.log(
-		` - Define component tokens in src/terrazzo/tokens/component/${names.camelCase}.json; keep these local for Shareable or unverified components`,
+		` - Define component tokens in ${TOKENS_PATH}/${names.camelCase}.json; keep these local for Shareable or unverified components`,
+	);
+	console.log(
+		` - Add { "$ref": "./tokens/local/component/${names.camelCase}.json" } to sets.component.sources in ${RESOLVER_PATH}`,
+	);
+	console.log(
+		' - Run pnpm run build-terrazzo after updating the resolver; generated components cannot type-check until tokens are built',
 	);
 	console.log(
 		' - Build UI with semantic tokens; component tokens should reference semantic tokens, not base tokens or hard-coded design values',
@@ -142,7 +142,7 @@ const printPublishChecklist = (names: NameSet): void => {
 		` - Review src/${names.pascalCase}.ts and add it to package.json exports and typesVersions`,
 	);
 	console.log(
-		` - Export component${names.pascalCase} and Component${names.pascalCase} from src/index.ts if they should be available from the root entry point`,
+		` - Verify component.${names.camelCase} is available from the root token export`,
 	);
 	console.log(' - Add component documentation, stories, and sandbox examples');
 	console.log(
@@ -182,22 +182,30 @@ const replaceName = (fileContents: string, names: NameSet): string => {
 };
 
 const run = async () => {
-	const existingFolders = (await getDirContents(SRC_COMPONENTS_PATH)).filter(
-		(name) => !name.endsWith('.tsx'),
-	);
-
-	console.log('existing components', existingFolders);
-
 	const input = await getInput('What is your new component called? ');
+	if (!/^[a-zA-Z][a-zA-Z0-9]*(?:[ -]+[a-zA-Z0-9]+)*$/.test(input.trim())) {
+		throw new Error(
+			'Enter a component name using letters, numbers, and spaces.',
+		);
+	}
 	const names = {
 		kebabCase: toKebabCase(input),
 		pascalCase: toPascalCase(input),
 		camelCase: toCamelCase(input),
 	};
 
-	if (existingFolders.includes(names.kebabCase)) {
-		return console.error(
-			`There is already a "${names.kebabCase}" component folder`,
+	const tokenFilePath = `${TOKENS_PATH}/${names.camelCase}.json`;
+	const entryPath = `./src/${names.pascalCase}.ts`;
+	const existingFolders = await getDirContents(SRC_COMPONENTS_PATH);
+	if (
+		existingFolders.some(
+			(folder) => folder.toLowerCase() === names.pascalCase.toLowerCase(),
+		) ||
+		fs.existsSync(entryPath) ||
+		fs.existsSync(tokenFilePath)
+	) {
+		throw new Error(
+			`Component or token files already exist for ${names.pascalCase}.`,
 		);
 	}
 
@@ -220,23 +228,23 @@ const run = async () => {
 					templateFileName === 'TemplateComponent.entry.ts.template'
 						? `./src/${destinationFileName}`
 						: `${componentFolder(names.pascalCase)}/${destinationFileName}`;
-				await writeFile(destinationPath, contents);
+				await writeFile(destinationPath, contents, { flag: 'wx' });
 				console.log('wrote:', destinationPath);
 			},
 		),
 	);
 
-	const tokenDestinationFilename = `${names.camelCase}.json`;
 	const tokenTemplateContents = await readFile(
 		`${TOKEN_TEMPATE_PATH}/templateComponent.json`,
 	);
 	const tokenContents = replaceName(tokenTemplateContents, names);
-	const tokenFilePath = `${TOKENS_PATH}/${tokenDestinationFilename}`;
-	await writeFile(tokenFilePath, tokenContents);
+	await writeFile(tokenFilePath, tokenContents, { flag: 'wx' });
 	console.log('wrote:', tokenFilePath);
 
-	await runTerrazzo();
 	printPublishChecklist(names);
 };
 
-void run();
+void run().catch((error: unknown) => {
+	console.error(error);
+	process.exitCode = 1;
+});

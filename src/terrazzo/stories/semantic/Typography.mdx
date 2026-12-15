@@ -9,6 +9,12 @@ This story showcases the semantic typography presets available in the design sys
 
 A [`Typography` component](/docs/stand-tools-design-system-components-typography--docs) is available to apply these presets to your React components, but you can also use the typography tokens directly in your CSS or JS/TS styles if you prefer.
 
+### Typography modes
+
+The same preset names are available in `normal` and `compact` modes. `normal` is the default. To use compact typography throughout a React application, set `typography="compact"` on the top-level `Stand` provider. Alternatively, load `@guardian/stand/stand.css` and set `data-stand-typography="compact"` on the HTML root.
+
+The exported token values reference CSS variables, so the stylesheet must be loaded even when using tokens in JS/TS. Old names such as `bodyCompactMd` and `headingCompactMd` have been replaced by `bodyMd` and `headingMd`; select the compact mode to use their compact treatment. Review other typography when changing modes because the setting applies throughout the application.
+
 The preview text has `contentEditable` enabled so you can see how the typography styles look with different text lengths and characters.
 Just click inside the preview box and start typing or pasting text.
 
@@ -141,49 +147,46 @@ const stringStyleJS = css`
 	color: ${semantic.colors.text.strong};
 
 	/* (recommended) emotion string style usage helper function*/
-	${convertTypographyToEmotionStringStyle(semantic.typography.bodyCompactMd)}
+	${convertTypographyToEmotionStringStyle(semantic.typography.bodyMd)}
 
 	/* or direct usage without helper function */
-	font-family: ${semantic.typography.bodyCompactMd.font.fontFamily};
-	font-size: ${semantic.typography.bodyCompactMd.font.fontSize};
-	font-style: ${semantic.typography.bodyCompactMd.font.fontStyle};
-	font-weight: ${semantic.typography.bodyCompactMd.font.fontWeight};
-	line-height: ${semantic.typography.bodyCompactMd.font.lineHeight};
-	letter-spacing: ${semantic.typography.bodyCompactMd.letterSpacing};
-	font-variation-settings: 'wdth' ${semantic.typography.bodyCompactMd.fontWidth};
+	font-family: ${semantic.typography.bodyMd.font.fontFamily};
+	font-size: ${semantic.typography.bodyMd.font.fontSize};
+	font-style: ${semantic.typography.bodyMd.font.fontStyle};
+	font-weight: ${semantic.typography.bodyMd.font.fontWeight};
+	line-height: ${semantic.typography.bodyMd.font.lineHeight};
+	letter-spacing: ${semantic.typography.bodyMd.letterSpacing};
+	font-variation-settings: 'wdth' ${semantic.typography.bodyMd.fontWidth};
 `;
 const objectStyleJS = {
 	// other styles e.g.
 	color: semantic.colors.text.strong,
 
 	// (recommended) emotion object style usage helper function
-	...convertTypographyToEmotionObjectStyle(semantic.typography.bodyCompactSm),
+	...convertTypographyToEmotionObjectStyle(semantic.typography.bodySm),
 
 	// or direct usage without helper function
-	fontFamily: semantic.typography.bodyCompactSm.font.fontFamily,
-	fontSize: semantic.typography.bodyCompactSm.font.fontSize,
-	fontStyle: semantic.typography.bodyCompactSm.font.fontStyle,
-	fontWeight: semantic.typography.bodyCompactSm.font.fontWeight,
-	lineHeight: semantic.typography.bodyCompactSm.font.lineHeight,
-	letterSpacing: semantic.typography.bodyCompactSm.letterSpacing,
-	fontVariationSettings: `'wdth' ${semantic.typography.bodyCompactSm.fontWidth}`,
+	fontFamily: semantic.typography.bodySm.font.fontFamily,
+	fontSize: semantic.typography.bodySm.font.fontSize,
+	fontStyle: semantic.typography.bodySm.font.fontStyle,
+	fontWeight: semantic.typography.bodySm.font.fontWeight,
+	lineHeight: semantic.typography.bodySm.font.lineHeight,
+	letterSpacing: semantic.typography.bodySm.letterSpacing,
+	fontVariationSettings: `'wdth' ${semantic.typography.bodySm.fontWidth}`,
 };
 
 /* CSS usage */
 const stringStyleCSS = css`
 	/* CSS usage */
-	font: var(--stand-semantic-typography-body-compact-sm-font);
-	letter-spacing: var(
-		--stand-semantic-typography-body-compact-sm-letter-spacing
-	);
+	font: var(--stand-semantic-typography-body-sm-font);
+	letter-spacing: var(--stand-semantic-typography-body-sm-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--stand-semantic-typography-body-compact-sm-font-width);
+		var(--stand-semantic-typography-body-sm-font-width);
 `;
 const objectStyleCSS = {
-	font: 'var(--stand-semantic-typography-body-compact-sm-font)',
-	letterSpacing:
-		'var(--stand-semantic-typography-body-compact-sm-letter-spacing)',
-	fontVariationSettings: `'wdth' var(--stand-semantic-typography-body-compact-sm-font-width)`,
+	font: 'var(--stand-semantic-typography-body-sm-font)',
+	letterSpacing: 'var(--stand-semantic-typography-body-sm-letter-spacing)',
+	fontVariationSettings: `'wdth' var(--stand-semantic-typography-body-sm-font-width)`,
 };
 ```
 
