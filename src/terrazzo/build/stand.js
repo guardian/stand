@@ -4178,6 +4178,8 @@ export const component = {
 	},
 	topBar: {
 		backgroundColor: 'var(--stand-component-top-bar-background-color)',
+		backgroundColorInverse:
+			'var(--stand-component-top-bar-background-color-inverse)',
 		borderBottom: 'var(--stand-component-top-bar-border-bottom)',
 		borderLeft: 'var(--stand-component-top-bar-border-left)',
 		borderRight: 'var(--stand-component-top-bar-border-right)',
@@ -4274,7 +4276,11 @@ export const component = {
 			selected: {
 				borderBottom:
 					'var(--stand-component-top-bar-navigation-selected-border-bottom)',
+				borderBottomInverse:
+					'var(--stand-component-top-bar-navigation-selected-border-bottom-inverse)',
 				color: 'var(--stand-component-top-bar-navigation-selected-color)',
+				colorInverse:
+					'var(--stand-component-top-bar-navigation-selected-color-inverse)',
 			},
 			shared: {
 				menuOpen: {
@@ -4341,10 +4347,13 @@ export const component = {
 				borderBottom:
 					'var(--stand-component-top-bar-navigation-unselected-border-bottom)',
 				color: 'var(--stand-component-top-bar-navigation-unselected-color)',
+				colorInverse:
+					'var(--stand-component-top-bar-navigation-unselected-color-inverse)',
 			},
 		},
 		toolName: {
 			color: 'var(--stand-component-top-bar-tool-name-color)',
+			colorInverse: 'var(--stand-component-top-bar-tool-name-color-inverse)',
 			divider: {
 				border: 'var(--stand-component-top-bar-tool-name-divider-border)',
 				height: 'var(--stand-component-top-bar-tool-name-divider-height)',

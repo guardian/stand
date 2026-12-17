@@ -31,10 +31,12 @@ function TopBarSide({
 	children,
 	alignment,
 	theme,
+	inverse,
 }: {
 	children: TopBarProps['children'];
 	alignment: 'left' | 'right';
 	theme?: TopBarTheme;
+	inverse?: TopBarProps['inverse'];
 }) {
 	const items: React.ReactElement[] = [];
 
@@ -58,6 +60,7 @@ function TopBarSide({
 				React.cloneElement(child as React.ReactElement<TopBarNavigationProps>, {
 					key: `${child.key}-${i}`,
 					theme: theme?.navigation,
+					inverse,
 					alignment,
 				}),
 			);
@@ -70,12 +73,14 @@ function TopBarSide({
 export function TopBarContainerRight({
 	children,
 	theme,
+	inverse,
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
+	inverse?: TopBarProps['inverse'];
 }) {
 	return (
-		<TopBarSide alignment="right" theme={theme}>
+		<TopBarSide alignment="right" theme={theme} inverse={inverse}>
 			{children}
 		</TopBarSide>
 	);
@@ -84,12 +89,14 @@ export function TopBarContainerRight({
 export function TopBarContainerLeft({
 	children,
 	theme,
+	inverse,
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
+	inverse?: TopBarProps['inverse'];
 }) {
 	return (
-		<TopBarSide alignment="left" theme={theme}>
+		<TopBarSide alignment="left" theme={theme} inverse={inverse}>
 			{children}
 		</TopBarSide>
 	);
@@ -101,6 +108,7 @@ export function TopBar({
 		toolName: 'lg',
 		containerLeft: 'lg',
 	},
+	inverse = false,
 	theme = {},
 	dangerouslyOverrideCss,
 	className,
@@ -129,7 +137,11 @@ export function TopBar({
 		if (child.type === TopBarToolName) {
 			toolName ??= React.cloneElement(
 				child as React.ReactElement<TopBarToolNameProps>,
-				{ theme: mergedTheme.toolName, collapseBelow: collapseBelow.toolName },
+				{
+					theme: mergedTheme.toolName,
+					collapseBelow: collapseBelow.toolName,
+					inverse,
+				},
 			);
 		}
 
@@ -153,14 +165,20 @@ export function TopBar({
 		 */
 		if (child.type === TopBarContainerLeft) {
 			leftSide ??= React.cloneElement(
-				child as React.ReactElement<{ theme?: TopBarTheme }>,
-				{ theme: mergedTheme },
+				child as React.ReactElement<{
+					theme?: TopBarTheme;
+					inverse?: TopBarProps['inverse'];
+				}>,
+				{ theme: mergedTheme, inverse },
 			);
 		}
 		if (child.type === TopBarContainerRight) {
 			rightSide ??= React.cloneElement(
-				child as React.ReactElement<{ theme?: TopBarTheme }>,
-				{ theme: mergedTheme },
+				child as React.ReactElement<{
+					theme?: TopBarTheme;
+					inverse?: TopBarProps['inverse'];
+				}>,
+				{ theme: mergedTheme, inverse },
 			);
 		}
 	});
@@ -183,6 +201,7 @@ export function TopBar({
 							{
 								theme: mergedTheme.navigation,
 								alignment: 'left',
+								inverse,
 								_menuOpen: menuOpen,
 							},
 						),
@@ -210,7 +229,7 @@ export function TopBar({
 
 	return (
 		<div
-			css={[topBarStyles(mergedTheme), dangerouslyOverrideCss]}
+			css={[topBarStyles(mergedTheme, { inverse }), dangerouslyOverrideCss]}
 			className={className}
 			{...props}
 		>

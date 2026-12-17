@@ -27,6 +27,13 @@ export const Letter = {
 	},
 } satisfies Story;
 
+export const LetterInverse = {
+	args: {
+		letter: 'I',
+		inverse: true,
+	},
+} satisfies Story;
+
 export const IconSymbol = {
 	args: {
 		icon: 'home',

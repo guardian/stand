@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-10T17:21:49Z"
+generated_at = "2026-12-14T18:05:28Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -11,10 +11,10 @@ dependencies = []
   name = "stand"
   inline = true
   source_ref_type = "branch"
-  source_ref_name = "next"
+  source_ref_name = "jm-top-bar-inverse"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:a13f168615efd7e5d686a82cf0e423b7c5dbc6287ab2fc92b3f37efc56ef34be"
-  updated_at = "2026-12-10T17:21:49Z"
+  output_hash = "sha256:4b4d29b313d20c9c9c566da8ba13eb52470ac5a8ad45a93ef1dffc09783a10e0"
+  updated_at = "2026-12-14T18:05:28Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -66,8 +66,8 @@ dependencies = []
 
   [[exports.files]]
     path = "component/component.json"
-    hash = "sha256:8db5164a9e44a8fdef69c8d55bbc278805bb5277f4a080a9d6f332dc995cd578"
-    size = 163683
+    hash = "sha256:a0e6853d4f01ca29e9ecaff10f404c61dd9f72a4c7be2ce4e9a652d4e1d13b3f"
+    size = 165410
     tokens = 0
 
   [[exports.files]]
@@ -101,5 +101,5 @@ dependencies = []
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:bb5288ac2ec352d9030feb29505f357ee6832123c5a5f3168606d31a0e7d838b"
+  lockfile_hash = "sha256:66309e5f3763ae6d01667a1e09cc8284800dc4ba7a860094154d47d6dfa520eb"
   algorithm = "sha256"

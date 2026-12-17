@@ -38,5 +38,8 @@ interface FaviconWithImage extends DefaultProps<FaviconTheme> {
 	icon?: never;
 }
 
-export type FaviconProps =
-	FaviconWithLetter | FaviconWithIcon | FaviconWithImage;
+export type FaviconProps = (
+	FaviconWithLetter | FaviconWithIcon | FaviconWithImage
+) & {
+	inverse?: boolean;
+};

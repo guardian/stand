@@ -2,6 +2,7 @@ import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
 import { component } from '../../terrazzo/build/stand';
 import { type Breakpoint, from, until } from '../../terrazzo/utils/mq';
+import type { TopBarProps } from '../../TopBar';
 import type { DeepPartial, Prettify } from '../../util/types';
 
 type TerrazzoTopBarTheme = typeof component.topBar;
@@ -22,9 +23,12 @@ export type TopBarTheme = Prettify<
 export type PartialTopBarTheme = Prettify<DeepPartial<TopBarTheme>>;
 export const defaultTopBarTheme: TopBarTheme = component.topBar;
 
-export const topBarStyles = (theme: TopBarTheme): SerializedStyles => {
+export const topBarStyles = (
+	theme: TopBarTheme,
+	{ inverse }: Required<Pick<TopBarProps, 'inverse'>>,
+): SerializedStyles => {
 	return css`
-		background-color: ${theme.backgroundColor};
+		background-color: ${inverse ? theme.backgroundColorInverse : theme.backgroundColor};
 		height: ${theme.height};
 		border-top: ${theme.borderTop};
 		border-right: ${theme.borderRight};

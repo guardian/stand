@@ -133,6 +133,34 @@ export const WithButtonsMenuNavigation = {
 	),
 } satisfies Story;
 
+export const Inverse = {
+	render: () => (
+		<TopBar inverse>
+			<TopBarToolName name="Default" favicon={{ letter: 'D' }} />
+			<TopBarContainerLeft>
+				<TopBarNavigation
+					text="Menu"
+					icon="file_upload"
+					menuChildren={
+						<MenuSection name="Menu section">
+							<MenuItem label="Menu item 1" />
+							<MenuItem label="Menu item 2" />
+						</MenuSection>
+					}
+				/>
+				<TopBarNavigation isSelected text="Navigation 1" href="#" />
+				<TopBarNavigation text="Navigation 2" href="#" />
+				<TopBarNavigation text="Navigation 3" href="#" />
+			</TopBarContainerLeft>
+			<Avatar
+				src="https://uploads.guimcode.co.uk/2026/01/27/f85e2e477ce54f4c3b671faa5cd21673aa9f8072fddb5d70a73e6038dc812eec.jpg"
+				alt="Mahesh Makani"
+				size="sm"
+			/>
+		</TopBar>
+	),
+} satisfies Story;
+
 export const CustomTheme = {
 	render: () => (
 		<TopBar

@@ -3330,6 +3330,7 @@ export const component: {
 	};
 	topBar: {
 		backgroundColor: string;
+		backgroundColorInverse: string;
 		borderBottom: string;
 		borderLeft: string;
 		borderRight: string;
@@ -3407,7 +3408,9 @@ export const component: {
 			};
 			selected: {
 				borderBottom: string;
+				borderBottomInverse: string;
 				color: string;
+				colorInverse: string;
 			};
 			shared: {
 				menuOpen: {
@@ -3456,10 +3459,12 @@ export const component: {
 			unselected: {
 				borderBottom: string;
 				color: string;
+				colorInverse: string;
 			};
 		};
 		toolName: {
 			color: string;
+			colorInverse: string;
 			divider: {
 				border: string;
 				height: string;
