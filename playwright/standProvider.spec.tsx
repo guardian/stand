@@ -1,10 +1,69 @@
 /* eslint-disable @typescript-eslint/unbound-method -- playwright mount */
 import { StandExample } from './standProvider.mock';
 import playwrightComponentTestReact from './playwrightImport';
+import { themes } from '../src/terrazzo/themes';
 
 const { expect, test } = playwrightComponentTestReact;
 
 test.describe('StandProvider', () => {
+	test('defaults CSS-only accents to blue and preserves explicit themes', async ({
+		page,
+	}) => {
+		await page.emulateMedia({ colorScheme: 'light' });
+		const root = page.locator('html');
+		const colors = () =>
+			page.evaluate(() => {
+				const rootStyle = getComputedStyle(document.documentElement);
+				const button = document.createElement('button');
+				button.style.backgroundColor =
+					'var(--stand-component-button-primary-shared-background-color)';
+				document.body.appendChild(button);
+				const background = getComputedStyle(button).backgroundColor;
+				button.remove();
+				return {
+					accent: rootStyle
+						.getPropertyValue('--stand-semantic-colors-fill-accent-strong')
+						.trim(),
+					background,
+				};
+			});
+
+		for (const mode of ['light', 'dark'] as const) {
+			await root.evaluate((element, value) => {
+				element.setAttribute('data-stand-mode', value);
+				element.removeAttribute('data-stand-theme');
+			}, mode);
+			const defaultColors = await colors();
+			expect(defaultColors.accent).not.toBe('');
+			expect(defaultColors.background).not.toBe('rgba(0, 0, 0, 0)');
+
+			await root.evaluate((element) =>
+				element.setAttribute('data-stand-theme', 'blue'),
+			);
+			expect(await colors()).toEqual(defaultColors);
+
+			for (const theme of themes) {
+				const palette = theme.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+				const result = await root.evaluate(
+					(element, { theme, mode, palette }) => {
+						element.setAttribute('data-stand-theme', theme);
+						const style = getComputedStyle(element);
+						return {
+							actual: style.getPropertyValue(`--stand-theme-${mode}-color-500`).trim(),
+							expected: style
+								.getPropertyValue(`--stand-base-${mode}-colors-${palette}-500`)
+								.trim(),
+						};
+					},
+					{ theme, mode, palette },
+				);
+				expect(result.expected).not.toBe('');
+				expect(result.actual).toBe(result.expected);
+				expect((await colors()).background).not.toBe('rgba(0, 0, 0, 0)');
+			}
+		}
+	});
+
 	test('applies the reset by default and can toggle it independently of tokens', async ({
 		mount,
 		page,

@@ -23,11 +23,11 @@ export const componentCss = /* css */ `
 
 .stand-grid-container {
 	--gap: var(--stand-component-grid-sm-gap);
-	display: var(--stand-component-grid-shared-display);
-	flex-direction: var(--stand-component-grid-shared-direction);
-	flex-wrap: var(--stand-component-grid-shared-wrap);
-	justify-content: var(--stand-component-grid-shared-justify-content);
-	align-items: var(--stand-component-grid-shared-align-items);
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	align-items: stretch;
 	gap: var(--gap);
 	padding: 0 var(--stand-component-grid-sm-padding);
 }

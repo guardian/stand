@@ -4,7 +4,7 @@ import type { DefaultPropsWithChildren } from '../../util/types';
 import type { GridTheme } from './styles';
 
 export type ResponsiveGridValue<T> = Partial<Record<Breakpoint, T>>;
-export type GridSizeValue = number | string;
+export type GridSizeValue = number | 'auto' | 'grow';
 export type GridOffsetValue = number | 'auto';
 
 export interface GridProps

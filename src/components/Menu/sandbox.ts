@@ -49,24 +49,24 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
 /* Popover container */
 .stand-popover {
-	overflow: var(--stand-component-menu-popover-shared-overflow);
-	max-width: var(--stand-component-menu-popover-md-max-width);
-	width: var(--stand-component-menu-popover-md-width);
-	box-shadow: var(--stand-component-menu-popover-shared-shadow);
+	overflow: auto;
+	max-width: var(--stand-component-menu-menu-popover-md-max-width);
+	width: var(--stand-component-menu-menu-popover-md-width);
+	box-shadow: var(--stand-component-menu-menu-popover-shared-shadow);
 }
 
 /* Menu list */
 .stand-menu {
-	display: var(--stand-component-menu-menu-shared-display);
-	flex-direction: var(--stand-component-menu-menu-shared-flex-direction);
+	display: flex;
+	flex-direction: column;
 	background: var(--stand-component-menu-menu-shared-background-color);
 	border: var(--stand-component-menu-menu-shared-border);
 }
 
 /* Menu section header */
 .stand-menu-section-header {
-	display: var(--stand-component-menu-menu-section-header-shared-display);
-	align-items: var(--stand-component-menu-menu-section-header-shared-align-items);
+	display: flex;
+	align-items: center;
 	padding: var(--stand-component-menu-menu-section-header-shared-padding-top)
 		var(--stand-component-menu-menu-section-header-shared-padding-right)
 		var(--stand-component-menu-menu-section-header-shared-padding-bottom)
@@ -80,11 +80,11 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
 /* Menu item */
 .stand-menu-item {
-	display: var(--stand-component-menu-menu-item-shared-display);
+	display: grid;
 	grid-template-columns: var(--stand-component-menu-menu-item-shared-grid-template-columns);
-	grid-template-areas: var(--stand-component-menu-menu-item-shared-grid-template-areas);
+	grid-template-areas: 'icon label aside';
 	gap: var(--stand-component-menu-menu-item-shared-gap);
-	align-items: var(--stand-component-menu-menu-item-shared-align-items);
+	align-items: center;
 	padding: var(--stand-component-menu-menu-item-shared-padding-top)
 		var(--stand-component-menu-menu-item-shared-padding-right)
 		var(--stand-component-menu-menu-item-shared-padding-bottom)
@@ -93,7 +93,7 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 	cursor: pointer;
 }
 .stand-menu-item-with-description {
-	grid-template-areas: var(--stand-component-menu-menu-item-shared-grid-template-areas-with-description);
+	grid-template-areas: 'icon label aside' '. description .';
 }
 .stand-menu-item:last-child {
 	border-bottom: var(--stand-component-menu-menu-item-shared-last-child-border-bottom);
@@ -108,29 +108,29 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 }
 
 .stand-menu-item-icon {
-	grid-area: var(--stand-component-menu-menu-item-shared-icon-grid-area);
-	align-self: var(--stand-component-menu-menu-item-shared-icon-align-self);
+	grid-area: icon;
+	align-self: start;
 	color: var(--stand-component-menu-menu-item-shared-icon-color);
 	font-size: var(--stand-component-menu-menu-item-md-icon-size);
 	line-height: var(--stand-component-menu-menu-item-md-icon-line-height);
 }
 .stand-menu-item-label {
-	grid-area: var(--stand-component-menu-menu-item-shared-label-grid-area);
+	grid-area: label;
 	color: var(--stand-component-menu-menu-item-shared-label-color);
 	font: var(--stand-component-menu-menu-item-shared-label-typography-font);
 	letter-spacing: var(--stand-component-menu-menu-item-shared-label-typography-letter-spacing);
 	font-variation-settings: "wdth" var(--stand-component-menu-menu-item-shared-label-typography-font-width);
 }
 .stand-menu-item-description {
-	grid-area: var(--stand-component-menu-menu-item-shared-description-grid-area);
+	grid-area: description;
 	color: var(--stand-component-menu-menu-item-shared-description-color);
 	font: var(--stand-component-menu-menu-item-shared-description-typography-font);
 	letter-spacing: var(--stand-component-menu-menu-item-shared-description-typography-letter-spacing);
 	font-variation-settings: "wdth" var(--stand-component-menu-menu-item-shared-description-typography-font-width);
 }
 .stand-menu-item-aside {
-	grid-area: var(--stand-component-menu-menu-item-shared-aside-grid-area);
-	justify-self: var(--stand-component-menu-menu-item-shared-aside-justify-self);
+	grid-area: aside;
+	justify-self: end;
 	color: var(--stand-component-menu-menu-item-shared-aside-color);
 	font: var(--stand-component-menu-menu-item-shared-aside-typography-font);
 	letter-spacing: var(--stand-component-menu-menu-item-shared-aside-typography-letter-spacing);

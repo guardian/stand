@@ -52,13 +52,13 @@ See [Icon component](?path=/docs/stand-editorial-design-system-components-icon--
 <SandboxReact componentName={componentName} componentTsx={componentTsx} />
 
 ```tsx
-import { TopBarToolName } from '@guardian/stand/TopBarToolName';
+import { TopBarToolName } from '@guardian/stand/TopBar';
 
 /* types, if required */
 import type {
 	TopBarToolNameProps,
 	TopBarToolNameTheme,
-} from '@guardian/stand/TopBarToolName';
+} from '@guardian/stand/TopBar';
 
 /* Tool name only */
 <TopBarToolName name="Songwriter" favicon={{ letter: 'S' }} />;
@@ -110,8 +110,8 @@ We recommend using the default theme. When needed, use the `theme` prop.
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import type { TopBarToolNameTheme } from '@guardian/stand/TopBarToolName';
-import { TopBarToolName } from '@guardian/stand/TopBarToolName';
+import type { TopBarToolNameTheme } from '@guardian/stand/TopBar';
+import { TopBarToolName } from '@guardian/stand/TopBar';
 import { base, semantic } from '@guardian/stand';
 
 const customTheme: Partial<TopBarToolNameTheme> = {
@@ -150,7 +150,7 @@ const Component = () => (
 <Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
-import { TopBarToolName } from '@guardian/stand/TopBarToolName';
+import { TopBarToolName } from '@guardian/stand/TopBar';
 import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
@@ -164,6 +164,7 @@ const customStyles = css`
 const Component = () => (
 	<TopBarToolName
 		name="Songwriter"
+		favicon={{ letter: 'S' }}
 		subsection="Article"
 		dangerouslyOverrideCss={customStyles}
 	/>

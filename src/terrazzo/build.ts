@@ -33,7 +33,7 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 						input: { theme },
 						include: ['theme.**'],
 						prepare: (contents: string) =>
-							`[data-stand-theme="${theme}"] {\n  ${contents}\n}`,
+							`${theme === 'blue' ? ':root, ' : ''}[data-stand-theme="${theme}"] {\n  ${contents}\n}`,
 					})),
 					{
 						input: { mode: 'light' },

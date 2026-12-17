@@ -68,7 +68,7 @@ const numericSizeWidth = (size: string, columns: string, gap: string): string =>
  * - `number`: item spans a fixed number of columns using `numericSizeWidth`
  */
 const fixedSizeStyles = (
-	size: GridSizeValue,
+	size: GridSizeValue | undefined,
 	theme: GridTheme,
 	breakpoint: Breakpoint,
 ): SerializedStyles => {
@@ -91,7 +91,10 @@ const fixedSizeStyles = (
 	}
 
 	const width = numericSizeWidth(
-		clampToColumns(size, theme[breakpoint].columns),
+		clampToColumns(
+			size ?? theme[breakpoint].columns,
+			theme[breakpoint].columns,
+		),
 		theme[breakpoint].columns,
 		theme[breakpoint].gap,
 	);
@@ -152,19 +155,11 @@ const sizeStyles = (
 	theme: GridTheme,
 	breakpoint: Breakpoint,
 ): SerializedStyles => {
-	if (typeof size === 'undefined') {
-		size = theme[breakpoint].columns;
-	}
-
 	if (!isResponsiveGridSize(size)) {
 		return fixedSizeStyles(size, theme, breakpoint);
 	}
 
-	return fixedSizeStyles(
-		size[breakpoint] ?? theme[breakpoint].columns,
-		theme,
-		breakpoint,
-	);
+	return fixedSizeStyles(size[breakpoint], theme, breakpoint);
 };
 
 export const gridStyles = (theme: GridTheme): SerializedStyles => {

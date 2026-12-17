@@ -123,16 +123,16 @@ Group token overrides are inherited by all items. Item-level overrides take prec
 <Canvas layout="padded" of={CustomTheme} />
 
 ```tsx
-import { semanticColors } from '@guardian/stand';
+import { semantic } from '@guardian/stand';
 import type { SegmentedControlTheme } from '@guardian/stand/SegmentedControl';
 
 const theme: SegmentedControlTheme = {
 	item: {
 		shared: {
 			selected: {
-				backgroundColor: semanticColors.fill.greenWeak,
-				borderColor: semanticColors.border.success,
-				color: semanticColors.text.green,
+				backgroundColor: semantic.colors.fill.greenWeak,
+				borderColor: semantic.colors.border.success,
+				color: semantic.colors.text.green,
 			},
 		},
 	},

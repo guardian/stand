@@ -28,21 +28,21 @@ export const componentCss = /* css */ `@import '@guardian/stand/stand.css';
 
     /* shared button styles for all variants */
 	.stand-icon-button {
-		display: var(--stand-component-button-shared-display);
-		-webkit-appearance: var(--stand-component-button-shared-webkit-appearance);
-		text-align: var(--stand-component-button-shared-text-align);
-		box-shadow: var(--stand-component-button-shared-box-shadow);
-		text-decoration: var(--stand-component-button-shared-text-decoration);
-		cursor: var(--stand-component-button-shared-cursor);
-		justify-content: var(--stand-component-button-shared-justify-content);
-		align-items: var(--stand-component-button-shared-align-items);
+		display: inline-flex;
+		-webkit-appearance: none;
+		text-align: inherit;
+		box-shadow: none;
+		text-decoration: none;
+		cursor: pointer;
+		justify-content: center;
+		align-items: center;
 	}
 	.stand-icon-button:focus-visible {
 		outline: var(--stand-component-button-shared-focus-visible-outline);
 		outline-offset: var(--stand-component-button-shared-focus-visible-outline-offset);
 	}
 	.stand-icon-button:disabled {
-		cursor: var(--stand-component-button-shared-disabled-cursor);
+		cursor: not-allowed;
 	}
 
 	/* example setup of button/link button style using md size and emphasised primary variant */

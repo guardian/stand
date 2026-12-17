@@ -46,7 +46,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-user-feedback-summary__icon {
-	display:  var(--stand-component-icon-shared-display);
+	display:  inline-flex;
 	font-size: var(--stand-component-icon-md-size);
 }
 

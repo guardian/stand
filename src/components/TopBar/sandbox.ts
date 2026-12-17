@@ -15,19 +15,22 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-top-bar {
-	display: var(--stand-component-top-bar-display);
-	justify-content: var(--stand-component-top-bar-justify-content);
+	display: flex;
+	justify-content: flex-start;
 	height: var(--stand-component-top-bar-height);
-	border: var(--stand-component-top-bar-border);
+	border-top: var(--stand-component-top-bar-border-top);
+	border-right: var(--stand-component-top-bar-border-right);
+	border-bottom: var(--stand-component-top-bar-border-bottom);
+	border-left: var(--stand-component-top-bar-border-left);
 }
 
 .stand-top-bar-lhs {
-	display: var(--stand-component-top-bar-display);
+	display: flex;
 }
 
 .stand-top-bar-tool-name {
-	display: var(--stand-component-top-bar-tool-name-display);
-	align-items: var(--stand-component-top-bar-tool-name-align-items);
+	display: flex;
+	align-items: center;
 	gap: var(--stand-component-top-bar-tool-name-gap);
 	font: var(--stand-component-top-bar-tool-name-typography-font);
 	letter-spacing: var(--stand-component-top-bar-tool-name-typography-letter-spacing);
@@ -36,12 +39,12 @@ export const componentCss = /* css */ `
 
 .stand-favicon {
 		background-color: var(--stand-component-favicon-color-background);
-		display: var(--stand-component-favicon-display);
-		align-items: var(--stand-component-favicon-align-items);
-		justify-content: var(--stand-component-favicon-justify-content);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
 		width: var(--stand-component-favicon-size);
 		height: var(--stand-component-favicon-size);
-		user-select: var(--stand-component-favicon-user-select);
+		user-select: none;
 		color: var(--stand-component-favicon-color-text);
 		font: var(--stand-component-favicon-typography-font);
 		letter-spacing: var(--stand-component-favicon-typography-letter-spacing);
@@ -49,8 +52,8 @@ export const componentCss = /* css */ `
 }
 
 .stand-top-bar-item {
-	display: var(--stand-component-top-bar-item-display);
-	align-items: var(--stand-component-top-bar-item-align-items);
+	display: flex;
+	align-items: center;
 	height: var(--stand-component-top-bar-item-height);
 	padding: var(--stand-component-top-bar-item-sm-padding-top) var(--stand-component-top-bar-item-sm-padding-right) var(--stand-component-top-bar-item-sm-padding-bottom) var(--stand-component-top-bar-item-sm-padding-left);
 	border-right: var(--stand-component-top-bar-item-border);

@@ -29,7 +29,7 @@ export const componentCss = /* css */ `
 
 .stand-link[data-hovered] {
 	color: var(--stand-component-link-shared-hover-color);
-	cursor: var(--stand-component-link-shared-hover-cursor);
+	cursor: pointer;
 }
 
 .stand-link[data-pressed] {

@@ -45,12 +45,12 @@ export const componentCss = /* css */ `
 /* example setup of favicon style */
 .stand-favicon {
 	background-color: var(--stand-component-favicon-color-background);
-	display: var(--stand-component-favicon-display);
-	align-items: var(--stand-component-favicon-align-items);
-	justify-content: var(--stand-component-favicon-justify-content);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
 	width: var(--stand-component-favicon-size);
 	height: var(--stand-component-favicon-size);
-	user-select: var(--stand-component-favicon-user-select);
+	user-select: none;
 	color: var(--stand-component-favicon-color-text);
 	font: var(--stand-component-favicon-typography-font);
 	letter-spacing: var(--stand-component-favicon-typography-letter-spacing);
@@ -58,8 +58,8 @@ export const componentCss = /* css */ `
 }
 
 .stand-favicon-icon {
-	display: var(--stand-component-icon-shared-display);
-	user-select: var(--stand-component-icon-shared-user-select);
+	display: inline-flex;
+	user-select: none;
 	font-size: var(--stand-component-icon-md-size);
 }
 

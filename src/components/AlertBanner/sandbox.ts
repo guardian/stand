@@ -29,9 +29,9 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-alert-banner {
-	display: var(--stand-component-alert-banner-shared-display);
-	align-items: var(--stand-component-alert-banner-shared-align-items);
-	justify-content: var(--stand-component-alert-banner-shared-justify-content);
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
 	padding: var(--stand-component-alert-banner-shared-padding-top)
 		var(--stand-component-alert-banner-shared-padding-right)
 		var(--stand-component-alert-banner-shared-padding-bottom)
@@ -41,12 +41,12 @@ export const componentCss = /* css */ `
 }
 
 .stand-alert-banner-content {
-	display: var(--stand-component-alert-banner-shared-content-display);
-	justify-content: var(--stand-component-alert-banner-shared-content-justify-content);
+	display: flex;
+	justify-content: center;
 	gap: var(--stand-component-alert-banner-shared-content-gap);
-	flex: var(--stand-component-alert-banner-shared-content-flex);
+	flex: 1;
 	height: var(--stand-component-alert-banner-shared-content-height);
-	align-items: var(--stand-component-alert-banner-shared-content-align-items);
+	align-items: center;
 	color: var(--stand-component-alert-banner-shared-content-color);
 	font: var(--stand-component-alert-banner-shared-content-typography-font);
 	letter-spacing: var(--stand-component-alert-banner-shared-content-typography-letter-spacing);

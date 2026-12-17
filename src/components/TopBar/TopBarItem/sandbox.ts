@@ -15,8 +15,8 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-top-bar-item {
-	display: var(--stand-component-top-bar-item-display);
-	align-items: var(--stand-component-top-bar-item-align-items);
+	display: flex;
+	align-items: center;
 	height: var(--stand-component-top-bar-item-height);
 	padding: var(--stand-component-top-bar-item-sm-padding-top) var(--stand-component-top-bar-item-sm-padding-right) var(--stand-component-top-bar-item-sm-padding-bottom) var(--stand-component-top-bar-item-sm-padding-left);
 	border-right: var(--stand-component-top-bar-item-border);
