@@ -37,8 +37,8 @@ export const componentCss = /* css */ `
 
 /* inline message styles - error */
 .stand-inline-message {
-  display: var(--stand-component-inline-message-shared-display);
-  align-items: var(--stand-component-inline-message-shared-align-items);
+  display: inline-flex;
+  align-items: center;
   gap: var(--stand-component-inline-message-shared-gap);
   font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
@@ -65,8 +65,8 @@ export const componentCss = /* css */ `
 /* form input container styles */
 
 .stand-form-input-container {
-	display: var(--stand-component-form-input-shared-container-display);
-	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	display: flex;
+	flex-direction: column;
 	gap: var(--stand-component-form-input-shared-container-gap);
 	width: var(--stand-component-form-input-shared-container-width);
 }
@@ -100,7 +100,7 @@ export const componentCss = /* css */ `
 	border-radius: var(--stand-component-text-input-shared-border-radius);
 	border: var(--stand-component-text-input-shared-border);
 	color: var(--stand-component-text-input-shared-color);
-	cursor: var(--stand-component-text-input-shared-cursor);
+	cursor: text;
 	margin-top: var(--stand-component-text-input-shared-margin-top);
 	padding-top: var(--stand-component-text-input-shared-padding-top);
 	padding-right: var(--stand-component-text-input-shared-padding-right);
@@ -112,7 +112,7 @@ export const componentCss = /* css */ `
 	background-color: var(--stand-component-text-input-shared-disabled-background-color);
 	border: var(--stand-component-text-input-shared-disabled-border);
 	color: var(--stand-component-text-input-shared-disabled-color);
-	cursor: var(--stand-component-text-input-shared-disabled-cursor);
+	cursor: not-allowed;
 }
 
 .stand-text-input[data-invalid] {

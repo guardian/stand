@@ -17,10 +17,10 @@ export const componentCss = /* css */ `
 @import "@guardian/stand/stand.css";
 
 .stand-toggle-switch {
-	display: var(--stand-component-toggle-switch-shared-display);
-	align-items: var(--stand-component-toggle-switch-shared-align-items);
+	display: flex;
+	align-items: center;
 	gap: var(--stand-component-toggle-switch-shared-gap);
-	cursor: var(--stand-component-toggle-switch-shared-cursor);
+	cursor: pointer;
 	color: var(--stand-component-toggle-switch-shared-color);
 	font: var(--stand-component-toggle-switch-md-typography-font);
 	letter-spacing: var(--stand-component-toggle-switch-md-typography-letter-spacing);
@@ -39,15 +39,15 @@ export const componentCss = /* css */ `
 }
 
 .stand-toggle-switch-track {
-	display: var(--stand-component-toggle-switch-shared-track-display);
-	align-items: var(--stand-component-toggle-switch-shared-track-align-items);
+	display: flex;
+	align-items: center;
 	flex-shrink: 0;
 	width: var(--stand-component-toggle-switch-md-track-width);
 	height: var(--stand-component-toggle-switch-md-track-height);
 	padding: var(--stand-component-toggle-switch-shared-track-padding);
 	border-radius: var(--stand-component-toggle-switch-shared-track-border-radius);
 	background-color: var(--stand-component-toggle-switch-shared-track-background-color);
-	transition: var(--stand-component-toggle-switch-shared-track-transition);
+	transition: background-color 200ms;
 }
 
 .stand-toggle-switch.sm .stand-toggle-switch-track {
@@ -64,7 +64,7 @@ export const componentCss = /* css */ `
 	border-radius: var(--stand-component-toggle-switch-shared-thumb-border-radius);
 	background-color: var(--stand-component-toggle-switch-shared-thumb-background-color);
 	color: var(--stand-component-toggle-switch-shared-thumb-color);
-	transition: var(--stand-component-toggle-switch-shared-thumb-transition);
+	transition: transform 200ms;
 }
 
 .stand-toggle-switch.sm .stand-toggle-switch-thumb {
@@ -83,9 +83,9 @@ export const componentCss = /* css */ `
 }
 
 .stand-toggle-switch-label {
-	display: var(--stand-component-toggle-switch-shared-label-display);
-	flex-direction: var(--stand-component-toggle-switch-shared-label-flex-direction);
-	align-items: var(--stand-component-toggle-switch-shared-label-align-items);
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
 	padding-block: var(--stand-component-toggle-switch-shared-label-padding-block);
 }
 
@@ -119,7 +119,7 @@ export const componentCss = /* css */ `
 
 .stand-toggle-switch:has(input:disabled) {
 	color: var(--stand-component-toggle-switch-shared-disabled-color);
-	cursor: var(--stand-component-toggle-switch-shared-disabled-cursor);
+	cursor: not-allowed;
 }
 
 .stand-toggle-switch input:disabled + .stand-toggle-switch-track {

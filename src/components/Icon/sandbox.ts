@@ -46,8 +46,8 @@ export const componentCss = /* css */ `
 }
 
 .stand-icon {
-  display: var(--stand-component-icon-shared-display);
-  user-select: var(--stand-component-icon-shared-user-select);
+  display: inline-flex;
+  user-select: none;
   font-size: var(--stand-component-icon-lg-size);
 }
 

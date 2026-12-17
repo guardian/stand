@@ -25,11 +25,11 @@ export const componentCss = /* css */ `@import "@guardian/stand/stand.css";
 
     /* example setup of avatar style using md size and blue color */
     .stand-avatar {
-    	display: var(--stand-component-avatar-shared-display);
-    	align-items: var(--stand-component-avatar-shared-align-items);
-    	justify-content: var(--stand-component-avatar-shared-justify-content);
-    	overflow: var(--stand-component-avatar-shared-overflow);
-    	flex-shrink: var(--stand-component-avatar-shared-flex-shrink);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        flex-shrink: 0;
     	border-radius: var(--stand-component-avatar-shared-border-radius);
     	background-color: var(--stand-component-avatar-shared-color-blue-background);
     	width: var(--stand-component-avatar-md-size);

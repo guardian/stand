@@ -23,8 +23,8 @@ export const componentCss = /* css */ `
 /* form input container styles */
 
 .stand-form-input-container {
-	display: var(--stand-component-form-input-shared-container-display);
-	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	display: flex;
+	flex-direction: column;
 	gap: var(--stand-component-form-input-shared-container-gap);
 	width: var(--stand-component-form-input-shared-container-width);
 }
@@ -46,16 +46,16 @@ export const componentCss = /* css */ `
 /* radiogroup styles */
 
 .stand-radio-group {
-	display: var(--stand-component-radio-group-shared-display);
-	flex-direction: var(--stand-component-radio-group-shared-orientation-vertical-flex-direction);
+	display: flex;
+	flex-direction: column;
 	gap: var(--stand-component-radio-group-md-gap);
 	margin-top: var(--stand-component-radio-group-shared-margin-top);
 	margin-bottom: var(--stand-component-radio-group-shared-margin-bottom);
 }
 
 .stand-radio {
-	display: var(--stand-component-radio-group-shared-radio-display);
-	align-items: var(--stand-component-radio-group-shared-radio-align-items);
+	display: flex;
+	align-items: center;
 	gap: var(--stand-component-radio-group-shared-radio-gap);
 	font: var(--stand-component-radio-group-md-typography-font);
 	letter-spacing: var(--stand-component-radio-group-md-typography-letter-spacing);
@@ -64,7 +64,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-radio input {
-	position: var(--stand-component-radio-group-shared-indicator-position);
+	position: relative;
 	width: var(--stand-component-radio-group-md-indicator-width);
 	height: var(--stand-component-radio-group-md-indicator-height);
 	border-radius: var(--stand-component-radio-group-shared-indicator-border-radius);
@@ -73,10 +73,10 @@ export const componentCss = /* css */ `
 
 .stand-radio > input::after {
 	content: '';
-	position: var(--stand-component-radio-group-shared-indicator-after-position);
-	border-radius: var(--stand-component-radio-group-shared-indicator-after-border-radius);
-	inset: var(--stand-component-radio-group-shared-indicator-after-inset);
-	scale: var(--stand-component-radio-group-shared-indicator-after-scale);
+	position: absolute;
+	border-radius: inherit;
+	inset: 0px;
+	scale: 0;
 }
 `;
 

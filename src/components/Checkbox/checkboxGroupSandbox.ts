@@ -32,8 +32,8 @@ export const componentCss = /* css */ `
 
 /* inline message styles - error */
 .stand-inline-message {
-  display: var(--stand-component-inline-message-shared-display);
-  align-items: var(--stand-component-inline-message-shared-align-items);
+  display: inline-flex;
+  align-items: center;
   gap: var(--stand-component-inline-message-shared-gap);
   font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
@@ -60,8 +60,8 @@ export const componentCss = /* css */ `
 /* form input container styles */
 
 .stand-form-input-container {
-	display: var(--stand-component-form-input-shared-container-display);
-	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	display: flex;
+	flex-direction: column;
 	gap: var(--stand-component-form-input-shared-container-gap);
 	width: var(--stand-component-form-input-shared-container-width);
 }
@@ -91,11 +91,11 @@ export const componentCss = /* css */ `
 /* checkbox styles */
 
 .stand-checkbox {
-  display: var(--stand-component-checkbox-input-shared-display);
-  position: var(--stand-component-checkbox-input-shared-position);
-  align-items: var(--stand-component-checkbox-input-shared-align-items);
+  display: flex;
+  position: relative;
+  align-items: flex-start;
   gap: var(--stand-component-checkbox-input-shared-gap);
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
   color: var(--stand-component-checkbox-input-shared-color);
 }
 
@@ -114,7 +114,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-checkbox > label {
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
 }
 
 .stand-checkbox-indicator {
@@ -124,7 +124,7 @@ export const componentCss = /* css */ `
   outline: none;
 
   /* component styles */
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
   border: var(--stand-component-checkbox-input-shared-indicator-border);
   border-radius: var(--stand-component-checkbox-input-shared-indicator-border-radius);
   accent-color: var(
@@ -149,8 +149,8 @@ export const componentCss = /* css */ `
 /* CheckboxGroup styles */
 
 .stand-checkbox-group {
-	display: var(--stand-component-checkbox-group-shared-display);
-	flex-direction: var(--stand-component-checkbox-group-shared-flex-direction);
+	display: flex;
+	flex-direction: column;
 }
 
 .stand-checkbox-group.sm {

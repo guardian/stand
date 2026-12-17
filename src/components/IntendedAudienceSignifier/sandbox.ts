@@ -34,8 +34,6 @@ export const componentCss = /* css */ `
 
 .stand-intended-audience-signifier {
 	color: var(--stand-component-intended-audience-signifier-color);
-	font-weight: var(--stand-component-intended-audience-signifier-typography-font-weight);
-	font-size: var(--stand-component-intended-audience-signifier-typography-font-size);
 	line-height: var(--stand-component-intended-audience-signifier-typography-line-height);
 	border-width: var(--stand-component-intended-audience-signifier-border-width);
 	border-style: var(--stand-component-intended-audience-signifier-border-style);

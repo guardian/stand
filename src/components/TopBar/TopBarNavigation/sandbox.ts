@@ -15,15 +15,15 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-top-bar-navigation {
-	display: var(--stand-component-top-bar-navigation-shared-display);
-	align-items: var(--stand-component-top-bar-navigation-shared-align-items);
+	display: inline-flex;
+	align-items: center;
 	color: var(--stand-component-top-bar-navigation-unselected-color);
 	height: var(--stand-component-top-bar-navigation-shared-height);
 	padding-top: var(--stand-component-top-bar-navigation-shared-padding-top);
 	padding-right: var(--stand-component-top-bar-navigation-shared-padding-right);
 	padding-bottom: var(--stand-component-top-bar-navigation-shared-padding-bottom);
 	padding-left: var(--stand-component-top-bar-navigation-shared-padding-left);
-	text-decoration: var(--stand-component-top-bar-navigation-shared-text-decoration);
+	text-decoration: none;
 
 	border-top: var(--stand-component-top-bar-navigation-shared-border-top);
 	border-bottom: var(--stand-component-top-bar-navigation-unselected-border-bottom);
@@ -31,7 +31,7 @@ export const componentCss = /* css */ `
 	&[data-hovered],
 	&:hover {
 		border-bottom: var(--stand-component-top-bar-navigation-selected-border-bottom);
-		cursor: var(--stand-component-top-bar-navigation-shared-cursor);
+		cursor: pointer;
 	}
 
 	&[data-focus-visible],
@@ -42,7 +42,7 @@ export const componentCss = /* css */ `
 	}
 
 	&[data-disabled] {
-		cursor: var(--stand-component-top-bar-navigation-shared-disabled-cursor);
+		cursor: not-allowed;
 		color: var(--stand-component-top-bar-navigation-shared-disabled-color);
 	}
 
@@ -57,8 +57,8 @@ export const componentCss = /* css */ `
 }
 
 .stand-expand-more {
-	margin-top: var(--stand-component-top-bar-navigation-expand-more-padding-top);
-	margin-left: var(--stand-component-top-bar-navigation-expand-more-padding-left);
+	margin-top: var(--stand-component-top-bar-navigation-menu-indicator-margin-top);
+	margin-left: var(--stand-component-top-bar-navigation-menu-indicator-margin-left);
 }
 `;
 

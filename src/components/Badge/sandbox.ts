@@ -26,9 +26,9 @@ export const componentCss = /* css */ `
 
 /* example setup of badge style */
 .stand-badge {
-	display: var(--stand-component-badge-shared-display);
-	align-items: var(--stand-component-badge-shared-align-items);
-	justify-content: var(--stand-component-badge-shared-justify-content);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
 	padding-top: var(--stand-component-badge-size-md-padding-top);
 	padding-right: var(--stand-component-badge-size-md-padding-right);
 	padding-bottom: var(--stand-component-badge-size-md-padding-bottom);

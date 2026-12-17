@@ -73,7 +73,7 @@ const IndexHtml = ({
 	componentName,
 	mode,
 }: IndexHtmlProps) => `
-<html${mode === 'system' ? '' : ` data-stand-mode="${mode}"`}>
+<html data-stand-theme="blue" data-stand-typography="normal"${mode === 'system' ? '' : ` data-stand-mode="${mode}"`}>
 	<head>
 		<title>@guardian/stand</title>
 		<meta charset="UTF-8" />
@@ -125,10 +125,10 @@ h6 {
 }
 
 h1 {
-	font: var(--stand-semantic-typography-heading-2xl-font);
-	letter-spacing: var(--stand-semantic-typography-heading-2xl-letter-spacing);
+	font: var(--stand-semantic-typography-heading2-xl-font);
+	letter-spacing: var(--stand-semantic-typography-heading2-xl-letter-spacing);
 	font-variation-settings: 'wdth'
-		var(--stand-semantic-typography-heading-2xl-font-width);
+		var(--stand-semantic-typography-heading2-xl-font-width);
 }
 
 h2 {

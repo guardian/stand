@@ -32,8 +32,8 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-select-container {
-	display: var(--stand-component-form-input-shared-container-display);
-	flex-direction: var(--stand-component-form-input-shared-container-flex-direction);
+	display: flex;
+	flex-direction: column;
 	gap: var(--stand-component-form-input-shared-container-gap);
 	width: var(--stand-component-form-input-shared-container-width);
 }
@@ -53,9 +53,9 @@ export const componentCss = /* css */ `
 }
 
 .stand-select {
-		display: var(--stand-component-select-shared-button-display);
-		justify-content: var(--stand-component-select-shared-button-justify-content);
-		align-items: var(--stand-component-select-shared-button-align-items);
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
 		background-color: var(--stand-component-select-shared-button-background-color);
 		border: var(--stand-component-select-shared-button-border);
 		border-radius: var(--stand-component-select-shared-button-border-radius);
@@ -74,19 +74,19 @@ export const componentCss = /* css */ `
 		}
 
 		&:active {
-			background: var(--stand-component-select-shared-active-background-color);
+			background: var(--stand-component-select-shared-pressed-background-color);
 		}
 
 		&:focus-visible {
-			outline: var(--stand-component-select-button-focused-outline);
-			outline-offset: var(--stand-component-select-button-focused-outline-offset);
+			outline: var(--stand-component-select-shared-button-focused-outline);
+			outline-offset: var(--stand-component-select-shared-button-focused-outline-offset);
 		}
 
 		&:disabled {
-			cursor: var(--stand-component-select-button-disabled-cursor);
-			background-color: var(--stand-component-select-button-disabled-background-color);
-			color: var(--stand-component-select-button-disabled-color);
-			border: var(--stand-component-select-button-disabled-border);
+			cursor: not-allowed;
+			background-color: var(--stand-component-select-shared-button-disabled-background-color);
+			color: var(--stand-component-select-shared-button-disabled-color);
+			border: var(--stand-component-select-shared-button-disabled-border);
 		}
 }
 `;

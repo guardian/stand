@@ -25,11 +25,11 @@ export const componentCss = /* css */ `
 @import "@guardian/stand/stand.css";
 
 .stand-checkbox {
-  display: var(--stand-component-checkbox-input-shared-display);
-  position: var(--stand-component-checkbox-input-shared-position);
-  align-items: var(--stand-component-checkbox-input-shared-align-items);
+  display: flex;
+  position: relative;
+  align-items: flex-start;
   gap: var(--stand-component-checkbox-input-shared-gap);
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
   color: var(--stand-component-checkbox-input-shared-color);
 }
 
@@ -48,7 +48,7 @@ export const componentCss = /* css */ `
 }
 
 .stand-checkbox > label {
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
 }
 
 .stand-checkbox-indicator {
@@ -58,7 +58,7 @@ export const componentCss = /* css */ `
   outline: none;
 
   /* component styles */
-  cursor: var(--stand-component-checkbox-input-shared-cursor);
+  cursor: pointer;
   border: var(--stand-component-checkbox-input-shared-indicator-border);
   border-radius: var(--stand-component-checkbox-input-shared-indicator-border-radius);
   accent-color: var(

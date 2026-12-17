@@ -38,8 +38,8 @@ export const componentCss = /* css */ `
 @import '@guardian/stand/stand.css';
 
 .stand-inline-message {
-  display: var(--stand-component-inline-message-shared-display);
-  align-items: var(--stand-component-inline-message-shared-align-items);
+  display: inline-flex;
+  align-items: center;
   gap: var(--stand-component-inline-message-shared-gap);
   font: var(--stand-component-inline-message-shared-typography-font);
   letter-spacing: var(
