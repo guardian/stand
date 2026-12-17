@@ -48,7 +48,7 @@ jobs:
           pnpm run build-storybook
 
       - name: Chromatic - Stand Component Library
-        uses: chromaui/action@2bf39c5491a49e013e1be4f110a28999b2057601 # v18.17.0
+        uses: chromaui/action@eebcb78905f6b78acdca530daa021bce5502cb90 # v18.19.1
         with:
           projectToken: ${{ secrets.STAND_CHROMATIC_PROJECT_TOKEN }}
           token: ${{ secrets.GITHUB_TOKEN }}
