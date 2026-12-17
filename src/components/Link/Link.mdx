@@ -115,14 +115,13 @@ The `theme` prop allows you to override specific design tokens for the Link comp
 ```tsx
 import type { LinkTheme } from '@guardian/stand/Link';
 import { Link } from '@guardian/stand/Link';
-import { semantic.colors } from '@guardian/stand/tokens';
+import { semantic } from '@guardian/stand';
 
 const customTheme: Partial<LinkTheme> = {
 	shared: {
 		enabled: { color: 'hotpink' },
 		hover: {
 			color: 'green',
-			cursor: 'pointer',
 		},
 		pressed: {
 			color: 'brown',
@@ -149,11 +148,13 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Link comp
 import { Link } from '@guardian/stand/Link';
 import { css } from '@emotion/react';
 
-const customStyles = css\`
+const customStyles = css`
 	text-decoration-thickness: 50px;
-\`;
+`;
 
-const Component = () => <Link dangerouslyOverrideCss={customStyles}>Hello</Link>;
+const Component = () => (
+	<Link dangerouslyOverrideCss={customStyles}>Hello</Link>
+);
 ```
 
 ### Typography
@@ -161,9 +162,9 @@ const Component = () => <Link dangerouslyOverrideCss={customStyles}>Hello</Link>
 The `typography` prop allows you to apply any of the typography variants defined in the Stand theme to the link text:
 
 ```tsx
-import { Link } from '@guardian/stand/link';
+import { Link } from '@guardian/stand/Link';
 
-const Component = () => <Link typography="title-md">Hello</Link>;
+const Component = () => <Link typography="bodyBoldSm">Hello</Link>;
 ```
 
 ## Custom Component Build

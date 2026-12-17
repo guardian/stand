@@ -158,7 +158,7 @@ Choose the narrowest customization API that fits the change:
 <Canvas of={CustomTheme} />
 
 ```tsx
-import { semantic.colors } from '@guardian/stand';
+import { semantic } from '@guardian/stand';
 import { Table } from '@guardian/stand/Table';
 import type { TableTheme } from '@guardian/stand/Table';
 
@@ -180,7 +180,7 @@ const customTheme: TableTheme = {
 </Table>;
 ```
 
-The complete token groups are `table`, `header`, `row`, `cell`, `columnHeader`, and `compactLabel`. Import `componentTable` from `@guardian/stand/Table` to inspect the resolved defaults. Prefer semantic Stand tokens when creating a shared theme.
+The complete token groups are `table`, `header`, `row`, `cell`, `columnHeader`, and `compactLabel`. Import `component` from `@guardian/stand` and use `component.table` to inspect the defaults. Prefer semantic Stand tokens when creating a shared theme.
 
 ### Dangerous CSS overrides (discouraged)
 

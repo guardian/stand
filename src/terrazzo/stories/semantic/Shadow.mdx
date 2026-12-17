@@ -13,16 +13,16 @@ Semantic shadow tokens provide meaningful abstractions for elevation and depth c
 
 ```ts
 import { css } from '@emotion/react';
-import { semanticShadow } from '@guardian/stand'; // JS/TS usage
+import { semantic } from '@guardian/stand'; // JS/TS usage
 import '@guardian/stand/stand.css'; // CSS usage
 
 const stringStyle = css`
-	box-shadow: ${semanticShadow.raised}; /* JS/TS usage */
+	box-shadow: ${semantic.shadow.raised}; /* JS/TS usage */
 	box-shadow: var(--stand-semantic-shadow-raised); /* CSS usage */
 `;
 
 const objectStyle = {
-	boxShadow: semanticShadow.raised /* JS/TS usage */,
+	boxShadow: semantic.shadow.raised /* JS/TS usage */,
 };
 ```
 

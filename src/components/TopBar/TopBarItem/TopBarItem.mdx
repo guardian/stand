@@ -77,8 +77,8 @@ We recommend using the TopBarItem component as provided, but it can be customise
 The `theme` prop allows you to override specific design tokens for the TopBarItem component:
 
 ```tsx
-import type { TopBarItemTheme } from '@guardian/stand/top-bar-item';
-import { TopBarItem } from '@guardian/stand/top-bar-item';
+import type { TopBarItemTheme } from '@guardian/stand/TopBar';
+import { TopBarItem } from '@guardian/stand/TopBar';
 
 const customTheme: Partial<TopBarItemTheme> = {
 	// override tokens here
@@ -94,14 +94,16 @@ const Component = () => <TopBarItem theme={customTheme}>Hello</TopBarItem>;
 The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TopBarItem component:
 
 ```tsx
-import { TopBarItem } from '@guardian/stand/top-bar-item';
+import { TopBarItem } from '@guardian/stand/TopBar';
 import { css } from '@emotion/react';
 
-const customStyles = css\`
-	// custom styles here
-\`;
+const customStyles = css`
+	padding: 8px;
+`;
 
-const Component = () => <TopBarItem dangerouslyOverrideCss={customStyles}>Hello</TopBarItem>;
+const Component = () => (
+	<TopBarItem dangerouslyOverrideCss={customStyles}>Hello</TopBarItem>
+);
 ```
 
 ## Custom Component Build

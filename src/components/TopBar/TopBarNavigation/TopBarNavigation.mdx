@@ -125,9 +125,7 @@ import { base } from '@guardian/stand';
 const customTheme: Partial<TopBarNavigationTheme> = {
 	selected: {
 		color: base.light.colors.blue[200],
-	},
-	underline: {
-		backgroundColor: base.light.colors.coolPurple[700],
+		borderBottom: `1px solid ${base.light.colors.coolPurple[700]}`,
 	},
 };
 
@@ -151,13 +149,13 @@ The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TopBarNav
 
 ```tsx
 import { TopBarNavigation } from '@guardian/stand/TopBar';
-import { semantic.colors } from '@guardian/stand';
+import { semantic } from '@guardian/stand';
 import { css } from '@emotion/react';
 
-const customStyles = css\`
-	background-color: ${semantic.colors.surface['dark-1']};
-	color: ${semantic.colors.text.strongerInverse};
-\`;
+const customStyles = css`
+	background-color: ${semantic.colors.fill.strongHover};
+	color: ${semantic.colors.text.strongInverse};
+`;
 
 const Component = () => (
 	<TopBarNavigation
