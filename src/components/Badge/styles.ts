@@ -1,17 +1,14 @@
 import { css, type SerializedStyles } from '@emotion/react';
-import {
-	componentBadge,
-	type ComponentBadge,
-} from '../../styleD/build/typescript/component/badge';
-import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { BadgeProps } from './types';
 
 export type BadgeTheme = Prettify<
-	Pick<ComponentBadge, 'size' | 'color' | 'shared'>
+	Pick<typeof component.badge, 'size' | 'color'>
 >;
 export type PartialBadgeTheme = Prettify<DeepPartial<BadgeTheme>>;
-export const defaultBadgeTheme: BadgeTheme = componentBadge;
+export const defaultBadgeTheme: BadgeTheme = component.badge;
 
 export const badgeStyles = (
 	theme: BadgeTheme,
@@ -27,9 +24,9 @@ export const badgeStyles = (
 	const colorVariant = theme.color[color].weight[weight];
 
 	return css`
-		display: ${theme.shared.display};
-		align-items: ${theme.shared.alignItems};
-		justify-content: ${theme.shared.justifyContent};
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
 		padding-top: ${padding.top};
 		padding-right: ${padding.right};
 		padding-bottom: ${padding.bottom};

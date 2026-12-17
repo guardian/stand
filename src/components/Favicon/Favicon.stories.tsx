@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors, baseRadius, baseSizing } from '../..';
+import { base, semantic } from '../../terrazzo/build/stand';
 import { Favicon } from './Favicon';
 
 // from source: https://github.com/guardian/csnx/blob/main/libs/%40guardian/source/src/react-components/__generated__/icons/SvgHomeHouseOutlined.tsx
@@ -60,22 +60,22 @@ export const CustomTheme = {
 		letter: 'C',
 		theme: {
 			color: {
-				background: baseColors.coolPurple[700],
-				text: baseColors.orange[300],
+				background: semantic.colors.fill.coolPurpleWeak,
+				text: semantic.colors.text.orange,
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
-	name: 'cssOverrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	args: {
 		letter: 'O',
-		cssOverrides: css`
-			border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-			background-color: ${baseColors.orange[700]};
-			color: ${baseColors.warmPurple[300]};
-			border-radius: ${baseRadius.corner4Px};
+		dangerouslyOverrideCss: css`
+			border: ${base.sizing.size2Rem} solid ${semantic.colors.border.strong};
+			background-color: ${semantic.colors.fill.orangeWeak};
+			color: ${semantic.colors.text.warmPurple};
+			border-radius: ${base.radius.corner4Px};
 		`,
 	},
 };

@@ -1,5 +1,5 @@
 import { Link as ReactAriaLink } from 'react-aria-components';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { mergeDeep } from '../../util/mergeDeep';
 import { typographyStyles } from '../Typography/styles';
 import { defaultLinkTheme, linkStyles } from './styles';
@@ -9,7 +9,7 @@ export function Link({
 	children,
 	typography = 'bodySm',
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	className,
 	...props
 }: LinkProps) {
@@ -18,11 +18,11 @@ export function Link({
 		<ReactAriaLink
 			css={[
 				typographyStyles(
-					{ color: semanticColors.text.strong },
+					{ color: semantic.colors.text.strong },
 					{ variant: typography },
 				),
 				linkStyles(mergedTheme),
-				cssOverrides,
+				dangerouslyOverrideCss,
 			]}
 			className={className}
 			{...props}

@@ -1,37 +1,36 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentToast } from '../../styleD/build/typescript/component/toast';
-import { componentToast } from '../../styleD/build/typescript/component/toast';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 
-export type ToastTheme = Prettify<ComponentToast>;
+export type ToastTheme = Prettify<typeof component.toast>;
 export type PartialToastTheme = Prettify<DeepPartial<ToastTheme>>;
 export type ToastLevel = keyof Omit<ToastTheme, 'region' | 'shared'>;
-export const defaultToastTheme: ToastTheme = componentToast;
+export const defaultToastTheme: ToastTheme = component.toast;
 
 export const toastRegionStyles = (theme: ToastTheme): SerializedStyles => css`
-	position: ${theme.region.position};
+	position: fixed;
 	right: ${theme.region.right};
 	top: ${theme.region.top};
 	width: calc(100vw - ${theme.region.right} - ${theme.region.right});
 	max-width: ${theme.shared.maxWidth};
-	z-index: ${theme.region.zIndex};
-	display: ${theme.region.display};
-	flex-direction: ${theme.region.flexDirection};
+	z-index: 1000;
+	display: flex;
+	flex-direction: column;
 	gap: ${theme.region.gap};
-	outline: ${theme.region.outline};
+	outline: none;
 `;
 
 export const toastStyles = (
 	theme: ToastTheme,
 	{ hasLeadingVisual, level }: { hasLeadingVisual: boolean; level: ToastLevel },
 ): SerializedStyles => css`
-	display: ${theme.shared.display};
+	display: grid;
 	grid-template-columns: ${
 		hasLeadingVisual ? 'auto minmax(0, 1fr) auto' : 'minmax(0, 1fr) auto'
 	};
-	align-items: ${theme.shared.alignItems};
+	align-items: start;
 	gap: ${theme.shared.gap};
 	width: ${theme.shared.width};
 	max-width: ${theme.shared.maxWidth};
@@ -48,8 +47,8 @@ export const toastStyles = (
 `;
 
 export const toastContentStyles = (theme: ToastTheme): SerializedStyles => css`
-	display: ${theme.shared.content.display};
-	flex-direction: ${theme.shared.content.flexDirection};
+	display: flex;
+	flex-direction: column;
 	gap: ${theme.shared.content.gap};
 	min-width: 0;
 	overflow-wrap: anywhere;
@@ -62,23 +61,19 @@ export const toastTitleStyles = (theme: ToastTheme): SerializedStyles => css`
 export const toastDescriptionStyles = (
 	theme: ToastTheme,
 ): SerializedStyles => css`
-	display: ${theme.shared.content.display};
-	flex-direction: ${theme.shared.content.flexDirection};
+	display: flex;
+	flex-direction: column;
 	gap: ${theme.shared.content.gap};
 `;
 
 export const toastSubjectStyles = (theme: ToastTheme): SerializedStyles => css`
-	${convertTypographyToEmotionStringStyle(
-		theme.shared.content.subjectTypography,
-	)}
+	${convertTypographyToEmotionStringStyle(theme.shared.content.subjectTypography)}
 `;
 
 export const toastAdditionalInfoStyles = (
 	theme: ToastTheme,
 ): SerializedStyles => css`
-	${convertTypographyToEmotionStringStyle(
-		theme.shared.content.additionalInfoTypography,
-	)}
+	${convertTypographyToEmotionStringStyle(theme.shared.content.additionalInfoTypography)}
 `;
 
 export const toastIconStyles = (

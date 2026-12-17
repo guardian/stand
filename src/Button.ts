@@ -10,11 +10,8 @@
  *
  * See the `peerDependencies` section of package.json for compatible versions.
  *
- * If you only need the built CSS (./component/button.css),
- * you don't need to install these.
+ * If you only need the built CSS you don't need to install these.
  */
 export { Button } from './components/Button/Button';
 export type { ButtonProps } from './components/Button/types';
 export type { PartialButtonTheme as ButtonTheme } from './components/Button/styles';
-export { componentButton } from './styleD/build/typescript/component/button';
-export type { ComponentButton } from './styleD/build/typescript/component/button';

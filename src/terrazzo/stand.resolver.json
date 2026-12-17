@@ -1,0 +1,84 @@
+{
+	"$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+	"name": "Guardian Pulse",
+	"version": "2025.10",
+	"sets": {
+		"base": {
+			"sources": [{ "$ref": "./tokens/studio/base/base.json" }]
+		},
+		"semantic": {
+			"sources": [{ "$ref": "./tokens/studio/semantic/semantic.json" }]
+		},
+		"component": {
+			"sources": [
+				{ "$ref": "./tokens/studio/component/component.json" },
+				{ "$ref": "./tokens/local/component/autocomplete.json" },
+				{ "$ref": "./tokens/local/component/byline.json" },
+				{ "$ref": "./tokens/local/component/htmlPreviewLoader.json" },
+				{ "$ref": "./tokens/local/component/intendedAudienceSignifier.json" },
+				{ "$ref": "./tokens/local/component/numberInput.json" },
+				{ "$ref": "./tokens/local/component/pagination.json" },
+				{ "$ref": "./tokens/local/component/pickerIframeModel.json" },
+				{ "$ref": "./tokens/local/component/segmentedControl.json" },
+				{ "$ref": "./tokens/local/component/table.json" },
+				{ "$ref": "./tokens/local/component/tagPicker.json" },
+				{ "$ref": "./tokens/local/component/tagTable.json" },
+				{ "$ref": "./tokens/local/component/templateComponent.json" },
+				{ "$ref": "./tokens/local/component/tile.json" },
+				{ "$ref": "./tokens/local/component/userMenu.json" }
+			]
+		}
+	},
+	"modifiers": {
+		"theme": {
+			"contexts": {
+				"blue": [{ "$ref": "./tokens/studio/color-theme/blue.json" }],
+				"coolPurple": [
+					{ "$ref": "./tokens/studio/color-theme/coolPurple.json" }
+				],
+				"cyan": [{ "$ref": "./tokens/studio/color-theme/cyan.json" }],
+				"magenta": [{ "$ref": "./tokens/studio/color-theme/magenta.json" }],
+				"orange": [{ "$ref": "./tokens/studio/color-theme/orange.json" }],
+				"teal": [{ "$ref": "./tokens/studio/color-theme/teal.json" }],
+				"warmPurple": [
+					{ "$ref": "./tokens/studio/color-theme/warmPurple.json" }
+				]
+			},
+			"default": "blue"
+		},
+		"mode": {
+			"contexts": {
+				"light": [{ "$ref": "./tokens/studio/mode/light.json" }],
+				"dark": [{ "$ref": "./tokens/studio/mode/dark.json" }]
+			},
+			"default": "light"
+		},
+		"typography": {
+			"contexts": {
+				"normal": [{ "$ref": "./tokens/studio/typography/normal.json" }],
+				"compact": [{ "$ref": "./tokens/studio/typography/compact.json" }]
+			},
+			"default": "normal"
+		}
+	},
+	"resolutionOrder": [
+		{
+			"$ref": "#/sets/base"
+		},
+		{
+			"$ref": "#/sets/semantic"
+		},
+		{
+			"$ref": "#/modifiers/theme"
+		},
+		{
+			"$ref": "#/modifiers/mode"
+		},
+		{
+			"$ref": "#/modifiers/typography"
+		},
+		{
+			"$ref": "#/sets/component"
+		}
+	]
+}

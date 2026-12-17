@@ -10,8 +10,7 @@
  *
  * See the `peerDependencies` section of package.json for compatible versions.
  *
- * If you only need the built CSS (./component/sidebarStepperNavigation.css),
- * you don't need to install these.
+ * If you only need the built CSS you don't need to install these.
  */
 export { SidebarStepperNavigation } from './components/SidebarStepperNavigation/SidebarStepperNavigation';
 export {
@@ -21,5 +20,3 @@ export {
 	type StepNavStep,
 } from './components/SidebarStepperNavigation/types';
 export type { PartialSidebarStepperNavigationTheme as SidebarStepperNavigationTheme } from './components/SidebarStepperNavigation/styles';
-export { componentSidebarStepperNavigation } from './styleD/build/typescript/component/sidebarStepperNavigation';
-export type { ComponentSidebarStepperNavigation } from './styleD/build/typescript/component/sidebarStepperNavigation';

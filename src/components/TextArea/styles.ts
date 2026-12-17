@@ -1,14 +1,13 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentTextArea } from '../../styleD/build/typescript/component/textArea';
-import { componentTextArea } from '../../styleD/build/typescript/component/textArea';
+import { component } from '../../terrazzo/build/stand';
 import type { Prettify } from '../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { TextAreaProps } from './types';
 
-export type TextAreaTheme = Prettify<ComponentTextArea>;
+export type TextAreaTheme = Prettify<typeof component.textArea>;
 
-export const defaultTextAreaTheme: TextAreaTheme = componentTextArea;
+export const defaultTextAreaTheme: TextAreaTheme = component.textArea;
 
 export const textAreaStyles = (
 	theme: TextAreaTheme,
@@ -20,7 +19,7 @@ export const textAreaStyles = (
 		border-radius: ${theme.shared.borderRadius};
 		border: ${theme.shared.border};
 		color: ${theme.shared.color};
-		cursor: ${theme.shared.cursor};
+		cursor: text;
 		height: ${theme.shared.height};
 		margin-top: ${theme.shared.marginTop};
 		padding: ${theme.shared.padding.top} ${theme.shared.padding.right}
@@ -34,7 +33,7 @@ export const textAreaStyles = (
 			background-color: ${theme.shared.disabled.backgroundColor};
 			border: ${theme.shared.disabled.border};
 			color: ${theme.shared.disabled.color};
-			cursor: ${theme.shared.disabled.cursor};
+			cursor: not-allowed;
 
 			::placeholder {
 				color: ${theme.shared.disabled.color};

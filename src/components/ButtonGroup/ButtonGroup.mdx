@@ -3,21 +3,17 @@ import ButtonGroupStories, {
 	Default,
 	Small,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './ButtonGroup.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={ButtonGroupStories} />
 
@@ -68,23 +64,23 @@ const Example = () => (
 
 ## Props
 
-| Name           | Type                                 | Required | Default | Description                                    |
-| -------------- | ------------------------------------ | -------- | ------- | ---------------------------------------------- |
-| `size`         | `'xs'` \| `'sm'` \| `'md'` \| `'lg'` | No       | `'md'`  | Sets the size of the buttons within the group. |
-| `theme`        | `ButtonGroupTheme`                   | No       | N/A     | Custom theme overrides for the ButtonGroup.    |
-| `cssOverrides` | `SerializedStyles`                   | No       | N/A     | Custom CSS styles for the ButtonGroup.         |
-| `className`    | `string`                             | No       | N/A     | Additional class name(s) for the ButtonGroup.  |
+| Name                     | Type                                 | Required | Default | Description                                     |
+| ------------------------ | ------------------------------------ | -------- | ------- | ----------------------------------------------- |
+| `size`                   | `'xs'` \| `'sm'` \| `'md'` \| `'lg'` | No       | `'md'`  | Sets the size of the buttons within the group.  |
+| `theme`                  | `ButtonGroupTheme`                   | No       | N/A     | Custom theme overrides for the ButtonGroup.     |
+| `dangerouslyOverrideCss` | `SerializedStyles`                   | No       | N/A     | Escape hatch for custom CSS; see warning below. |
+| `className`              | `string`                             | No       | N/A     | Additional class name(s) for the ButtonGroup.   |
 
 ## Stories
 
 <Canvas layout="padded" of={Default} />
 <Canvas layout="padded" of={Small} />
 <Canvas layout="padded" of={CustomTheme} />
-<Canvas layout="padded" of={CssOverrides} />
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ## Customisation
 
-We recommend using the ButtonGroup component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the ButtonGroup component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -95,10 +91,10 @@ The `theme` prop allows you to override specific design tokens for the ButtonGro
 ```tsx
 import type { ButtonGroupTheme } from '@guardian/stand/ButtonGroup';
 import { ButtonGroup } from '@guardian/stand/ButtonGroup';
-import { semanticSpacing } from '@guardian/stand';
+import { semantic } from '@guardian/stand';
 
 const customTheme: ButtonGroupTheme = {
-	gap: semanticSpacing['stackXs'],
+	gap: semantic.spacing.stackXs,
 	justifyContent: 'flex-end',
 };
 
@@ -110,25 +106,27 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the ButtonGroup component, if the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the ButtonGroup component, if the theme prop is not sufficient:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { ButtonGroup } from '@guardian/stand/ButtonGroup';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	margin: ${baseSpacing['8Rem']};
-	padding: ${baseSpacing['8Rem']};
+	border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+	margin: ${base.spacing['8Rem']};
+	padding: ${base.spacing['8Rem']};
 `;
 
 const Component = () => (
-	<ButtonGroup cssOverrides={customStyles}>
+	<ButtonGroup dangerouslyOverrideCss={customStyles}>
 		<Button variant="tertiary">Stay on this step</Button>
 		<Button>Discard changes and skip</Button>
 	</ButtonGroup>
@@ -143,8 +141,6 @@ You will however be responsible for any additional functionality on top of the s
 
 See "Custom Component" heading under the "ButtonGroup" component on [codesandbox.io](https://codesandbox.io/p/sandbox/guardian-stand-components-forked-j8cjhy)
 
-### CSS
-
 You can import the ButtonGroup styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -152,9 +148,3 @@ You can import the ButtonGroup styles as CSS from the package, make sure that yo
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-### TypeScript / JavaScript
-
-Use the `componentButtonGroup` variable and the `ComponentButtonGroup` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

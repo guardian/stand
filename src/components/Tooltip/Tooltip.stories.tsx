@@ -1,7 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
-import { semanticRadius } from '../../styleD/build/typescript/semantic/radius';
+import { semantic } from '../../terrazzo/build/stand';
 import { Tooltip } from './Tooltip';
 
 const meta = {
@@ -65,19 +64,19 @@ export const CustomTheme = {
 	args: {
 		theme: {
 			shared: {
-				color: baseColors.orange[900],
-				backgroundColor: baseColors.orange[50],
+				color: semantic.colors.text.orange,
+				backgroundColor: semantic.colors.fill.orangeWeak,
 			},
 			tooltip: {
-				borderRadius: semanticRadius.cornerMd,
+				borderRadius: semantic.radius.cornerMd,
 			},
 		},
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
-		cssOverrides: css(css`
+		dangerouslyOverrideCss: css(css`
 			span {
 				font-size: 1.25rem;
 			}

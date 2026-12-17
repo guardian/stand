@@ -1,36 +1,31 @@
 import { css } from '@emotion/react';
-import {
-	baseSpacing,
-	semanticColors,
-	semanticSizing,
-	semanticTypography,
-} from '../..';
+import { base, semantic } from '../..';
 import { convertTypographyToEmotionStringStyle } from '../../utils';
 
 export const tableStyles = css`
 	width: 100%;
 	border-collapse: collapse;
-	${convertTypographyToEmotionStringStyle(semanticTypography.bodySm)}
+	${convertTypographyToEmotionStringStyle(semantic.typography.bodySm)}
 
 	th {
 		text-align: left;
-		${convertTypographyToEmotionStringStyle(semanticTypography.headingSm)}
-		padding: ${baseSpacing['12Rem']} ${baseSpacing['8Rem']};
-		border-bottom: ${semanticSizing.border.md} solid
-			${semanticColors.border.strong};
+		${convertTypographyToEmotionStringStyle(semantic.typography.headingSm)}
+		padding: ${base.spacing['12Rem']} ${base.spacing['8Rem']};
+		border-bottom: ${semantic.sizing.border.md} solid
+			${semantic.colors.border.strong};
 		position: sticky;
 		top: 0;
-		background: ${semanticColors.bg.base};
+		background: ${semantic.colors.bg.base};
 	}
 
 	td {
-		padding: ${baseSpacing['12Rem']} ${baseSpacing['8Rem']};
-		border-bottom: ${semanticSizing.border.default} solid
-			${semanticColors.border.weak};
+		padding: ${base.spacing['12Rem']} ${base.spacing['8Rem']};
+		border-bottom: ${semantic.sizing.border.default} solid
+			${semantic.colors.border.weak};
 		vertical-align: middle;
 	}
 
 	tr:hover {
-		background: ${semanticColors.bg.raisedLevel1};
+		background: ${semantic.colors.bg.raisedLevel1};
 	}
 `;

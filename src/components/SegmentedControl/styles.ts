@@ -1,19 +1,16 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import {
-	componentSegmentedControl,
-	type ComponentSegmentedControl,
-} from '../../styleD/build/typescript/component/segmentedControl';
-import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
+import { component } from '../../terrazzo/build/stand';
+import { convertTypographyToEmotionStringStyle } from '../../terrazzo/utils//typography';
 import type { DeepPartial, Prettify } from '../../util/types';
 import type { SegmentedControlProps } from './types';
 
-export type SegmentedControlTheme = Prettify<ComponentSegmentedControl>;
+export type SegmentedControlTheme = Prettify<typeof component.segmentedControl>;
 export type PartialSegmentedControlTheme = Prettify<
-	DeepPartial<ComponentSegmentedControl>
+	DeepPartial<typeof component.segmentedControl>
 >;
 export const defaultSegmentedControlTheme: SegmentedControlTheme =
-	componentSegmentedControl;
+	component.segmentedControl;
 
 export const segmentedControlStyles = (
 	theme: SegmentedControlTheme,

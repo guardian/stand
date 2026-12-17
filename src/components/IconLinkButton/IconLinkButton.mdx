@@ -2,21 +2,17 @@ import { Meta, Canvas } from '@storybook/addon-docs/blocks';
 import IconLinkButtonStories, {
 	IconLinkButtonTable,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './IconLinkButton.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={IconLinkButtonStories} />
 
@@ -91,19 +87,19 @@ const Example = () => (
 
 ## Props
 
-| Name           | Type                                         | Required    | Default     | Description                                                                                                                                                     |
-| -------------- | -------------------------------------------- | ----------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `href`         | `string`                                     | Yes         | N/A         | Destination URL for the link.                                                                                                                                   |
-| `symbol`       | `MaterialSymbol`                             | Conditional | N/A         | Name of the Material Symbol to display (e.g., "settings", "add"). Uses the `MaterialSymbol` type for type safety. Alternative to providing the icon as a child. |
-| `children`     | `ReactNode` \| `MaterialSymbol`              | Conditional | N/A         | Icon content - either a Material Symbol name (typed as `MaterialSymbol`), an SVG component, or left empty if using `symbol`.                                    |
-| `size`         | `'xs'` \| `'sm'` \| `'md'` \| `'lg'`         | No          | `'md'`      | Controls the link-button dimensions. Icon size adjusts automatically (sm for xs buttons, otherwise matches button size).                                        |
-| `variant`      | `'primary'` \| `'secondary'` \| `'tertiary'` | No          | `'primary'` | Chooses the colour scheme and interaction states.                                                                                                               |
-| `isDisabled`   | `boolean`                                    | No          | `false`     | Disables interaction and applies disabled styling.                                                                                                              |
-| `theme`        | `IconLinkButtonTheme` (partial)              | No          | N/A         | Override Stand tokens for this instance; merged over the default theme.                                                                                         |
-| `cssOverrides` | `SerializedStyles` \| `SerializedStyles[]`   | No          | N/A         | Low-level escape hatch for Emotion overrides when theming is insufficient.                                                                                      |
-| `className`    | `string`                                     | No          | N/A         | Optional class name forwarded to the root React Aria link.                                                                                                      |
-| `ariaLabel`    | `string`                                     | Yes         | N/A         | Accessible label for screen readers. Required for icon-only links to ensure accessibility.                                                                      |
-| `...props`     | `ReactAria Link` props                       | No          | N/A         | All other props from `react-aria-components` `Link` (e.g. `target`, `rel`, event handlers).                                                                     |
+| Name                     | Type                                         | Required    | Default     | Description                                                                                                                                                     |
+| ------------------------ | -------------------------------------------- | ----------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `href`                   | `string`                                     | Yes         | N/A         | Destination URL for the link.                                                                                                                                   |
+| `symbol`                 | `MaterialSymbol`                             | Conditional | N/A         | Name of the Material Symbol to display (e.g., "settings", "add"). Uses the `MaterialSymbol` type for type safety. Alternative to providing the icon as a child. |
+| `children`               | `ReactNode` \| `MaterialSymbol`              | Conditional | N/A         | Icon content - either a Material Symbol name (typed as `MaterialSymbol`), an SVG component, or left empty if using `symbol`.                                    |
+| `size`                   | `'xs'` \| `'sm'` \| `'md'` \| `'lg'`         | No          | `'md'`      | Controls the link-button dimensions. Icon size adjusts automatically (sm for xs buttons, otherwise matches button size).                                        |
+| `variant`                | `'primary'` \| `'secondary'` \| `'tertiary'` | No          | `'primary'` | Chooses the colour scheme and interaction states.                                                                                                               |
+| `isDisabled`             | `boolean`                                    | No          | `false`     | Disables interaction and applies disabled styling.                                                                                                              |
+| `theme`                  | `IconLinkButtonTheme` (partial)              | No          | N/A         | Override Stand tokens for this instance; merged over the default theme.                                                                                         |
+| `dangerouslyOverrideCss` | `SerializedStyles` \| `SerializedStyles[]`   | No          | N/A         | Escape hatch for custom CSS; see warning below.                                                                                                                 |
+| `className`              | `string`                                     | No          | N/A         | Optional class name forwarded to the root React Aria link.                                                                                                      |
+| `ariaLabel`              | `string`                                     | Yes         | N/A         | Accessible label for screen readers. Required for icon-only links to ensure accessibility.                                                                      |
+| `...props`               | `ReactAria Link` props                       | No          | N/A         | All other props from `react-aria-components` `Link` (e.g. `target`, `rel`, event handlers).                                                                     |
 
 **`size` and `variant`**
 
@@ -133,7 +129,7 @@ The Icon component nested inside IconLinkButton automatically adjusts:
 
 ## Customisation
 
-We recommend using the default theme. When needed, use the `theme` or `cssOverrides` props.
+We recommend using the default theme. When needed, use the `theme` prop.
 
 ### Custom theme
 
@@ -142,21 +138,21 @@ We recommend using the default theme. When needed, use the `theme` or `cssOverri
 ```tsx
 import type { IconLinkButtonTheme } from '@guardian/stand/IconLinkButton';
 import { IconLinkButton } from '@guardian/stand/IconLinkButton';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<IconLinkButtonTheme> = {
 	primary: {
 		shared: {
-			backgroundColor: baseColors.coolPurple[200],
-			color: baseColors.coolPurple[900],
-			border: `2px solid ${baseColors.coolPurple[700]}`,
+			backgroundColor: base.light.colors.coolPurple[200],
+			color: base.light.colors.coolPurple[900],
+			border: `2px solid ${base.light.colors.coolPurple[700]}`,
 			hover: {
-				backgroundColor: baseColors.coolPurple[300],
-				border: `2px solid ${baseColors.coolPurple[700]}`,
+				backgroundColor: base.light.colors.coolPurple[300],
+				border: `2px solid ${base.light.colors.coolPurple[700]}`,
 			},
 			active: {
-				backgroundColor: baseColors.coolPurple[400],
-				border: `2px solid ${baseColors.coolPurple[700]}`,
+				backgroundColor: base.light.colors.coolPurple[400],
+				border: `2px solid ${base.light.colors.coolPurple[700]}`,
 			},
 		},
 	},
@@ -175,18 +171,20 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-<Canvas layout="padded" of={CssOverrides} />
+<DangerouslyOverrideCssWarning />
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { IconLinkButton } from '@guardian/stand/IconLinkButton';
-import { baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
 	width: 100%;
-	padding-inline: ${baseSpacing['24Rem']};
+	padding-inline: ${base.spacing['24Rem']};
 `;
 
 const Component = () => (
@@ -194,7 +192,7 @@ const Component = () => (
 		href="/settings"
 		variant="primary"
 		size="sm"
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 		ariaLabel="Settings"
 	>
 		settings
@@ -210,8 +208,6 @@ However there are some minor differences in the styles for `IconLinkButton` vs `
 
 You will however be responsible for any additional functionality on top of the styles, for example accessibility, focus management, interaction states, icon rendering, etc.
 
-**`css`**
-
 You can import the Button styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -219,9 +215,3 @@ You can import the Button styles as CSS from the package, make sure that your bu
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentButton` variable and the `ComponentButton` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

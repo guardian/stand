@@ -30,14 +30,12 @@ export function PickerIframeModal<DataType>({
 	handleData,
 	closeModal,
 	closeAfterHandling = true,
-	cssOverrides,
+	dangerouslyOverrideCss,
 	showOpenInNewTabButton,
 	modalTheme = {
-		overlay: { position: 'fixed' },
 		modal: {
 			width: '800px',
 			maxWidth: '80vw',
-			position: 'absolute',
 		},
 	},
 	dialogTheme = {
@@ -84,9 +82,9 @@ export function PickerIframeModal<DataType>({
 				}
 			}}
 			theme={modalTheme}
-			cssOverrides={cssOverrides}
+			dangerouslyOverrideCss={dangerouslyOverrideCss}
 		>
-			<Dialog theme={dialogTheme.container}>
+			<Dialog>
 				<Dialog.Dismiss theme={dialogTheme.dismiss} ariaLabel="Close Modal" />
 				<Dialog.Header theme={dialogTheme.title}>
 					<div css={headerContentsStyles(mergedTheme)}>{title}</div>

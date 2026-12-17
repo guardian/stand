@@ -10,8 +10,7 @@
  *
  * See the `peerDependencies` section of package.json for compatible versions.
  *
- * If you only need the built CSS (./component/menu.css),
- * you don't need to install these.
+ * If you only need the built CSS you don't need to install these.
  */
 export {
 	Menu,
@@ -35,5 +34,3 @@ export type {
 	PartialMenuSeparatorTheme as MenuSeparatorTheme,
 	PartialMenuPopoverTheme as MenuPopoverTheme,
 } from './components/Menu/styles';
-export { componentMenu } from './styleD/build/typescript/component/menu';
-export type { ComponentMenu } from './styleD/build/typescript/component/menu';

@@ -10,8 +10,7 @@
  *
  * See the `peerDependencies` section of package.json for compatible versions.
  *
- * If you only need the built CSS (./component/typography.css),
- * you don't need to install these.
+ * If you only need the built CSS you don't need to install these.
  */
 export { Typography } from './components/Typography/Typography';
 export type {
@@ -20,5 +19,3 @@ export type {
 	TypographyVariant,
 } from './components/Typography/types';
 export type { PartialTypographyTheme as TypographyTheme } from './components/Typography/styles';
-export { componentTypography } from './styleD/build/typescript/component/typography';
-export type { ComponentTypography } from './styleD/build/typescript/component/typography';

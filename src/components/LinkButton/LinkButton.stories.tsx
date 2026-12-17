@@ -1,6 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors, baseSpacing } from '../..';
+import { base } from '../..';
+import { semantic } from '../../terrazzo/build/stand';
 import { tableStyles } from '../../util/storybook/styles';
 import { LinkButton } from './LinkButton';
 
@@ -89,16 +90,16 @@ export const CustomTheme = {
 		theme: {
 			primary: {
 				shared: {
-					backgroundColor: baseColors.coolPurple[200],
-					color: baseColors.coolPurple[900],
-					border: `2px solid ${baseColors.coolPurple[700]}`,
+					backgroundColor: semantic.colors.fill.coolPurpleWeak,
+					color: semantic.colors.text.coolPurple,
+					border: `2px solid ${semantic.colors.border.strong}`,
 					hover: {
-						backgroundColor: baseColors.coolPurple[300],
-						border: `2px solid ${baseColors.coolPurple[700]}`,
+						backgroundColor: semantic.colors.fill.coolPurpleWeakHover,
+						border: `2px solid ${semantic.colors.border.strong}`,
 					},
 					active: {
-						backgroundColor: baseColors.coolPurple[400],
-						border: `2px solid ${baseColors.coolPurple[700]}`,
+						backgroundColor: semantic.colors.fill.coolPurpleWeakPressed,
+						border: `2px solid ${semantic.colors.border.strong}`,
 					},
 				},
 			},
@@ -106,17 +107,17 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
-	name: 'cssOverrides',
+export const DangerouslyOverrideCss = {
+	name: 'dangerouslyOverrideCss',
 	args: {
-		children: 'CSSOverrides LinkButton',
+		children: 'DangerouslyOverrideCss LinkButton',
 		variant: 'primary',
 		size: 'md',
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			width: 100%;
 			text-transform: full-width;
 			font-variant: small-caps;
-			padding-inline: ${baseSpacing['24Rem']};
+			padding-inline: ${base.spacing['24Rem']};
 		`,
 	},
 } satisfies Story;

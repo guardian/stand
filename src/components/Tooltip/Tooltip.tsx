@@ -20,7 +20,7 @@ export const Tooltip = ({
 	children,
 	placement = 'end',
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	className,
 	icon = 'question_mark',
 	...props
@@ -35,7 +35,7 @@ export const Tooltip = ({
 				<Icon size="xs">{icon}</Icon>
 			</ReactAriaButton>
 			<ReactAriaTooltip
-				css={[tooltipStyles(mergedTheme), cssOverrides]}
+				css={[tooltipStyles(mergedTheme), dangerouslyOverrideCss]}
 				placement={placement}
 				className={className}
 			>

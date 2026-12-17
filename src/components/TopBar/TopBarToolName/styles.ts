@@ -1,19 +1,18 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import {
-	componentTopBar,
-	type ComponentTopBar,
-} from '../../../styleD/build/typescript/component/topBar';
+import { component } from '../../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../../util/types';
 import { convertTypographyToEmotionStringStyle, until } from '../../../utils';
 import type { TopBarToolNameProps } from './types';
 
-export type TopBarToolNameTheme = Prettify<ComponentTopBar['toolName']>;
+export type TopBarToolNameTheme = Prettify<
+	(typeof component.topBar)['toolName']
+>;
 export type PartialTopBarToolNameTheme = Prettify<
 	DeepPartial<TopBarToolNameTheme>
 >;
 export const defaultToolNameTheme: TopBarToolNameTheme =
-	componentTopBar.toolName;
+	component.topBar.toolName;
 
 export const toolNameHoverLinkStyles = (
 	theme: TopBarToolNameTheme,
@@ -23,20 +22,20 @@ export const toolNameHoverLinkStyles = (
 		${convertTypographyToEmotionStringStyle(theme.hoverLink.typography)}
 		background-color: ${theme.hoverLink.backgroundColor};
 		color: ${theme.hoverLink.color};
-		align-items: ${theme.alignItems};
+		align-items: center;
 		padding-left: ${theme.hoverLink.paddingLeft};
 		padding-right: ${theme.hoverLink.paddingRight};
-		display: ${theme.display};
+		display: flex;
 		opacity: ${theme.hoverLink.opacity};
 
-		position: ${theme.hoverLink.position};
+		position: absolute;
 		width: ${theme.hoverLink.width};
 		height: ${theme.hoverLink.height};
 
 		${until[collapseBelow]} {
 			padding-left: ${theme.hoverLink.collapsed.paddingLeft};
 			padding-right: ${theme.hoverLink.collapsed.paddingRight};
-			justify-content: ${theme.hoverLink.collapsed.justifyContent};
+			justify-content: center;
 		}
 	`;
 };
@@ -67,9 +66,9 @@ export const toolNameLinkStyles = (
 	theme: TopBarToolNameTheme,
 ): SerializedStyles => {
 	return css`
-		text-decoration: ${theme.link.textDecoration};
+		text-decoration: none;
 		color: ${theme.link.color};
-		position: ${theme.link.position};
+		position: relative;
 
 		/* Show the first element - the hover text */
 		&[data-hovered] :first-of-type {
@@ -91,8 +90,8 @@ export const toolNameStyles = (
 	theme: TopBarToolNameTheme,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.display};
-		align-items: ${theme.alignItems};
+		display: flex;
+		align-items: center;
 		gap: ${theme.gap};
 		color: ${theme.color};
 	`;
@@ -128,8 +127,8 @@ export const subsectionStyles = (
 	{ collapseBelow }: Required<Pick<TopBarToolNameProps, 'collapseBelow'>>,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.display};
-		align-items: ${theme.alignItems};
+		display: flex;
+		align-items: center;
 		gap: ${theme.subsection.gap};
 		${until[collapseBelow]} {
 			display: none;
