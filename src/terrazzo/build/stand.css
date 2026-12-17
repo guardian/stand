@@ -421,6 +421,7 @@
 	--stand-semantic-spacing-stack-xxs: var(--stand-base-spacing-4-rem);
 }
 
+:root,
 [data-stand-theme='blue'] {
 	--stand-theme-dark-color-50: var(--stand-base-dark-colors-blue-50);
 	--stand-theme-dark-color-100: var(--stand-base-dark-colors-blue-100);

@@ -61,7 +61,7 @@ For more complex components made up of subcomponents, see [Tabs](/docs/stand-too
 
 ## Using tokens and themes
 
-For React applications, use the `StandProvider` described in [Getting Started](/docs/getting-started--docs#stand-provider). Without the provider, import `@guardian/stand/stand.css` and set `data-stand-theme` on the HTML root. The theme attribute is needed for accent variables to resolve.
+For React applications, use the `StandProvider` described in [Getting Started](/docs/getting-started--docs#stand-provider). Without the provider, import `@guardian/stand/stand.css`. The default theme is blue; set `data-stand-theme` on the HTML root to use a different theme.
 
 The package root exports `base`, `semantic`, and `component` objects. Their values are CSS-variable references, not resolved values, so the stylesheet must be loaded wherever the tokens are used:
 

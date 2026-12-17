@@ -18,6 +18,7 @@ Configure them with the new `StandProvider` for React or CSS attributes for non-
 - Migrated component themes and styles from Style Dictionary values to Terrazzo CSS-variable references.
 - Renamed the TopBar navigation theme key `_menuOpen` to `menuOpen`.
 - Replaced individual token CSS entry points with `stand.css` and prefixed generated CSS custom properties with `--stand-`.
+- `stand.css` supplies the blue theme by default when no theme attribute is present; explicit theme attributes continue to select other themes.
 - Replaced individual `componentX`, `baseX`, and `semanticX` token exports and their generated types with the `component`, `base`, and `semantic` objects at the package root.
 - Added the `StandProvider` for global styles and theme configuration. Colour mode follows the system preference by default.
 - Replaced separate compact typography variants with a `compact` typography setting applied to the standard variants.
@@ -85,10 +86,10 @@ The provider reads initial HTML root attributes after hydration; on the server a
 
 Explicit provider props take precedence over initial root attributes. For `mode="system"`, omit `data-stand-mode` so the stylesheet follows the system preference. Ensure the provider's Emotion global styles, or a separately loaded `stand.css`, are present in the server-rendered page using your framework's CSS/Emotion SSR setup. The provider updates root attributes when its props change.
 
-If you do not use the provider, load `@guardian/stand/stand.css` globally and set a theme on the HTML root; loading the stylesheet alone does not define the theme's accent variables:
+If you do not use the provider, load `@guardian/stand/stand.css` globally. Accent variables default to blue; set `data-stand-theme` on the HTML root to choose another theme:
 
 ```html
-<html data-stand-theme="blue" data-stand-mode="light"></html>
+<html data-stand-theme="teal" data-stand-mode="light"></html>
 ```
 
 Omit `data-stand-mode` to follow the system preference, or set it to `dark`. You are also responsible for any reset, fonts, and root colours your application needs.
@@ -141,6 +142,8 @@ Component variables are defined at the root. When overriding a semantic variable
 ```
 
 This redeclares all component variables in the scope; content rendered outside it, such as a portal, does not inherit the local override.
+
+We'll be later providing guidance on how to manage local overrides for different themes and modes, ensuring that component variables correctly reference the locally scoped semantic values.
 
 ## Typography variants
 
