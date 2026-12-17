@@ -15,10 +15,7 @@ describe('Grid - gridStyles', () => {
 
 describe('Grid - itemStyles', () => {
 	it('serializes a numeric column span', () => {
-		const styles = itemStyles(theme, { size: '6' }).styles.replaceAll(
-			/\s/g,
-			'',
-		);
+		const styles = itemStyles(theme, { size: 6 }).styles.replaceAll(/\s/g, '');
 		expect(styles).toBe(
 			`min-width:0;@media(min-width:0px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,6,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,6,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));width:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,6,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,6,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));max-width:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,6,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,6,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));;;}@media(min-width:830px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));width:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));max-width:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));;;}@media(min-width:1056px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,6,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,6,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));width:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,6,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,6,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));max-width:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,6,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,6,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));;;}`,
 		);
@@ -61,6 +58,20 @@ describe('Grid - itemStyles', () => {
 
 		expect(styles).toBe(
 			`min-width:0;@media(min-width:0px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,12,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,12,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));width:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,12,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,12,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));max-width:calc(((100%-(var(--stand-component-grid-sm-columns)-1)*var(--stand-component-grid-sm-gap))*clamp(0,12,var(--stand-component-grid-sm-columns))/var(--stand-component-grid-sm-columns))+(clamp(0,12,var(--stand-component-grid-sm-columns))-1)*var(--stand-component-grid-sm-gap));;;}@media(min-width:830px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));width:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));max-width:calc(((100%-(var(--stand-component-grid-md-columns)-1)*var(--stand-component-grid-md-gap))*clamp(0,6,var(--stand-component-grid-md-columns))/var(--stand-component-grid-md-columns))+(clamp(0,6,var(--stand-component-grid-md-columns))-1)*var(--stand-component-grid-md-gap));;;}@media(min-width:1056px){flex-grow:0;flex-basis:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,4,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,4,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));width:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,4,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,4,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));max-width:calc(((100%-(var(--stand-component-grid-lg-columns)-1)*var(--stand-component-grid-lg-gap))*clamp(0,4,var(--stand-component-grid-lg-columns))/var(--stand-component-grid-lg-columns))+(clamp(0,4,var(--stand-component-grid-lg-columns))-1)*var(--stand-component-grid-lg-gap));;;}`,
+		);
+	});
+
+	it('defaults omitted responsive sizes to the themed column count', () => {
+		const styles = itemStyles(theme, { size: { sm: 6 } }).styles.replaceAll(
+			/\s/g,
+			'',
+		);
+
+		expect(styles).toContain(
+			'clamp(0,6,var(--stand-component-grid-sm-columns))',
+		);
+		expect(styles).toContain(
+			'clamp(0,var(--stand-component-grid-md-columns),var(--stand-component-grid-md-columns))',
 		);
 	});
 
