@@ -7,17 +7,19 @@ import type { TemplateComponentProps } from './types';
 
 export const TemplateComponent = ({
 	theme = {},
+	dangerouslyOverrideCss,
+	message,
 	...props
 }: TemplateComponentProps) => {
 	const mergedTheme = mergeDeep(defaultTemplateComponentTheme, theme);
 
 	return (
 		<div
-			css={[templateComponentStyles(mergedTheme), props.dangerouslyOverrideCss]}
+			css={[templateComponentStyles(mergedTheme), dangerouslyOverrideCss]}
 			{...props}
 		>
 			<p>template component</p>
-			<p>{props.message ?? 'hello world'}</p>
+			<p>{message ?? 'hello world'}</p>
 		</div>
 	);
 };
