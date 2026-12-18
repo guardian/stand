@@ -1,4 +1,6 @@
-import type { DefaultProps } from '../../util/types';
+import type { SerializedStyles } from '@emotion/react';
+import type { DeepPartial, DefaultProps } from '../../util/types';
+import type { DialogTheme, ModalTheme } from '../Modal/styles';
 import type { CropAsset, CropData, GridImageData } from './gridModel';
 import type { GridImagePickerTheme } from './styles';
 
@@ -35,4 +37,7 @@ export type GridImagePickerProps = DefaultProps<GridImagePickerTheme> & {
 	minimumAssetSize?: number;
 	searchParams?: string;
 	imageTypeDescription?: string;
+	dangerouslyOverrideCssForModal?: SerializedStyles | SerializedStyles[];
+	modalTheme?: DeepPartial<ModalTheme>;
+	dialogTheme?: DeepPartial<DialogTheme>;
 };

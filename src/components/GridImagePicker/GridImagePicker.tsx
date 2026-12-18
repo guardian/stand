@@ -40,6 +40,10 @@ export const GridImagePicker = ({
 	minimumAssetSize,
 	searchParams = DEFAULT_GRID_PARAMS,
 	imageTypeDescription = 'Image',
+	dangerouslyOverrideCss,
+	dangerouslyOverrideCssForModal,
+	modalTheme,
+	dialogTheme,
 }: GridImagePickerProps) => {
 	const mergedTheme = mergeDeep(defaultGridImagePickerTheme, theme);
 	const [gridPageOpen, seGridPageOpen] = useState<'search' | 'image'>();
@@ -95,7 +99,7 @@ export const GridImagePicker = ({
 		: `Pick ${imageTypeDescription}`;
 
 	return (
-		<section css={gridImagePickerStyles(mergedTheme)}>
+		<section css={[gridImagePickerStyles(mergedTheme), dangerouslyOverrideCss]}>
 			<Button
 				dangerouslyOverrideCss={imageButtonStyles}
 				icon={noThumbnail ? <GridIcon /> : undefined}
@@ -167,20 +171,10 @@ export const GridImagePicker = ({
 				</InlineMessage>
 			)}
 			<PickerIframeModal
+				dangerouslyOverrideCss={dangerouslyOverrideCssForModal}
 				showOpenInNewTabButton
-				modalTheme={{
-					modal: {
-						width: '100%',
-						maxWidth: '80vw',
-						maxHeight: '80vh',
-					},
-				}}
-				theme={{
-					iframe: {
-						height: '1000px',
-						maxHeight: '70vh',
-					},
-				}}
+				modalTheme={modalTheme}
+				dialogTheme={dialogTheme}
 				closeAfterHandling
 				href={iframeHref}
 				closeModal={() => seGridPageOpen(undefined)}
