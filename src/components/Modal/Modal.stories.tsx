@@ -1,7 +1,7 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import React from 'react';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { Button } from '../Button/Button';
 import { Dialog, DialogTrigger, Modal } from './Modal';
 import type {
@@ -12,7 +12,6 @@ import type {
 const meta = {
 	title: 'Stand/Tools Design System/Components/Modal',
 	component: Modal,
-	parameters: {},
 } satisfies Meta<typeof Modal>;
 
 type Story = StoryObj<typeof Modal>;
@@ -151,10 +150,10 @@ export const CustomTheme = {
 	render: (args) => {
 		const modalTheme: ModalTheme = {
 			overlay: {
-				backgroundColor: 'rgba(150, 50, 150, 0.5)',
+				backgroundColor: semantic.colors.bg.overlayOpaque,
 			},
 			modal: {
-				backgroundColor: semanticColors.bg.raisedLevel1,
+				backgroundColor: semantic.colors.bg.raisedLevel1,
 			},
 		};
 
@@ -168,10 +167,10 @@ export const CustomTheme = {
 
 		const buttonsTheme: PartialDialogTheme['ctas'] = {
 			gap: '1rem',
-			justifyContent: 'flex-start',
-			md: {
-				flexDirection: 'row-reverse',
-			},
+			// justifyContent: 'flex-start',
+			// md: {
+			// 	flexDirection: 'row-reverse',
+			// },
 		};
 
 		return (
@@ -212,19 +211,19 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {},
 	render: (args) => (
 		<DialogTrigger>
 			<Button>Open Modal</Button>
 			<Modal
 				{...args}
-				cssOverrides={css`
-					border: 2px solid red;
+				dangerouslyOverrideCss={css`
+					border: 2px solid ${semantic.colors.border.error};
 				`}
 			>
 				<Dialog
-					cssOverrides={css`
+					dangerouslyOverrideCss={css`
 						font-family: monospace;
 					`}
 				>

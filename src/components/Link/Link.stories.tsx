@@ -1,6 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { Link } from './Link';
 
 const meta = {
@@ -46,13 +46,13 @@ export const BodyBold = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
 		children: 'Link',
 		href: 'https://www.theguardian.com',
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			text-decoration: none;
-			color: ${baseColors.orange[400]};
+			color: ${semantic.colors.text.orange};
 		`,
 	},
 } satisfies Story;
@@ -65,7 +65,7 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				hover: {
-					color: 'hotpink',
+					color: semantic.colors.text.magenta,
 				},
 			},
 		},

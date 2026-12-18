@@ -5,21 +5,17 @@ import FaviconStories, {
 	IconSvg,
 	Image,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './Favicon.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={FaviconStories} />
 
@@ -76,15 +72,15 @@ import type { FaviconProps, FaviconTheme } from '@guardian/stand/Favicon';
 
 ## Props
 
-| Name           | Type                                                              | Required    | Default | Description                                                                                                                           |
-| -------------- | ----------------------------------------------------------------- | ----------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| `letter`       | `string`                                                          | Conditional | N/A     | Letter to render in the favicon.                                                                                                      |
-| `icon`         | `IconProps['symbol']` \| `Exclude<IconProps['children'], string>` | Conditional | N/A     | Icon rendered inside the favicon. Accepts a `MaterialSymbol` name or a non-string `ReactNode` (e.g. an SVG element). Size is default. |
-| `src`          | `string`                                                          | Conditional | N/A     | URL of the favicon image.                                                                                                             |
-| `alt`          | `string`                                                          | Conditional | N/A     | Alt text for the image for accessibility.                                                                                             |
-| `theme`        | `FaviconTheme`                                                    | No          | N/A     | Custom theme overrides for the favicon.                                                                                               |
-| `cssOverrides` | `SerializedStyles`                                                | No          | N/A     | Custom CSS styles for the favicon.                                                                                                    |
-| `className`    | `string`                                                          | No          | N/A     | Additional class name(s) for the favicon.                                                                                             |
+| Name                     | Type                                                              | Required    | Default | Description                                                                                                                           |
+| ------------------------ | ----------------------------------------------------------------- | ----------- | ------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `letter`                 | `string`                                                          | Conditional | N/A     | Letter to render in the favicon.                                                                                                      |
+| `icon`                   | `IconProps['symbol']` \| `Exclude<IconProps['children'], string>` | Conditional | N/A     | Icon rendered inside the favicon. Accepts a `MaterialSymbol` name or a non-string `ReactNode` (e.g. an SVG element). Size is default. |
+| `src`                    | `string`                                                          | Conditional | N/A     | URL of the favicon image.                                                                                                             |
+| `alt`                    | `string`                                                          | Conditional | N/A     | Alt text for the image for accessibility.                                                                                             |
+| `theme`                  | `FaviconTheme`                                                    | No          | N/A     | Custom theme overrides for the favicon.                                                                                               |
+| `dangerouslyOverrideCss` | `SerializedStyles`                                                | No          | N/A     | Escape hatch for custom CSS; see warning below.                                                                                       |
+| `className`              | `string`                                                          | No          | N/A     | Additional class name(s) for the favicon.                                                                                             |
 
 One of `letter`, `icon` and `src` must be supplied. When using `src`, the `alt` prop is required for accessibility.
 
@@ -108,7 +104,7 @@ One of `letter`, `icon` and `src` must be supplied. When using `src`, the `alt` 
 
 ## Customisation
 
-We recommend using the Favicon component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the Favicon component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -119,13 +115,13 @@ The `theme` prop allows you to override specific design tokens for the Favicon c
 ```tsx
 import type { FaviconTheme } from '@guardian/stand/Favicon';
 import { Favicon } from '@guardian/stand/Favicon';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: FaviconTheme = {
 	color: {
 		blue: {
-			background: baseColors.coolPurple[700],
-			text: baseColors.orange[300],
+			background: base.light.colors.coolPurple[700],
+			text: base.light.colors.orange[300],
 		},
 	},
 };
@@ -133,25 +129,29 @@ const customTheme: FaviconTheme = {
 const Component = () => <Favicon letter="C" theme={customTheme} />;
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the Favicon component, if the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the Favicon component, if the theme prop is not sufficient:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { Favicon } from '@guardian/stand/Favicon';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	background-color: ${baseColors.orange[700]};
-	color: ${baseColors.warmPurple[300]};
-	border-radius: ${baseRadius.corner4Px};
+	border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+	background-color: ${base.light.colors.orange[700]};
+	color: ${base.light.colors.warmPurple[300]};
+	border-radius: ${base.radius.corner4Px};
 `;
 
-const Component = () => <Favicon letter="O" cssOverrides={customStyles} />;
+const Component = () => (
+	<Favicon letter="O" dangerouslyOverrideCss={customStyles} />
+);
 ```
 
 ## Custom Component Build
@@ -162,8 +162,6 @@ You will however be responsible for any additional functionality on top of the s
 
 See "Custom Component" heading under the "Favicon" component on [codesandbox.io](https://codesandbox.io/p/sandbox/guardian-stand-components-forked-j8cjhy)
 
-**`css`**
-
 You can import the Favicon styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -171,9 +169,3 @@ You can import the Favicon styles as CSS from the package, make sure that your b
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentFavicon` variable and the `ComponentFavicon` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

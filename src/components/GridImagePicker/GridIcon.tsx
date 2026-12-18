@@ -1,10 +1,10 @@
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { base } from '../../terrazzo/build/stand';
 
 interface Props {
 	color?: string;
 }
 
-export const GridIcon = ({ color = baseColors.neutral[900] }: Props) => (
+export const GridIcon = ({ color = base.light.colors.neutral[900] }: Props) => (
 	<svg
 		version="1.1"
 		xmlns="http://www.w3.org/2000/svg"

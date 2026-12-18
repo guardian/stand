@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import type { SyntheticEvent } from 'react';
 import { mergeDeep } from '../../util/mergeDeep';
 import { AlertBanner } from '../AlertBanner/AlertBanner';
 import { Button } from '../Button/Button';
@@ -22,6 +23,21 @@ import type { HtmlPreviewProps } from './types';
 
 const defaultWidthOptions = [320, 375, 425, 650];
 
+const preventLinkNavigation = (event: Event) => {
+	// the target belongs to the iframe's realm, so `instanceof Element` is unreliable
+	const target = event.target as Partial<Element> | null;
+	if (target?.closest?.('a')) {
+		event.preventDefault();
+	}
+};
+
+// each srcDoc load creates a new document, so old listeners are discarded with it
+const blockLinksOnLoad = (event: SyntheticEvent<HTMLIFrameElement>) => {
+	const doc = event.currentTarget.contentDocument;
+	doc?.addEventListener('click', preventLinkNavigation);
+	doc?.addEventListener('auxclick', preventLinkNavigation);
+};
+
 export const HtmlPreview = ({
 	html,
 	isLoading = false,
@@ -33,7 +49,8 @@ export const HtmlPreview = ({
 	frameBackground = 'white',
 	allowReloading = false,
 	iframeRef,
-	cssOverrides,
+	blockLinks = true,
+	dangerouslyOverrideCss,
 	theme,
 }: HtmlPreviewProps) => {
 	const mergedTheme = mergeDeep(defaultHtmlPreviewLoaderTheme, theme ?? {});
@@ -43,7 +60,7 @@ export const HtmlPreview = ({
 
 	return (
 		<div
-			css={[htmlPreviewLoaderStyles(mergedTheme), cssOverrides]}
+			css={[htmlPreviewLoaderStyles(mergedTheme), dangerouslyOverrideCss]}
 			style={{ minHeight }}
 		>
 			<div css={previewColumnStyle(mergedTheme)}>
@@ -64,6 +81,7 @@ export const HtmlPreview = ({
 				{html && (
 					<iframe
 						ref={iframeRef}
+						onLoad={blockLinks ? blockLinksOnLoad : undefined}
 						sandbox="allow-same-origin"
 						style={{
 							minWidth: frameWidth,
@@ -95,7 +113,7 @@ export const HtmlPreview = ({
 					<Icon
 						css={loadingIconStyle(mergedTheme)}
 						symbol="progress_activity"
-						cssOverrides={spinAnimationStyle()}
+						dangerouslyOverrideCss={spinAnimationStyle()}
 					/>
 				</div>
 			)}

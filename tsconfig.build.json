@@ -1,5 +1,5 @@
 {
 	"extends": "./tsconfig.json",
-	"include": ["src/**/*", "styleD/**/*"],
+	"include": ["src/**/*", "terrazzo/**/*"],
 	"exclude": ["dist", "node_modules", "playwright", "**/*.stories.tsx"]
 }

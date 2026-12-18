@@ -20,8 +20,9 @@ export const Tooltip = ({
 	children,
 	placement = 'end',
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	className,
+	icon = 'question_mark',
 	...props
 }: TooltipProps) => {
 	const mergedTheme = mergeDeep(defaultTooltipTheme, theme);
@@ -31,10 +32,10 @@ export const Tooltip = ({
 				aria-label="Information"
 				css={tooltipTriggerStyles(mergedTheme)}
 			>
-				<Icon size="xs" symbol="question_mark" />
+				<Icon size="xs">{icon}</Icon>
 			</ReactAriaButton>
 			<ReactAriaTooltip
-				css={[tooltipStyles(mergedTheme), cssOverrides]}
+				css={[tooltipStyles(mergedTheme), dangerouslyOverrideCss]}
 				placement={placement}
 				className={className}
 			>

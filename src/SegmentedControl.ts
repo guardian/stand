@@ -22,5 +22,3 @@ export type {
 	SegmentedControlItemProps,
 } from './components/SegmentedControl/types';
 export type { PartialSegmentedControlTheme as SegmentedControlTheme } from './components/SegmentedControl/styles';
-export { componentSegmentedControl } from './styleD/build/typescript/component/segmentedControl';
-export type { ComponentSegmentedControl } from './styleD/build/typescript/component/segmentedControl';

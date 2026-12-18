@@ -1,22 +1,21 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentLayout } from '../../styleD/build/typescript/component/layout';
-import { componentLayout } from '../../styleD/build/typescript/component/layout';
-import { from } from '../../styleD/utils/semantic/mq';
+import { component } from '../../terrazzo/build/stand';
+import { from } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
 import type { MainProps, SidebarProps } from './types';
 
-export type LayoutTheme = Prettify<ComponentLayout['layout']>;
+export type LayoutTheme = Prettify<typeof component.layout.layout>;
 export type PartialLayoutTheme = Prettify<DeepPartial<LayoutTheme>>;
-export const defaultLayoutTheme: LayoutTheme = componentLayout['layout'];
+export const defaultLayoutTheme: LayoutTheme = component.layout.layout;
 
-export type SidebarTheme = Prettify<ComponentLayout['sidebar']>;
+export type SidebarTheme = Prettify<typeof component.layout.sidebar>;
 export type PartialSidebarTheme = Prettify<DeepPartial<SidebarTheme>>;
-export const defaultSidebarTheme: SidebarTheme = componentLayout['sidebar'];
+export const defaultSidebarTheme: SidebarTheme = component.layout.sidebar;
 
-export type MainTheme = Prettify<ComponentLayout['main']>;
+export type MainTheme = Prettify<typeof component.layout.main>;
 export type PartialMainTheme = Prettify<DeepPartial<MainTheme>>;
-export const defaultMainTheme: MainTheme = componentLayout['main'];
+export const defaultMainTheme: MainTheme = component.layout.main;
 
 export const alertBannerLayoutStyles = (): SerializedStyles => {
 	return css`
@@ -51,8 +50,8 @@ export const mainLayoutStyles = (
 				? ''
 				: css`
 						max-width: ${theme.maxWidth};
-						margin-left: ${theme.marginLeft};
-						margin-right: ${theme.marginRight};
+						margin-left: auto;
+						margin-right: auto;
 					`
 		}
 		${
@@ -94,24 +93,24 @@ export const mainLayoutStyles = (
 
 export const layoutStyles = (theme: LayoutTheme): SerializedStyles => {
 	return css`
-		display: ${theme.shared.display};
+		display: grid;
 		min-height: ${theme.shared.minHeight};
 		width: ${theme.shared.width};
 
-		grid-template-areas: ${theme.sm.gridTemplateAreas};
-		grid-template-columns: ${theme.sm.gridTemplateColumns};
-		grid-template-rows: ${theme.sm.gridTemplateRows};
+		grid-template-areas: 'alertbanner' 'topbar' 'sidebar' 'main';
+		grid-template-columns: 1fr;
+		grid-template-rows: min-content min-content min-content 1fr;
 
 		${from.md} {
-			grid-template-areas: ${theme.md.gridTemplateAreas};
-			grid-template-columns: ${theme.md.gridTemplateColumns};
-			grid-template-rows: ${theme.md.gridTemplateRows};
+			grid-template-areas: 'alertbanner alertbanner' 'topbar topbar' 'sidebar main';
+			grid-template-columns: min-content 1fr;
+			grid-template-rows: min-content min-content 1fr;
 		}
 
 		${from.lg} {
-			grid-template-areas: ${theme.lg.gridTemplateAreas};
-			grid-template-columns: ${theme.lg.gridTemplateColumns};
-			grid-template-rows: ${theme.lg.gridTemplateRows};
+			grid-template-areas: 'alertbanner alertbanner' 'topbar topbar' 'sidebar main';
+			grid-template-columns: min-content 1fr;
+			grid-template-rows: min-content min-content 1fr;
 		}
 	`;
 };
@@ -126,18 +125,18 @@ export const sidebarStyles = (
 				switch (layoutSmBreakpoint) {
 					case 'above-grid':
 						return css`
-							display: ${theme.sm.aboveGrid.display};
+							display: block;
 						`;
 					case 'hidden':
 						return css`
-							display: ${theme.sm.hidden.display};
+							display: none;
 						`;
 				}
 			})()}
 		}
 
 		${from.md} {
-			display: ${theme.md.display};
+			display: block;
 			width: ${theme.md.width};
 		}
 

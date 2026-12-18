@@ -97,7 +97,7 @@ export const GridImagePicker = ({
 	return (
 		<section css={gridImagePickerStyles(mergedTheme)}>
 			<Button
-				cssOverrides={imageButtonStyles}
+				dangerouslyOverrideCss={imageButtonStyles}
 				icon={noThumbnail ? <GridIcon /> : undefined}
 				theme={{
 					shared: {},
@@ -133,7 +133,7 @@ export const GridImagePicker = ({
 			{(imageId ?? !hideDisabledButtons) && (
 				<Button
 					isDisabled={!imageId}
-					cssOverrides={cropButtonStyles}
+					dangerouslyOverrideCss={cropButtonStyles}
 					icon="crop"
 					onClick={() => {
 						seGridPageOpen('image');
@@ -151,7 +151,7 @@ export const GridImagePicker = ({
 						variant="secondary"
 						target="_blank"
 						href={gridUiLink}
-						cssOverrides={linkButtonStyles}
+						dangerouslyOverrideCss={linkButtonStyles}
 					>
 						open {cropId ? 'crop' : 'image'} page
 					</LinkButton>
@@ -162,16 +162,14 @@ export const GridImagePicker = ({
 			)}
 
 			{failureFeedback && (
-				<InlineMessage cssOverrides={errorStyles} level="error">
+				<InlineMessage dangerouslyOverrideCss={errorStyles} level="error">
 					{failureFeedback}
 				</InlineMessage>
 			)}
 			<PickerIframeModal
 				showOpenInNewTabButton
 				modalTheme={{
-					overlay: { position: 'fixed' },
 					modal: {
-						position: 'absolute',
 						width: '100%',
 						maxWidth: '80vw',
 						maxHeight: '80vh',

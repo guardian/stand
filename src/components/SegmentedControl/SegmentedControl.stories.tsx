@@ -2,7 +2,7 @@ import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
 import type { Key } from 'react-aria-components';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { SegmentedControl, SegmentedControlItem } from './SegmentedControl';
 
 const widths = [320, 375, 425, 650];
@@ -62,9 +62,9 @@ export const CustomTheme = {
 			item: {
 				shared: {
 					selected: {
-						backgroundColor: semanticColors.fill.greenWeak,
-						borderColor: semanticColors.border.success,
-						color: semanticColors.text.green,
+						backgroundColor: semantic.colors.fill.greenWeak,
+						borderColor: semantic.colors.border.success,
+						color: semantic.colors.text.green,
 					},
 				},
 			},
@@ -74,7 +74,7 @@ export const CustomTheme = {
 
 export const CssOverrides = {
 	args: {
-		cssOverrides: css({
+		dangerouslyOverrideCss: css({
 			width: '100%',
 			'> button': { flex: 1 },
 		}),

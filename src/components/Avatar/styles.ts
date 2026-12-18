@@ -1,15 +1,14 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentAvatar } from '../../styleD/build/typescript/component/avatar';
-import { componentAvatar } from '../../styleD/build/typescript/component/avatar';
-import { convertTypographyToEmotionStringStyle } from '../../styleD/utils/semantic/typography';
+import { component } from '../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../util/types';
+import { convertTypographyToEmotionStringStyle } from '../../utils';
 import type { AvatarProps } from './types';
 
-export type AvatarTheme = Prettify<ComponentAvatar>;
+export type AvatarTheme = Prettify<(typeof component)['avatar']>;
 export type PartialAvatarTheme = Prettify<DeepPartial<AvatarTheme>>;
 
-export const defaultAvatarTheme: AvatarTheme = componentAvatar;
+export const defaultAvatarTheme: AvatarTheme = component.avatar;
 
 export const avatarImageStyles = css`
 	width: 100%;
@@ -22,17 +21,17 @@ export const avatarStyles = (
 	{ size, color }: Required<Pick<AvatarProps, 'size' | 'color'>>,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.shared.display};
-		align-items: ${theme.shared.alignItems};
-		justify-content: ${theme.shared.justifyContent};
-		overflow: ${theme.shared.overflow};
-		flex-shrink: ${theme.shared.flexShrink};
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		overflow: hidden;
+		flex-shrink: 0;
 		border-radius: ${theme.shared.borderRadius};
 		background-color: ${theme.shared.color[color].background};
 		width: ${theme[size].size};
 		height: ${theme[size].size};
 		border: ${theme.shared.color[color].border};
-		user-select: ${theme.shared.userSelect};
+		user-select: none;
 		color: ${theme.shared.color[color].text};
 		${convertTypographyToEmotionStringStyle(theme[size].typography)}
 

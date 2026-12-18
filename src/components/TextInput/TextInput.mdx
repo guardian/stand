@@ -12,19 +12,15 @@ import TextInputStories, {
 	WithTypePassword,
 	RenderWithAsterisk,
 } from './TextInput.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={TextInputStories} />
 
@@ -113,7 +109,7 @@ const Example = () => (
 | `theme`                   | `TextInputTheme` (partial)                 | No       | N/A     | Override Stand tokens for this instance; merged over the default theme.                                                                     |
 | `placeholder`             | `string`                                   | No       | N/A     | Temporary text that occupies the text input when it is empty.                                                                               |
 | `formInputContainerTheme` | `FormInputContainerTheme` (partial)        | No       | N/A     | Override Stand tokens for the wrapping label and description container.                                                                     |
-| `cssOverrides`            | `SerializedStyles` \| `SerializedStyles[]` | No       | N/A     | Low-level escape hatch for Emotion overrides when theming is insufficient.                                                                  |
+| `dangerouslyOverrideCss`  | `SerializedStyles` \| `SerializedStyles[]` | No       | N/A     | Escape hatch for custom CSS; see warning below.                                                                                             |
 | `className`               | `string`                                   | No       | N/A     | Optional class name forwarded to the root React Aria TextField element.                                                                     |
 | `...props`                | `ReactAria TextField` props                | No       | N/A     | All other props from `react-aria-components` [`TextField`](https://react-aria.adobe.com/TextField) (e.g. `value`, `onChange`, `autoFocus`). |
 
@@ -165,7 +161,7 @@ const Example = () => (
 
 ## Customisation
 
-We recommend using the TextInput component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the TextInput component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -174,14 +170,14 @@ The `theme` prop allows you to override specific design tokens for the TextInput
 ```tsx
 import type { TextInputTheme } from '@guardian/stand/TextInput';
 import { TextInput } from '@guardian/stand/TextInput';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<TextInputTheme> = {
 	shared: {
-		border: `0.0625rem solid ${baseColors.coolPurple[500]}`,
+		border: `0.0625rem solid ${base.light.colors.coolPurple[500]}`,
 		borderRadius: '0.5rem',
 		error: {
-			border: `0.0625rem solid ${baseColors.red[500]}`,
+			border: `0.0625rem solid ${base.light.colors.red[500]}`,
 		},
 	},
 };
@@ -189,9 +185,11 @@ const customTheme: Partial<TextInputTheme> = {
 const Component = () => <TextInput label="Email" theme={customTheme} />;
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the TextInput component:
+<DangerouslyOverrideCssWarning />
+
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the TextInput component:
 
 ```tsx
 import { TextInput } from '@guardian/stand/TextInput';
@@ -202,15 +200,13 @@ const customStyles = css\`
 \`;
 
 const Component = () => (
-	<TextInput label="Notes" cssOverrides={customStyles} />
+	<TextInput label="Notes" dangerouslyOverrideCss={customStyles} />
 );
 ```
 
 ## Custom Component Build
 
 If you're not using React/Emotion, you can create a custom TextInput component using the styles defined in the `TextInputTheme` type. You will be responsible for any additional functionality on top of the styles, for example accessibility, focus management, and interaction states.
-
-**`css`**
 
 You can import the TextInput styles as CSS from the package:
 
@@ -219,9 +215,3 @@ You can import the TextInput styles as CSS from the package:
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentTextInput` variable and the `ComponentTextInput` type:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

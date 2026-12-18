@@ -8,12 +8,13 @@ import DatePickerStories, {
 	SelectedDate,
 	Invalid,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 	RenderWithAsterisk,
 } from './DatePicker.stories';
 import { SandboxReact } from '../../util/storybook/sandbox/Sandbox';
 import { componentName, componentTsx } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={DatePickerStories} />
 
@@ -110,14 +111,16 @@ import type {
 | `maxValue`                | `DateValue`                                | No       | N/A     | The maximum selectable date.                                                                                                                       |
 | `value`                   | `DateValue`                                | No       | N/A     | The controlled selected date value.                                                                                                                |
 | `defaultValue`            | `DateValue`                                | No       | N/A     | The default (uncontrolled) selected date value.                                                                                                    |
+| `offset`                  | `number`                                   | No       | `8`     | Distance in pixels between the calendar popover and the date input.                                                                                |
+| `containerPadding`        | `number`                                   | No       | `0`     | Minimum distance in pixels between the calendar popover and its container.                                                                         |
 | `onChange`                | `(value: DateValue \| null) => void`       | No       | N/A     | Callback fired when the selected date changes.                                                                                                     |
 | `theme`                   | `DatePickerTheme` (partial)                | No       | N/A     | Override Stand tokens for this instance; merged over the default theme.                                                                            |
 | `formInputContainerTheme` | `FormInputContainerTheme` (partial)        | No       | N/A     | Override Stand tokens for the wrapping label and description container.                                                                            |
-| `cssOverrides`            | `SerializedStyles` \| `SerializedStyles[]` | No       | N/A     | Low-level escape hatch for Emotion overrides when theming is insufficient.                                                                         |
+| `dangerouslyOverrideCss`  | `SerializedStyles` \| `SerializedStyles[]` | No       | N/A     | Escape hatch for custom CSS; see warning below.                                                                                                    |
 | `className`               | `string`                                   | No       | N/A     | Optional class name forwarded to the root React Aria DatePicker element.                                                                           |
 | `...props`                | `ReactAria DatePicker` props               | No       | N/A     | All other props from `react-aria-components` [`DatePicker`](https://react-aria.adobe.com/DatePicker) (e.g. `autoFocus`, `isOpen`, `onOpenChange`). |
 
-Note: `granularity` and `hideTimeZone` are fixed internally and cannot be overridden. Use a separate TimePicker component if time selection is required.
+Note: `granularity` and `hideTimeZone` are fixed internally and cannot be overridden. Use a separate TimePicker component if time selection is required. The `offset` and `containerPadding` props replace the corresponding values in `theme.popover.shared`.
 
 ## Stories
 
@@ -157,7 +160,7 @@ Reverts the month segment to React Aria's default numeric month behaviour:
 
 ## Customisation
 
-We recommend using the DatePicker component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the DatePicker component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -168,12 +171,12 @@ The `theme` prop allows you to override specific design tokens for the DatePicke
 ```tsx
 import type { DatePickerTheme } from '@guardian/stand/DatePicker';
 import { DatePicker } from '@guardian/stand/DatePicker';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<DatePickerTheme> = {
 	picker: {
 		shared: {
-			border: `0.0625rem solid ${baseColors.coolPurple[500]}`,
+			border: `0.0625rem solid ${base.light.colors.coolPurple[500]}`,
 			borderRadius: '0.5rem',
 		},
 	},
@@ -184,23 +187,26 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the DatePicker component:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the DatePicker component:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { DatePicker } from '@guardian/stand/DatePicker';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css\`
-	border: 0.125rem solid ${baseColors.red[500]};
+	border: 0.125rem solid ${base.light.colors.red[500]};
 	border-radius: 0.5rem;
 \`;
 
 const Component = () => (
-	<DatePicker label="Select a date" cssOverrides={customStyles} />
+	<DatePicker label="Select a date" dangerouslyOverrideCss={customStyles} />
 );
 ```
 

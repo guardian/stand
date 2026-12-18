@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
-import { baseColors } from '../../styleD/build/typescript/base/colors';
+import { semantic } from '../../terrazzo/build/stand';
 import { Byline } from './Byline';
 import { contributors } from './contributorsFixture';
 import type { TaggedContributor } from './lib';
@@ -51,30 +51,30 @@ export const WithTheme = {
 		allowUntaggedContributors: true,
 		searchContributors,
 		theme: {
-			invisiblesColor: 'lightblue',
-			color: 'rgba(255, 255, 255, 0.87)',
-			backgroundColor: 'rgb(51, 51, 51)',
-			borderColor: 'rgb(173, 216, 230)',
+			invisiblesColor: semantic.colors.icon.information,
+			color: semantic.colors.text.strong,
+			backgroundColor: semantic.colors.bg.raisedLevel1,
+			borderColor: semantic.colors.border.information,
 			borderWidth: '1px',
 			borderStyle: 'solid',
 			chip: {
-				color: 'initial',
-				taggedBackgroundColor: 'rgb(173, 216, 230)',
-				borderColor: 'rgb(173, 216, 230)',
+				color: semantic.colors.text.strong,
+				taggedBackgroundColor: semantic.colors.fill.blueWeak,
+				borderColor: semantic.colors.border.information,
 				borderWidth: '1px',
 				borderStyle: 'solid',
 				borderRadius: '3px',
 				paddingX: '7px',
 				paddingY: '5.5px',
-				untaggedColor: 'rgba(255, 255, 255, 0.87)',
+				untaggedColor: semantic.colors.text.strong,
 			},
 			dropdown: {
-				backgroundColor: 'rgb(36, 36, 36)',
+				backgroundColor: semantic.colors.bg.raisedLevel2,
 				li: {
-					color: 'rgba(255, 255, 255, 0.87)',
+					color: semantic.colors.text.strong,
 					borderBottomStyle: 'none',
-					selectedColor: 'rgba(255, 255, 255, 0.87)',
-					selectedBackgroundColor: baseColors.coolPurple[500],
+					selectedColor: semantic.colors.text.strong,
+					selectedBackgroundColor: semantic.colors.fill.coolPurpleWeak,
 				},
 			},
 		},

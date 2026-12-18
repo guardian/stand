@@ -1,36 +1,33 @@
 import { css } from '@emotion/react';
 import { useEffect, useState } from 'react';
-import { semanticColors } from '../../styleD/build/typescript/semantic/colors';
-import { semanticRadius } from '../../styleD/build/typescript/semantic/radius';
-import { semanticSizing } from '../../styleD/build/typescript/semantic/sizing';
-import { semanticSpacing } from '../../styleD/build/typescript/semantic/spacing';
+import { semantic } from '../../terrazzo/build/stand';
 
 const gridStyles = css`
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
-	gap: ${semanticSpacing.stackMd};
+	gap: ${semantic.spacing.stackMd};
 	width: 100%;
 `;
 
 const cardStyles = css`
-	background-color: ${semanticColors.bg.raisedLevel1};
-	border: ${semanticSizing.border.default} solid ${semanticColors.border.weak};
-	border-radius: ${semanticRadius.cornerMd};
+	background-color: ${semantic.colors.bg.raisedLevel1};
+	border: ${semantic.sizing.border.default} solid ${semantic.colors.border.weak};
+	border-radius: ${semantic.radius.cornerMd};
 	overflow: hidden;
 `;
 
 const loadingCardStyles = css`
 	${cardStyles};
-	padding: ${semanticSpacing.stackLg} ${semanticSpacing.stackMd};
+	padding: ${semantic.spacing.stackLg} ${semantic.spacing.stackMd};
 	text-align: center;
 `;
 
 const storyFrameContainerStyles = css`
-	padding: ${semanticSpacing.stackMd} ${semanticSpacing.stackMd} 0;
+	padding: ${semantic.spacing.stackMd} ${semantic.spacing.stackMd} 0;
 `;
 
 const storyFrameStyles = css`
-	background-color: ${semanticColors.bg.base};
+	background-color: ${semantic.colors.bg.base};
 	border: 0;
 	display: block;
 	height: 15rem;
@@ -38,14 +35,14 @@ const storyFrameStyles = css`
 `;
 
 const cardLabelStyles = css`
-	padding: ${semanticSpacing.stackMd};
+	padding: ${semantic.spacing.stackMd};
 	text-align: center;
 
 	a {
-		color: ${semanticColors.text.link};
+		color: ${semantic.colors.text.link};
 
 		&:hover {
-			color: ${semanticColors.fill.linkHover};
+			color: ${semantic.colors.fill.linkHover};
 		}
 	}
 `;

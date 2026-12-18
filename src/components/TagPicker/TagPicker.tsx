@@ -1,9 +1,7 @@
 import { css, type SerializedStyles } from '@emotion/react';
 import type { ReactElement, ReactNode } from 'react';
 import { Button } from '../../Button';
-import type { ComponentSelect } from '../../Select';
-import type { ComponentTagPicker } from '../../styleD/build/typescript/component/tagPicker';
-import type { ComponentAutocomplete, ComponentTagTable } from '../../TagPicker';
+import type { component } from '../../terrazzo/build/stand';
 import type { DeepPartial } from '../../util/types';
 import { InlineMessage } from '../InlineMessage/InlineMessage';
 import { TagTable } from '../TagTable/TagTable';
@@ -66,14 +64,18 @@ export type TagPickerProps<T extends TagRow = TagRow> = {
 	proposedTagsSubHeading?: string;
 
 	/** `theme` - Used to customise the look and feel of the TagPicker component */
-	theme?: DeepPartial<ComponentTagPicker>;
-	tagTableTheme?: DeepPartial<ComponentTagTable>;
-	proposedTagTableTheme?: DeepPartial<ComponentTagTable>;
-	autoCompleteTheme?: DeepPartial<ComponentAutocomplete>;
-	selectTheme?: DeepPartial<ComponentSelect>;
+	theme?: DeepPartial<typeof component.tagPicker>;
+	tagTableTheme?: DeepPartial<typeof component.tagTable>;
+	proposedTagTableTheme?: DeepPartial<typeof component.tagTable>;
+	autoCompleteTheme?: DeepPartial<typeof component.autocomplete>;
+	selectTheme?: DeepPartial<typeof component.select>;
 
-	/** `cssOverrides` - Escape hatch for styling that doesn't fall into the theme */
-	cssOverrides?: SerializedStyles;
+	/**
+	 * Escape hatch for custom CSS. Prefer the `theme` prop.
+	 * CSS overrides make components harder to maintain and update, and may cause
+	 * them to no longer follow design system conventions.
+	 */
+	dangerouslyOverrideCss?: SerializedStyles;
 };
 
 /**
@@ -130,7 +132,7 @@ export function TagPicker<T extends TagRow = TagRow>({
 	proposedTagTableTheme,
 	autoCompleteTheme,
 	selectTheme,
-	cssOverrides,
+	dangerouslyOverrideCss,
 	testId = 'tag-picker',
 }: TagPickerProps<T>) {
 	const selectedTagIds = tags.map(({ id }) => id);
@@ -147,7 +149,10 @@ export function TagPicker<T extends TagRow = TagRow>({
 	);
 
 	return (
-		<div css={[tagPickerStyles(theme), cssOverrides]} data-testid={testId}>
+		<div
+			css={[tagPickerStyles(theme), dangerouslyOverrideCss]}
+			data-testid={testId}
+		>
 			<TagSearchWithFilters
 				icon={searchIcon}
 				onSearch={onSearch}
@@ -194,7 +199,7 @@ export function TagPicker<T extends TagRow = TagRow>({
 									onClick={() => addTag(tag)}
 									variant="tertiary"
 									size="sm"
-									cssOverrides={css({
+									dangerouslyOverrideCss={css({
 										justifyContent:
 											theme?.offlineSection?.justifyContent ?? 'flex-start',
 									})}

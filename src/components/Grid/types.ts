@@ -1,5 +1,5 @@
 import type { ElementType, HTMLAttributes } from 'react';
-import type { Breakpoint } from '../../styleD/utils/semantic/mq';
+import type { Breakpoint } from '../../terrazzo/utils/mq';
 import type { DefaultPropsWithChildren } from '../../util/types';
 import type { GridTheme } from './styles';
 

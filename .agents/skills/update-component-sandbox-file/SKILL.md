@@ -18,7 +18,6 @@ Populate or update a sandbox.ts file so it exports stringified example code for 
   - componentTsx
   - componentCss
   - componentHtml
-  - componentJs
 - Keep the examples concise, realistic, and practical for documentation use.
 - Make the examples reflect the component's real props and supported variants from the implementation and stories.
 - Prefer using representative examples from the component's stories for the React example, especially where the stories demonstrate important variants, states, or customisation.
@@ -47,12 +46,6 @@ Populate or update a sandbox.ts file so it exports stringified example code for 
 
 - Provide an HTML example showing how the component's styles can be applied without React.
 - Use simple, valid markup that matches the CSS example.
-
-### 5. componentJs
-
-- Provide JavaScript example code for a no-React usage path.
-- Use the component's exported design-token values from @guardian/stand when relevant.
-- Build the example in a way that is realistic for a custom component implementation.
 
 ## Conventions to follow
 

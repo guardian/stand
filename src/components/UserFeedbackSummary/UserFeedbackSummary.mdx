@@ -8,21 +8,17 @@ import UserFeedbackSummaryStories, {
 	NoHelpText,
 	CustomIcon,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './UserFeedbackSummary.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={UserFeedbackSummaryStories} />
 
@@ -83,16 +79,16 @@ import type {
 
 ## Props
 
-| Name           | Type                                                 | Required | Default | Description                                                              |
-| -------------- | ---------------------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
-| `level`        | `'error' \| 'warning' \| 'success' \| 'information'` | Yes      | N/A     | The severity level of the message which determines its styling and icon. |
-| `title`        | `string`                                             | Yes      | N/A     | Title of the feedback summary message.                                   |
-| `children`     | `React.ReactNode`                                    | No       | N/A     | Optional descriptive help text rendered below the title.                 |
-| `hideIcon`     | `boolean`                                            | No       | `false` | Hides the default icon associated with the message level.                |
-| `icon`         | `string \| SVGElement`                               | No       | N/A     | Override the default icon with a custom Material Symbol or SVG element.  |
-| `theme`        | `Partial<UserFeedbackSummaryTheme>`                  | No       | N/A     | Custom theme overrides for design tokens.                                |
-| `cssOverrides` | `SerializedStyles \| SerializedStyles[]`             | No       | N/A     | Custom Emotion CSS styles applied to the root element.                   |
-| `className`    | `string`                                             | No       | N/A     | Additional class name(s) applied to the root element.                    |
+| Name                     | Type                                                 | Required | Default | Description                                                              |
+| ------------------------ | ---------------------------------------------------- | -------- | ------- | ------------------------------------------------------------------------ |
+| `level`                  | `'error' \| 'warning' \| 'success' \| 'information'` | Yes      | N/A     | The severity level of the message which determines its styling and icon. |
+| `title`                  | `string`                                             | Yes      | N/A     | Title of the feedback summary message.                                   |
+| `children`               | `React.ReactNode`                                    | No       | N/A     | Optional descriptive help text rendered below the title.                 |
+| `hideIcon`               | `boolean`                                            | No       | `false` | Hides the default icon associated with the message level.                |
+| `icon`                   | `string \| SVGElement`                               | No       | N/A     | Override the default icon with a custom Material Symbol or SVG element.  |
+| `theme`                  | `Partial<UserFeedbackSummaryTheme>`                  | No       | N/A     | Custom theme overrides for design tokens.                                |
+| `dangerouslyOverrideCss` | `SerializedStyles \| SerializedStyles[]`             | No       | N/A     | Escape hatch for custom CSS; see warning below.                          |
+| `className`              | `string`                                             | No       | N/A     | Additional class name(s) applied to the root element.                    |
 
 ## Stories
 
@@ -104,11 +100,11 @@ import type {
 <Canvas layout="padded" of={NoHelpText} />
 <Canvas layout="padded" of={CustomIcon} />
 <Canvas layout="padded" of={CustomTheme} />
-<Canvas layout="padded" of={CssOverrides} />
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ## Customisation
 
-We recommend using the UserFeedbackSummary component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the UserFeedbackSummary component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -119,12 +115,12 @@ The `theme` prop allows you to override specific design tokens for the UserFeedb
 ```tsx
 import type { UserFeedbackSummaryTheme } from '@guardian/stand/UserFeedbackSummary';
 import { UserFeedbackSummary } from '@guardian/stand/UserFeedbackSummary';
-import { baseColors } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: Partial<UserFeedbackSummaryTheme> = {
 	information: {
-		color: baseColors.orange[400],
-		borderColor: baseColors.orange[500],
+		color: base.light.colors.orange[400],
+		borderColor: base.light.colors.orange[500],
 	},
 };
 
@@ -139,27 +135,29 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the UserFeedbackSummary component:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the UserFeedbackSummary component:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { UserFeedbackSummary } from '@guardian/stand/UserFeedbackSummary';
-import { baseColor, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	padding: ${baseSpacing['6Rem']};
-	background-color: ${baseColors.red[900]};
+	padding: ${base.spacing['6Rem']};
+	background-color: ${base.light.colors.red[900]};
 `;
 
 const Component = () => (
 	<UserFeedbackSummary
 		level="error"
 		title="User feedback with CSS overrides"
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 	>
 		Additional help text can be provided here
 	</UserFeedbackSummary>
@@ -172,8 +170,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will however be responsible for any additional functionality on top of the styles.
 
-### CSS
-
 You can import the UserFeedbackSummary styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -181,9 +177,3 @@ You can import the UserFeedbackSummary styles as CSS from the package, make sure
 	componentHtml={componentHtml}
 	componentCss={componentCss}
 />
-
-### TypeScript / JavaScript
-
-Use the `componentUserFeedbackSummary` variable and the `ComponentUserFeedbackSummary` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

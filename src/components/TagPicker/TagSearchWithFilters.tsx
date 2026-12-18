@@ -1,14 +1,12 @@
 import { css } from '@emotion/react';
 import { useEffect, useRef, useState } from 'react';
-import type { ComponentSelect } from '../../Select';
 import { Option, Select } from '../../Select';
-import type { ComponentAutocomplete } from '../../styleD/build/typescript/component/autocomplete';
-import type { ComponentTagPicker } from '../../styleD/build/typescript/component/tagPicker';
+import type { component } from '../../terrazzo/build/stand';
 import type { DeepPartial } from '../../util/types';
 import type { AutocompleteProps } from './Autocomplete';
 import { Autocomplete } from './Autocomplete';
 import {
-	filterSelectCssOverrides,
+	filterSelectDangerouslyOverrideCss,
 	modifyFilterSelectTheme,
 	tagSearchWithFilterStyles,
 } from './styles';
@@ -17,13 +15,17 @@ import type { FilterOption, Tag } from './types';
 type TagSearchWithFiltersProps<T extends Tag = Tag> = {
 	onSearch: { (queryText: string, filterValue?: string): void };
 	filterOptions?: FilterOption[];
-	theme?: DeepPartial<ComponentTagPicker>;
-	autoCompleteTheme?: DeepPartial<ComponentAutocomplete>;
-	selectTheme?: DeepPartial<ComponentSelect>;
+	theme?: DeepPartial<typeof component.tagPicker>;
+	autoCompleteTheme?: DeepPartial<typeof component.autocomplete>;
+	selectTheme?: DeepPartial<typeof component.select>;
 	testIdPrefix?: string;
 } & Omit<
 	AutocompleteProps<T>,
-	'onTextInputChange' | 'value' | 'theme' | 'cssOverrides' | 'data-testid'
+	| 'onTextInputChange'
+	| 'value'
+	| 'theme'
+	| 'dangerouslyOverrideCss'
+	| 'data-testid'
 >;
 
 export function TagSearchWithFilters<T extends Tag = Tag>({
@@ -63,7 +65,7 @@ export function TagSearchWithFilters<T extends Tag = Tag>({
 		<div css={tagSearchWithFilterStyles(theme)}>
 			<Autocomplete
 				{...tagAutocompleteProps}
-				cssOverrides={css({ flex: 1 })}
+				dangerouslyOverrideCss={css({ flex: 1 })}
 				onTextInputChange={setQueryText}
 				addSelection={(tag) => {
 					addSelection(tag);
@@ -79,7 +81,7 @@ export function TagSearchWithFilters<T extends Tag = Tag>({
 				<Select
 					aria-label="tag filter options"
 					theme={modifyFilterSelectTheme(selectTheme)}
-					cssOverrides={filterSelectCssOverrides(theme)}
+					dangerouslyOverrideCss={filterSelectDangerouslyOverrideCss(theme)}
 					isDisabled={disabled}
 					value={filterValue}
 					placement="bottom right"

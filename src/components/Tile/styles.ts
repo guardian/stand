@@ -1,13 +1,12 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentTile } from '../../styleD/build/typescript/component/tile';
-import { componentTile } from '../../styleD/build/typescript/component/tile';
-import { until } from '../../styleD/utils/semantic/mq';
+import { component } from '../../terrazzo/build/stand';
+import { until } from '../../terrazzo/utils/mq';
 import type { DeepPartial, Prettify } from '../../util/types';
 
-export type TileTheme = Prettify<ComponentTile>;
+export type TileTheme = Prettify<typeof component.tile>;
 export type PartialTileTheme = Prettify<DeepPartial<TileTheme>>;
-export const defaultTileTheme: TileTheme = componentTile;
+export const defaultTileTheme: TileTheme = component.tile;
 
 type TileSize = keyof Omit<TileTheme, 'shared'>;
 
@@ -15,10 +14,10 @@ export const tileStyles = (
 	theme: TileTheme,
 	{ size }: { size: TileSize },
 ): SerializedStyles => css`
-	display: ${theme.shared.display};
-	flex-direction: ${theme.shared.flexDirection};
-	align-items: ${theme.shared.alignItems};
-	justify-content: ${theme.shared.justifyContent};
+	display: inline-flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: space-between;
 	gap: ${theme.shared.gap};
 	min-height: ${theme[size].minHeight};
 	padding: ${theme[size].paddingY} ${theme[size].paddingX};
@@ -27,8 +26,8 @@ export const tileStyles = (
 	border-radius: ${theme.shared.borderRadius};
 	background-color: ${theme.shared.backgroundColor};
 	color: ${theme.shared.color};
-	text-decoration: ${theme.shared.textDecoration};
-	cursor: ${theme.shared.cursor};
+	text-decoration: none;
+	cursor: pointer;
 	width: ${theme[size].width};
 	max-width: ${theme.shared.maxWidth};
 	box-sizing: border-box;
@@ -63,7 +62,7 @@ export const tileStyles = (
 		color: ${theme.shared.disabled.color};
 		border-color: ${theme.shared.disabled.borderColor};
 		background-color: ${theme.shared.disabled.backgroundColor};
-		cursor: ${theme.shared.disabled.cursor};
+		cursor: not-allowed;
 	}
 `;
 
@@ -112,7 +111,7 @@ export const selectableTileStyles = (
 		color: ${theme.shared.disabled.color};
 		border-color: ${theme.shared.disabled.borderColor};
 		background-color: ${theme.shared.disabled.backgroundColor};
-		cursor: ${theme.shared.disabled.cursor};
+		cursor: not-allowed;
 	}
 `;
 

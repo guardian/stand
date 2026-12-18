@@ -15,16 +15,11 @@ import NumberInputStories, {
 	Controlled,
 	CustomTheme,
 } from './NumberInput.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 
@@ -197,16 +192,10 @@ The CSS and JavaScript token exports support custom implementations without Reac
 
 ### CSS
 
-Import `@guardian/stand/component/numberInput.css` and `@guardian/stand/component/form.css`. These provide CSS variables, not ready-made component classes.
+Import `@guardian/stand/stand.css`. These provide CSS variables, not ready-made component classes.
 
 <SandboxCss
 	componentName={componentName}
 	componentCss={componentCss}
 	componentHtml={componentHtml}
 />
-
-### JavaScript
-
-Use `componentNumberInput` and its type `ComponentNumberInput` from `@guardian/stand`, or from `@guardian/stand/NumberInput`.
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

@@ -10,21 +10,17 @@ import AvatarButtonStories, {
 	ImageWithFallback,
 	DefaultColors,
 	CustomTheme,
-	CssOverrides,
+	DangerouslyOverrideCss,
 } from './AvatarButton.stories';
-import {
-	SandboxReact,
-	SandboxCss,
-	SandboxJs,
-} from '../../util/storybook/sandbox/Sandbox';
+import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
 	componentName,
 	componentCss,
 	componentHtml,
-	componentJs,
 	componentTsx,
 } from './sandbox';
 import { MetaTable } from '../../util/storybook/MetaTable';
+import { DangerouslyOverrideCssWarning } from '../../util/storybook/DangerouslyOverrideCssWarning';
 
 <Meta of={AvatarButtonStories} />
 
@@ -93,18 +89,18 @@ import type { AvatarButtonProps, AvatarButtonTheme } from '@guardian/stand/Avata
 
 The props are an intersection of the `Avatar` and `ReactAria Button` props.
 
-| Name           | Type                     | Required    | Default                         | Description                                                                                       |
-| -------------- | ------------------------ | ----------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
-| `isDisabled`   | `boolean`                | No          | `false`                         | Disables interaction and applies disabled styling.                                                |
-| `size`         | `'sm'` \| `'md'`         | No          | `'md'`                          | Size of the avatar.                                                                               |
-| `color`        | Various                  | No          | Deterministic based on initials | Color of the avatar.                                                                              |
-| `initials`     | `string`                 | Conditional | N/A                             | Initials to display when no image is provided.                                                    |
-| `src`          | `string`                 | Conditional | N/A                             | URL of the avatar image.                                                                          |
-| `alt`          | `string`                 | Conditional | N/A                             | Alt text for the image for accessibility.                                                         |
-| `theme`        | `AvatarTheme`            | No          | N/A                             | Custom theme overrides for the avatar.                                                            |
-| `cssOverrides` | `SerializedStyles`       | No          | N/A                             | Custom CSS styles for the avatar.                                                                 |
-| `className`    | `string`                 | No          | N/A                             | Additional class name(s) for the avatar.                                                          |
-| `...props`     | `ReactAria Button` props | No          | N/A                             | All other props from `react-aria-components` `Button` (e.g. `type`, `autoFocus`, event handlers). |
+| Name                     | Type                     | Required    | Default                         | Description                                                                                       |
+| ------------------------ | ------------------------ | ----------- | ------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `isDisabled`             | `boolean`                | No          | `false`                         | Disables interaction and applies disabled styling.                                                |
+| `size`                   | `'sm'` \| `'md'`         | No          | `'md'`                          | Size of the avatar.                                                                               |
+| `color`                  | Various                  | No          | Deterministic based on initials | Color of the avatar.                                                                              |
+| `initials`               | `string`                 | Conditional | N/A                             | Initials to display when no image is provided.                                                    |
+| `src`                    | `string`                 | Conditional | N/A                             | URL of the avatar image.                                                                          |
+| `alt`                    | `string`                 | Conditional | N/A                             | Alt text for the image for accessibility.                                                         |
+| `theme`                  | `AvatarTheme`            | No          | N/A                             | Custom theme overrides for the avatar.                                                            |
+| `dangerouslyOverrideCss` | `SerializedStyles`       | No          | N/A                             | Escape hatch for custom CSS; see warning below.                                                   |
+| `className`              | `string`                 | No          | N/A                             | Additional class name(s) for the avatar.                                                          |
+| `...props`               | `ReactAria Button` props | No          | N/A                             | All other props from `react-aria-components` `Button` (e.g. `type`, `autoFocus`, event handlers). |
 
 When using `src`, the `alt` prop is required for accessibility.
 When not using `src`, the `initials` prop is required.
@@ -170,7 +166,7 @@ When an image fails to load, the avatar falls back to displaying initials:
 
 ## Customisation
 
-We recommend using the AvatarButton component as provided, but it can be customised using the `theme` or `cssOverrides` props as required.
+We recommend using the AvatarButton component as provided, but it can be customised using the `theme` prop as required.
 
 ### Custom theme
 
@@ -181,19 +177,19 @@ The `theme` prop allows you to override specific design tokens for the AvatarBut
 ```tsx
 import type { AvatarButtonTheme } from '@guardian/stand/AvatarButton';
 import { AvatarButton } from '@guardian/stand/AvatarButton';
-import { baseColors, baseSizing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 
 const customTheme: AvatarButtonTheme = {
 	shared: {
 		color: {
 			blue: {
-				background: baseColors.blue[100],
-				text: baseColors.neutral[900],
+				background: base.light.colors.blue[100],
+				text: base.light.colors.neutral[900],
 			},
 		},
 	},
 	md: {
-		size: baseSizing.size48Rem,
+		size: base.sizing.size48Rem,
 	},
 };
 
@@ -202,20 +198,22 @@ const Component = () => (
 );
 ```
 
-### CSS overrides
+### Dangerous CSS overrides (discouraged)
 
-The `cssOverrides` prop allows you to pass custom CSS to the AvatarButton component, if the theme prop is not sufficient:
+<DangerouslyOverrideCssWarning />
 
-<Canvas layout="padded" of={CssOverrides} />
+The `dangerouslyOverrideCss` prop allows you to pass custom CSS to the AvatarButton component, if the theme prop is not sufficient:
+
+<Canvas layout="padded" of={DangerouslyOverrideCss} />
 
 ```tsx
 import { AvatarButton } from '@guardian/stand/AvatarButton';
-import { baseColors, baseSizing, baseSpacing } from '@guardian/stand';
+import { base } from '@guardian/stand';
 import { css } from '@emotion/react';
 
 const customStyles = css`
-	border: ${baseSizing.size2Rem} solid ${baseColors.red[500]};
-	margin: ${baseSpacing['8Rem']};
+	border: ${base.sizing.size2Rem} solid ${base.light.colors.red[500]};
+	margin: ${base.spacing['8Rem']};
 `;
 
 const Component = () => (
@@ -223,7 +221,7 @@ const Component = () => (
 		initials="CO"
 		size="md"
 		color="red"
-		cssOverrides={customStyles}
+		dangerouslyOverrideCss={customStyles}
 	/>
 );
 ```
@@ -234,8 +232,6 @@ If you're not using React/Emotion, or `@guardian/stand` is not compatible with y
 
 You will however be responsible for any additional functionality on top of the styles, for example image loading, image fallback, accessibility etc.
 
-**`css`**
-
 You can import the AvatarButton styles as CSS from the package, make sure that your build process supports importing CSS from `node_modules`/`package.json`:
 
 <SandboxCss
@@ -244,9 +240,3 @@ You can import the AvatarButton styles as CSS from the package, make sure that y
     componentCss={componentCss}
 
 />
-
-**TypeScript/JavaScript**
-
-Use the `componentAvatar` variable and the `ComponentAvatar` type to define your custom styles in TypeScript/JavaScript:
-
-<SandboxJs componentName={componentName} componentJs={componentJs} />

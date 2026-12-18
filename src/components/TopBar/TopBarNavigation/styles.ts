@@ -1,18 +1,19 @@
 import type { SerializedStyles } from '@emotion/react';
 import { css } from '@emotion/react';
-import type { ComponentTopBar } from '../../../styleD/build/typescript/component/topBar';
-import { componentTopBar } from '../../../styleD/build/typescript/component/topBar';
+import { component } from '../../../terrazzo/build/stand';
 import type { DeepPartial, Prettify } from '../../../util/types';
 import { convertTypographyToEmotionStringStyle } from '../../../utils';
 import type { TopBarNavigationProps } from './types';
 
-export type TopBarNavigationTheme = Prettify<ComponentTopBar['navigation']>;
+export type TopBarNavigationTheme = Prettify<
+	(typeof component.topBar)['navigation']
+>;
 export type PartialTopBarNavigationTheme = Prettify<
 	DeepPartial<TopBarNavigationTheme>
 >;
 
 export const defaultTopBarNavigationTheme: TopBarNavigationTheme =
-	componentTopBar.navigation;
+	component.topBar.navigation;
 
 export const topBarNavigationStyles = (
 	theme: TopBarNavigationTheme,
@@ -20,9 +21,9 @@ export const topBarNavigationStyles = (
 	_menuOpen?: boolean,
 ): SerializedStyles => {
 	return css`
-		display: ${theme.shared.display};
-		position: ${theme.shared.position};
-		align-items: ${theme.shared.alignItems};
+		display: inline-flex;
+		position: relative;
+		align-items: center;
 		height: ${theme.shared.height};
 		padding: ${theme.shared.padding.top} ${theme.shared.padding.right}
 			${theme.shared.padding.bottom} ${theme.shared.padding.left};
@@ -32,7 +33,7 @@ export const topBarNavigationStyles = (
 
 		&[data-hovered],
 		&:hover {
-			cursor: ${theme.shared.cursor};
+			cursor: pointer;
 		}
 
 		&[data-focus-visible],
@@ -42,7 +43,7 @@ export const topBarNavigationStyles = (
 		}
 
 		&[data-disabled] {
-			cursor: ${theme.shared.disabled.cursor};
+			cursor: not-allowed;
 			color: ${theme.shared.disabled.color};
 		}
 
@@ -67,7 +68,7 @@ export const topBarNavigationStyles = (
 							selected &&
 							`
 						border-left: ${theme.selected.borderBottom};
-						background-color: ${theme.shared._menuOpen.selected.backgroundColor};
+						background-color: ${theme.shared.menuOpen.selected.backgroundColor};
 					`
 						}
 					`
@@ -94,7 +95,7 @@ export const topBarNavigationStyles = (
 					`
 		}
 
-		text-decoration: ${theme.shared.textDecoration};
+		text-decoration: none;
 	`;
 };
 
@@ -106,7 +107,7 @@ export const topBarNavigationDividerStyles = (
 	${
 		_menuOpen
 			? css`
-					height: ${theme.shared._menuOpen.height};
+					height: ${theme.shared.menuOpen.height};
 					border-bottom: ${theme.shared.divider};
 				`
 			: css`

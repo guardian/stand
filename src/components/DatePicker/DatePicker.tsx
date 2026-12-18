@@ -226,6 +226,8 @@ function Calendar({ theme = {}, ...props }: CalendarProps) {
 export function DatePicker({
 	isInvalid,
 	locale = 'en-GB',
+	offset = 8,
+	containerPadding = 0,
 	useMonthTextInput = true,
 	theme = {},
 	...props
@@ -263,8 +265,8 @@ export function DatePicker({
 			</RACGroup>
 			<RACPopover
 				css={datePickerPopoverStyles(mergedTheme)}
-				offset={mergedTheme.popover.shared.offset}
-				containerPadding={mergedTheme.popover.shared.containerPadding}
+				offset={offset}
+				containerPadding={containerPadding}
 				shouldFlip={false}
 			>
 				<Calendar theme={mergedTheme} />

@@ -19,7 +19,7 @@ const SegmentedControlContext = createContext<{
 
 export function SegmentedControl({
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	size = 'sm',
 	selectedKey,
 	defaultSelectedKey,
@@ -48,7 +48,7 @@ export function SegmentedControl({
 						onSelectionChange?.(key);
 					}
 				}}
-				css={[segmentedControlStyles(mergedTheme), cssOverrides]}
+				css={[segmentedControlStyles(mergedTheme), dangerouslyOverrideCss]}
 			/>
 		</SegmentedControlContext.Provider>
 	);
@@ -56,7 +56,7 @@ export function SegmentedControl({
 
 export function SegmentedControlItem({
 	theme = {},
-	cssOverrides,
+	dangerouslyOverrideCss,
 	...props
 }: SegmentedControlItemProps) {
 	const { theme: groupTheme, size } = useContext(SegmentedControlContext);
@@ -65,7 +65,10 @@ export function SegmentedControlItem({
 	return (
 		<RACToggleButton
 			{...props}
-			css={[segmentedControlItemStyles(mergedTheme, { size }), cssOverrides]}
+			css={[
+				segmentedControlItemStyles(mergedTheme, { size }),
+				dangerouslyOverrideCss,
+			]}
 		/>
 	);
 }

@@ -1,5 +1,6 @@
 import { css } from '@emotion/react';
 import type { Meta, StoryObj } from '@storybook/react-vite';
+import { semantic } from '../../terrazzo/build/stand';
 import { articleEmail } from './fixtures/article';
 import { BreakingNewsAustralia_Red_2_email } from './fixtures/breakingNews';
 import { HtmlPreviewLoader } from './HtmlPreviewLoader';
@@ -76,7 +77,7 @@ export const CustomTheme = {
 		theme: {
 			shared: {
 				color: {
-					background: 'skyblue',
+					background: semantic.colors.fill.blueWeak,
 				},
 			},
 			paddingBottom: '20px',
@@ -84,13 +85,13 @@ export const CustomTheme = {
 	},
 } satisfies Story;
 
-export const CssOverrides = {
+export const DangerouslyOverrideCss = {
 	args: {
 		fetchHtml: fetchBreakingNewsHtml,
-		cssOverrides: css`
+		dangerouslyOverrideCss: css`
 			margin: 0 auto;
 			max-width: 700px;
-			border: 4px dotted black;
+			border: 4px dotted ${semantic.colors.border.strong};
 			padding: 5px;
 		`,
 	},

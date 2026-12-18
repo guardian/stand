@@ -4,7 +4,7 @@ import { Meta } from '@storybook/addon-docs/blocks';
 
 # Design Tokens
 
-Design tokens are named values for reusable design decisions, such as colours, spacing, typography, and component-specific styles. Stand stores tokens as JSON in `src/styleD/tokens/` and uses [Style Dictionary](https://styledictionary.com/) to generate CSS custom properties and typed TypeScript values.
+Design tokens are named values for reusable design decisions, such as colours, spacing, typography, and component-specific styles. Stand stores tokens as JSON in `src/terrazzo/tokens/` and uses [Terrazzo](https://terrazzo.app/) to generate CSS custom properties and typed TypeScript values.
 
 ## Choosing tokens
 
@@ -15,6 +15,8 @@ Stand tokens are grouped into three levels:
 - **Component tokens** define values used by a specific component.
 
 When building Tools Design System components or one-off UI in a consuming project, use existing semantic tokens wherever possible. Do not use base tokens or hard-coded design values directly in UI unless explicitly necessary. If no semantic token fits, ask the design systems team about adding one; contributors should not change base or semantic tokens themselves.
+
+Not every CSS declaration is a design token. Structural implementation and reset defaults such as `display: flex`, `cursor: pointer`, or `text-align: inherit` can live in component CSS when they are not reusable design decisions. Keep deliberate, reusable visual choices—such as spacing, dimensions, typography, and colors—in tokens when they belong to the component's design contract.
 
 Contributors should create or edit local component tokens only when adding a new component, or changing an unverified Tools Design System component or a Shareable non-Design System Component. Component tokens should use existing semantic tokens where possible.
 
@@ -55,44 +57,64 @@ For example, this excerpt shows a semantic reference for the primary button's ba
 
 This is a shortened excerpt of the Button tokens in the Tokens Studio-managed `component.json`; do not edit them directly. For local component tokens, use the same approach: mirror the component's real variants, sizes, and states; put values shared across a group in `shared`; and use semantic references where they exist. Base tokens are appropriate when no semantic token expresses the required value.
 
-For more complex components made up of subcomponents, see [Tabs](/docs/stand-tools-design-system-components-tabs--docs). Its tokens are grouped by subcomponent (`tabs`, `tabList`, `tab`, `tabPanels`, and `tabPanel`), with each group defining the styles relevant to that part of the component.
+For more complex components made up of subcomponents, see [Tabs](/docs/stand-tools-design-system-components-tabs--docs). Its design tokens are grouped under `tabs` and `tab`; structural styles for the other subcomponents are owned by component CSS.
+
+## Using tokens and themes
+
+For React applications, use the `StandProvider` described in [Getting Started](/docs/getting-started--docs#stand-provider). Without the provider, import `@guardian/stand/stand.css`. The default theme is blue; set `data-stand-theme` on the HTML root to use a different theme.
+
+The package root exports `base`, `semantic`, and `component` objects. Their values are CSS-variable references, not resolved values, so the stylesheet must be loaded wherever the tokens are used:
+
+```ts
+import { component, semantic } from '@guardian/stand';
+
+const textColor = semantic.colors.text.strong;
+const buttonTokens = component.button;
+```
+
+Generated custom properties use the `--stand-` prefix. For local semantic overrides, add `data-stand-local-scope` to the element defining the override so component variables are redeclared and resolve there:
+
+```html
+<div
+	data-stand-local-scope
+	style="--stand-semantic-colors-fill-accent-strong: rebeccapurple"
+>
+	<!-- Components in this scope use the local semantic value. -->
+</div>
+```
+
+The scope redeclares all component variables. Portals rendered outside the element do not inherit its overrides.
 
 ## Token sources and ownership
 
-These shared Tools Design System token files are managed in [Tokens Studio](https://tokens.studio/):
+Files under `src/terrazzo/tokens/studio/` are managed in [Tokens Studio](https://tokens.studio/), including the shared base, semantic, component, colour theme, mode, and typography tokens. Local component tokens live in `src/terrazzo/tokens/local/component/`. Once a Tools Design System component is verified, the design systems team moves its tokens into Tokens Studio and removes the local token file.
 
-- `src/styleD/tokens/base/base.json`
-- `src/styleD/tokens/semantic/semantic.json`
-- `src/styleD/tokens/component/component.json`
-
-All other token JSON files in `src/styleD/tokens/` are maintained locally. Shareable non-Design System Components and unverified Tools Design System components keep their component tokens local. Once a Tools Design System component is verified, the design systems team moves its tokens into Tokens Studio and removes the local token file.
-
-Changes to base or semantic tokens, and to the shared verified component tokens in `component.json`, must go through the design systems team. Contributors should not edit these Tokens Studio-managed files directly. To sync agreed changes, run the **Sync Design Tokens** workflow from the Actions tab. Choose the branch to create the pull request against, then optionally set the `branch` input to choose the Tokens Studio branch to pull from (defaults to `main`). The workflow pulls the managed tokens, regenerates the Style Dictionary outputs, runs TypeScript and lint checks, and opens a pull request if there are changes. A `tokens-release` repository dispatch also starts the workflow, pulling from the `main` Tokens Studio branch.
+Changes to Tokens Studio-managed tokens must go through the design systems team; contributors should not edit these files directly. The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root:
 
 ```sh
 studio tokens pull
-pnpm run build-styled
+pnpm run build-terrazzo
 ```
 
 Review the pulled token files and generated outputs before committing. Pulling tokens from Figma variables has been removed.
 
-For local component tokens, edit the relevant JSON file in `src/styleD/tokens/component/` and rebuild:
+For local component tokens, edit the relevant JSON file in `src/terrazzo/tokens/local/component/`. Add new files to the component sources in `src/terrazzo/stand.resolver.json`, then rebuild:
 
 ```sh
-pnpm run build-styled
+pnpm run build-terrazzo
 ```
 
 Commit local token changes and generated outputs together. See the [Contributing guidelines](/docs/contributing--docs) for details.
 
-## Style Dictionary outputs
+## Terrazzo outputs
 
-Style Dictionary reads the token JSON files in `src/styleD/tokens/` and writes generated files to `src/styleD/build/`:
+Terrazzo reads the token JSON files selected by `src/terrazzo/stand.resolver.json` and writes generated files to `src/terrazzo/build/`:
 
-- `src/styleD/build/css/` contains CSS custom properties, for use without JavaScript.
-- `src/styleD/build/typescript/` contains typed TypeScript exports for use in JavaScript or TypeScript.
+- `stand.css` contains CSS custom properties and theme, mode, and typography selectors.
+- `stand.js` and `stand.d.ts` contain JavaScript token objects and their TypeScript declarations.
 
-Both source tokens and generated outputs are committed to the repository. The package build copies the generated outputs into `dist/styleD/build/` for publishing. After changing local tokens or pulling Tokens Studio updates, run `pnpm run build-styled` and review the generated files.
+Both source tokens and generated outputs are committed to the repository. The package build publishes the stylesheet as `@guardian/stand/stand.css` and the token objects from `@guardian/stand`. After changing local tokens or pulling Tokens Studio updates, run `pnpm run build-terrazzo` and review the generated files.
 
 See the [Contributing guidelines](/docs/contributing--docs) for how to add local token files and expose component tokens from the package.
