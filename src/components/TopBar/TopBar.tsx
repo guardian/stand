@@ -36,7 +36,7 @@ function TopBarSide({
 	children: TopBarProps['children'];
 	alignment: 'left' | 'right';
 	theme?: TopBarTheme;
-	inverse?: TopBarProps['inverse'];
+	inverse?: boolean;
 }) {
 	const items: React.ReactElement[] = [];
 
@@ -77,7 +77,7 @@ export function TopBarContainerRight({
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
-	inverse?: TopBarProps['inverse'];
+	inverse?: boolean;
 }) {
 	return (
 		<TopBarSide alignment="right" theme={theme} inverse={inverse}>
@@ -93,7 +93,7 @@ export function TopBarContainerLeft({
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
-	inverse?: TopBarProps['inverse'];
+	inverse?: boolean;
 }) {
 	return (
 		<TopBarSide alignment="left" theme={theme} inverse={inverse}>
@@ -108,7 +108,7 @@ export function TopBar({
 		toolName: 'lg',
 		containerLeft: 'lg',
 	},
-	inverse = false,
+	variant = 'neutral',
 	theme = {},
 	dangerouslyOverrideCss,
 	className,
@@ -140,7 +140,7 @@ export function TopBar({
 				{
 					theme: mergedTheme.toolName,
 					collapseBelow: collapseBelow.toolName,
-					inverse,
+					inverse: variant === 'accent',
 				},
 			);
 		}
@@ -167,18 +167,18 @@ export function TopBar({
 			leftSide ??= React.cloneElement(
 				child as React.ReactElement<{
 					theme?: TopBarTheme;
-					inverse?: TopBarProps['inverse'];
+					inverse?: boolean;
 				}>,
-				{ theme: mergedTheme, inverse },
+				{ theme: mergedTheme, inverse: variant === 'accent' },
 			);
 		}
 		if (child.type === TopBarContainerRight) {
 			rightSide ??= React.cloneElement(
 				child as React.ReactElement<{
 					theme?: TopBarTheme;
-					inverse?: TopBarProps['inverse'];
+					inverse?: boolean;
 				}>,
-				{ theme: mergedTheme, inverse },
+				{ theme: mergedTheme, inverse: variant === 'accent' },
 			);
 		}
 	});
@@ -201,7 +201,7 @@ export function TopBar({
 							{
 								theme: mergedTheme.navigation,
 								alignment: 'left',
-								inverse,
+								inverse: variant === 'accent',
 								_menuOpen: menuOpen,
 							},
 						),
@@ -229,7 +229,7 @@ export function TopBar({
 
 	return (
 		<div
-			css={[topBarStyles(mergedTheme, { inverse }), dangerouslyOverrideCss]}
+			css={[topBarStyles(mergedTheme, { variant }), dangerouslyOverrideCss]}
 			className={className}
 			{...props}
 		>

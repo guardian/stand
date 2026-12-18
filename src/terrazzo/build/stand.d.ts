@@ -3329,12 +3329,9 @@ export const component: {
 		};
 	};
 	topBar: {
-		backgroundColor: string;
-		backgroundColorInverse: string;
-		borderBottom: string;
-		borderLeft: string;
-		borderRight: string;
-		borderTop: string;
+		accent: {
+			backgroundColor: string;
+		};
 		collapsedNavMenu: {
 			button: {
 				active: {
@@ -3352,11 +3349,8 @@ export const component: {
 			popover: {
 				backgroundColor: string;
 				border: string;
-				containerPadding: string;
-				offset: string;
 			};
 		};
-		height: string;
 		item: {
 			border: string;
 			height: string;
@@ -3462,6 +3456,16 @@ export const component: {
 				colorInverse: string;
 			};
 		};
+		neutral: {
+			backgroundColor: string;
+		};
+		shared: {
+			borderBottom: string;
+			borderLeft: string;
+			borderRight: string;
+			borderTop: string;
+			height: string;
+		};
 		toolName: {
 			color: string;
 			colorInverse: string;
@@ -3537,6 +3541,9 @@ export const component: {
 				fontWidth: string;
 				letterSpacing: string;
 			};
+		};
+		transparent: {
+			backgroundColor: string;
 		};
 	};
 	typography: {
@@ -3641,6 +3648,7 @@ export const semantic: {
 		fill: {
 			accentProminent: string;
 			accentStrong: string;
+			accentStronger: string;
 			accentStrongHover: string;
 			accentStrongHoverInverse: string;
 			accentStrongInverse: string;

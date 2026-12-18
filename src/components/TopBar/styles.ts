@@ -5,35 +5,22 @@ import { type Breakpoint, from, until } from '../../terrazzo/utils/mq';
 import type { TopBarProps } from '../../TopBar';
 import type { DeepPartial, Prettify } from '../../util/types';
 
-type TerrazzoTopBarTheme = typeof component.topBar;
-
-export type TopBarTheme = Prettify<
-	Omit<TerrazzoTopBarTheme, 'collapsedNavMenu'> & {
-		collapsedNavMenu: Omit<
-			TerrazzoTopBarTheme['collapsedNavMenu'],
-			'popover'
-		> & {
-			popover: Omit<
-				TerrazzoTopBarTheme['collapsedNavMenu']['popover'],
-				'offset' | 'containerPadding'
-			>;
-		};
-	}
->;
+export type TopBarTheme = Prettify<typeof component.topBar>;
 export type PartialTopBarTheme = Prettify<DeepPartial<TopBarTheme>>;
+
 export const defaultTopBarTheme: TopBarTheme = component.topBar;
 
 export const topBarStyles = (
 	theme: TopBarTheme,
-	{ inverse }: Required<Pick<TopBarProps, 'inverse'>>,
+	{ variant }: Required<Pick<TopBarProps, 'variant'>>,
 ): SerializedStyles => {
 	return css`
-		background-color: ${inverse ? theme.backgroundColorInverse : theme.backgroundColor};
-		height: ${theme.height};
-		border-top: ${theme.borderTop};
-		border-right: ${theme.borderRight};
-		border-bottom: ${theme.borderBottom};
-		border-left: ${theme.borderLeft};
+		background-color: ${theme[variant].backgroundColor};
+		height: ${theme.shared.height};
+		border-top: ${theme.shared.borderTop};
+		border-right: ${theme.shared.borderRight};
+		border-bottom: ${theme.shared.borderBottom};
+		border-left: ${theme.shared.borderLeft};
 		display: flex;
 		justify-content: flex-start;
 	`;

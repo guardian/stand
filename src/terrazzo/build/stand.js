@@ -4177,13 +4177,9 @@ export const component = {
 		},
 	},
 	topBar: {
-		backgroundColor: 'var(--stand-component-top-bar-background-color)',
-		backgroundColorInverse:
-			'var(--stand-component-top-bar-background-color-inverse)',
-		borderBottom: 'var(--stand-component-top-bar-border-bottom)',
-		borderLeft: 'var(--stand-component-top-bar-border-left)',
-		borderRight: 'var(--stand-component-top-bar-border-right)',
-		borderTop: 'var(--stand-component-top-bar-border-top)',
+		accent: {
+			backgroundColor: 'var(--stand-component-top-bar-accent-background-color)',
+		},
 		collapsedNavMenu: {
 			button: {
 				active: {
@@ -4209,13 +4205,8 @@ export const component = {
 					'var(--stand-component-top-bar-collapsed-nav-menu-popover-background-color)',
 				border:
 					'var(--stand-component-top-bar-collapsed-nav-menu-popover-border)',
-				containerPadding:
-					'var(--stand-component-top-bar-collapsed-nav-menu-popover-container-padding)',
-				offset:
-					'var(--stand-component-top-bar-collapsed-nav-menu-popover-offset)',
 			},
 		},
-		height: 'var(--stand-component-top-bar-height)',
 		item: {
 			border: 'var(--stand-component-top-bar-item-border)',
 			height: 'var(--stand-component-top-bar-item-height)',
@@ -4351,6 +4342,17 @@ export const component = {
 					'var(--stand-component-top-bar-navigation-unselected-color-inverse)',
 			},
 		},
+		neutral: {
+			backgroundColor:
+				'var(--stand-component-top-bar-neutral-background-color)',
+		},
+		shared: {
+			borderBottom: 'var(--stand-component-top-bar-shared-border-bottom)',
+			borderLeft: 'var(--stand-component-top-bar-shared-border-left)',
+			borderRight: 'var(--stand-component-top-bar-shared-border-right)',
+			borderTop: 'var(--stand-component-top-bar-shared-border-top)',
+			height: 'var(--stand-component-top-bar-shared-height)',
+		},
 		toolName: {
 			color: 'var(--stand-component-top-bar-tool-name-color)',
 			colorInverse: 'var(--stand-component-top-bar-tool-name-color-inverse)',
@@ -4459,6 +4461,10 @@ export const component = {
 				letterSpacing:
 					'var(--stand-component-top-bar-tool-name-typography-letter-spacing)',
 			},
+		},
+		transparent: {
+			backgroundColor:
+				'var(--stand-component-top-bar-transparent-background-color)',
 		},
 	},
 	typography: {
@@ -4581,6 +4587,7 @@ export const semantic = {
 		fill: {
 			accentProminent: 'var(--stand-semantic-colors-fill-accent-prominent)',
 			accentStrong: 'var(--stand-semantic-colors-fill-accent-strong)',
+			accentStronger: 'var(--stand-semantic-colors-fill-accent-stronger)',
 			accentStrongHover:
 				'var(--stand-semantic-colors-fill-accent-strong-hover)',
 			accentStrongHoverInverse:

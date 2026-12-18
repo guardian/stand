@@ -677,6 +677,9 @@
 	--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
 		--stand-theme-light-color-500
 	);
+	--stand-semantic-colors-fill-accent-stronger: var(
+		--stand-theme-light-color-200
+	);
 	--stand-semantic-colors-fill-blue-weak: var(
 		--stand-base-light-colors-blue-800
 	);
@@ -1082,6 +1085,9 @@
 	--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
 		--stand-theme-dark-color-50
 	);
+	--stand-semantic-colors-fill-accent-stronger: var(
+		--stand-theme-dark-color-50
+	);
 	--stand-semantic-colors-fill-blue-weak: var(
 		--stand-base-dark-colors-blue-200
 	);
@@ -1476,6 +1482,9 @@
 			--stand-theme-dark-color-500
 		);
 		--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
+			--stand-theme-dark-color-50
+		);
+		--stand-semantic-colors-fill-accent-stronger: var(
 			--stand-theme-dark-color-50
 		);
 		--stand-semantic-colors-fill-blue-weak: var(
@@ -9143,28 +9152,9 @@
 	--stand-component-tooltip-tooltip-offset: var(--stand-base-spacing-16-rem);
 	--stand-component-tooltip-tooltip-padding: var(--stand-base-spacing-16-rem);
 	--stand-component-tooltip-trigger-size: var(--stand-base-spacing-20-rem);
-	--stand-component-top-bar-background-color: var(
-		--stand-semantic-colors-bg-raised-level1
-	);
-	--stand-component-top-bar-background-color-inverse: var(
+	--stand-component-top-bar-accent-background-color: var(
 		--stand-semantic-colors-bg-accent-strong
 	);
-	--stand-component-top-bar-border-bottom: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-left: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-right: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-top: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
 	--stand-component-top-bar-collapsed-nav-menu-button-active-background-color: var(
 		--stand-semantic-colors-bg-raised-level2
 	);
@@ -9187,11 +9177,6 @@
 			--stand-semantic-sizing-border-default
 		)
 		solid var(--stand-semantic-colors-border-weak);
-	/* The placement padding that should be applied between the element and its surrounding container. https://react-aria.adobe.com/Popover#popover */
-	--stand-component-top-bar-collapsed-nav-menu-popover-container-padding: 0;
-	/* The additional offset applied along the main axis between the element and its anchor element. https://react-aria.adobe.com/Popover#popover */
-	--stand-component-top-bar-collapsed-nav-menu-popover-offset: 1;
-	--stand-component-top-bar-height: var(--stand-base-spacing-64-rem);
 	--stand-component-top-bar-item-border: var(
 			--stand-semantic-sizing-border-default
 		)
@@ -9348,6 +9333,26 @@
 	--stand-component-top-bar-navigation-unselected-color-inverse: var(
 		--stand-semantic-colors-text-stronger-inverse
 	);
+	--stand-component-top-bar-neutral-background-color: var(
+		--stand-semantic-colors-bg-raised-level1
+	);
+	--stand-component-top-bar-shared-border-bottom: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-left: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-right: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-top: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-height: var(--stand-base-spacing-64-rem);
 	--stand-component-top-bar-tool-name-color: var(
 		--stand-semantic-colors-text-strong
 	);
@@ -9505,6 +9510,9 @@
 	);
 	--stand-component-top-bar-tool-name-typography-letter-spacing: var(
 		--stand-semantic-typography-title-md-letter-spacing
+	);
+	--stand-component-top-bar-transparent-background-color: var(
+		--stand-semantic-colors-bg-none
 	);
 	--stand-component-typography-color: var(--stand-semantic-colors-text-strong);
 	--stand-component-user-feedback-summary-error-border-color: var(
