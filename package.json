@@ -699,7 +699,7 @@
 		"@storybook/addon-a11y": "10.6.9",
 		"@storybook/addon-docs": "10.6.9",
 		"@storybook/react-vite": "10.6.9",
-		"@terrazzo/parser": "^2.10.0",
+		"@terrazzo/parser": "^2.11.0",
 		"@terrazzo/plugin-css": "^2.10.0",
 		"@terrazzo/plugin-css-in-js": "^2.10.0",
 		"@terrazzo/token-tools": "^2.11.0",
