@@ -8,9 +8,12 @@ export type FaviconTheme = Prettify<(typeof component)['favicon']>;
 export type PartialFaviconTheme = Prettify<DeepPartial<FaviconTheme>>;
 export const defaultFaviconTheme: FaviconTheme = component.favicon;
 
-export const faviconStyles = (theme: FaviconTheme): SerializedStyles => {
+export const faviconStyles = (
+	theme: FaviconTheme,
+	inverse: boolean,
+): SerializedStyles => {
 	return css`
-		background-color: ${theme.color.background};
+		background-color: ${inverse ? theme.color.backgroundInverse : theme.color.background};
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
@@ -22,9 +25,10 @@ export const faviconStyles = (theme: FaviconTheme): SerializedStyles => {
 
 export const faviconTypographyStyles = (
 	theme: FaviconTheme,
+	inverse: boolean,
 ): SerializedStyles => {
 	return css`
-		color: ${theme.color.text};
+		color: ${inverse ? theme.color.textInverse : theme.color.text};
 		${convertTypographyToEmotionStringStyle(theme.typography)}
 	`;
 };

@@ -657,6 +657,9 @@
 	--stand-semantic-colors-border-weaker: var(
 		--stand-base-light-colors-neutral-800
 	);
+	--stand-semantic-colors-fill-accent-immutable-weak: var(
+		--stand-theme-light-color-700
+	);
 	--stand-semantic-colors-fill-accent-prominent: var(
 		--stand-theme-light-color-400
 	);
@@ -677,6 +680,9 @@
 	);
 	--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
 		--stand-theme-light-color-500
+	);
+	--stand-semantic-colors-fill-accent-stronger: var(
+		--stand-theme-light-color-200
 	);
 	--stand-semantic-colors-fill-blue-weak: var(
 		--stand-base-light-colors-blue-800
@@ -992,6 +998,9 @@
 	--stand-semantic-colors-text-weak-inverse: var(
 		--stand-base-light-colors-neutral-650
 	);
+	--stand-semantic-colors-text-white: var(
+		--stand-base-light-colors-neutral-900
+	);
 	--stand-semantic-colors-text-yellow: var(
 		--stand-base-light-colors-yellow-100
 	);
@@ -1064,6 +1073,9 @@
 	--stand-semantic-colors-border-weaker: var(
 		--stand-base-dark-colors-neutral-200
 	);
+	--stand-semantic-colors-fill-accent-immutable-weak: var(
+		--stand-theme-light-color-700
+	);
 	--stand-semantic-colors-fill-accent-prominent: var(
 		--stand-theme-dark-color-400
 	);
@@ -1081,6 +1093,9 @@
 		--stand-theme-dark-color-500
 	);
 	--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
+		--stand-theme-dark-color-50
+	);
+	--stand-semantic-colors-fill-accent-stronger: var(
 		--stand-theme-dark-color-50
 	);
 	--stand-semantic-colors-fill-blue-weak: var(
@@ -1385,6 +1400,7 @@
 	--stand-semantic-colors-text-weak-inverse: var(
 		--stand-base-dark-colors-neutral-300
 	);
+	--stand-semantic-colors-text-white: var(--stand-base-dark-colors-neutral-900);
 	--stand-semantic-colors-text-yellow: var(--stand-base-dark-colors-yellow-800);
 }
 
@@ -1458,6 +1474,9 @@
 		--stand-semantic-colors-border-weaker: var(
 			--stand-base-dark-colors-neutral-200
 		);
+		--stand-semantic-colors-fill-accent-immutable-weak: var(
+			--stand-theme-light-color-700
+		);
 		--stand-semantic-colors-fill-accent-prominent: var(
 			--stand-theme-dark-color-400
 		);
@@ -1477,6 +1496,9 @@
 			--stand-theme-dark-color-500
 		);
 		--stand-semantic-colors-fill-accent-strong-pressed-inverse: var(
+			--stand-theme-dark-color-50
+		);
+		--stand-semantic-colors-fill-accent-stronger: var(
 			--stand-theme-dark-color-50
 		);
 		--stand-semantic-colors-fill-blue-weak: var(
@@ -1806,6 +1828,9 @@
 		);
 		--stand-semantic-colors-text-weak-inverse: var(
 			--stand-base-dark-colors-neutral-300
+		);
+		--stand-semantic-colors-text-white: var(
+			--stand-base-dark-colors-neutral-900
 		);
 		--stand-semantic-colors-text-yellow: var(
 			--stand-base-dark-colors-yellow-800
@@ -6498,13 +6523,13 @@
 		--stand-semantic-colors-fill-accent-strong
 	);
 	--stand-component-favicon-color-background-inverse: var(
-		--stand-semantic-colors-fill-accent-strong-inverse
+		--stand-semantic-colors-fill-accent-immutable-weak
 	);
 	--stand-component-favicon-color-text: var(
 		--stand-semantic-colors-text-stronger-inverse
 	);
 	--stand-component-favicon-color-text-inverse: var(
-		--stand-semantic-colors-text-strong
+		--stand-semantic-colors-text-black
 	);
 	--stand-component-favicon-size: var(--stand-base-sizing-size32-rem);
 	--stand-component-favicon-typography-font: var(
@@ -9144,25 +9169,9 @@
 	--stand-component-tooltip-tooltip-offset: var(--stand-base-spacing-16-rem);
 	--stand-component-tooltip-tooltip-padding: var(--stand-base-spacing-16-rem);
 	--stand-component-tooltip-trigger-size: var(--stand-base-spacing-20-rem);
-	--stand-component-top-bar-background-color: var(
-		--stand-semantic-colors-bg-raised-level1
+	--stand-component-top-bar-accent-background-color: var(
+		--stand-semantic-colors-fill-accent-stronger
 	);
-	--stand-component-top-bar-border-bottom: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-left: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-right: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
-	--stand-component-top-bar-border-top: var(
-			--stand-semantic-sizing-border-default
-		)
-		solid var(--stand-semantic-colors-border-weak);
 	--stand-component-top-bar-collapsed-nav-menu-button-active-background-color: var(
 		--stand-semantic-colors-bg-raised-level2
 	);
@@ -9185,11 +9194,6 @@
 			--stand-semantic-sizing-border-default
 		)
 		solid var(--stand-semantic-colors-border-weak);
-	/* The placement padding that should be applied between the element and its surrounding container. https://react-aria.adobe.com/Popover#popover */
-	--stand-component-top-bar-collapsed-nav-menu-popover-container-padding: 0;
-	/* The additional offset applied along the main axis between the element and its anchor element. https://react-aria.adobe.com/Popover#popover */
-	--stand-component-top-bar-collapsed-nav-menu-popover-offset: 1;
-	--stand-component-top-bar-height: var(--stand-base-spacing-64-rem);
 	--stand-component-top-bar-item-border: var(
 			--stand-semantic-sizing-border-default
 		)
@@ -9219,6 +9223,16 @@
 		--stand-base-spacing-12-rem
 	);
 	--stand-component-top-bar-item-sm-padding-top: 0px;
+	--stand-component-top-bar-navigation-accent-selected-border-bottom: var(
+			--stand-semantic-sizing-border-extra-wide
+		)
+		solid var(--stand-semantic-colors-border-selected-inverse);
+	--stand-component-top-bar-navigation-accent-selected-color: var(
+		--stand-semantic-colors-text-white
+	);
+	--stand-component-top-bar-navigation-accent-unselected-color: var(
+		--stand-semantic-colors-text-white
+	);
 	--stand-component-top-bar-navigation-md-typography-font: var(
 			--stand-component-top-bar-navigation-md-typography-font-font-style
 		)
@@ -9257,12 +9271,15 @@
 	--stand-component-top-bar-navigation-menu-indicator-margin-top: var(
 		--stand-base-spacing-6-rem
 	);
-	--stand-component-top-bar-navigation-selected-border-bottom: var(
+	--stand-component-top-bar-navigation-neutral-selected-border-bottom: var(
 			--stand-semantic-sizing-border-extra-wide
 		)
 		solid var(--stand-semantic-colors-border-selected);
-	--stand-component-top-bar-navigation-selected-color: var(
+	--stand-component-top-bar-navigation-neutral-selected-color: var(
 		--stand-semantic-colors-text-strong
+	);
+	--stand-component-top-bar-navigation-neutral-unselected-color: var(
+		--stand-semantic-colors-text-weak
 	);
 	--stand-component-top-bar-navigation-shared-border-top: var(
 			--stand-semantic-sizing-border-extra-wide
@@ -9329,15 +9346,42 @@
 	--stand-component-top-bar-navigation-text-margin-left: var(
 		--stand-base-spacing-6-rem
 	);
+	--stand-component-top-bar-navigation-transparent-selected-border-bottom: var(
+			--stand-semantic-sizing-border-extra-wide
+		)
+		solid var(--stand-semantic-colors-border-selected);
+	--stand-component-top-bar-navigation-transparent-selected-color: var(
+		--stand-semantic-colors-text-strong
+	);
+	--stand-component-top-bar-navigation-transparent-unselected-color: var(
+		--stand-semantic-colors-text-weak
+	);
 	--stand-component-top-bar-navigation-unselected-border-bottom: var(
 			--stand-semantic-sizing-border-extra-wide
 		)
 		solid var(--stand-base-light-colors-transparent-00);
-	--stand-component-top-bar-navigation-unselected-color: var(
-		--stand-semantic-colors-text-weak
+	--stand-component-top-bar-neutral-background-color: var(
+		--stand-semantic-colors-bg-raised-level1
 	);
-	--stand-component-top-bar-tool-name-color: var(
-		--stand-semantic-colors-text-strong
+	--stand-component-top-bar-shared-border-bottom: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-left: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-right: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-border-top: var(
+			--stand-semantic-sizing-border-default
+		)
+		solid var(--stand-semantic-colors-border-weak);
+	--stand-component-top-bar-shared-height: var(--stand-base-spacing-64-rem);
+	--stand-component-top-bar-tool-name-accent-color: var(
+		--stand-semantic-colors-text-white
 	);
 	--stand-component-top-bar-tool-name-divider-border: var(
 			--stand-semantic-sizing-border-default
@@ -9418,6 +9462,9 @@
 	--stand-component-top-bar-tool-name-link-color: unset;
 	--stand-component-top-bar-tool-name-link-height: 100%;
 	--stand-component-top-bar-tool-name-link-width: 100%;
+	--stand-component-top-bar-tool-name-neutral-color: var(
+		--stand-semantic-colors-text-strong
+	);
 	--stand-component-top-bar-tool-name-subsection-gap: var(
 		--stand-base-spacing-2-rem
 	);
@@ -9459,6 +9506,9 @@
 	--stand-component-top-bar-tool-name-subsection-typography-letter-spacing: var(
 		--stand-semantic-typography-heading-md-letter-spacing
 	);
+	--stand-component-top-bar-tool-name-transparent-color: var(
+		--stand-semantic-colors-text-strong
+	);
 	--stand-component-top-bar-tool-name-typography-font: var(
 			--stand-component-top-bar-tool-name-typography-font-font-style
 		)
@@ -9490,6 +9540,9 @@
 	);
 	--stand-component-top-bar-tool-name-typography-letter-spacing: var(
 		--stand-semantic-typography-title-md-letter-spacing
+	);
+	--stand-component-top-bar-transparent-background-color: var(
+		--stand-semantic-colors-bg-none
 	);
 	--stand-component-typography-color: var(--stand-semantic-colors-text-strong);
 	--stand-component-user-feedback-summary-error-border-color: var(

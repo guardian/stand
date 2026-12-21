@@ -3329,11 +3329,9 @@ export const component: {
 		};
 	};
 	topBar: {
-		backgroundColor: string;
-		borderBottom: string;
-		borderLeft: string;
-		borderRight: string;
-		borderTop: string;
+		accent: {
+			backgroundColor: string;
+		};
 		collapsedNavMenu: {
 			button: {
 				active: {
@@ -3351,11 +3349,8 @@ export const component: {
 			popover: {
 				backgroundColor: string;
 				border: string;
-				containerPadding: string;
-				offset: string;
 			};
 		};
-		height: string;
 		item: {
 			border: string;
 			height: string;
@@ -3385,6 +3380,15 @@ export const component: {
 			};
 		};
 		navigation: {
+			accent: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
+			};
 			md: {
 				typography: {
 					font: {
@@ -3405,9 +3409,14 @@ export const component: {
 					top: string;
 				};
 			};
-			selected: {
-				borderBottom: string;
-				color: string;
+			neutral: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
 			};
 			shared: {
 				menuOpen: {
@@ -3453,13 +3462,33 @@ export const component: {
 					left: string;
 				};
 			};
+			transparent: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
+			};
 			unselected: {
 				borderBottom: string;
-				color: string;
 			};
 		};
+		neutral: {
+			backgroundColor: string;
+		};
+		shared: {
+			borderBottom: string;
+			borderLeft: string;
+			borderRight: string;
+			borderTop: string;
+			height: string;
+		};
 		toolName: {
-			color: string;
+			accent: {
+				color: string;
+			};
 			divider: {
 				border: string;
 				height: string;
@@ -3505,6 +3534,9 @@ export const component: {
 				height: string;
 				width: string;
 			};
+			neutral: {
+				color: string;
+			};
 			subsection: {
 				gap: string;
 				typography: {
@@ -3520,6 +3552,9 @@ export const component: {
 					letterSpacing: string;
 				};
 			};
+			transparent: {
+				color: string;
+			};
 			typography: {
 				font: {
 					fontFamily: string;
@@ -3532,6 +3567,9 @@ export const component: {
 				fontWidth: string;
 				letterSpacing: string;
 			};
+		};
+		transparent: {
+			backgroundColor: string;
 		};
 	};
 	typography: {
@@ -3634,8 +3672,10 @@ export const semantic: {
 			weaker: string;
 		};
 		fill: {
+			accentImmutableWeak: string;
 			accentProminent: string;
 			accentStrong: string;
+			accentStronger: string;
 			accentStrongHover: string;
 			accentStrongHoverInverse: string;
 			accentStrongInverse: string;
@@ -3767,6 +3807,7 @@ export const semantic: {
 			warning: string;
 			weak: string;
 			weakInverse: string;
+			white: string;
 			yellow: string;
 		};
 	};

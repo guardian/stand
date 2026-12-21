@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { PressEvent } from 'react-aria-components';
 import type { DefaultProps } from '../../../util/types';
 import type { IconProps } from '../../Icon/types';
+import type { TopBarVariant } from '../types';
 import type { TopBarNavigationTheme } from './styles';
 
 export interface TopBarNavigationProps extends DefaultProps<TopBarNavigationTheme> {
@@ -13,6 +14,10 @@ export interface TopBarNavigationProps extends DefaultProps<TopBarNavigationThem
 	 * Size of the text and icons
 	 */
 	size?: 'md' | 'sm';
+	/**
+	 * Variant of the top bar
+	 */
+	variant?: TopBarVariant;
 	/**
 	 * Whether the component is the currently selected navigation
 	 */

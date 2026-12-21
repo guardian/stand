@@ -3,6 +3,7 @@ import type { Breakpoint } from '../../../terrazzo/utils/mq';
 import type { DefaultProps } from '../../../util/types';
 import type { FaviconProps } from '../../Favicon/types';
 import type { IconProps } from '../../Icon/types';
+import type { TopBarVariant } from '../types';
 import type { TopBarToolNameTheme } from './styles';
 
 export interface TopBarToolNameProps
@@ -21,6 +22,10 @@ export interface TopBarToolNameProps
 	 * The breakpoint at which the tool name section collapses to only show the favicon. Can be set to any valid breakpoint (e.g. 'sm', 'md', 'lg', etc.).
 	 */
 	collapseBelow?: Breakpoint;
+	/**
+	 * Variant of the top bar
+	 */
+	variant?: TopBarVariant;
 	/**
 	 * The subsection or type of content that is represented on the page (optional)
 	 * */

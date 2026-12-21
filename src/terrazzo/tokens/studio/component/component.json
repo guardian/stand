@@ -2514,7 +2514,7 @@
 				},
 				"backgroundInverse": {
 					"$type": "color",
-					"$value": "{semantic.colors.fill.accentStrongInverse}"
+					"$value": "{semantic.colors.fill.accentImmutableWeak}"
 				},
 				"text": {
 					"$type": "color",
@@ -2522,7 +2522,7 @@
 				},
 				"textInverse": {
 					"$type": "color",
-					"$value": "{semantic.colors.text.strong}"
+					"$value": "{semantic.colors.text.black}"
 				}
 			},
 			"size": {
@@ -5110,40 +5110,10 @@
 			}
 		},
 		"topBar": {
-			"backgroundColor": {
-				"$type": "color",
-				"$value": "{semantic.colors.bg.raisedLevel1}"
-			},
-			"borderBottom": {
-				"$type": "border",
-				"$value": {
-					"color": "{semantic.colors.border.weak}",
-					"style": "solid",
-					"width": "{semantic.sizing.border.default}"
-				}
-			},
-			"borderLeft": {
-				"$type": "border",
-				"$value": {
-					"color": "{semantic.colors.border.weak}",
-					"style": "solid",
-					"width": "{semantic.sizing.border.default}"
-				}
-			},
-			"borderRight": {
-				"$type": "border",
-				"$value": {
-					"color": "{semantic.colors.border.weak}",
-					"style": "solid",
-					"width": "{semantic.sizing.border.default}"
-				}
-			},
-			"borderTop": {
-				"$type": "border",
-				"$value": {
-					"color": "{semantic.colors.border.weak}",
-					"style": "solid",
-					"width": "{semantic.sizing.border.default}"
+			"accent": {
+				"backgroundColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.fill.accentStronger}"
 				}
 			},
 			"collapsedNavMenu": {
@@ -5206,22 +5176,8 @@
 							"style": "solid",
 							"width": "{semantic.sizing.border.default}"
 						}
-					},
-					"containerPadding": {
-						"$description": "The placement padding that should be applied between the element and its surrounding container. https://react-aria.adobe.com/Popover#popover",
-						"$type": "number",
-						"$value": 0
-					},
-					"offset": {
-						"$description": "The additional offset applied along the main axis between the element and its anchor element. https://react-aria.adobe.com/Popover#popover",
-						"$type": "number",
-						"$value": 1
 					}
 				}
-			},
-			"height": {
-				"$type": "dimension",
-				"$value": "{base.spacing.64Rem}"
 			},
 			"item": {
 				"border": {
@@ -5319,6 +5275,42 @@
 				}
 			},
 			"navigation": {
+				"accent": {
+					"selected": {
+						"borderBottom": {
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selectedInverse}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
+							}
+						},
+						"color": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": ["ALL_SCOPES"]
+								}
+							},
+							"$type": "color",
+							"$value": "{semantic.colors.text.white}"
+						}
+					},
+					"unselected": {
+						"color": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": ["ALL_SCOPES"]
+								}
+							},
+							"$type": "color",
+							"$value": "{semantic.colors.text.white}"
+						}
+					}
+				},
 				"md": {
 					"typography": {
 						"font": {
@@ -5347,18 +5339,33 @@
 						}
 					}
 				},
-				"selected": {
-					"borderBottom": {
-						"$type": "border",
-						"$value": {
-							"color": "{semantic.colors.border.selected}",
-							"style": "solid",
-							"width": "{semantic.sizing.border.extraWide}"
+				"neutral": {
+					"selected": {
+						"borderBottom": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": []
+								}
+							},
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selected}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
 						}
 					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
+					"unselected": {
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.weak}"
+						}
 					}
 				},
 				"shared": {
@@ -5486,6 +5493,28 @@
 						}
 					}
 				},
+				"transparent": {
+					"selected": {
+						"borderBottom": {
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selected}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
+						}
+					},
+					"unselected": {
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.weak}"
+						}
+					}
+				},
 				"unselected": {
 					"borderBottom": {
 						"$type": "border",
@@ -5494,17 +5523,66 @@
 							"style": "solid",
 							"width": "{semantic.sizing.border.extraWide}"
 						}
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.weak}"
 					}
 				}
 			},
-			"toolName": {
-				"color": {
+			"neutral": {
+				"backgroundColor": {
 					"$type": "color",
-					"$value": "{semantic.colors.text.strong}"
+					"$value": "{semantic.colors.bg.raisedLevel1}"
+				}
+			},
+			"shared": {
+				"borderBottom": {
+					"$type": "border",
+					"$value": {
+						"color": "{semantic.colors.border.weak}",
+						"style": "solid",
+						"width": "{semantic.sizing.border.default}"
+					}
+				},
+				"borderLeft": {
+					"$type": "border",
+					"$value": {
+						"color": "{semantic.colors.border.weak}",
+						"style": "solid",
+						"width": "{semantic.sizing.border.default}"
+					}
+				},
+				"borderRight": {
+					"$type": "border",
+					"$value": {
+						"color": "{semantic.colors.border.weak}",
+						"style": "solid",
+						"width": "{semantic.sizing.border.default}"
+					}
+				},
+				"borderTop": {
+					"$type": "border",
+					"$value": {
+						"color": "{semantic.colors.border.weak}",
+						"style": "solid",
+						"width": "{semantic.sizing.border.default}"
+					}
+				},
+				"height": {
+					"$type": "dimension",
+					"$value": "{base.spacing.64Rem}"
+				}
+			},
+			"toolName": {
+				"accent": {
+					"color": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.white}"
+					}
 				},
 				"divider": {
 					"border": {
@@ -5633,6 +5711,12 @@
 						}
 					}
 				},
+				"neutral": {
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					}
+				},
 				"subsection": {
 					"gap": {
 						"$type": "dimension",
@@ -5653,6 +5737,12 @@
 						}
 					}
 				},
+				"transparent": {
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					}
+				},
 				"typography": {
 					"font": {
 						"$type": "typography",
@@ -5666,6 +5756,12 @@
 						"$type": "dimension",
 						"$value": "{semantic.typography.titleMd.letterSpacing}"
 					}
+				}
+			},
+			"transparent": {
+				"backgroundColor": {
+					"$type": "color",
+					"$value": "{semantic.colors.bg.none}"
 				}
 			}
 		},

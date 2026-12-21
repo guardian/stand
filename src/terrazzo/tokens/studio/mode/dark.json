@@ -110,6 +110,17 @@
 				}
 			},
 			"fill": {
+				"accentImmutableWeak": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{theme.light.color.700}"
+				},
 				"accentProminent": {
 					"$type": "color",
 					"$value": "{theme.dark.color.400}"
@@ -117,6 +128,17 @@
 				"accentStrong": {
 					"$type": "color",
 					"$value": "{theme.dark.color.700}"
+				},
+				"accentStronger": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{theme.dark.color.50}"
 				},
 				"accentStrongHover": {
 					"$type": "color",
@@ -688,6 +710,17 @@
 				"weakInverse": {
 					"$type": "color",
 					"$value": "{base.dark.colors.neutral.300}"
+				},
+				"white": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{base.dark.colors.neutral.900}"
 				},
 				"yellow": {
 					"$type": "color",

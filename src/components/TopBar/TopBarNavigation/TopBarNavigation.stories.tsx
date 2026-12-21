@@ -138,9 +138,11 @@ export const CustomTheme = {
 		icon: 'file_upload',
 		isSelected: true,
 		theme: {
-			selected: {
-				color: semantic.colors.text.blue,
-				borderBottom: `1px solid ${semantic.colors.border.strong}`,
+			neutral: {
+				selected: {
+					color: semantic.colors.text.blue,
+					borderBottom: `1px solid ${semantic.colors.border.strong}`,
+				},
 			},
 		},
 	},

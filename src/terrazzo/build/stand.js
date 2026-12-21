@@ -4177,11 +4177,9 @@ export const component = {
 		},
 	},
 	topBar: {
-		backgroundColor: 'var(--stand-component-top-bar-background-color)',
-		borderBottom: 'var(--stand-component-top-bar-border-bottom)',
-		borderLeft: 'var(--stand-component-top-bar-border-left)',
-		borderRight: 'var(--stand-component-top-bar-border-right)',
-		borderTop: 'var(--stand-component-top-bar-border-top)',
+		accent: {
+			backgroundColor: 'var(--stand-component-top-bar-accent-background-color)',
+		},
 		collapsedNavMenu: {
 			button: {
 				active: {
@@ -4207,13 +4205,8 @@ export const component = {
 					'var(--stand-component-top-bar-collapsed-nav-menu-popover-background-color)',
 				border:
 					'var(--stand-component-top-bar-collapsed-nav-menu-popover-border)',
-				containerPadding:
-					'var(--stand-component-top-bar-collapsed-nav-menu-popover-container-padding)',
-				offset:
-					'var(--stand-component-top-bar-collapsed-nav-menu-popover-offset)',
 			},
 		},
-		height: 'var(--stand-component-top-bar-height)',
 		item: {
 			border: 'var(--stand-component-top-bar-item-border)',
 			height: 'var(--stand-component-top-bar-item-height)',
@@ -4243,6 +4236,18 @@ export const component = {
 			},
 		},
 		navigation: {
+			accent: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-accent-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-accent-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-accent-unselected-color)',
+				},
+			},
 			md: {
 				typography: {
 					font: {
@@ -4271,10 +4276,17 @@ export const component = {
 					top: 'var(--stand-component-top-bar-navigation-menu-indicator-margin-top)',
 				},
 			},
-			selected: {
-				borderBottom:
-					'var(--stand-component-top-bar-navigation-selected-border-bottom)',
-				color: 'var(--stand-component-top-bar-navigation-selected-color)',
+			neutral: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-neutral-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-neutral-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-neutral-unselected-color)',
+				},
 			},
 			shared: {
 				menuOpen: {
@@ -4337,14 +4349,38 @@ export const component = {
 					left: 'var(--stand-component-top-bar-navigation-text-margin-left)',
 				},
 			},
+			transparent: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-transparent-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-transparent-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-transparent-unselected-color)',
+				},
+			},
 			unselected: {
 				borderBottom:
 					'var(--stand-component-top-bar-navigation-unselected-border-bottom)',
-				color: 'var(--stand-component-top-bar-navigation-unselected-color)',
 			},
 		},
+		neutral: {
+			backgroundColor:
+				'var(--stand-component-top-bar-neutral-background-color)',
+		},
+		shared: {
+			borderBottom: 'var(--stand-component-top-bar-shared-border-bottom)',
+			borderLeft: 'var(--stand-component-top-bar-shared-border-left)',
+			borderRight: 'var(--stand-component-top-bar-shared-border-right)',
+			borderTop: 'var(--stand-component-top-bar-shared-border-top)',
+			height: 'var(--stand-component-top-bar-shared-height)',
+		},
 		toolName: {
-			color: 'var(--stand-component-top-bar-tool-name-color)',
+			accent: {
+				color: 'var(--stand-component-top-bar-tool-name-accent-color)',
+			},
 			divider: {
 				border: 'var(--stand-component-top-bar-tool-name-divider-border)',
 				height: 'var(--stand-component-top-bar-tool-name-divider-height)',
@@ -4407,6 +4443,9 @@ export const component = {
 				height: 'var(--stand-component-top-bar-tool-name-link-height)',
 				width: 'var(--stand-component-top-bar-tool-name-link-width)',
 			},
+			neutral: {
+				color: 'var(--stand-component-top-bar-tool-name-neutral-color)',
+			},
 			subsection: {
 				gap: 'var(--stand-component-top-bar-tool-name-subsection-gap)',
 				typography: {
@@ -4430,6 +4469,9 @@ export const component = {
 						'var(--stand-component-top-bar-tool-name-subsection-typography-letter-spacing)',
 				},
 			},
+			transparent: {
+				color: 'var(--stand-component-top-bar-tool-name-transparent-color)',
+			},
 			typography: {
 				font: {
 					fontFamily:
@@ -4450,6 +4492,10 @@ export const component = {
 				letterSpacing:
 					'var(--stand-component-top-bar-tool-name-typography-letter-spacing)',
 			},
+		},
+		transparent: {
+			backgroundColor:
+				'var(--stand-component-top-bar-transparent-background-color)',
 		},
 	},
 	typography: {
@@ -4570,8 +4616,11 @@ export const semantic = {
 			weaker: 'var(--stand-semantic-colors-border-weaker)',
 		},
 		fill: {
+			accentImmutableWeak:
+				'var(--stand-semantic-colors-fill-accent-immutable-weak)',
 			accentProminent: 'var(--stand-semantic-colors-fill-accent-prominent)',
 			accentStrong: 'var(--stand-semantic-colors-fill-accent-strong)',
+			accentStronger: 'var(--stand-semantic-colors-fill-accent-stronger)',
 			accentStrongHover:
 				'var(--stand-semantic-colors-fill-accent-strong-hover)',
 			accentStrongHoverInverse:
@@ -4727,6 +4776,7 @@ export const semantic = {
 			warning: 'var(--stand-semantic-colors-text-warning)',
 			weak: 'var(--stand-semantic-colors-text-weak)',
 			weakInverse: 'var(--stand-semantic-colors-text-weak-inverse)',
+			white: 'var(--stand-semantic-colors-text-white)',
 			yellow: 'var(--stand-semantic-colors-text-yellow)',
 		},
 	},
