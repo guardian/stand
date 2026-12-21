@@ -719,7 +719,7 @@
 		"jest-environment-jsdom": "30.5.2",
 		"knip": "^6.56.0",
 		"lint-staged": "17.7.0",
-		"prettier": "3.10.2",
+		"prettier": "3.10.3",
 		"prosemirror-dropcursor": "1.8.2",
 		"prosemirror-history": "1.4.1",
 		"prosemirror-keymap": "1.2.2",
