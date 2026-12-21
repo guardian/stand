@@ -88,13 +88,13 @@ export const toolNameLinkStyles = (
 
 export const toolNameStyles = (
 	theme: TopBarToolNameTheme,
-	{ inverse }: Required<Pick<TopBarToolNameProps, 'inverse'>>,
+	{ variant }: Required<Pick<TopBarToolNameProps, 'variant'>>,
 ): SerializedStyles => {
 	return css`
 		display: flex;
 		align-items: center;
 		gap: ${theme.gap};
-		color: ${inverse ? theme.colorInverse : theme.color};
+		color: ${theme[variant].color};
 	`;
 };
 

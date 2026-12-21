@@ -137,6 +137,21 @@ export const TransparentVariant = {
 	render: () => (
 		<TopBar variant="transparent">
 			<TopBarToolName name="Default" favicon={{ letter: 'D' }} />
+			<TopBarContainerLeft>
+				<TopBarNavigation
+					text="Menu"
+					icon="file_upload"
+					menuChildren={
+						<MenuSection name="Menu section">
+							<MenuItem label="Menu item 1" />
+							<MenuItem label="Menu item 2" />
+						</MenuSection>
+					}
+				/>
+				<TopBarNavigation isSelected text="Navigation 1" href="#" />
+				<TopBarNavigation text="Navigation 2" href="#" />
+				<TopBarNavigation text="Navigation 3" href="#" />
+			</TopBarContainerLeft>
 			<Avatar
 				src="https://uploads.guimcode.co.uk/2026/01/27/f85e2e477ce54f4c3b671faa5cd21673aa9f8072fddb5d70a73e6038dc812eec.jpg"
 				alt="Mahesh Makani"
@@ -150,6 +165,21 @@ export const AccentVariant = {
 	render: () => (
 		<TopBar variant="accent">
 			<TopBarToolName name="Default" favicon={{ letter: 'D' }} />
+			<TopBarContainerLeft>
+				<TopBarNavigation
+					text="Menu"
+					icon="file_upload"
+					menuChildren={
+						<MenuSection name="Menu section">
+							<MenuItem label="Menu item 1" />
+							<MenuItem label="Menu item 2" />
+						</MenuSection>
+					}
+				/>
+				<TopBarNavigation isSelected text="Navigation 1" href="#" />
+				<TopBarNavigation text="Navigation 2" href="#" />
+				<TopBarNavigation text="Navigation 3" href="#" />
+			</TopBarContainerLeft>
 			<Avatar
 				src="https://uploads.guimcode.co.uk/2026/01/27/f85e2e477ce54f4c3b671faa5cd21673aa9f8072fddb5d70a73e6038dc812eec.jpg"
 				alt="Mahesh Makani"
@@ -183,7 +213,9 @@ export const CustomTheme = {
 					},
 				},
 				toolName: {
-					color: semantic.colors.text.strong,
+					neutral: {
+						color: semantic.colors.text.strong,
+					},
 				},
 				navigation: {
 					shared: {
@@ -193,12 +225,14 @@ export const CustomTheme = {
 							},
 						},
 					},
-					selected: {
-						color: semantic.colors.text.strong,
-						borderBottom: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.selected}`,
-					},
-					unselected: {
-						color: semantic.colors.text.strong,
+					neutral: {
+						selected: {
+							color: semantic.colors.text.strong,
+							borderBottom: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.selected}`,
+						},
+						unselected: {
+							color: semantic.colors.text.strong,
+						},
 					},
 				},
 			}}

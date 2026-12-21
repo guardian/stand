@@ -17,7 +17,7 @@ export const defaultTopBarNavigationTheme: TopBarNavigationTheme =
 
 export const topBarNavigationStyles = (
 	theme: TopBarNavigationTheme,
-	inverse: boolean,
+	{ variant }: Required<Pick<TopBarNavigationProps, 'variant'>>,
 	selected: boolean,
 	_menuOpen?: boolean,
 ): SerializedStyles => {
@@ -29,13 +29,7 @@ export const topBarNavigationStyles = (
 		padding: ${theme.shared.padding.top} ${theme.shared.padding.right}
 			${theme.shared.padding.bottom} ${theme.shared.padding.left};
 		color: ${
-			selected
-				? inverse
-					? `${theme.selected.colorInverse}`
-					: `${theme.selected.color}`
-				: inverse
-					? `${theme.unselected.colorInverse}`
-					: `${theme.unselected.color}`
+			selected ? theme[variant].selected.color : theme[variant].unselected.color
 		};
 
 		&[data-hovered],
@@ -63,18 +57,18 @@ export const topBarNavigationStyles = (
 
 						&[data-hovered],
 						&:hover {
-							border-left: ${theme.selected.borderBottom};
+							border-left: ${theme[variant].selected.borderBottom};
 						}
 
 						&[data-focus-visible],
 						&:focus-visible {
-							border-left: ${theme.selected.borderBottom};
+							border-left: ${theme[variant].selected.borderBottom};
 						}
 
 						${
 							selected &&
 							`
-						border-left: ${theme.selected.borderBottom};
+						border-left: ${theme[variant].selected.borderBottom};
 						background-color: ${theme.shared.menuOpen.selected.backgroundColor};
 					`
 						}
@@ -85,18 +79,18 @@ export const topBarNavigationStyles = (
 
 						&[data-hovered],
 						&:hover {
-							border-bottom: ${theme.selected.borderBottomInverse};
+							border-bottom: ${theme[variant].selected.borderBottom};
 						}
 
 						&[data-focus-visible],
 						&:focus-visible {
-							border-bottom: ${theme.selected.borderBottomInverse};
+							border-bottom: ${theme[variant].selected.borderBottom};
 						}
 
 						${
 							selected &&
 							`
-						border-bottom: ${theme.selected.borderBottomInverse};
+						border-bottom: ${theme[variant].selected.borderBottom};
 					`
 						}
 					`

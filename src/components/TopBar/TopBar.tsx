@@ -31,12 +31,12 @@ function TopBarSide({
 	children,
 	alignment,
 	theme,
-	inverse,
+	variant,
 }: {
 	children: TopBarProps['children'];
 	alignment: 'left' | 'right';
 	theme?: TopBarTheme;
-	inverse?: boolean;
+	variant?: TopBarProps['variant'];
 }) {
 	const items: React.ReactElement[] = [];
 
@@ -60,7 +60,7 @@ function TopBarSide({
 				React.cloneElement(child as React.ReactElement<TopBarNavigationProps>, {
 					key: `${child.key}-${i}`,
 					theme: theme?.navigation,
-					inverse,
+					variant,
 					alignment,
 				}),
 			);
@@ -73,14 +73,14 @@ function TopBarSide({
 export function TopBarContainerRight({
 	children,
 	theme,
-	inverse,
+	variant,
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
-	inverse?: boolean;
+	variant?: TopBarProps['variant'];
 }) {
 	return (
-		<TopBarSide alignment="right" theme={theme} inverse={inverse}>
+		<TopBarSide alignment="right" theme={theme} variant={variant}>
 			{children}
 		</TopBarSide>
 	);
@@ -89,14 +89,14 @@ export function TopBarContainerRight({
 export function TopBarContainerLeft({
 	children,
 	theme,
-	inverse,
+	variant,
 }: {
 	children: TopBarProps['children'];
 	theme?: TopBarTheme;
-	inverse?: boolean;
+	variant?: TopBarProps['variant'];
 }) {
 	return (
-		<TopBarSide alignment="left" theme={theme} inverse={inverse}>
+		<TopBarSide alignment="left" theme={theme} variant={variant}>
 			{children}
 		</TopBarSide>
 	);
@@ -140,7 +140,7 @@ export function TopBar({
 				{
 					theme: mergedTheme.toolName,
 					collapseBelow: collapseBelow.toolName,
-					inverse: variant === 'accent',
+					variant,
 				},
 			);
 		}
@@ -167,18 +167,18 @@ export function TopBar({
 			leftSide ??= React.cloneElement(
 				child as React.ReactElement<{
 					theme?: TopBarTheme;
-					inverse?: boolean;
+					variant?: TopBarProps['variant'];
 				}>,
-				{ theme: mergedTheme, inverse: variant === 'accent' },
+				{ theme: mergedTheme, variant },
 			);
 		}
 		if (child.type === TopBarContainerRight) {
 			rightSide ??= React.cloneElement(
 				child as React.ReactElement<{
 					theme?: TopBarTheme;
-					inverse?: boolean;
+					variant?: TopBarProps['variant'];
 				}>,
-				{ theme: mergedTheme, inverse: variant === 'accent' },
+				{ theme: mergedTheme, variant },
 			);
 		}
 	});
@@ -201,7 +201,7 @@ export function TopBar({
 							{
 								theme: mergedTheme.navigation,
 								alignment: 'left',
-								inverse: variant === 'accent',
+								variant,
 								_menuOpen: menuOpen,
 							},
 						),

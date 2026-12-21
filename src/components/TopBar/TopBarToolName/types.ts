@@ -3,6 +3,7 @@ import type { Breakpoint } from '../../../terrazzo/utils/mq';
 import type { DefaultProps } from '../../../util/types';
 import type { FaviconProps } from '../../Favicon/types';
 import type { IconProps } from '../../Icon/types';
+import type { TopBarVariant } from '../types';
 import type { TopBarToolNameTheme } from './styles';
 
 export interface TopBarToolNameProps
@@ -22,9 +23,9 @@ export interface TopBarToolNameProps
 	 */
 	collapseBelow?: Breakpoint;
 	/**
-	 * Apply inverse colour scheme using accent colour as background.
+	 * Variant of the top bar
 	 */
-	inverse?: boolean;
+	variant?: TopBarVariant;
 	/**
 	 * The subsection or type of content that is represented on the page (optional)
 	 * */

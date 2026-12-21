@@ -3380,6 +3380,15 @@ export const component: {
 			};
 		};
 		navigation: {
+			accent: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
+			};
 			md: {
 				typography: {
 					font: {
@@ -3400,11 +3409,14 @@ export const component: {
 					top: string;
 				};
 			};
-			selected: {
-				borderBottom: string;
-				borderBottomInverse: string;
-				color: string;
-				colorInverse: string;
+			neutral: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
 			};
 			shared: {
 				menuOpen: {
@@ -3450,10 +3462,17 @@ export const component: {
 					left: string;
 				};
 			};
+			transparent: {
+				selected: {
+					borderBottom: string;
+					color: string;
+				};
+				unselected: {
+					color: string;
+				};
+			};
 			unselected: {
 				borderBottom: string;
-				color: string;
-				colorInverse: string;
 			};
 		};
 		neutral: {
@@ -3467,8 +3486,9 @@ export const component: {
 			height: string;
 		};
 		toolName: {
-			color: string;
-			colorInverse: string;
+			accent: {
+				color: string;
+			};
 			divider: {
 				border: string;
 				height: string;
@@ -3514,6 +3534,9 @@ export const component: {
 				height: string;
 				width: string;
 			};
+			neutral: {
+				color: string;
+			};
 			subsection: {
 				gap: string;
 				typography: {
@@ -3528,6 +3551,9 @@ export const component: {
 					fontWidth: string;
 					letterSpacing: string;
 				};
+			};
+			transparent: {
+				color: string;
 			};
 			typography: {
 				font: {
@@ -3646,6 +3672,7 @@ export const semantic: {
 			weaker: string;
 		};
 		fill: {
+			accentImmutableWeak: string;
 			accentProminent: string;
 			accentStrong: string;
 			accentStronger: string;
@@ -3780,6 +3807,7 @@ export const semantic: {
 			warning: string;
 			weak: string;
 			weakInverse: string;
+			white: string;
 			yellow: string;
 		};
 	};

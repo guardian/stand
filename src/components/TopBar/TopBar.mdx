@@ -6,7 +6,8 @@ import TopBarStories, {
 	WithTopNavigation,
 	WithButtons,
 	WithButtonsMenuNavigation,
-	Inverse,
+	TransparentVariant,
+	AccentVariant,
 } from './TopBar.stories';
 import { SandboxReact, SandboxCss } from '../../util/storybook/sandbox/Sandbox';
 import {
@@ -133,9 +134,13 @@ All other content must be composed within the left hand side or right hand side.
 
 <Canvas layout="padded" of={WithButtonsMenuNavigation} />
 
-### Inverse
+### Transparent Variant
 
-<Canvas layout="padded" of={Inverse} />
+<Canvas layout="padded" of={TransparentVariant} />
+
+### Accent Variant
+
+<Canvas layout="padded" of={AccentVariant} />
 
 ## Responsive behaviour
 

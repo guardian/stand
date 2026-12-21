@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { PressEvent } from 'react-aria-components';
 import type { DefaultProps } from '../../../util/types';
 import type { IconProps } from '../../Icon/types';
+import type { TopBarVariant } from '../types';
 import type { TopBarNavigationTheme } from './styles';
 
 export interface TopBarNavigationProps extends DefaultProps<TopBarNavigationTheme> {
@@ -14,9 +15,9 @@ export interface TopBarNavigationProps extends DefaultProps<TopBarNavigationThem
 	 */
 	size?: 'md' | 'sm';
 	/**
-	 * Apply inverse colour scheme using accent colour as background.
+	 * Variant of the top bar
 	 */
-	inverse?: boolean;
+	variant?: TopBarVariant;
 	/**
 	 * Whether the component is the currently selected navigation
 	 */

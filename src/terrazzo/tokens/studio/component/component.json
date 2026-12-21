@@ -5113,7 +5113,7 @@
 			"accent": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{semantic.colors.bg.accentStrong}"
+					"$value": "{semantic.colors.fill.accentStronger}"
 				}
 			},
 			"collapsedNavMenu": {
@@ -5275,6 +5275,42 @@
 				}
 			},
 			"navigation": {
+				"accent": {
+					"selected": {
+						"borderBottom": {
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selectedInverse}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
+							}
+						},
+						"color": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": ["ALL_SCOPES"]
+								}
+							},
+							"$type": "color",
+							"$value": "{semantic.colors.text.white}"
+						}
+					},
+					"unselected": {
+						"color": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": ["ALL_SCOPES"]
+								}
+							},
+							"$type": "color",
+							"$value": "{semantic.colors.text.white}"
+						}
+					}
+				},
 				"md": {
 					"typography": {
 						"font": {
@@ -5303,37 +5339,33 @@
 						}
 					}
 				},
-				"selected": {
-					"borderBottom": {
-						"$type": "border",
-						"$value": {
-							"color": "{semantic.colors.border.selected}",
-							"style": "solid",
-							"width": "{semantic.sizing.border.extraWide}"
-						}
-					},
-					"borderBottomInverse": {
-						"$type": "border",
-						"$value": {
-							"color": "{semantic.colors.border.selectedInverse}",
-							"style": "solid",
-							"width": "{semantic.sizing.border.extraWide}"
-						}
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
-					},
-					"colorInverse": {
-						"$extensions": {
-							"com.figma": {
-								"codeSyntax": {},
-								"hiddenFromPublishing": false,
-								"scopes": ["ALL_SCOPES"]
+				"neutral": {
+					"selected": {
+						"borderBottom": {
+							"$extensions": {
+								"com.figma": {
+									"codeSyntax": {},
+									"hiddenFromPublishing": false,
+									"scopes": []
+								}
+							},
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selected}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
 							}
 						},
-						"$type": "color",
-						"$value": "{semantic.colors.text.strongerInverse}"
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
+						}
+					},
+					"unselected": {
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.weak}"
+						}
 					}
 				},
 				"shared": {
@@ -5461,6 +5493,28 @@
 						}
 					}
 				},
+				"transparent": {
+					"selected": {
+						"borderBottom": {
+							"$type": "border",
+							"$value": {
+								"color": "{semantic.colors.border.selected}",
+								"style": "solid",
+								"width": "{semantic.sizing.border.extraWide}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
+						}
+					},
+					"unselected": {
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.weak}"
+						}
+					}
+				},
 				"unselected": {
 					"borderBottom": {
 						"$type": "border",
@@ -5469,21 +5523,6 @@
 							"style": "solid",
 							"width": "{semantic.sizing.border.extraWide}"
 						}
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.weak}"
-					},
-					"colorInverse": {
-						"$extensions": {
-							"com.figma": {
-								"codeSyntax": {},
-								"hiddenFromPublishing": false,
-								"scopes": ["ALL_SCOPES"]
-							}
-						},
-						"$type": "color",
-						"$value": "{semantic.colors.text.strongerInverse}"
 					}
 				}
 			},
@@ -5532,20 +5571,18 @@
 				}
 			},
 			"toolName": {
-				"color": {
-					"$type": "color",
-					"$value": "{semantic.colors.text.strong}"
-				},
-				"colorInverse": {
-					"$extensions": {
-						"com.figma": {
-							"codeSyntax": {},
-							"hiddenFromPublishing": false,
-							"scopes": ["ALL_SCOPES"]
-						}
-					},
-					"$type": "color",
-					"$value": "{semantic.colors.text.strongerInverse}"
+				"accent": {
+					"color": {
+						"$extensions": {
+							"com.figma": {
+								"codeSyntax": {},
+								"hiddenFromPublishing": false,
+								"scopes": ["ALL_SCOPES"]
+							}
+						},
+						"$type": "color",
+						"$value": "{semantic.colors.text.white}"
+					}
 				},
 				"divider": {
 					"border": {
@@ -5674,6 +5711,12 @@
 						}
 					}
 				},
+				"neutral": {
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
+					}
+				},
 				"subsection": {
 					"gap": {
 						"$type": "dimension",
@@ -5692,6 +5735,12 @@
 							"$type": "dimension",
 							"$value": "{semantic.typography.headingMd.letterSpacing}"
 						}
+					}
+				},
+				"transparent": {
+					"color": {
+						"$type": "color",
+						"$value": "{semantic.colors.text.strong}"
 					}
 				},
 				"typography": {

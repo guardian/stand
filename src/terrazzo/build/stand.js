@@ -4236,6 +4236,18 @@ export const component = {
 			},
 		},
 		navigation: {
+			accent: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-accent-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-accent-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-accent-unselected-color)',
+				},
+			},
 			md: {
 				typography: {
 					font: {
@@ -4264,14 +4276,17 @@ export const component = {
 					top: 'var(--stand-component-top-bar-navigation-menu-indicator-margin-top)',
 				},
 			},
-			selected: {
-				borderBottom:
-					'var(--stand-component-top-bar-navigation-selected-border-bottom)',
-				borderBottomInverse:
-					'var(--stand-component-top-bar-navigation-selected-border-bottom-inverse)',
-				color: 'var(--stand-component-top-bar-navigation-selected-color)',
-				colorInverse:
-					'var(--stand-component-top-bar-navigation-selected-color-inverse)',
+			neutral: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-neutral-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-neutral-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-neutral-unselected-color)',
+				},
 			},
 			shared: {
 				menuOpen: {
@@ -4334,12 +4349,21 @@ export const component = {
 					left: 'var(--stand-component-top-bar-navigation-text-margin-left)',
 				},
 			},
+			transparent: {
+				selected: {
+					borderBottom:
+						'var(--stand-component-top-bar-navigation-transparent-selected-border-bottom)',
+					color:
+						'var(--stand-component-top-bar-navigation-transparent-selected-color)',
+				},
+				unselected: {
+					color:
+						'var(--stand-component-top-bar-navigation-transparent-unselected-color)',
+				},
+			},
 			unselected: {
 				borderBottom:
 					'var(--stand-component-top-bar-navigation-unselected-border-bottom)',
-				color: 'var(--stand-component-top-bar-navigation-unselected-color)',
-				colorInverse:
-					'var(--stand-component-top-bar-navigation-unselected-color-inverse)',
 			},
 		},
 		neutral: {
@@ -4354,8 +4378,9 @@ export const component = {
 			height: 'var(--stand-component-top-bar-shared-height)',
 		},
 		toolName: {
-			color: 'var(--stand-component-top-bar-tool-name-color)',
-			colorInverse: 'var(--stand-component-top-bar-tool-name-color-inverse)',
+			accent: {
+				color: 'var(--stand-component-top-bar-tool-name-accent-color)',
+			},
 			divider: {
 				border: 'var(--stand-component-top-bar-tool-name-divider-border)',
 				height: 'var(--stand-component-top-bar-tool-name-divider-height)',
@@ -4418,6 +4443,9 @@ export const component = {
 				height: 'var(--stand-component-top-bar-tool-name-link-height)',
 				width: 'var(--stand-component-top-bar-tool-name-link-width)',
 			},
+			neutral: {
+				color: 'var(--stand-component-top-bar-tool-name-neutral-color)',
+			},
 			subsection: {
 				gap: 'var(--stand-component-top-bar-tool-name-subsection-gap)',
 				typography: {
@@ -4440,6 +4468,9 @@ export const component = {
 					letterSpacing:
 						'var(--stand-component-top-bar-tool-name-subsection-typography-letter-spacing)',
 				},
+			},
+			transparent: {
+				color: 'var(--stand-component-top-bar-tool-name-transparent-color)',
 			},
 			typography: {
 				font: {
@@ -4585,6 +4616,8 @@ export const semantic = {
 			weaker: 'var(--stand-semantic-colors-border-weaker)',
 		},
 		fill: {
+			accentImmutableWeak:
+				'var(--stand-semantic-colors-fill-accent-immutable-weak)',
 			accentProminent: 'var(--stand-semantic-colors-fill-accent-prominent)',
 			accentStrong: 'var(--stand-semantic-colors-fill-accent-strong)',
 			accentStronger: 'var(--stand-semantic-colors-fill-accent-stronger)',
@@ -4743,6 +4776,7 @@ export const semantic = {
 			warning: 'var(--stand-semantic-colors-text-warning)',
 			weak: 'var(--stand-semantic-colors-text-weak)',
 			weakInverse: 'var(--stand-semantic-colors-text-weak-inverse)',
+			white: 'var(--stand-semantic-colors-text-white)',
 			yellow: 'var(--stand-semantic-colors-text-yellow)',
 		},
 	},

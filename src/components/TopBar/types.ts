@@ -2,6 +2,8 @@ import type { Breakpoint } from '../../terrazzo/utils/mq';
 import type { DefaultPropsWithChildren } from '../../util/types';
 import type { TopBarTheme } from './styles';
 
+export type TopBarVariant = 'neutral' | 'transparent' | 'accent';
+
 export type TopBarProps = DefaultPropsWithChildren<TopBarTheme> & {
 	/**
 	 * Will collapse the designated section of the top bar below the specified breakpoint. For example, if `toolName` is set to `lg`, the section will collapse at the `md` breakpoint and below (i.e. on smaller screens).
@@ -13,10 +15,7 @@ export type TopBarProps = DefaultPropsWithChildren<TopBarTheme> & {
 	/**
 	 * Variant of the top bar
 	 */
-	variant?: keyof Omit<
-		TopBarTheme,
-		'shared' | 'collapsedNavMenu' | 'item' | 'navigation' | 'toolName'
-	>;
+	variant?: TopBarVariant;
 	/**
 	 * Distance in pixels between the collapsed navigation popover and its trigger.
 	 * Default: 1
