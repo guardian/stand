@@ -1,5 +1,5 @@
+import * as React from 'react';
 import type { ReactElement } from 'react';
-import * as ReactDOM from 'react-dom';
 import { renderToString } from 'react-dom/server';
 import { act } from 'react-dom/test-utils';
 import { StandProvider, useStandTheme } from './StandProvider';
@@ -36,31 +36,30 @@ const renderForHydration = (app: ReactElement) => {
 };
 
 const hydrate = (app: ReactElement, container: Element) => {
-	let unmount = () => {};
+	if (React.version.startsWith('17.')) {
+		const reactDom = jest.requireActual<{
+			hydrate: (element: ReactElement, container: Element) => void;
+			unmountComponentAtNode: (container: Element) => boolean;
+		}>('react-dom');
+		act(() => {
+			reactDom.hydrate(app, container);
+		});
+		return () => {
+			reactDom.unmountComponentAtNode(container);
+		};
+	}
+
+	const { hydrateRoot } = jest.requireActual<{
+		hydrateRoot: (
+			element: Element,
+			children: ReactElement,
+		) => { unmount: () => void };
+	}>('react-dom/client');
+	let hydratedRoot: { unmount: () => void } | undefined;
 	act(() => {
-		if (
-			'hydrate' in ReactDOM &&
-			typeof ReactDOM.hydrate === 'function' &&
-			'unmountComponentAtNode' in ReactDOM &&
-			typeof ReactDOM.unmountComponentAtNode === 'function'
-		) {
-			ReactDOM.hydrate(app, container);
-			const unmountComponent = ReactDOM.unmountComponentAtNode;
-			unmount = () => {
-				unmountComponent(container);
-			};
-		} else {
-			const { hydrateRoot } = jest.requireActual<{
-				hydrateRoot: (
-					element: Element,
-					children: ReactElement,
-				) => { unmount: () => void };
-			}>('react-dom/client');
-			const hydratedRoot = hydrateRoot(container, app);
-			unmount = () => hydratedRoot.unmount();
-		}
+		hydratedRoot = hydrateRoot(container, app);
 	});
-	return unmount;
+	return () => hydratedRoot?.unmount();
 };
 
 describe('StandProvider hydration', () => {

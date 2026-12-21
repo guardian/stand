@@ -151,14 +151,12 @@ for rv in $REACT_VERSIONS; do
 				TYPECHECK_COMMAND="pnpm tsc"
 			fi
 
-			# if PLAYWRIGHT_CT_REACT_18 = true then remove @playwright/experimental-ct-react17 and install @playwright/experimental-ct-react
-			if [ "$PLAYWRIGHT_CT_REACT_18" = true ]; then
-				echo "-- Installing @playwright/experimental-ct-react for React $REACT_MAJOR_VERSION"
-				pnpm remove @playwright/experimental-ct-react17
-				pnpm add -D @playwright/experimental-ct-react@"^1.62.1"
+			if [ "$PLAYWRIGHT_CT_REACT_18" = false ]; then
+				echo "-- Switching to @playwright/experimental-ct-react17 for React $REACT_MAJOR_VERSION"
+				pnpm remove @playwright/experimental-ct-react
+				pnpm add -D @playwright/experimental-ct-react17@"1.62.1"
 			else
-				echo "-- Using existing @playwright/experimental-ct-react17 for React $REACT_MAJOR_VERSION"
-				pnpm add -D @playwright/experimental-ct-react17@"^1.62.1"
+				echo "-- Using @playwright/experimental-ct-react for React $REACT_MAJOR_VERSION"
 			fi
 
 			echo "-- Installing playwright browsers"

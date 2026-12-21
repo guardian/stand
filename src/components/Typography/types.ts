@@ -1,11 +1,11 @@
-import type { JSX } from 'react';
+import type { ElementType } from 'react';
 import type { TextProps as ReactAriaTextProps } from 'react-aria-components';
 import type { semantic } from '../../terrazzo/build/stand';
 import type { DefaultProps } from '../../util/types';
 import type { TypographyTheme } from './styles';
 
 export type TypographyVariant = keyof typeof semantic.typography;
-export type TypographyElement = keyof JSX.IntrinsicElements | (string & {});
+export type TypographyElement = Extract<ElementType, string> | (string & {});
 
 export interface TypographyProps
 	extends

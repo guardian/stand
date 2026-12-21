@@ -15,5 +15,5 @@ const reactUseId = (React as ReactWithUseId).useId;
 export const useId = (fallbackName: string) => {
 	const [fallbackId] = React.useState(() => `${fallbackName}-${nextId++}`);
 
-	return reactUseId?.() ?? fallbackId;
+	return typeof reactUseId === 'function' ? reactUseId() : fallbackId;
 };
