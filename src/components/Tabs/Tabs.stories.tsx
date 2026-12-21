@@ -13,7 +13,6 @@ type Story = StoryObj<typeof Tabs>;
 export default meta;
 
 export const Default = {
-	name: 'Default',
 	args: {},
 	render: () => (
 		<Tabs>
@@ -32,7 +31,6 @@ export const Default = {
 } satisfies Story;
 
 export const Vertical = {
-	name: 'Vertical',
 	args: {},
 	render: () => (
 		<Tabs orientation="vertical">
@@ -51,7 +49,6 @@ export const Vertical = {
 } satisfies Story;
 
 export const TabDisabled = {
-	name: 'Tab Disabled',
 	args: {},
 	render: () => (
 		<Tabs>
@@ -72,7 +69,6 @@ export const TabDisabled = {
 } satisfies Story;
 
 export const TabDisabledVertical = {
-	name: 'Tab Disabled Vertical',
 	args: {},
 	render: () => (
 		<Tabs orientation="vertical">

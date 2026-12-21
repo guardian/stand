@@ -93,7 +93,6 @@ export const Disabled = {
 } satisfies Story;
 
 export const WithTypePassword = {
-	name: 'With Type Password',
 	args: {
 		size: 'md',
 		label: 'Password',

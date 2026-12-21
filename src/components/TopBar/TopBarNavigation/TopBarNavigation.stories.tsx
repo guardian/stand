@@ -76,7 +76,6 @@ const renderBothSizes = (props: TopBarNavigationProps) => (
 );
 
 export const Default = {
-	name: 'Default',
 	args: {
 		text: 'Navigation',
 	},

@@ -16,7 +16,6 @@ type Story = StoryObj<typeof DatePicker>;
 export default meta;
 
 export const Default = {
-	name: 'Default',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
@@ -27,7 +26,6 @@ export const Default = {
 } satisfies Story;
 
 export const Fluid = {
-	name: 'Fluid',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
@@ -51,7 +49,6 @@ export const UseMonthTextInputFalse = {
 } satisfies Story;
 
 export const Disabled = {
-	name: 'Disabled',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
@@ -74,7 +71,6 @@ export const MinMaxDate = {
 } satisfies Story;
 
 export const SelectedDate = {
-	name: 'Selected Date',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
@@ -86,7 +82,6 @@ export const SelectedDate = {
 } satisfies Story;
 
 export const Invalid = {
-	name: 'Invalid',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',
@@ -100,7 +95,6 @@ export const Invalid = {
 } satisfies Story;
 
 export const CustomTheme = {
-	name: 'Custom Theme',
 	args: {
 		label: 'Select a date',
 		description: 'Please select a date from the calendar',

@@ -55,7 +55,6 @@ export default meta;
 type Story = StoryObj<typeof SidebarStepperNavigation>;
 
 export const Default = {
-	name: 'Default',
 	render: () => {
 		const [currentStepId, setCurrentStepId] = useState('details');
 		return (
@@ -80,7 +79,6 @@ export const WithStatuses = {
 } satisfies Story;
 
 export const Linear = {
-	name: 'Linear',
 	render: () => (
 		<SidebarStepperNavigation
 			currentStepId="details"

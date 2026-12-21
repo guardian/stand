@@ -15,7 +15,6 @@ type Story = StoryObj<typeof InlineMessage>;
 export default meta;
 
 export const Error = {
-	name: 'Error',
 	args: {
 		children: 'Something went wrong',
 		level: 'error',
@@ -23,7 +22,6 @@ export const Error = {
 } satisfies Story;
 
 export const Success = {
-	name: 'Success',
 	args: {
 		children: 'Changes saved successfully',
 		level: 'success',
@@ -31,7 +29,6 @@ export const Success = {
 } satisfies Story;
 
 export const Information = {
-	name: 'Information',
 	args: {
 		children: 'Your session will expire soon',
 		level: 'information',
@@ -39,7 +36,6 @@ export const Information = {
 } satisfies Story;
 
 export const HideIcon = {
-	name: 'Hide Icon',
 	args: {
 		children: 'Message without icon',
 		level: 'information',
@@ -48,7 +44,6 @@ export const HideIcon = {
 } satisfies Story;
 
 export const CustomIcon = {
-	name: 'Custom Icon',
 	args: {
 		children: 'Message with custom icon',
 		level: 'success',
