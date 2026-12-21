@@ -6522,13 +6522,13 @@
 		--stand-semantic-colors-fill-accent-strong
 	);
 	--stand-component-favicon-color-background-inverse: var(
-		--stand-semantic-colors-fill-accent-strong-inverse
+		--stand-semantic-colors-fill-accent-immutable-weak
 	);
 	--stand-component-favicon-color-text: var(
 		--stand-semantic-colors-text-stronger-inverse
 	);
 	--stand-component-favicon-color-text-inverse: var(
-		--stand-semantic-colors-text-strong
+		--stand-semantic-colors-text-black
 	);
 	--stand-component-favicon-size: var(--stand-base-sizing-size32-rem);
 	--stand-component-favicon-typography-font: var(

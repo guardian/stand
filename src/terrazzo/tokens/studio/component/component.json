@@ -2514,7 +2514,7 @@
 				},
 				"backgroundInverse": {
 					"$type": "color",
-					"$value": "{semantic.colors.fill.accentStrongInverse}"
+					"$value": "{semantic.colors.fill.accentImmutableWeak}"
 				},
 				"text": {
 					"$type": "color",
@@ -2522,7 +2522,7 @@
 				},
 				"textInverse": {
 					"$type": "color",
-					"$value": "{semantic.colors.text.strong}"
+					"$value": "{semantic.colors.text.black}"
 				}
 			},
 			"size": {
