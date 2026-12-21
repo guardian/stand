@@ -239,8 +239,8 @@ importers:
         specifier: ^2.11.0
         version: 2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0))
       '@terrazzo/plugin-css-in-js':
-        specifier: ^2.10.0
-        version: 2.10.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0))(@terrazzo/plugin-css@2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0)))
+        specifier: ^2.11.0
+        version: 2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0))(@terrazzo/plugin-css@2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0)))
       '@terrazzo/token-tools':
         specifier: ^2.11.0
         version: 2.11.0
@@ -2689,12 +2689,12 @@ packages:
       yaml-to-momoa:
         optional: true
 
-  '@terrazzo/plugin-css-in-js@2.10.0':
-    resolution: {integrity: sha512-AFJRe982d5TztKswPFuh0ebGchUkF+W/6MSR9BcalzFHyA5JCE6OFhvPjWU4u05XtRAnD71ufZm9gHq5J2tPpw==}
+  '@terrazzo/plugin-css-in-js@2.11.0':
+    resolution: {integrity: sha512-sJjP6gcp7tIQjPvI1/bRePzA4I38cgy/AT0cHRKvRF7zjAf56j6mtnhKWab/veXXso0RpTyAM45qFa5LwB4jAw==}
     peerDependencies:
-      '@terrazzo/cli': ^2.10.0
-      '@terrazzo/parser': ^2.10.0
-      '@terrazzo/plugin-css': ^2.10.0
+      '@terrazzo/cli': ^2.11.0
+      '@terrazzo/parser': ^2.11.0
+      '@terrazzo/plugin-css': ^2.11.0
 
   '@terrazzo/plugin-css@2.11.0':
     resolution: {integrity: sha512-gi9jnSlWofQRZJir+hbt5BARbeBDOilVvkbwdEoW44FdQZNFgnSWFGTcYAEmrGVlO0pFkv726Z6h1gJIFlfJ2w==}
@@ -8892,7 +8892,7 @@ snapshots:
     optionalDependencies:
       yaml-to-momoa: 0.1.0
 
-  '@terrazzo/plugin-css-in-js@2.10.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0))(@terrazzo/plugin-css@2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0)))':
+  '@terrazzo/plugin-css-in-js@2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0))(@terrazzo/plugin-css@2.11.0(@terrazzo/cli@2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0))(@terrazzo/parser@2.11.0(yaml-to-momoa@0.1.0)))':
     dependencies:
       '@terrazzo/cli': 2.11.0(@types/node@24.19.5)(esbuild@0.28.2)(jiti@2.7.0)
       '@terrazzo/parser': 2.11.0(yaml-to-momoa@0.1.0)
