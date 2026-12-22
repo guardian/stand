@@ -203,7 +203,6 @@ export const SingleOptionErrorSmall = {
 } satisfies Story;
 
 export const CustomTheme = {
-	name: 'Custom Theme',
 	args: {
 		label: 'Checkbox Group',
 		description: 'This is a description for the checkbox group.',

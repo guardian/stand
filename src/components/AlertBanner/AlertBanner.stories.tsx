@@ -15,7 +15,6 @@ type Story = StoryObj<typeof AlertBanner>;
 export default meta;
 
 export const Information = {
-	name: 'Information',
 	args: {
 		level: 'information',
 		children: 'This is an alert message for the top banner',
@@ -55,7 +54,6 @@ export const InformationWithIconAndCloseButton = {
 } satisfies Story;
 
 export const Error = {
-	name: 'Error',
 	args: {
 		level: 'error',
 		children: 'This is an error alert message for the top banner',
@@ -95,7 +93,6 @@ export const ErrorWithIconAndCloseButton = {
 } satisfies Story;
 
 export const Success = {
-	name: 'Success',
 	args: {
 		level: 'success',
 		children: 'This is a success alert message for the top banner',
@@ -135,7 +132,6 @@ export const SuccessWithIconAndCloseButton = {
 } satisfies Story;
 
 export const Warning = {
-	name: 'Warning',
 	args: {
 		level: 'warning',
 		children: 'This is a warning alert message for the top banner',
@@ -175,7 +171,6 @@ export const WarningWithIconAndCloseButton = {
 } satisfies Story;
 
 export const CustomTheme = {
-	name: 'Custom Theme',
 	args: {
 		level: 'error',
 		children: 'Unable to save changes.',

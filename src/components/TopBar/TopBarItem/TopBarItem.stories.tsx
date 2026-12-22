@@ -13,7 +13,6 @@ type Story = StoryObj<typeof TopBarItem>;
 export default meta;
 
 export const Default = {
-	name: 'Default',
 	args: {
 		children: 'TopBarItem',
 	},

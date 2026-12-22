@@ -15,7 +15,6 @@ type Story = StoryObj<typeof Link>;
 export default meta;
 
 export const Default = {
-	name: 'Default',
 	args: {
 		children: 'Link',
 		href: 'https://www.theguardian.com',

@@ -22,7 +22,6 @@ type Story = StoryObj<typeof TopBar>;
 export default meta;
 
 export const Default = {
-	name: 'Default',
 	render: () => (
 		<TopBar>
 			<TopBarToolName name="Default" favicon={{ letter: 'D' }} />

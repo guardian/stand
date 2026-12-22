@@ -23,7 +23,6 @@ type Story = StoryObj<typeof Grid>;
 export default meta;
 
 export const Basic = {
-	name: 'Basic',
 	render: (args) => (
 		<Grid {...args}>
 			<Item size={8} dangerouslyOverrideCss={demoItemStyles}>
@@ -43,7 +42,6 @@ export const Basic = {
 } satisfies Story;
 
 export const Responsive = {
-	name: 'Responsive',
 	render: (args) => (
 		<Grid {...args}>
 			<Item
@@ -103,7 +101,6 @@ export const GrowSize = {
 } satisfies Story;
 
 export const Offset = {
-	name: 'Offset',
 	render: (args) => (
 		<Grid {...args}>
 			<Item size={6} offset={3} dangerouslyOverrideCss={demoItemStyles}>
