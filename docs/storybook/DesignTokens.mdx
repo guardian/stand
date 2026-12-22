@@ -89,7 +89,7 @@ The scope redeclares all component variables. Portals rendered outside the eleme
 
 Files under `src/terrazzo/tokens/studio/` are managed in [Tokens Studio](https://tokens.studio/), including the shared base, semantic, component, colour theme, mode, and typography tokens. Local component tokens live in `src/terrazzo/tokens/local/component/`. Once a Tools Design System component is verified, the design systems team moves its tokens into Tokens Studio and removes the local token file.
 
-Changes to Tokens Studio-managed tokens must go through the design systems team; contributors should not edit these files directly. The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
+Changes to Tokens Studio-managed tokens must go through the design systems team; contributors should not edit these files directly.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root:
 
