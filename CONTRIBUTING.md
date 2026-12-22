@@ -111,8 +111,6 @@ Complete the implementation and the printed checklist, including adding the comp
 
 Files under `src/terrazzo/tokens/studio/`, including base, semantic, component, colour theme, mode, and typography tokens, are managed in [Tokens Studio](https://tokens.studio/). Do not edit them directly; coordinate changes with the design systems team.
 
-The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
-
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root:
 
 ```sh

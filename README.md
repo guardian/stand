@@ -341,7 +341,7 @@ The project uses [Terrazzo](https://terrazzo.app/) to generate CSS and TypeScrip
 
 The shared Tools Design System tokens under `src/terrazzo/tokens/studio/`, including base, semantic, component, theme, mode, and typography tokens, are managed in [Tokens Studio](https://tokens.studio/). Local component tokens are maintained in `src/terrazzo/tokens/local/component/`; after a component is verified, the design systems team moves its tokens to Tokens Studio and removes the local token file.
 
-To change Tokens Studio-managed tokens, liaise with the design systems team. The **Sync Design Tokens** workflow currently targets the old token directories and must be updated before it can sync this branch. Its `branch` input and repository-dispatch default are `main`; the local `.studio.json` currently selects `next`.
+To change Tokens Studio-managed tokens, liaise with the design systems team.
 
 For a local pull, use the [Tokens Studio CLI](https://documentation-v2.tokens.studio/cli/overview.html) from the project root, then regenerate the Terrazzo outputs:
 

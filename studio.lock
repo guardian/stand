@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-10T17:21:49Z"
+generated_at = "2026-12-22T11:13:00Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -11,10 +11,10 @@ dependencies = []
   name = "stand"
   inline = true
   source_ref_type = "branch"
-  source_ref_name = "next"
+  source_ref_name = "main"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
   output_hash = "sha256:a13f168615efd7e5d686a82cf0e423b7c5dbc6287ab2fc92b3f37efc56ef34be"
-  updated_at = "2026-12-10T17:21:49Z"
+  updated_at = "2026-12-22T11:13:00Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -101,5 +101,5 @@ dependencies = []
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:bb5288ac2ec352d9030feb29505f357ee6832123c5a5f3168606d31a0e7d838b"
+  lockfile_hash = "sha256:5b3469222e3d3706b077da3be5e9428df6373541f90a3f9b5b334f90681f1fb0"
   algorithm = "sha256"
