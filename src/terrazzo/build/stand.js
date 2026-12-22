@@ -4179,22 +4179,27 @@ export const component = {
 	topBar: {
 		accent: {
 			backgroundColor: 'var(--stand-component-top-bar-accent-background-color)',
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor:
+							'var(--stand-component-top-bar-accent-collapsed-nav-menu-button-active-background-color)',
+					},
+					color:
+						'var(--stand-component-top-bar-accent-collapsed-nav-menu-button-color)',
+					hovered: {
+						backgroundColor:
+							'var(--stand-component-top-bar-accent-collapsed-nav-menu-button-hovered-background-color)',
+					},
+				},
+			},
 		},
 		collapsedNavMenu: {
 			button: {
-				active: {
-					backgroundColor:
-						'var(--stand-component-top-bar-collapsed-nav-menu-button-active-background-color)',
-				},
 				background:
 					'var(--stand-component-top-bar-collapsed-nav-menu-button-background)',
 				border:
 					'var(--stand-component-top-bar-collapsed-nav-menu-button-border)',
-				color: 'var(--stand-component-top-bar-collapsed-nav-menu-button-color)',
-				hovered: {
-					backgroundColor:
-						'var(--stand-component-top-bar-collapsed-nav-menu-button-hovered-background-color)',
-				},
 				margin:
 					'var(--stand-component-top-bar-collapsed-nav-menu-button-margin)',
 				padding:
@@ -4237,6 +4242,12 @@ export const component = {
 		},
 		navigation: {
 			accent: {
+				menuOpen: {
+					selected: {
+						backgroundColor:
+							'var(--stand-component-top-bar-navigation-accent-menu-open-selected-background-color)',
+					},
+				},
 				selected: {
 					borderBottom:
 						'var(--stand-component-top-bar-navigation-accent-selected-border-bottom)',
@@ -4277,6 +4288,12 @@ export const component = {
 				},
 			},
 			neutral: {
+				menuOpen: {
+					selected: {
+						backgroundColor:
+							'var(--stand-component-top-bar-navigation-neutral-menu-open-selected-background-color)',
+					},
+				},
 				selected: {
 					borderBottom:
 						'var(--stand-component-top-bar-navigation-neutral-selected-border-bottom)',
@@ -4292,10 +4309,6 @@ export const component = {
 				menuOpen: {
 					height:
 						'var(--stand-component-top-bar-navigation-shared-menu-open-height)',
-					selected: {
-						backgroundColor:
-							'var(--stand-component-top-bar-navigation-shared-menu-open-selected-background-color)',
-					},
 					width:
 						'var(--stand-component-top-bar-navigation-shared-menu-open-width)',
 				},
@@ -4350,6 +4363,12 @@ export const component = {
 				},
 			},
 			transparent: {
+				menuOpen: {
+					selected: {
+						backgroundColor:
+							'var(--stand-component-top-bar-navigation-transparent-menu-open-selected-background-color)',
+					},
+				},
 				selected: {
 					borderBottom:
 						'var(--stand-component-top-bar-navigation-transparent-selected-border-bottom)',
@@ -4369,6 +4388,20 @@ export const component = {
 		neutral: {
 			backgroundColor:
 				'var(--stand-component-top-bar-neutral-background-color)',
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor:
+							'var(--stand-component-top-bar-neutral-collapsed-nav-menu-button-active-background-color)',
+					},
+					color:
+						'var(--stand-component-top-bar-neutral-collapsed-nav-menu-button-color)',
+					hovered: {
+						backgroundColor:
+							'var(--stand-component-top-bar-neutral-collapsed-nav-menu-button-hovered-background-color)',
+					},
+				},
+			},
 		},
 		shared: {
 			borderBottom: 'var(--stand-component-top-bar-shared-border-bottom)',
@@ -4496,6 +4529,20 @@ export const component = {
 		transparent: {
 			backgroundColor:
 				'var(--stand-component-top-bar-transparent-background-color)',
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor:
+							'var(--stand-component-top-bar-transparent-collapsed-nav-menu-button-active-background-color)',
+					},
+					color:
+						'var(--stand-component-top-bar-transparent-collapsed-nav-menu-button-color)',
+					hovered: {
+						backgroundColor:
+							'var(--stand-component-top-bar-transparent-collapsed-nav-menu-button-hovered-background-color)',
+					},
+				},
+			},
 		},
 	},
 	typography: {
@@ -4621,6 +4668,8 @@ export const semantic = {
 			accentProminent: 'var(--stand-semantic-colors-fill-accent-prominent)',
 			accentStrong: 'var(--stand-semantic-colors-fill-accent-strong)',
 			accentStronger: 'var(--stand-semantic-colors-fill-accent-stronger)',
+			accentStrongerHover:
+				'var(--stand-semantic-colors-fill-accent-stronger-hover)',
 			accentStrongHover:
 				'var(--stand-semantic-colors-fill-accent-strong-hover)',
 			accentStrongHoverInverse:

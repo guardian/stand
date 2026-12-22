@@ -3,7 +3,7 @@
 # Commit this file to version control.
 
 version = 2
-generated_at = "2026-12-21T18:46:06Z"
+generated_at = "2026-12-22T16:56:49Z"
 cli_version = "0.3.2"
 dependencies = []
 
@@ -13,8 +13,8 @@ dependencies = []
   source_ref_type = "branch"
   source_ref_name = "jm-top-bar-variants"
   preset_hash = "sha256:047c3de5945ae2f7e85725e840721b3dd2df359f35143dfdf75078dcd7c5d468"
-  output_hash = "sha256:fcbe7878254f7e5ef88df9f504101b7d9e6b8925801ae1c504b51bf3718e854c"
-  updated_at = "2026-12-21T18:46:06Z"
+  output_hash = "sha256:a7f460f1c5dc667fd49f3e1e4ad68cf23a21923196546b68734b1f00a22b9f75"
+  updated_at = "2026-12-22T16:56:49Z"
 
   [[exports.files]]
     path = "base/base.json"
@@ -66,20 +66,20 @@ dependencies = []
 
   [[exports.files]]
     path = "component/component.json"
-    hash = "sha256:3304c1fdd30a41d9aba3e97c1e653245e2bf1b4321da4ab934ed6f0208180d2a"
-    size = 166294
+    hash = "sha256:803c6d39dcb92acc547abada5e64e0102deb7d1bc57075bb4302edf4a4a49cd9"
+    size = 168059
     tokens = 0
 
   [[exports.files]]
     path = "mode/dark.json"
-    hash = "sha256:41c29edd4ec1aa7e6ec4cb8f84bda5a05acf013281e70ac09d0324e07144a907"
-    size = 20948
+    hash = "sha256:dee39f794b1c27a3b5a004211756fd6024954c27361471f003d8261d1af43ea3"
+    size = 21295
     tokens = 0
 
   [[exports.files]]
     path = "mode/light.json"
-    hash = "sha256:9c4ce0bd888bacae7e03b61c2959cfc823c5d2eb4bff9a52b474351cfdfe478f"
-    size = 21115
+    hash = "sha256:27e83e8eba7a90718ed18e6b23f3a0c173372a7c8d609cd22fcf0bddbb8c3e4e"
+    size = 21462
     tokens = 0
 
   [[exports.files]]
@@ -101,5 +101,5 @@ dependencies = []
     tokens = 0
 
 [integrity]
-  lockfile_hash = "sha256:e328858179d48d5630099e7a38802a38f76369e1783b170ce9adb239394e4f08"
+  lockfile_hash = "sha256:0c4401889ee0bc26a05d3ac13f6867902729e6f6b74684242bde788adbfe439b"
   algorithm = "sha256"

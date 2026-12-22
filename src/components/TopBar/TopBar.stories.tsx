@@ -195,6 +195,13 @@ export const CustomTheme = {
 			theme={{
 				neutral: {
 					backgroundColor: semantic.colors.fill.cyanWeak,
+					collapsedNavMenu: {
+						button: {
+							color: semantic.colors.text.strong,
+							active: { backgroundColor: semantic.colors.fill.cyanWeakHover },
+							hovered: { backgroundColor: semantic.colors.fill.cyanWeakHover },
+						},
+					},
 				},
 				shared: {
 					borderTop: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
@@ -203,11 +210,6 @@ export const CustomTheme = {
 					borderLeft: `${semantic.sizing.border.default} solid ${semantic.colors.border.strong}`,
 				},
 				collapsedNavMenu: {
-					button: {
-						color: semantic.colors.text.strong,
-						active: { backgroundColor: semantic.colors.fill.cyanWeakHover },
-						hovered: { backgroundColor: semantic.colors.fill.cyanWeakHover },
-					},
 					popover: {
 						backgroundColor: semantic.colors.fill.cyanWeak,
 					},
@@ -218,14 +220,12 @@ export const CustomTheme = {
 					},
 				},
 				navigation: {
-					shared: {
+					neutral: {
 						menuOpen: {
 							selected: {
 								backgroundColor: semantic.colors.fill.cyanWeakHover,
 							},
 						},
-					},
-					neutral: {
 						selected: {
 							color: semantic.colors.text.strong,
 							borderBottom: `${semantic.sizing.border.extraWide} solid ${semantic.colors.border.selected}`,

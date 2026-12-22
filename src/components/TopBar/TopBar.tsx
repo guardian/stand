@@ -250,7 +250,11 @@ export function TopBar({
 						<ReactAriaButton
 							aria-label="Navigation Menu"
 							ref={buttonRef}
-							css={topBarCollapsedNavMenuButtonStyles(mergedTheme, menuOpen)}
+							css={topBarCollapsedNavMenuButtonStyles(
+								mergedTheme,
+								{ variant },
+								menuOpen,
+							)}
 						>
 							<TopBarItem
 								alignment="left"
@@ -259,7 +263,7 @@ export function TopBar({
 								aria-label="Navigation Menu"
 							>
 								<Icon
-									fill={mergedTheme.collapsedNavMenu.button.color}
+									fill={mergedTheme[variant].collapsedNavMenu.button.color}
 									size="lg"
 								>
 									{menuOpen ? 'close' : 'menu'}
@@ -267,7 +271,9 @@ export function TopBar({
 							</TopBarItem>
 						</ReactAriaButton>
 						<ReactAriaPopover
-							css={topBarCollapsedNavMenuPopoverStyles(mergedTheme)}
+							css={topBarCollapsedNavMenuPopoverStyles(mergedTheme, {
+								variant,
+							})}
 							offset={offset}
 							containerPadding={containerPadding}
 							shouldFlip={false}

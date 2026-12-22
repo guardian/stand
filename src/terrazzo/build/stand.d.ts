@@ -3331,18 +3331,22 @@ export const component: {
 	topBar: {
 		accent: {
 			backgroundColor: string;
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor: string;
+					};
+					color: string;
+					hovered: {
+						backgroundColor: string;
+					};
+				};
+			};
 		};
 		collapsedNavMenu: {
 			button: {
-				active: {
-					backgroundColor: string;
-				};
 				background: string;
 				border: string;
-				color: string;
-				hovered: {
-					backgroundColor: string;
-				};
 				margin: string;
 				padding: string;
 			};
@@ -3381,6 +3385,11 @@ export const component: {
 		};
 		navigation: {
 			accent: {
+				menuOpen: {
+					selected: {
+						backgroundColor: string;
+					};
+				};
 				selected: {
 					borderBottom: string;
 					color: string;
@@ -3410,6 +3419,11 @@ export const component: {
 				};
 			};
 			neutral: {
+				menuOpen: {
+					selected: {
+						backgroundColor: string;
+					};
+				};
 				selected: {
 					borderBottom: string;
 					color: string;
@@ -3421,9 +3435,6 @@ export const component: {
 			shared: {
 				menuOpen: {
 					height: string;
-					selected: {
-						backgroundColor: string;
-					};
 					width: string;
 				};
 				borderTop: string;
@@ -3463,6 +3474,11 @@ export const component: {
 				};
 			};
 			transparent: {
+				menuOpen: {
+					selected: {
+						backgroundColor: string;
+					};
+				};
 				selected: {
 					borderBottom: string;
 					color: string;
@@ -3477,6 +3493,17 @@ export const component: {
 		};
 		neutral: {
 			backgroundColor: string;
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor: string;
+					};
+					color: string;
+					hovered: {
+						backgroundColor: string;
+					};
+				};
+			};
 		};
 		shared: {
 			borderBottom: string;
@@ -3570,6 +3597,17 @@ export const component: {
 		};
 		transparent: {
 			backgroundColor: string;
+			collapsedNavMenu: {
+				button: {
+					active: {
+						backgroundColor: string;
+					};
+					color: string;
+					hovered: {
+						backgroundColor: string;
+					};
+				};
+			};
 		};
 	};
 	typography: {
@@ -3676,6 +3714,7 @@ export const semantic: {
 			accentProminent: string;
 			accentStrong: string;
 			accentStronger: string;
+			accentStrongerHover: string;
 			accentStrongHover: string;
 			accentStrongHoverInverse: string;
 			accentStrongInverse: string;

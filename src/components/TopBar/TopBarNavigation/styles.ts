@@ -69,7 +69,7 @@ export const topBarNavigationStyles = (
 							selected &&
 							`
 						border-left: ${theme[variant].selected.borderBottom};
-						background-color: ${theme.shared.menuOpen.selected.backgroundColor};
+						background-color: ${theme[variant].menuOpen.selected.backgroundColor};
 					`
 						}
 					`

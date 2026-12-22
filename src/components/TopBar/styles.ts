@@ -64,25 +64,27 @@ export const topBarSpacerStyles = (): SerializedStyles => {
 
 export const topBarCollapsedNavMenuButtonStyles = (
 	theme: TopBarTheme,
+	{ variant }: Required<Pick<TopBarProps, 'variant'>>,
 	menuOpen?: boolean,
 ): SerializedStyles => {
 	return css`
 		margin: ${theme.collapsedNavMenu.button.margin};
 		padding: ${theme.collapsedNavMenu.button.padding};
+		color: ${theme[variant].collapsedNavMenu.button.color};
 		background: ${theme.collapsedNavMenu.button.background};
 		border: ${theme.collapsedNavMenu.button.border};
 		cursor: pointer;
 
 		&[data-hovered] {
 			background-color: ${
-				theme.collapsedNavMenu.button.hovered.backgroundColor
+				theme[variant].collapsedNavMenu.button.hovered.backgroundColor
 			};
 		}
 
 		${
 			menuOpen &&
 			css`
-				background-color: ${theme.collapsedNavMenu.button.active.backgroundColor};
+				background-color: ${theme[variant].collapsedNavMenu.button.active.backgroundColor};
 			`
 		}
 	`;
@@ -90,9 +92,10 @@ export const topBarCollapsedNavMenuButtonStyles = (
 
 export const topBarCollapsedNavMenuPopoverStyles = (
 	theme: TopBarTheme,
+	{ variant }: Required<Pick<TopBarProps, 'variant'>>,
 ): SerializedStyles => {
 	return css`
-		background-color: ${theme.collapsedNavMenu.popover.backgroundColor};
+		background-color: ${theme[variant].backgroundColor};
 		border-left: ${theme.collapsedNavMenu.popover.border};
 		border-right: ${theme.collapsedNavMenu.popover.border};
 	`;

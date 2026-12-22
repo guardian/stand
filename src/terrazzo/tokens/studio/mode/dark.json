@@ -140,6 +140,17 @@
 					"$type": "color",
 					"$value": "{theme.dark.color.50}"
 				},
+				"accentStrongerHover": {
+					"$extensions": {
+						"com.figma": {
+							"codeSyntax": {},
+							"hiddenFromPublishing": false,
+							"scopes": ["ALL_SCOPES"]
+						}
+					},
+					"$type": "color",
+					"$value": "{theme.light.color.100}"
+				},
 				"accentStrongHover": {
 					"$type": "color",
 					"$value": "{theme.dark.color.600}"

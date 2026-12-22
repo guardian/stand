@@ -5114,16 +5114,30 @@
 				"backgroundColor": {
 					"$type": "color",
 					"$value": "{semantic.colors.fill.accentStronger}"
+				},
+				"collapsedNavMenu": {
+					"button": {
+						"active": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.fill.accentStrongerHover}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.white}"
+						},
+						"hovered": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.fill.accentStrongerHover}"
+							}
+						}
+					}
 				}
 			},
 			"collapsedNavMenu": {
 				"button": {
-					"active": {
-						"backgroundColor": {
-							"$type": "color",
-							"$value": "{semantic.colors.bg.raisedLevel2}"
-						}
-					},
 					"background": {
 						"$type": "color",
 						"$value": "{semantic.colors.bg.none}"
@@ -5138,16 +5152,6 @@
 						},
 						"$type": "text",
 						"$value": "none"
-					},
-					"color": {
-						"$type": "color",
-						"$value": "{semantic.colors.text.strong}"
-					},
-					"hovered": {
-						"backgroundColor": {
-							"$type": "color",
-							"$value": "{semantic.colors.bg.raisedLevel2}"
-						}
 					},
 					"margin": {
 						"$type": "dimension",
@@ -5276,6 +5280,14 @@
 			},
 			"navigation": {
 				"accent": {
+					"_menuOpen": {
+						"selected": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.fill.accentStrongerHover}"
+							}
+						}
+					},
 					"selected": {
 						"borderBottom": {
 							"$type": "border",
@@ -5340,6 +5352,14 @@
 					}
 				},
 				"neutral": {
+					"_menuOpen": {
+						"selected": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						}
+					},
 					"selected": {
 						"borderBottom": {
 							"$extensions": {
@@ -5375,12 +5395,6 @@
 							"$value": {
 								"unit": "px",
 								"value": 64
-							}
-						},
-						"selected": {
-							"backgroundColor": {
-								"$type": "color",
-								"$value": "{semantic.colors.bg.raisedLevel2}"
 							}
 						},
 						"width": {
@@ -5494,6 +5508,14 @@
 					}
 				},
 				"transparent": {
+					"_menuOpen": {
+						"selected": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						}
+					},
 					"selected": {
 						"borderBottom": {
 							"$type": "border",
@@ -5530,6 +5552,26 @@
 				"backgroundColor": {
 					"$type": "color",
 					"$value": "{semantic.colors.bg.raisedLevel1}"
+				},
+				"collapsedNavMenu": {
+					"button": {
+						"active": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
+						},
+						"hovered": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						}
+					}
 				}
 			},
 			"shared": {
@@ -5761,7 +5803,27 @@
 			"transparent": {
 				"backgroundColor": {
 					"$type": "color",
-					"$value": "{semantic.colors.bg.none}"
+					"$value": "{semantic.colors.bg.base}"
+				},
+				"collapsedNavMenu": {
+					"button": {
+						"active": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						},
+						"color": {
+							"$type": "color",
+							"$value": "{semantic.colors.text.strong}"
+						},
+						"hovered": {
+							"backgroundColor": {
+								"$type": "color",
+								"$value": "{semantic.colors.bg.raisedLevel2}"
+							}
+						}
+					}
 				}
 			}
 		},
