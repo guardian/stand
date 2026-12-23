@@ -22,6 +22,7 @@ import {
 import { mergeDeep } from '../../util/mergeDeep';
 import { FormInputContainer } from '../Form/Form';
 import { Icon } from '../Icon/Icon';
+import { useStandLocalScope } from '../StandProvider/context';
 import {
 	calendarCellStyles,
 	calendarGridStyles,
@@ -233,6 +234,7 @@ export function DatePicker({
 	...props
 }: DatePickerProps) {
 	const mergedTheme = mergeDeep(defaultDatePickerTheme, theme);
+	const localScope = useStandLocalScope();
 
 	return (
 		<FormInputContainer
@@ -264,6 +266,7 @@ export function DatePicker({
 				</RACButton>
 			</RACGroup>
 			<RACPopover
+				{...localScope}
 				css={datePickerPopoverStyles(mergedTheme)}
 				offset={offset}
 				containerPadding={containerPadding}

@@ -63,6 +63,8 @@ For more complex components made up of subcomponents, see [Tabs](/docs/stand-too
 
 For React applications, use the `StandProvider` described in [Getting Started](/docs/getting-started--docs#stand-provider). Without the provider, import `@guardian/stand/stand.css`. The default theme is blue; set `data-stand-theme` on the HTML root to use a different theme.
 
+For a local DOM subtree, use `LocalStandProvider` within `StandProvider`, or use `data-stand-local-scope` and specify `data-stand-theme`, `data-stand-mode` (`light`, `dark`, or `system`), and `data-stand-typography` (`normal` or `compact`) on that element. Each nested CSS scope needs all three attributes; local providers inherit omitted settings.
+
 The package root exports `base`, `semantic`, and `component` objects. Their values are CSS-variable references, not resolved values, so the stylesheet must be loaded wherever the tokens are used:
 
 ```ts
@@ -84,6 +86,21 @@ Generated custom properties use the `--stand-` prefix. For local semantic overri
 ```
 
 The scope redeclares all component variables. Portals rendered outside the element do not inherit its overrides.
+
+To apply different tokens within a DOM subtree, set all three theme attributes on a local scope:
+
+```html
+<div
+	data-stand-local-scope
+	data-stand-theme="teal"
+	data-stand-mode="dark"
+	data-stand-typography="compact"
+>
+	<!-- Content using Stand tokens -->
+</div>
+```
+
+Use `data-stand-mode="system"` on a local scope to follow the system colour scheme. Scopes can be nested; provide all three attributes on each scope rather than relying on their inheritance. This scopes tokens, not global resets, fonts, background or text colour.
 
 ## Token sources and ownership
 

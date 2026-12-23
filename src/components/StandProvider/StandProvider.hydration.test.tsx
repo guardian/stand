@@ -2,7 +2,8 @@ import * as React from 'react';
 import type { ReactElement } from 'react';
 import { renderToString } from 'react-dom/server';
 import { act } from 'react-dom/test-utils';
-import { StandProvider, useStandTheme } from './StandProvider';
+import { LocalStandProvider, StandProvider } from '../../StandProvider';
+import { useStandTheme } from './StandProvider';
 
 const ThemeDetails = () => {
 	const { theme, mode } = useStandTheme();
@@ -63,6 +64,47 @@ const hydrate = (app: ReactElement, container: Element) => {
 };
 
 describe('StandProvider hydration', () => {
+	test('hydrates nested scopes and inherits root attributes after hydration', () => {
+		const root = document.documentElement;
+		root.setAttribute('data-stand-theme', 'teal');
+		root.setAttribute('data-stand-mode', 'dark');
+		const container = document.createElement('div');
+		document.body.appendChild(container);
+		const app = (
+			<StandProvider>
+				<LocalStandProvider mode="light">
+					<ThemeDetails />
+				</LocalStandProvider>
+			</StandProvider>
+		);
+		container.innerHTML = renderForHydration(app);
+		expect(container.textContent).toBe('blue:light');
+		const error = jest.spyOn(console, 'error').mockImplementation(() => {});
+
+		const unmount = hydrate(app, container);
+
+		const scope = container.querySelector('[data-stand-local-scope]');
+		expect(container.textContent).toBe('teal:light');
+		expect(scope?.getAttribute('data-stand-theme')).toBe('teal');
+		expect(scope?.getAttribute('data-stand-mode')).toBe('light');
+		expect(root.getAttribute('data-stand-mode')).toBe('dark');
+		expect(
+			error.mock.calls.filter(([message]) =>
+				/hydration failed|did not match|error while hydrating/i.test(
+					String(message),
+				),
+			),
+		).toHaveLength(0);
+
+		act(() => {
+			unmount();
+		});
+		error.mockRestore();
+		container.remove();
+		root.removeAttribute('data-stand-theme');
+		root.removeAttribute('data-stand-mode');
+	});
+
 	test('hydrates with defaults before adopting existing root attributes', () => {
 		const root = document.documentElement;
 		root.setAttribute('data-stand-theme', 'teal');

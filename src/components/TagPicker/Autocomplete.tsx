@@ -15,6 +15,7 @@ import type { IconProps } from '../../Icon';
 import { Icon } from '../../Icon';
 import type { component } from '../../terrazzo/build/stand';
 import type { DeepPartial } from '../../util/types';
+import { useStandLocalScope } from '../StandProvider/context';
 import {
 	autocompleteInputStyles,
 	iconStyles,
@@ -172,6 +173,7 @@ export function Autocomplete<
 }: AutocompleteProps<T>) {
 	const [hoveredItemId, setHoveredItemId] = useState<string | number>();
 	const [upOrDownKeyPressed, setUpOrDownKeyPressed] = useState(false);
+	const localScope = useStandLocalScope();
 	const listBoxIsInUse = upOrDownKeyPressed || !!hoveredItemId;
 
 	const iconContent = icon ? (
@@ -231,6 +233,7 @@ export function Autocomplete<
 					}
 				/>
 				<Popover
+					{...localScope}
 					placement="bottom"
 					css={css`
 						width: var(--trigger-width);

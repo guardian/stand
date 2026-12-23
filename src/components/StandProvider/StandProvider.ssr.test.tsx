@@ -2,7 +2,8 @@
  * @jest-environment node
  */
 import { renderToString } from 'react-dom/server';
-import { StandProvider, useStandTheme } from './StandProvider';
+import { LocalStandProvider, StandProvider } from '../../StandProvider';
+import { useStandTheme } from './StandProvider';
 
 jest.mock(
 	'../../terrazzo/build/stand.css?inline',
@@ -34,6 +35,51 @@ describe('StandProvider server rendering', () => {
 				</StandProvider>,
 			),
 		).toContain('teal:dark');
+	});
+
+	test('renders nested scopes with inherited settings without duplicating globals', () => {
+		const markup = renderToString(
+			<StandProvider
+				theme="teal"
+				mode="dark"
+				typography="compact"
+				includeOpenSansFont={false}
+				includeIconsFont={false}
+			>
+				<LocalStandProvider theme="magenta">
+					<ThemeDetails />
+					<LocalStandProvider mode="system">
+						<ThemeDetails />
+					</LocalStandProvider>
+				</LocalStandProvider>
+			</StandProvider>,
+		);
+
+		expect(markup).toContain(
+			'data-stand-local-scope="" data-stand-theme="magenta" data-stand-mode="dark" data-stand-typography="compact"',
+		);
+		expect(markup).toContain(
+			'data-stand-local-scope="" data-stand-theme="magenta" data-stand-mode="system" data-stand-typography="compact"',
+		);
+		expect(markup).toContain('magenta:dark');
+		expect(markup).toContain('magenta:system');
+		expect(markup.match(/--stand-test-token/g)).toHaveLength(1);
+	});
+
+	test('requires a root provider for local scopes', () => {
+		expect(() =>
+			renderToString(<LocalStandProvider>Content</LocalStandProvider>),
+		).toThrow('LocalStandProvider requires an enclosing StandProvider.');
+	});
+
+	test('rejects nested document-wide providers', () => {
+		expect(() =>
+			renderToString(
+				<StandProvider>
+					<StandProvider includeStandCss={false}>Content</StandProvider>
+				</StandProvider>,
+			),
+		).toThrow('Use LocalStandProvider to theme a subtree.');
 	});
 
 	test('includes the root background and text colors in server-rendered global styles', () => {
