@@ -80,7 +80,7 @@ See the [Tools Design System](https://guardian.github.io/stand/?path=/docs/stand
 
 ### Stand provider
 
-For React applications, we recommend wrapping your application once at the top level with `StandProvider`. It applies the theme to the HTML root and provides it to descendants, including portals. Do not nest providers.
+For React applications, wrap your application at the top level with `StandProvider`. It applies the theme to the HTML root and provides it to descendants.
 
 ```tsx
 import { StandProvider } from '@guardian/stand/StandProvider';
@@ -105,7 +105,76 @@ import { StandProvider } from '@guardian/stand/StandProvider';
 | `setRootTextColor`                | boolean                                                                 | `true`     | Apply the theme's base text colour to the HTML root.                |
 | `children`                        | React nodes                                                             | Required   | Application content.                                                |
 
-For `theme`, `mode`, and `typography`, an explicit prop takes precedence over the corresponding initial HTML root attribute (`data-stand-theme`, `data-stand-mode`, or `data-stand-typography`), followed by the defaults in the table. Invalid attribute values are ignored with a warning. The initial attributes are read after hydration and are not watched for later changes. The provider updates the root attributes when its props change; for `system` mode it removes `data-stand-mode` so the stylesheet follows the system setting.
+For the root provider's `theme`, `mode`, and `typography`, an explicit prop takes precedence over the corresponding initial HTML root attribute (`data-stand-theme`, `data-stand-mode`, or `data-stand-typography`), followed by the defaults in the table. Invalid attribute values are ignored with a warning. The initial attributes are read after hydration and are not watched for later changes. The provider updates the root attributes when its props change; for `system` mode it removes `data-stand-mode` so the stylesheet follows the system setting.
+
+Use `LocalStandProvider` inside `StandProvider` to theme a subtree. Omitted theme settings inherit from the nearest provider and update when it changes:
+
+```tsx
+import {
+	LocalStandProvider,
+	StandProvider,
+} from '@guardian/stand/StandProvider';
+
+<StandProvider theme="teal" mode="light">
+	<App />
+	<LocalStandProvider theme="magenta">
+		<Preview />
+	</LocalStandProvider>
+</StandProvider>;
+```
+
+`LocalStandProvider` requires an enclosing `StandProvider` and can itself be nested. It renders a `div` with `display: contents`, so its children participate in the parent layout while inheriting scoped tokens. The `div` remains in the DOM and can affect structural selectors or be invalid in contexts such as directly inside a table. The provider does not set a background or text colour. Global stylesheet, reset, font, and root colour options belong on `StandProvider`.
+
+#### Reading the current theme
+
+Use `useStandTheme` to read the nearest provider's resolved `theme`, `mode`, and `typography`. This is useful when you need to adapt your component's behavior or styling based on the current theme settings within your application.
+
+```tsx
+import { useStandTheme } from '@guardian/stand/StandProvider';
+
+function ThemeInfo() {
+	const { theme, mode, typography } = useStandTheme();
+	return <p>{`${theme}, ${mode}, ${typography}`}</p>;
+}
+```
+
+`mode` is the configured value, so it remains `system` rather than resolving to `light` or `dark`. The returned context also includes `isRoot` (true when no provider is present) and `isLocal` (true inside a local provider). Without a provider, the theme values default to `blue`, `system`, and `normal`.
+
+#### Reading local scope attributes
+
+Use `useStandLocalScope` to apply the current local theme's attributes to an element. This hook returns the necessary `data-stand-*` attributes for the nearest local provider, allowing you to scope tokens correctly within that subtree. This is useful for building components that need to respect the local theme context.
+
+```tsx
+import type { ReactNode } from 'react';
+import { useStandLocalScope } from '@guardian/stand/StandProvider';
+
+function ThemedContainer({ children }: { children: ReactNode }) {
+	const localScope = useStandLocalScope();
+	return <div {...localScope}>{children}</div>;
+}
+```
+
+Inside a local provider, the hook returns `data-stand-local-scope`, `data-stand-theme`, `data-stand-mode`, and `data-stand-typography` attributes for the nearest local theme. Outside a local provider it returns `undefined`. Applying the attributes scopes tokens but does not set a background or text colour, so you may need to handle those styles separately within the local scope e.g.
+
+```tsx
+import { semantic } from '@guardian/stand';
+import { useStandLocalScope } from '@guardian/stand/StandProvider';
+
+function LocalScopeExample() {
+	const localScope = useStandLocalScope();
+	return (
+		<div
+			{...localScope}
+			style={{
+				backgroundColor: semantic.colors.bg.base,
+				color: semantic.colors.text.strong,
+			}}
+		>
+			Content within the local scope
+		</div>
+	);
+}
+```
 
 For example, to customise the theme, mode, and typography:
 
@@ -218,7 +287,7 @@ To apply different tokens within a DOM subtree, set all three theme attributes o
 </div>
 ```
 
-Use `data-stand-mode="system"` on a local scope to follow the system colour scheme. Scopes can be nested; provide all three attributes on each scope rather than relying on their inheritance. This scopes tokens, not global resets, fonts, background or text colour. Portalled content outside the subtree needs its own scope. `StandProvider` still only supports the application root.
+Use `data-stand-mode="system"` on a local scope to follow the system colour scheme. Scopes can be nested; provide all three attributes on each scope rather than relying on their inheritance. This scopes tokens, not global resets, fonts, background or text colour.
 
 Import Terrazzo tokens from the package root:
 

@@ -13,6 +13,7 @@ import { mergeDeep } from '../../util/mergeDeep';
 import { Checkbox } from '../Checkbox/Checkbox';
 import { FormInputContainer } from '../Form/Form';
 import { Icon } from '../Icon/Icon';
+import { useStandLocalScope } from '../StandProvider/context';
 import {
 	buttonStyles,
 	defaultSelectTheme,
@@ -92,6 +93,7 @@ export function Select({
 	...props
 }: SelectProps) {
 	const mergedTheme = mergeDeep(defaultSelectTheme, theme);
+	const localScope = useStandLocalScope();
 
 	return (
 		<FormInputContainer
@@ -130,6 +132,7 @@ export function Select({
 				<Icon css={iconStyles()} symbol="keyboard_arrow_down" size="lg" />
 			</Button>
 			<Popover
+				{...localScope}
 				css={popoverStyles()}
 				placement={placement}
 				shouldFlip={shouldFlip}

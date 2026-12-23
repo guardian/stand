@@ -1,5 +1,10 @@
 /* eslint-disable @typescript-eslint/unbound-method -- playwright mount */
-import { StandExample } from './standProvider.mock';
+import {
+	StandExample,
+	StandLayoutExample,
+	StandNestedExample,
+	StandPopoverExample,
+} from './standProvider.mock';
 import playwrightComponentTestReact from './playwrightImport';
 import { themes } from '../src/terrazzo/themes';
 
@@ -409,12 +414,232 @@ test.describe('StandProvider', () => {
 		await expect(root).toHaveCSS('color', darkTextColor);
 	});
 
-	test('rejects nested providers', async ({ mount, page }) => {
-		await mount(<StandExample nested />);
+	test('keeps local scope children as flex and grid items', async ({ mount }) => {
+		const component = await mount(<StandLayoutExample layout="flex" />);
+		for (const layout of ['flex', 'grid'] as const) {
+			await component.update(<StandLayoutExample layout={layout} />);
+			const first = component.getByTestId('first');
+			const second = component.getByTestId('second');
+			const third = component.getByTestId('third');
+			await expect(first.locator('..')).toHaveCSS('display', 'contents');
+			const firstBox = await first.boundingBox();
+			const secondBox = await second.boundingBox();
+			const thirdBox = await third.boundingBox();
+			if (!firstBox || !secondBox || !thirdBox) {
+				throw new Error('Expected all local scope children to have layout boxes.');
+			}
+			expect(secondBox.x - firstBox.x).toBeCloseTo(20);
+			expect(thirdBox.x - firstBox.x).toBeCloseTo(40);
+			expect(secondBox.y).toBeCloseTo(firstBox.y);
+			expect(thirdBox.y).toBeCloseTo(firstBox.y);
+		}
+	});
 
-		await expect(page.getByRole('alert')).toHaveText(
-			'StandProvider must be used once at the root of your application.',
+	test('scopes nested providers and inherits updated parent settings', async ({
+		mount,
+		page,
+	}) => {
+		await page.emulateMedia({ colorScheme: 'light' });
+		const component = await mount(
+			<StandNestedExample
+				theme="teal"
+				mode="light"
+				typography="compact"
+				nestedTheme="magenta"
+			/>,
 		);
+		const root = page.locator('html');
+		const outer = component.getByTestId('outer');
+		const nested = component.getByTestId('nested');
+		const nestedScope = nested.locator('..');
+		const deep = component.getByTestId('deep');
+		const deepScope = deep.locator('..');
+
+		await expect(root).toHaveAttribute('data-stand-theme', 'teal');
+		await expect(root).toHaveAttribute('data-stand-mode', 'light');
+		await expect(nestedScope).toHaveAttribute('data-stand-local-scope', '');
+		await expect(nestedScope).toHaveAttribute('data-stand-theme', 'magenta');
+		await expect(nestedScope).toHaveAttribute('data-stand-mode', 'light');
+		await expect(nestedScope).toHaveAttribute('data-stand-typography', 'compact');
+		await expect(nested.getByText('Theme: magenta, mode: light')).toBeVisible();
+		await expect(deepScope).toHaveAttribute('data-stand-mode', 'system');
+		const nestedBackground = await nested.evaluate((element) =>
+			getComputedStyle(element).backgroundColor,
+		);
+		const rootAccent = await root.evaluate((element) =>
+			getComputedStyle(element)
+				.getPropertyValue('--stand-component-button-primary-shared-background-color')
+				.trim(),
+		);
+		const nestedAccent = await nested.evaluate((element) =>
+			getComputedStyle(element)
+				.getPropertyValue('--stand-component-button-primary-shared-background-color')
+				.trim(),
+		);
+		expect(nestedBackground).not.toBe('rgba(0, 0, 0, 0)');
+		expect(nestedAccent).not.toBe(rootAccent);
+
+		await component.update(
+			<StandNestedExample
+				theme="cyan"
+				mode="dark"
+				typography="normal"
+				nestedTheme="magenta"
+				nestedMode="light"
+			/>,
+		);
+		await expect(root).toHaveAttribute('data-stand-theme', 'cyan');
+		await expect(root).toHaveAttribute('data-stand-mode', 'dark');
+		await expect(outer.getByText('Theme: cyan, mode: dark')).toBeVisible();
+		await expect(nestedScope).toHaveAttribute('data-stand-theme', 'magenta');
+		await expect(nestedScope).toHaveAttribute('data-stand-mode', 'light');
+		await expect(nestedScope).toHaveAttribute('data-stand-typography', 'normal');
+		await expect(nested).toHaveCSS('background-color', nestedBackground);
+		await expect(deepScope).toHaveAttribute('data-stand-theme', 'magenta');
+		await expect(deepScope).toHaveAttribute('data-stand-mode', 'system');
+		await expect(deepScope).toHaveAttribute('data-stand-typography', 'normal');
+
+		const lightSystemBackground = await deep.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base').trim(),
+		);
+		await page.emulateMedia({ colorScheme: 'dark' });
+		const darkSystemBackground = await deep.evaluate((element) =>
+			getComputedStyle(element).getPropertyValue('--stand-semantic-colors-bg-base').trim(),
+		);
+		expect(darkSystemBackground).not.toBe(lightSystemBackground);
+		await expect(nested).toHaveCSS('background-color', nestedBackground);
+
+		await component.update(
+			<StandNestedExample theme="cyan" mode="dark" typography="normal" />,
+		);
+		await expect(nestedScope).toHaveAttribute('data-stand-theme', 'cyan');
+		await expect(nestedScope).toHaveAttribute('data-stand-mode', 'dark');
+		await expect(nested.getByText('Theme: cyan, mode: dark')).toBeVisible();
+	});
+
+	for (const popover of ['date', 'menu', 'select', 'autocomplete', 'topbar'] as const) {
+		test(`applies local theme updates to the ${popover} popover`, async ({
+			mount,
+			page,
+		}) => {
+			await page.setViewportSize({ width: 500, height: 700 });
+			const component = await mount(
+				<StandPopoverExample popover={popover} scope="local" />,
+			);
+			switch (popover) {
+				case 'date':
+					await page.getByRole('button', { name: 'Open Date Picker' }).click();
+					break;
+				case 'menu':
+					await page.getByRole('button', { name: 'Open menu' }).click();
+					break;
+				case 'select':
+					await page.getByRole('button', { name: /Choose option/ }).click();
+					break;
+				case 'autocomplete':
+					await page.getByRole('combobox', { name: 'Choose fruit' }).focus();
+					break;
+				case 'topbar':
+					await page.getByRole('button', { name: 'Navigation Menu' }).click();
+					break;
+			}
+
+			const overlay = page.locator('[data-placement]').first();
+			await expect(overlay).toBeVisible();
+			await expect(overlay).toHaveAttribute('data-stand-local-scope', '');
+			await expect(overlay).toHaveAttribute('data-stand-theme', 'magenta');
+			await expect(overlay).toHaveAttribute('data-stand-mode', 'dark');
+			await expect(overlay).toHaveAttribute('data-stand-typography', 'compact');
+			const localScope = page.locator('#root [data-stand-local-scope]').first();
+			expect(
+				await localScope.evaluate((element) =>
+					element.contains(document.querySelector('[data-placement]')),
+				),
+			).toBe(false);
+
+			const tokens = (selector: typeof overlay) =>
+				selector.evaluate((element) => {
+					const style = getComputedStyle(element);
+					return [
+						'--stand-semantic-colors-bg-base',
+						'--stand-component-button-primary-shared-background-color',
+						'--stand-semantic-typography-body-md-font-width',
+					].map((property) => style.getPropertyValue(property).trim());
+				});
+			const initialTokens = await tokens(localScope);
+			expect(initialTokens.every(Boolean)).toBe(true);
+			expect(await tokens(overlay)).toEqual(initialTokens);
+
+			await component.update(
+				<StandPopoverExample
+					popover={popover}
+					scope="local"
+					theme="orange"
+					mode="light"
+					typography="normal"
+				/>,
+			);
+			await expect(overlay).toHaveAttribute('data-stand-theme', 'orange');
+			await expect(overlay).toHaveAttribute('data-stand-mode', 'light');
+			await expect(overlay).toHaveAttribute('data-stand-typography', 'normal');
+			const updatedTokens = await tokens(localScope);
+			expect(updatedTokens).not.toEqual(initialTokens);
+			expect(await tokens(overlay)).toEqual(updatedTokens);
+
+			await page.emulateMedia({ colorScheme: 'light' });
+			await component.update(
+				<StandPopoverExample
+					popover={popover}
+					scope="local"
+					theme="orange"
+					mode="system"
+					typography="normal"
+				/>,
+			);
+			await expect(overlay).toHaveAttribute('data-stand-mode', 'system');
+			const lightTokens = await tokens(overlay);
+			expect(lightTokens).toEqual(await tokens(localScope));
+			await page.emulateMedia({ colorScheme: 'dark' });
+			const darkTokens = await tokens(overlay);
+			expect(darkTokens[0]).not.toBe(lightTokens[0]);
+			expect(darkTokens).toEqual(await tokens(localScope));
+			await expect(page.locator('html')).toHaveAttribute('data-stand-theme', 'teal');
+			await expect(page.locator('html')).toHaveAttribute('data-stand-mode', 'light');
+		});
+	}
+
+	test('leaves popovers unscoped without a local provider', async ({
+		mount,
+		page,
+	}) => {
+		for (const scope of ['none', 'root'] as const) {
+			await page.locator('html').evaluate((root) => {
+				root.setAttribute('data-stand-theme', 'orange');
+				root.setAttribute('data-stand-mode', 'dark');
+			});
+			const component = await mount(
+				<StandPopoverExample popover="select" scope={scope} />,
+			);
+			await page.getByRole('button', { name: /Choose option/ }).click();
+			const overlay = page.locator('[data-placement]').first();
+			await expect(overlay).toBeVisible();
+			await expect(overlay).not.toHaveAttribute('data-stand-local-scope');
+			await expect(overlay).not.toHaveAttribute('data-stand-theme');
+			const rootAccent = await page.locator('html').evaluate((element) =>
+				getComputedStyle(element)
+					.getPropertyValue('--stand-component-button-primary-shared-background-color')
+					.trim(),
+			);
+			expect(rootAccent).not.toBe('');
+			expect(
+				await overlay.evaluate((element) =>
+					getComputedStyle(element)
+						.getPropertyValue('--stand-component-button-primary-shared-background-color')
+						.trim(),
+				),
+			).toBe(rootAccent);
+			await component.unmount();
+		}
 	});
 
 	test('prefers props, then initial root attributes, independently for each value', async ({
