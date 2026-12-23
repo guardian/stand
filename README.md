@@ -80,7 +80,7 @@ See the [Tools Design System](https://guardian.github.io/stand/?path=/docs/stand
 
 ### Stand provider
 
-For React applications, we recommend wrapping your application once at the top level with `StandProvider`. It applies the theme to the HTML root and provides it to descendants, including portals. Do not nest providers.
+For React applications, wrap your application at the top level with `StandProvider`. It applies the theme to the HTML root and provides it to descendants, including portals.
 
 ```tsx
 import { StandProvider } from '@guardian/stand/StandProvider';
@@ -105,7 +105,25 @@ import { StandProvider } from '@guardian/stand/StandProvider';
 | `setRootTextColor`                | boolean                                                                 | `true`     | Apply the theme's base text colour to the HTML root.                |
 | `children`                        | React nodes                                                             | Required   | Application content.                                                |
 
-For `theme`, `mode`, and `typography`, an explicit prop takes precedence over the corresponding initial HTML root attribute (`data-stand-theme`, `data-stand-mode`, or `data-stand-typography`), followed by the defaults in the table. Invalid attribute values are ignored with a warning. The initial attributes are read after hydration and are not watched for later changes. The provider updates the root attributes when its props change; for `system` mode it removes `data-stand-mode` so the stylesheet follows the system setting.
+For the root provider's `theme`, `mode`, and `typography`, an explicit prop takes precedence over the corresponding initial HTML root attribute (`data-stand-theme`, `data-stand-mode`, or `data-stand-typography`), followed by the defaults in the table. Invalid attribute values are ignored with a warning. The initial attributes are read after hydration and are not watched for later changes. The provider updates the root attributes when its props change; for `system` mode it removes `data-stand-mode` so the stylesheet follows the system setting.
+
+Use `LocalStandProvider` inside `StandProvider` to theme a subtree. Omitted theme settings inherit from the nearest provider and update when it changes:
+
+```tsx
+import {
+	LocalStandProvider,
+	StandProvider,
+} from '@guardian/stand/StandProvider';
+
+<StandProvider theme="teal" mode="light">
+	<App />
+	<LocalStandProvider theme="magenta">
+		<Preview />
+	</LocalStandProvider>
+</StandProvider>;
+```
+
+`LocalStandProvider` requires an enclosing `StandProvider` and can itself be nested. It renders a `div` with `display: contents`, so its children participate in the parent layout while inheriting scoped tokens. The `div` remains in the DOM and can affect structural selectors or be invalid in contexts such as directly inside a table. The provider does not set a background or text colour. Global stylesheet, reset, font, and root colour options belong on `StandProvider`.
 
 For example, to customise the theme, mode, and typography:
 
@@ -193,7 +211,7 @@ If you need a new colour scheme, reach out to the Design Systems team.
 
 You can still use design tokens and styles from the Tools Design System. Import [CSS variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties) and/or JS design tokens directly from the package. Every component has a "Custom Component Build" section in its documentation showing how to do this.
 
-Without the `StandProvider`, load the token stylesheet and set a theme on the HTML root. Loading the stylesheet alone does not define the theme's accent variables:
+Without the `StandProvider`, load the token stylesheet. The default theme is blue; set attributes on the HTML root to choose other settings:
 
 ```css
 @import '@guardian/stand/stand.css';
@@ -204,6 +222,21 @@ Without the `StandProvider`, load the token stylesheet and set a theme on the HT
 ```
 
 Omit `data-stand-mode` to follow the system colour scheme, or set it to `dark`. Set `data-stand-typography="compact"` for compact typography; the default is `normal`. Without the provider, configure any reset, fonts, and root colours your application needs.
+
+To apply different tokens within a DOM subtree, set all three theme attributes on a local scope:
+
+```html
+<div
+	data-stand-local-scope
+	data-stand-theme="teal"
+	data-stand-mode="dark"
+	data-stand-typography="compact"
+>
+	<!-- Content using Stand tokens -->
+</div>
+```
+
+Use `data-stand-mode="system"` on a local scope to follow the system colour scheme. Scopes can be nested; provide all three attributes on each scope rather than relying on their inheritance. This scopes tokens, not global resets, fonts, background or text colour. Portalled content outside the subtree needs its own scope.
 
 Import Terrazzo tokens from the package root:
 

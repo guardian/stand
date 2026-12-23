@@ -1,16 +1,11 @@
 import { Global } from '@emotion/react';
-import {
-	createContext,
-	type ReactNode,
-	useContext,
-	useEffect,
-	useState,
-} from 'react';
+import { type ReactNode, useEffect, useState } from 'react';
 import openSans from '../../fonts/OpenSans.css?inline';
 import standStyles from '../../terrazzo/build/stand.css?inline';
 import { modes, themes, typographies } from '../../terrazzo/themes';
 import type { Mode, Theme, Typography } from '../../terrazzo/themes';
 import { GlobalResetStyles } from '../../util/reset';
+import { StandThemeContext, useStandTheme } from './context';
 import {
 	guardianHeadline,
 	guardianTextEgyptian,
@@ -19,21 +14,7 @@ import {
 	rootTextColor,
 } from './styles';
 
-export type StandTheme = {
-	theme: Theme;
-	mode: Mode;
-	typography: Typography;
-	isRoot: boolean;
-};
-
-const StandThemeContext = createContext<StandTheme>({
-	theme: 'blue',
-	mode: 'system',
-	typography: 'normal',
-	isRoot: true,
-});
-
-export const useStandTheme = () => useContext(StandThemeContext);
+export { useStandTheme } from './context';
 
 // Read and validate HTML attributes for the root element.
 const readRootAttribute = <T extends string>(
@@ -53,9 +34,9 @@ const readRootAttribute = <T extends string>(
  * Apply the document-wide theme and provide it to descendants, including portals.
  * Use once at the top level of the application.
  *
- * Theme props take precedence over existing HTML root attributes, then defaults.
- * Root attributes are read after hydration; for SSR, pass the same values to
- * this provider and the HTML root to avoid a theme change after hydration.
+ * At the root, theme props take precedence over existing HTML root attributes,
+ * then defaults. Root attributes are read after hydration; for SSR, pass the
+ * same values to this provider and the HTML root to avoid a theme change.
  * Font settings are independent of `includeStandCss`.
  */
 export const StandProvider = ({
@@ -183,7 +164,7 @@ export const StandProvider = ({
 
 	if (!isRoot) {
 		throw new Error(
-			'StandProvider must be used once at the root of your application.',
+			'StandProvider must be used once at the root of your application. Use LocalStandProvider to theme a subtree.',
 		);
 	}
 
