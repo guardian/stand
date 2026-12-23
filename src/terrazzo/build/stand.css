@@ -374,6 +374,10 @@
 	--stand-base-typography-weight-open-sans-semi-bold: 600;
 	--stand-base-typography-width-open-sans: 95;
 	--stand-base-typography-width-open-sans-compact: 88;
+}
+
+:root,
+[data-stand-local-scope] {
 	--stand-semantic-grid-columns-lg: 12;
 	--stand-semantic-grid-columns-md: 12;
 	--stand-semantic-grid-columns-sm: 12;
@@ -590,7 +594,9 @@
 	--stand-theme-light-color-950: var(--stand-base-light-colors-warm-purple-950);
 }
 
-:root {
+:root,
+[data-stand-local-scope][data-stand-mode='light'],
+[data-stand-local-scope][data-stand-mode='system'] {
 	--stand-semantic-colors-bg-accent-strong: var(--stand-theme-light-color-200);
 	--stand-semantic-colors-bg-base: var(--stand-base-light-colors-neutral-900);
 	--stand-semantic-colors-bg-base-inverse: var(
@@ -997,7 +1003,8 @@
 	);
 }
 
-:root[data-stand-mode='dark'] {
+:root[data-stand-mode='dark'],
+[data-stand-local-scope][data-stand-mode='dark'] {
 	--stand-semantic-colors-bg-accent-strong: var(--stand-theme-dark-color-800);
 	--stand-semantic-colors-bg-base: var(--stand-base-dark-colors-neutral-50);
 	--stand-semantic-colors-bg-base-inverse: var(
@@ -1389,7 +1396,8 @@
 }
 
 @media (prefers-color-scheme: dark) {
-	:root:not([data-stand-mode='light']) {
+	:root:not([data-stand-mode='light']),
+	[data-stand-local-scope][data-stand-mode='system'] {
 		--stand-semantic-colors-bg-accent-strong: var(--stand-theme-dark-color-800);
 		--stand-semantic-colors-bg-base: var(--stand-base-dark-colors-neutral-50);
 		--stand-semantic-colors-bg-base-inverse: var(

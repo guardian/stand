@@ -6,6 +6,87 @@ import { themes } from '../src/terrazzo/themes';
 const { expect, test } = playwrightComponentTestReact;
 
 test.describe('StandProvider', () => {
+	test('recomputes tokens for nested CSS theme scopes', async ({ page }) => {
+		await page.evaluate(() => {
+			document.body.insertAdjacentHTML('beforeend', `
+			<div id="outer" data-stand-local-scope data-stand-theme="teal"
+				data-stand-mode="light" data-stand-typography="compact">
+				<div id="inner" data-stand-local-scope data-stand-theme="magenta"
+					data-stand-mode="dark" data-stand-typography="normal">
+					<div id="system" data-stand-local-scope data-stand-theme="blue"
+						data-stand-mode="system" data-stand-typography="compact"></div>
+				</div>
+			</div>
+		`);
+		});
+
+		const snapshot = (selector: string) =>
+			page.locator(selector).evaluate((element) => {
+				const style = getComputedStyle(element);
+				return [
+					'--stand-semantic-colors-fill-accent-strong',
+					'--stand-semantic-colors-bg-base',
+					'--stand-semantic-typography-body-md-font-width',
+					'--stand-component-button-primary-shared-background-color',
+					'--stand-component-button-primary-md-typography-font-width',
+				].map((property) => style.getPropertyValue(property).trim());
+			});
+		const setRoot = (theme: string, mode: string, typography: string) =>
+			page.locator('html').evaluate(
+				(root, attributes) => {
+					root.setAttribute('data-stand-theme', attributes.theme);
+					if (attributes.mode === 'system') {
+						root.removeAttribute('data-stand-mode');
+					} else {
+						root.setAttribute('data-stand-mode', attributes.mode);
+					}
+					root.setAttribute('data-stand-typography', attributes.typography);
+				},
+				{ theme, mode, typography },
+			);
+
+		let lightSystem: string[] | undefined;
+		for (const scheme of ['light', 'dark'] as const) {
+			await page.emulateMedia({ colorScheme: scheme });
+			await setRoot('teal', 'light', 'compact');
+			const light = await snapshot('html');
+			await setRoot('magenta', 'dark', 'normal');
+			const dark = await snapshot('html');
+			await setRoot('blue', 'system', 'compact');
+			const system = await snapshot('html');
+			expect(light.every(Boolean)).toBe(true);
+			expect(dark.every(Boolean)).toBe(true);
+			expect(system.every(Boolean)).toBe(true);
+			expect(light[0]).not.toBe(dark[0]);
+			expect(light[2]).not.toBe(dark[2]);
+			if (scheme === 'light') {
+				lightSystem = system;
+			} else {
+				expect(system[1]).not.toBe(lightSystem?.[1]);
+			}
+
+			await setRoot('orange', 'dark', 'normal');
+			const root = await snapshot('html');
+			expect(await snapshot('#outer')).toEqual(light);
+			expect(await snapshot('#inner')).toEqual(dark);
+			expect(await snapshot('#system')).toEqual(system);
+			expect(await snapshot('html')).toEqual(root);
+
+			await page.locator('#inner').evaluate((element) => {
+				element.setAttribute('data-stand-theme', 'teal');
+				element.setAttribute('data-stand-mode', 'light');
+				element.setAttribute('data-stand-typography', 'compact');
+			});
+			expect(await snapshot('#inner')).toEqual(light);
+			expect(await snapshot('#system')).toEqual(system);
+			await page.locator('#inner').evaluate((element) => {
+				element.setAttribute('data-stand-theme', 'magenta');
+				element.setAttribute('data-stand-mode', 'dark');
+				element.setAttribute('data-stand-typography', 'normal');
+			});
+		}
+	});
+
 	test('defaults CSS-only accents to blue and preserves explicit themes', async ({
 		page,
 	}) => {

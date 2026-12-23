@@ -25,9 +25,15 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 				permutations: [
 					{
 						input: {},
-						include: ['base.**', 'semantic.**'],
-						exclude: ['semantic.colors.**', 'semantic.typography.**'],
+						include: ['base.**'],
 						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+					},
+					{
+						input: {},
+						include: ['semantic.**'],
+						exclude: ['semantic.colors.**', 'semantic.typography.**'],
+						prepare: (contents: string) =>
+							`:root, [data-stand-local-scope] {\n  ${contents}\n}`,
 					},
 					...themes.map((theme) => ({
 						input: { theme },
@@ -38,18 +44,25 @@ const config: ReturnType<typeof defineConfig> = defineConfig(
 					{
 						input: { mode: 'light' },
 						include: ['semantic.colors.**'],
-						prepare: (contents: string) => `:root {\n  ${contents}\n}`,
+						prepare: (contents: string) =>
+							`:root,
+[data-stand-local-scope][data-stand-mode="light"],
+[data-stand-local-scope][data-stand-mode="system"] {
+  ${contents}
+}`,
 					},
 					{
 						input: { mode: 'dark' },
 						include: ['semantic.colors.**'],
 						prepare: (contents: string) =>
-							`:root[data-stand-mode="dark"] {
+							`:root[data-stand-mode="dark"],
+[data-stand-local-scope][data-stand-mode="dark"] {
   ${contents}
 }
 
 @media(prefers-color-scheme: dark) {
-  :root:not([data-stand-mode="light"]) {
+  :root:not([data-stand-mode="light"]),
+  [data-stand-local-scope][data-stand-mode="system"] {
     ${contents}
   }
 }
