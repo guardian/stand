@@ -11,6 +11,7 @@ import {
 import { Icon } from '../../Icon';
 import { mergeDeep } from '../../util/mergeDeep';
 import type { DefaultPropsWithChildren } from '../../util/types';
+import { useStandLocalScope } from '../StandProvider/context';
 import {
 	defaultMenuItemTheme,
 	defaultMenuPopoverTheme,
@@ -43,10 +44,12 @@ function Popover({
 	...props
 }: MenuPopoverProps) {
 	const mergedTheme = mergeDeep(defaultMenuPopoverTheme, theme);
+	const localScope = useStandLocalScope();
 
 	return (
 		<ReactAriaPopover
 			css={[menuPopoverStyles(mergedTheme, { size }), dangerouslyOverrideCss]}
+			{...localScope}
 			{...props}
 		>
 			{children}

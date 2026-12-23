@@ -11,6 +11,7 @@ import { mergeDeep } from '../../util/mergeDeep';
 import { useResize } from '../../util/useResize';
 import { Avatar } from '../Avatar/Avatar';
 import { Icon } from '../Icon/Icon';
+import { useStandLocalScope } from '../StandProvider/context';
 import type { TopBarTheme } from './styles';
 import {
 	defaultTopBarTheme,
@@ -112,6 +113,7 @@ export function TopBar({
 	const [menuOpen, setMenuOpen] = React.useState(false);
 	const buttonRef = React.useRef<HTMLButtonElement>(null);
 	const mergedTheme = mergeDeep(defaultTopBarTheme, theme);
+	const localScope = useStandLocalScope();
 
 	let leftSide: React.ReactElement | null | undefined;
 	let rightSide: React.ReactElement | null | undefined;
@@ -248,6 +250,7 @@ export function TopBar({
 							</TopBarItem>
 						</ReactAriaButton>
 						<ReactAriaPopover
+							{...localScope}
 							css={topBarCollapsedNavMenuPopoverStyles(mergedTheme)}
 							offset={offset}
 							containerPadding={containerPadding}

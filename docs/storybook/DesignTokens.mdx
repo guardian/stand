@@ -63,7 +63,7 @@ For more complex components made up of subcomponents, see [Tabs](/docs/stand-too
 
 For React applications, use the `StandProvider` described in [Getting Started](/docs/getting-started--docs#stand-provider). Without the provider, import `@guardian/stand/stand.css`. The default theme is blue; set `data-stand-theme` on the HTML root to use a different theme.
 
-For a local DOM subtree, use `data-stand-local-scope` and specify `data-stand-theme`, `data-stand-mode` (`light`, `dark`, or `system`), and `data-stand-typography` (`normal` or `compact`) on that element. Each nested scope needs all three attributes. Portalled content outside the subtree needs its own scope. The React `StandProvider` remains root-only.
+For a local DOM subtree, use `LocalStandProvider` within `StandProvider`, or use `data-stand-local-scope` and specify `data-stand-theme`, `data-stand-mode` (`light`, `dark`, or `system`), and `data-stand-typography` (`normal` or `compact`) on that element. Each nested CSS scope needs all three attributes; local providers inherit omitted settings.
 
 The package root exports `base`, `semantic`, and `component` objects. Their values are CSS-variable references, not resolved values, so the stylesheet must be loaded wherever the tokens are used:
 
