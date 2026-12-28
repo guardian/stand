@@ -731,7 +731,7 @@
 		"react-aria-components": "1.14.0",
 		"react-dom": "18.0.0",
 		"remark-gfm": "4.0.1",
-		"rimraf": "^6.1.5",
+		"rimraf": "^6.1.6",
 		"sort-package-json": "4.1.0",
 		"storybook": "11.0.7",
 		"ts-jest": "29.4.15",
